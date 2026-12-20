@@ -1,0 +1,823 @@
+{
+ "id": "uslugi",
+ "title": "Побутові послуги",
+ "pl": "Usługi",
+ "emoji": "🛠️",
+ "intro": "До перукаря, в автосервіс чи майстерню зазвичай записуються заздалегідь — телефоном або онлайн; вас спитають, на що саме ви записуєтеся, на коли, ім’я та номер телефону. Перед ремонтом питайте про {{wycena}} (оцінку вартості) та {{termin}} і просіть не починати роботу, доки не погодите ціну. Коли залишаєте річ — телефон, взуття, одяг у {{pralnia chemiczna}} (хімчистці), — вам дають {{kwit}} або {{potwierdzenie}}: збережіть його, він потрібен для {{odbiór}}. Після ремонту спитайте про {{gwarancja}} і візьміть {{paragon}}. Хибний друг: полагодити річ — це {{naprawa}}, а {{remont}} у польській означає ремонт квартири чи будинку.",
+ "sections": [
+  {
+   "title": "Записуємося телефоном",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Salon fryzjerski, słucham.",
+     "uk": "Перукарня, слухаю."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym się umówić na strzyżenie.",
+     "uk": "Я хотів би записатися на стрижку.",
+     "note": "Жінка скаже {{chciałabym}}. {{umówić się na…}} — записатися на…: {{na wizytę, na naprawę, na wymianę opon}}."
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest wolny termin w tym tygodniu?",
+     "uk": "Чи є вільний час цього тижня?",
+     "note": "{{termin}} — тут «вільна година для запису»."
+    },
+    {
+     "who": "them",
+     "pl": "Mam wolny termin w czwartek o szesnastej.",
+     "uk": "Є вільний час у четвер о шістнадцятій."
+    },
+    {
+     "who": "me",
+     "pl": "Czy może być później?",
+     "uk": "А можна пізніше?",
+     "note": "Раніше — {{wcześniej}}; іншого дня — {{w inny dzień}}."
+    },
+    {
+     "who": "me",
+     "pl": "O której mam przyjść?",
+     "uk": "О котрій мені прийти?",
+     "tatoeba": 935352,
+     "audio": "t/945781.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje strzyżenie męskie?",
+     "uk": "Скільки коштує чоловіча стрижка?"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę imię i numer telefonu.",
+     "uk": "Скажіть, будь ласка, ім’я та номер телефону."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym przełożyć wizytę.",
+     "uk": "Я хотів би перенести візит.",
+     "note": "{{przełożyć}} — перенести на інший час."
+    },
+    {
+     "who": "me",
+     "pl": "Niestety muszę odwołać wizytę.",
+     "uk": "На жаль, мушу скасувати візит.",
+     "note": "{{odwołać}} — скасувати. Якщо не прийдете, прийнято попередити."
+    }
+   ]
+  },
+  {
+   "title": "У перукаря",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Proszę siadać.",
+     "uk": "Сідайте, будь ласка.",
+     "tatoeba": 362528,
+     "audio": "t/944934.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Jak strzyżemy?",
+     "uk": "Як стрижемо?"
+    },
+    {
+     "who": "me",
+     "pl": "Boki krótko, góra trochę dłuższa.",
+     "uk": "З боків коротко, зверху трохи довше.",
+     "note": "Машинкою — {{maszynką}}, ножицями — {{nożyczkami}}."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym taką fryzurę jak na zdjęciu.",
+     "uk": "Я хотів би таку зачіску, як на фото.",
+     "note": "Найпростіше — показати фото в телефоні."
+    },
+    {
+     "who": "me",
+     "pl": "Nie za krótko, proszę.",
+     "uk": "Не надто коротко, будь ласка."
+    },
+    {
+     "who": "them",
+     "pl": "Myjemy włosy?",
+     "uk": "Миємо голову?",
+     "note": "{{włosy}} — волосся, у польській це множина."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę też przyciąć brodę.",
+     "uk": "Підрівняйте, будь ласка, ще й бороду."
+    },
+    {
+     "who": "them",
+     "pl": "Tak dobrze?",
+     "uk": "Так добре?",
+     "note": "Також: {{Może być?}} — «Годиться?»"
+    },
+    {
+     "who": "me",
+     "pl": "Jeszcze trochę krócej, proszę.",
+     "uk": "Ще трохи коротше, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Tak, jest dobrze. Ile płacę?",
+     "uk": "Так, добре. Скільки з мене?"
+    }
+   ]
+  },
+  {
+   "title": "Що зламалося: описати проблему",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Co się stało?",
+     "uk": "Що сталося?"
+    },
+    {
+     "who": "me",
+     "pl": "Telefon się nie włącza.",
+     "uk": "Телефон не вмикається.",
+     "note": "Не заряджається — {{nie ładuje się}}."
+    },
+    {
+     "who": "me",
+     "pl": "Ekran jest pęknięty.",
+     "uk": "Екран тріснув."
+    },
+    {
+     "who": "me",
+     "pl": "Bateria szybko się rozładowuje.",
+     "uk": "Батарея швидко розряджається."
+    },
+    {
+     "who": "me",
+     "pl": "Zegar nie działa.",
+     "uk": "Годинник не працює.",
+     "note": "Готовий шаблон {{… nie działa}}: {{pralka nie działa}}, {{ładowarka nie działa}}, {{zamek nie działa}}.",
+     "tatoeba": 10559678,
+     "audio": "t/950142.mp3",
+     "by": "antio"
+    },
+    {
+     "who": "me",
+     "pl": "Rozbiłem sobie okulary.",
+     "uk": "Я розбив окуляри.",
+     "note": "Жінка скаже {{rozbiłam}}.",
+     "tatoeba": 360042,
+     "audio": "t/944850.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Kran kapie.",
+     "uk": "Кран капає.",
+     "tatoeba": 8498620,
+     "audio": "t/973940.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Cieknie woda.",
+     "uk": "Тече вода."
+    },
+    {
+     "who": "me",
+     "pl": "Światło się nie włącza.",
+     "uk": "Світло не вмикається.",
+     "tatoeba": 925770,
+     "audio": "t/945776.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie wiem, jak to się nazywa po polsku. Pokażę panu.",
+     "uk": "Не знаю, як це називається польською. Я вам покажу.",
+     "note": "До жінки: {{Pokażę pani.}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy da się to naprawić?",
+     "uk": "Чи можна це полагодити?",
+     "note": "{{da się}} — «можна, вдасться»."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy może pan przyjechać?",
+     "uk": "Коли ви можете приїхати?",
+     "note": "Сантехнікові чи електрикові, якого кличете додому. До жінки: {{Kiedy może pani przyjechać?}}"
+    }
+   ]
+  },
+  {
+   "title": "Ремонт: ціна, термін, отримання",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Ile będzie kosztować naprawa?",
+     "uk": "Скільки коштуватиме ремонт?"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje dojazd?",
+     "uk": "Скільки коштує виїзд?",
+     "note": "{{dojazd}} — приїзд майстра до вас додому."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę zadzwonić i podać cenę przed naprawą.",
+     "uk": "Зателефонуйте, будь ласка, і назвіть ціну до ремонту."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy będzie gotowe?",
+     "uk": "Коли буде готово?"
+    },
+    {
+     "who": "them",
+     "pl": "To nie potrwa długo.",
+     "uk": "Це не триватиме довго.",
+     "tatoeba": 612305,
+     "audio": "t/945671.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Będzie gotowe jutro po południu.",
+     "uk": "Буде готово завтра після обіду."
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję tego dzisiaj.",
+     "uk": "Мені це потрібно сьогодні.",
+     "tatoeba": 10572292,
+     "audio": "t/970385.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest gwarancja na naprawę?",
+     "uk": "Чи є гарантія на ремонт?"
+    },
+    {
+     "who": "them",
+     "pl": "Ma pan kwit?",
+     "uk": "Маєте квитанцію?",
+     "note": "{{kwit}} — папірець, який вам дали, коли ви залишали річ."
+    },
+    {
+     "who": "me",
+     "pl": "Przyszedłem odebrać telefon.",
+     "uk": "Я прийшов забрати телефон.",
+     "note": "Жінка скаже {{przyszłam}}. {{odebrać}} — забрати; {{odbiór}} — отримання."
+    },
+    {
+     "who": "them",
+     "pl": "Gotowe.",
+     "uk": "Готово.",
+     "tatoeba": 8766050,
+     "audio": "t/970241.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić kartą?",
+     "uk": "Чи можна заплатити карткою?"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę paragon.",
+     "uk": "Дайте, будь ласка, чек."
+    }
+   ]
+  },
+  {
+   "title": "Швець, ключі, хімчистка",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym oddać buty do naprawy.",
+     "uk": "Я хотів би віддати взуття в ремонт."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę wymienić fleki.",
+     "uk": "Замініть, будь ласка, набійки.",
+     "note": "{{fleki}} — набійки на підборах. Підошва — {{podeszwa}}."
+    },
+    {
+     "who": "me",
+     "pl": "Zgubiłem klucz.",
+     "uk": "Я загубив ключ.",
+     "note": "Жінка скаже {{zgubiłam}}.",
+     "tatoeba": 352711,
+     "audio": "t/1005253.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym dorobić klucz.",
+     "uk": "Я хотів би зробити дублікат ключа.",
+     "note": "{{dorobić klucz}} — виготовити копію ключа."
+    },
+    {
+     "who": "them",
+     "pl": "Oto pańskie klucze.",
+     "uk": "Ось ваші ключі.",
+     "note": "{{pański}} — ввічливе «ваш» до чоловіка. {{oto}} — книжне; зазвичай почуєте {{Proszę, pana klucze.}}",
+     "tatoeba": 359958,
+     "audio": "t/944844.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym oddać kurtkę do czyszczenia.",
+     "uk": "Я хотів би віддати куртку в чистку."
+    },
+    {
+     "who": "me",
+     "pl": "Tu jest plama z kawy.",
+     "uk": "Тут пляма від кави.",
+     "note": "{{plama z wina, z tłuszczu}} — пляма від вина, від жиру. Частіше кажуть {{plama po kawie}}, {{plama po winie}}."
+    },
+    {
+     "who": "them",
+     "pl": "Spróbujemy, ale nie mogę obiecać.",
+     "uk": "Спробуємо, але обіцяти не можу."
+    },
+    {
+     "who": "them",
+     "pl": "Odbiór w piątek po piętnastej.",
+     "uk": "Забрати можна в п’ятницю після п’ятнадцятої."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę, to pana kwit.",
+     "uk": "Прошу, ось ваша квитанція."
+    }
+   ]
+  },
+  {
+   "title": "В автосервісі",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "To pański samochód?",
+     "uk": "Це ваша машина?",
+     "tatoeba": 668724,
+     "audio": "t/959653.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Świeci się kontrolka silnika.",
+     "uk": "Горить лампочка двигуна.",
+     "note": "{{kontrolka}} — індикатор на панелі приладів."
+    },
+    {
+     "who": "me",
+     "pl": "Samochód nie chce zapalić.",
+     "uk": "Машина не заводиться."
+    },
+    {
+     "who": "me",
+     "pl": "Hamulce piszczą.",
+     "uk": "Гальма пищать."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wymienić opony na zimowe.",
+     "uk": "Я хотів би поміняти шини на зимові.",
+     "note": "Літні — {{letnie}}. Заміна оливи — {{wymiana oleju}}."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę zostawić kluczyki.",
+     "uk": "Залиште, будь ласка, ключі.",
+     "note": "{{kluczyki}} — ключі від машини."
+    },
+    {
+     "who": "them",
+     "pl": "Trzeba wymienić klocki hamulcowe.",
+     "uk": "Треба замінити гальмівні колодки."
+    },
+    {
+     "who": "them",
+     "pl": "Zadzwonimy z wyceną.",
+     "uk": "Ми зателефонуємо й назвемо вартість.",
+     "note": "{{wycena}} — оцінка вартості робіт і запчастин."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy mogę odebrać samochód?",
+     "uk": "Коли я можу забрати машину?"
+    },
+    {
+     "who": "me",
+     "pl": "Do pełna, proszę.",
+     "uk": "Повний бак, будь ласка.",
+     "note": "Знадобиться на заправці — {{stacja benzynowa}}. Більшість заправок у Польщі — самообслуговування: заправляєте самі й на касі називаєте номер колонки: {{Stanowisko numer trzy.}}",
+     "tatoeba": 8749621,
+     "audio": "t/988345.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Не розумію майстра: рятівні фрази",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Nie rozumiem tego.",
+     "uk": "Я цього не розумію.",
+     "tatoeba": 1844924,
+     "audio": "t/945953.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Można to powiedzieć inaczej?",
+     "uk": "Можна сказати це інакше?",
+     "tatoeba": 351396,
+     "audio": "t/1005189.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "note": "Про конкретне слово: {{Co to znaczy „wycena”?}}",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może mi pan to pokazać?",
+     "uk": "Можете мені це показати?",
+     "note": "До жінки: {{Może mi pani to pokazać?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Słabo pana słyszę. Proszę mówić głośniej.",
+     "uk": "Я вас погано чую. Говоріть, будь ласка, голосніше.",
+     "note": "По телефону. До жінки: {{Słabo panią słyszę.}}"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę napisać cenę i termin na kartce.",
+     "uk": "Напишіть, будь ласка, ціну й термін на папірці."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę wysłać mi SMS-a z terminem.",
+     "uk": "Надішліть мені, будь ласка, SMS із датою та годиною."
+    },
+    {
+     "who": "me",
+     "pl": "Czy dobrze zrozumiałem: w czwartek o szesnastej?",
+     "uk": "Я правильно зрозумів: у четвер о шістнадцятій?",
+     "note": "Жінка скаже {{zrozumiałam}}. Повторити почуте вголос — найкращий спосіб уникнути помилки."
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Запис до перукаря телефоном",
+   "lines": [
+    {
+     "who": "Fryzjerka",
+     "pl": "Salon fryzjerski, słucham.",
+     "uk": "Перукарня, слухаю."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, chciałbym się umówić na strzyżenie.",
+     "uk": "Добрий день, я хотів би записатися на стрижку."
+    },
+    {
+     "who": "Fryzjerka",
+     "pl": "Kiedy panu pasuje?",
+     "uk": "Коли вам зручно?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Czy jest wolny termin w tym tygodniu?",
+     "uk": "Чи є вільний час цього тижня?"
+    },
+    {
+     "who": "Fryzjerka",
+     "pl": "Mam wolny termin w czwartek o szesnastej.",
+     "uk": "Є вільний час у четвер о шістнадцятій."
+    },
+    {
+     "who": "Klient",
+     "pl": "Czy może być później?",
+     "uk": "А можна пізніше?"
+    },
+    {
+     "who": "Fryzjerka",
+     "pl": "Tak, o siedemnastej trzydzieści.",
+     "uk": "Так, о сімнадцятій тридцять."
+    },
+    {
+     "who": "Klient",
+     "pl": "Czy dobrze zrozumiałem: w czwartek o siedemnastej trzydzieści?",
+     "uk": "Я правильно зрозумів: у четвер о сімнадцятій тридцять?"
+    },
+    {
+     "who": "Fryzjerka",
+     "pl": "Tak. Poproszę imię i numer telefonu.",
+     "uk": "Так. Скажіть, будь ласка, ім’я та номер телефону."
+    },
+    {
+     "who": "Klient",
+     "pl": "Taras, pięćset jeden, dwieście trzydzieści cztery, pięćset sześćdziesiąt siedem.",
+     "uk": "Тарас, п’ятсот один, двісті тридцять чотири, п’ятсот шістдесят сім."
+    },
+    {
+     "who": "Fryzjerka",
+     "pl": "Dziękuję. Do zobaczenia w czwartek.",
+     "uk": "Дякую. До зустрічі в четвер."
+    },
+    {
+     "who": "Klient",
+     "pl": "Do zobaczenia.",
+     "uk": "До зустрічі."
+    }
+   ]
+  },
+  {
+   "title": "Ремонт телефону",
+   "lines": [
+    {
+     "who": "Serwisant",
+     "pl": "Dzień dobry. Co się stało?",
+     "uk": "Добрий день. Що сталося?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Upadł mi telefon i ekran jest pęknięty.",
+     "uk": "Добрий день. У мене впав телефон, і екран тріснув."
+    },
+    {
+     "who": "Serwisant",
+     "pl": "Proszę pokazać. Tak, trzeba wymienić ekran.",
+     "uk": "Покажіть, будь ласка. Так, треба замінити екран."
+    },
+    {
+     "who": "Klient",
+     "pl": "Ile będzie kosztować naprawa?",
+     "uk": "Скільки коштуватиме ремонт?"
+    },
+    {
+     "who": "Serwisant",
+     "pl": "Trzysta pięćdziesiąt złotych.",
+     "uk": "Триста п’ятдесят злотих."
+    },
+    {
+     "who": "Klient",
+     "pl": "Kiedy będzie gotowe?",
+     "uk": "Коли буде готово?"
+    },
+    {
+     "who": "Serwisant",
+     "pl": "To nie potrwa długo. Będzie gotowe jutro po południu.",
+     "uk": "Це не триватиме довго. Буде готово завтра після обіду."
+    },
+    {
+     "who": "Klient",
+     "pl": "Czy jest gwarancja na naprawę?",
+     "uk": "Чи є гарантія на ремонт?"
+    },
+    {
+     "who": "Serwisant",
+     "pl": "Tak, jest. Proszę, to pana kwit.",
+     "uk": "Так, є. Прошу, ось ваша квитанція."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję. Do jutra.",
+     "uk": "Дякую. До завтра."
+    }
+   ]
+  },
+  {
+   "title": "В автосервісі",
+   "lines": [
+    {
+     "who": "Mechanik",
+     "pl": "Dzień dobry. To pański samochód?",
+     "uk": "Добрий день. Це ваша машина?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tak. Świeci się kontrolka silnika i hamulce piszczą.",
+     "uk": "Так. Горить лампочка двигуна, і гальма пищать."
+    },
+    {
+     "who": "Mechanik",
+     "pl": "Od kiedy?",
+     "uk": "Відколи?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Od wczoraj.",
+     "uk": "Від учора."
+    },
+    {
+     "who": "Mechanik",
+     "pl": "Proszę zostawić kluczyki. Sprawdzimy i zadzwonimy z wyceną.",
+     "uk": "Залиште, будь ласка, ключі. Ми перевіримо й зателефонуємо з ціною."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dobrze. Proszę zadzwonić i podać cenę przed naprawą.",
+     "uk": "Добре. Зателефонуйте, будь ласка, і назвіть ціну до ремонту."
+    },
+    {
+     "who": "Mechanik",
+     "pl": "Oczywiście. Poproszę numer telefonu.",
+     "uk": "Звичайно. Скажіть, будь ласка, номер телефону."
+    },
+    {
+     "who": "Klient",
+     "pl": "Tu jest mój numer. Kiedy mogę odebrać samochód?",
+     "uk": "Ось мій номер. Коли я можу забрати машину?"
+    },
+    {
+     "who": "Mechanik",
+     "pl": "Myślę, że jutro po południu.",
+     "uk": "Думаю, завтра після обіду."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, do widzenia.",
+     "uk": "Дякую, до побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "usługa",
+   "uk": "послуга",
+   "note": "ж.р.; мн. {{usługi}}"
+  },
+  {
+   "pl": "fryzjer",
+   "uk": "перукар",
+   "note": "{{u fryzjera}} — у перукаря; чоловічий майстер — також {{barber}}"
+  },
+  {
+   "pl": "strzyżenie",
+   "uk": "стрижка",
+   "note": "с.р.; {{strzyżenie męskie}} — чоловіча стрижка"
+  },
+  {
+   "pl": "włosy",
+   "uk": "волосся",
+   "note": "множина"
+  },
+  {
+   "pl": "broda",
+   "uk": "борода"
+  },
+  {
+   "pl": "wizyta",
+   "uk": "візит, прийом",
+   "note": "{{umówić się na wizytę}} — записатися"
+  },
+  {
+   "pl": "termin",
+   "uk": "вільний час для запису; строк",
+   "note": "ч.р."
+  },
+  {
+   "pl": "umówić się",
+   "uk": "записатися, домовитися"
+  },
+  {
+   "pl": "odwołać",
+   "uk": "скасувати",
+   "note": "про візит чи замовлення — скасувати"
+  },
+  {
+   "pl": "przełożyć",
+   "uk": "перенести (на інший час)"
+  },
+  {
+   "pl": "naprawa",
+   "uk": "ремонт (речі, пристрою, машини)",
+   "note": "хибний друг: {{remont}} — ремонт квартири чи будинку"
+  },
+  {
+   "pl": "naprawić",
+   "uk": "полагодити"
+  },
+  {
+   "pl": "zepsuty",
+   "uk": "зламаний",
+   "note": "про їжу — зіпсований"
+  },
+  {
+   "pl": "działać",
+   "uk": "працювати (про пристрій)",
+   "note": "{{nie działa}} — не працює"
+  },
+  {
+   "pl": "wycena",
+   "uk": "оцінка вартості",
+   "note": "ж.р."
+  },
+  {
+   "pl": "gwarancja",
+   "uk": "гарантія"
+  },
+  {
+   "pl": "kwit",
+   "uk": "квитанція",
+   "note": "ч.р.; дають, коли залишаєте річ"
+  },
+  {
+   "pl": "odbiór",
+   "uk": "отримання, видача",
+   "note": "ч.р.; {{odebrać}} — забрати"
+  },
+  {
+   "pl": "części",
+   "uk": "запчастини, деталі",
+   "note": "множина; одн. {{część}} (ж.р.)"
+  },
+  {
+   "pl": "ekran",
+   "uk": "екран"
+  },
+  {
+   "pl": "ładowarka",
+   "uk": "зарядний пристрій"
+  },
+  {
+   "pl": "szewc",
+   "uk": "швець"
+  },
+  {
+   "pl": "fleki",
+   "uk": "набійки",
+   "note": "множина; одн. {{flek}}"
+  },
+  {
+   "pl": "klucz",
+   "uk": "ключ",
+   "note": "{{kluczyki}} — ключі від машини"
+  },
+  {
+   "pl": "pralnia chemiczna",
+   "uk": "хімчистка",
+   "note": "{{pralnia}} — пральня"
+  },
+  {
+   "pl": "plama",
+   "uk": "пляма"
+  },
+  {
+   "pl": "warsztat",
+   "uk": "майстерня; автосервіс",
+   "note": "ч.р.; {{warsztat samochodowy}}"
+  },
+  {
+   "pl": "mechanik",
+   "uk": "механік, автомайстер"
+  },
+  {
+   "pl": "opona",
+   "uk": "шина",
+   "note": "мн. {{opony}}"
+  },
+  {
+   "pl": "hamulce",
+   "uk": "гальма",
+   "note": "множина; одн. {{hamulec}}"
+  },
+  {
+   "pl": "olej",
+   "uk": "олива (моторна); олія",
+   "note": "ч.р.; {{wymiana oleju}} — заміна оливи"
+  },
+  {
+   "pl": "silnik",
+   "uk": "двигун",
+   "note": "ч.р."
+  },
+  {
+   "pl": "przegląd",
+   "uk": "техогляд, огляд",
+   "note": "ч.р."
+  }
+ ]
+}

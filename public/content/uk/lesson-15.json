@@ -1,0 +1,625 @@
+{
+ "title": "Велосипедом чи байдаркою? Гори чи озеро?",
+ "intro": "У цьому уроці ти вчишся говорити про погоду, пори року й місяці, порівнювати («тепліше», «дешевше», «найкраще») і розповідати про минуле, вибираючи між доконаним і недоконаним видом дієслова. Це потрібно, щоб зрозуміти прогноз погоди, домовитися про дату (візит, термін, день народження) і прочитати години роботи та ціни квитків у музеї чи установі.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — У липні на морі, а у вересні в горах",
+   "sum": [
+    "Я можу назвати пори року й сказати «коли»: {{wiosną}} або {{na wiosnę}}, {{latem}} або {{w lecie}}, {{jesienią}}, {{zimą}} або {{w zimie}}.",
+    "Я можу назвати 12 місяців; три не схожі на українські: {{marzec}} — березень, {{maj}} — травень, {{październik}} — жовтень.",
+    "Я можу сказати про вік, день народження й одяг: {{mam 30 lat}}, {{mam urodziny w maju}}, {{mam na sobie kurtkę}}.",
+    "Я знаю, що «у якому місяці?» — це {{w}} + місцевий на -u ({{w styczniu}}, {{w maju}}); винятки: {{w lutym}}, {{w listopadzie}}, {{we wrześniu}}.",
+    "Я знаю, що {{urodziny}}, {{imieniny}}, {{wakacje}}, {{ferie}} — завжди множина."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Тепло, тепліше — спекотно!",
+   "sum": [
+    "Я можу описати погоду: {{jest ciepło}}, {{jest zimno}}, {{jest pochmurno}}, {{pada deszcz}}, {{pada śnieg}}, {{wieje wiatr}}, {{świeci słońce}}.",
+    "Я можу зрозуміти прогноз: {{na północy}}, {{na południu}}, {{na wschodzie}}, {{na zachodzie}}; {{od 12 do 15 stopni}}.",
+    "Я можу порівняти: {{cieplej}}, {{najcieplej}}, {{taniej niż}}; неправильні форми — {{lepiej}}, {{gorzej}}, {{więcej}}, {{mniej}}.",
+    "Я знаю, що прикметник стоїть при іменнику ({{ładna pogoda}}), а прислівник на -o або -ie — при дієслові ({{jest ładnie}}).",
+    "Я знаю хибних друзів: {{burza}} — гроза, {{upał}} — спека, {{mgła}} — туман."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Оглядали, оглядали й оглянули!",
+   "sum": [
+    "Я можу розповісти, що робив(-ла) довго і що встиг(-ла) зробити: {{codziennie czytałam}} — {{przeczytałam 5 książek}}.",
+    "Я можу прочитати оголошення музею: {{godziny otwarcia}}, {{czynne}}, {{bilet normalny}}, {{bilet ulgowy}}, {{bilet rodzinny}}, {{przewodnik}}.",
+    "Я знаю слова-сигнали: {{zawsze}}, {{zwykle}}, {{często}}, {{codziennie}}, {{cały dzień}}, {{długo}} → недоконаний; {{już}}, {{wreszcie}}, {{nagle}} → доконаний.",
+    "Я знаю видові пари: {{robić}} — {{zrobić}}, {{pisać}} — {{napisać}}, {{czytać}} — {{przeczytać}}, {{jeść}} — {{zjeść}}, {{oglądać}} — {{obejrzeć}}, {{brać}} — {{wziąć}}, {{widzieć}} — {{zobaczyć}}, {{kupować}} — {{kupić}}.",
+    "Я знаю різницю: {{zwiedzać}} — оглядати місце (місто, музей), {{odwiedzać}} — відвідувати людину."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу назвати пори року й 12 місяців і сказати про кожен «коли»: {{wiosną}}, {{w lipcu}}, {{we wrześniu}}.",
+    "Я можу описати сьогоднішню погоду й порівняти з учорашньою: {{Dziś jest cieplej niż wczoraj}}.",
+    "Я можу розповісти про вчорашній день: що робив(-ла) довго (недоконаний вид) і що встиг(-ла) зробити (доконаний)."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Родина Россіні в Бещадах. Послухай і напиши відповіді.",
+   "help": "Спочатку послухай і заповни пропуски, потім перевір себе за текстом діалогу. Температуру впиши числом зі знаком мінус.\n• Після {{mieć na sobie}} («мати на собі») — знахідний відмінок: {{nowy płaszcz}}, але {{czapkę}}, {{bluzkę}} (жіночий рід: -a → -ę).\n• Вік — через {{mieć}}: {{miałem 10 lat}} = мені було 10 років (дослівно «я мав 10 років»).\n• {{wakacje}} — літні канікули або відпустка, {{ferie}} — зимові шкільні канікули; {{widok}} — краєвид; {{parasol}} — парасолька (чоловічий рід).\n• Вимова: звук {{ę}} перед k читається як [ен]: {{ręka}} [ренка]; {{śnieg}} — м’яке [шь] і оглушене кінцеве [к]: [шьнєк]."
+  },
+  "1/c-1-2": {
+   "title": "2. Яка це тварина? Послухай і прочитай.",
+   "help": "{{wilk}} — вовк, {{niedźwiedź}} — ведмідь, {{jeleń}} — олень, {{żubr}} — зубр, {{ryś}} — рись (у польській чоловічий рід: {{ten ryś}}), {{żbik}} — лісовий кіт, {{bocian}} — лелека, {{wąż}} — змія.\nХибний друг: {{wąż}} — будь-яка змія (і ще «шланг»), а не лише вуж. {{zwierzę}} — тварина взагалі, середній рід, множина {{zwierzęta}}.\nВимова: {{ż}} = [ж]: [жубр], [жбік]; {{wąż}} — носове {{ą}} і оглушене кінцеве [ш]: приблизно [вонш]; {{niedźwiedź}} — м’яке {{dź}} [джь], наприкінці слова оглушується: [нєджьвєчь]; {{bocian}} — [бочян], наголос на передостанньому складі."
+  },
+  "1/c-1-3": {
+   "title": "3. Послухай і повтори.",
+   "help": "{{rok}} — рік, {{lato}} — літо, {{jesień}} — осінь (жіночий рід, як в українській), {{zima}} — зима, {{wiosna}} — весна.\nВимова: {{jesień}} — {{si}} читається як м’яке [шь], кінцеве {{ń}} = [нь]: [є́шєнь]; {{wiosna}} — [вьо́сна]. Наголос на передостанньому складі: [є́шєнь], [вьо́сна], [ля́то].\nКорисно знати: множина від {{rok}} неправильна — {{dwa lata}} (два роки), {{pięć lat}} (п’ять років); це ті самі форми, що й у слова {{lato}}."
+  },
+  "1/c-1-3a": {
+   "title": "ГРАМАТИКА",
+   "help": "Щоб **назвати** пору року — називний відмінок: {{Teraz jest wiosna}}, {{Potem będzie lato}}. В українській «є» пропускаємо, у польській {{jest}} обов’язкове.\nЩоб сказати **коли** — два рівноправні способи:\n• орудний без прийменника, як українське «весною, зимою»: {{wiosną}}, {{latem}}, {{jesienią}}, {{zimą}};\n• з прийменником: {{na wiosnę}} ({{na}} + знахідний), {{w lecie}}, {{w zimie}} ({{w}} + місцевий). Про осінь найчастіше кажуть {{jesienią}}.\nУвага на чергування a → e: {{lato}} → {{w lecie}} (як {{miasto}} → {{w mieście}}). Про весну не кажуть «w wiośnie» — тільки {{na wiosnę}} або {{wiosną}}.\n{{katar}} — нежить, {{kaszel}} — кашель; {{jeździć na nartach}} — кататися на лижах."
+  },
+  "1/c-1-4": {
+   "title": "4. Що підходить? Доповни речення словами з рамки.",
+   "help": "Дивись на те, що стоїть перед пропуском:\n• після {{Na}} → {{wiosnę}} (знахідний);\n• після {{W}} → {{lecie}} (місцевий);\n• пропуск на початку речення без прийменника → орудний: {{Latem}}, {{Jesienią}};\n• після {{jest}} / {{będzie}} → називний: {{lato}}, {{jesień}}.\nУ реченні 3 вправа очікує {{w zimę}} — так кажуть у розмовній мові; у письмі й офіційному мовленні правильніше {{w zimie}} або {{zimą}}, запам’ятай саме ці форми.\n{{Między}} («між») вимагає орудного: {{między wiosną i jesienią}}. {{liście}} — листя, {{bocian}} — лелека."
+  },
+  "1/c-1-5": {
+   "title": "5. Січень, лютий… Послухай і доповни назви місяців.",
+   "help": "Більшість назв збігається з українськими:\n• {{styczeń}} — січень, {{luty}} — лютий, {{kwiecień}} — квітень, {{czerwiec}} — червень, {{lipiec}} — липень, {{sierpień}} — серпень, {{wrzesień}} — вересень, {{listopad}} — листопад, {{grudzień}} — грудень.\nТри треба вивчити окремо: {{marzec}} — березень, {{maj}} — травень, {{październik}} — жовтень.\nНазви місяців пишуть з малої літери. Вимова: {{rz}} = [ж]: {{marzec}} [мажец], {{wrzesień}} [вжешєнь]; {{ci}}, {{si}}, {{dzi}} — м’які [чь], [шь], [джь]: {{kwiecień}} [кфєчєнь], {{sierpień}} [шєрпєнь], {{grudzień}} [ґруджєнь], {{październik}} [пажьджєрнік]; {{cz}} тверде: {{styczeń}} [стичень], {{czerwiec}} [червєц]."
+  },
+  "1/c-1-6": {
+   "title": "6. Послухай і доповни назви місяців.",
+   "help": "«У якому місяці?» = {{w}} + місцевий відмінок. Майже всі місяці мають закінчення **-u**, а «e» з основи випадає: {{styczeń}} → {{w styczniu}}, {{marzec}} → {{w marcu}}, {{kwiecień}} → {{w kwietniu}} (ще й ci → t), {{czerwiec}} → {{w czerwcu}}, {{lipiec}} → {{w lipcu}}, {{sierpień}} → {{w sierpniu}}, {{grudzień}} → {{w grudniu}}; також {{w maju}}, {{w październiku}}.\nТри винятки:\n• {{luty}} відмінюється як прикметник: {{w lutym}};\n• {{listopad}} → {{w listopadzie}} (d → dzi);\n• {{wrzesień}} → {{we wrześniu}}: перед збігом приголосних {{w}} стає {{we}}.\n{{urodziny}} (день народження) та {{imieniny}} — тільки множина: {{mam urodziny we wrześniu}}, {{dziś są twoje imieniny}}. В українській «у мене день народження», у польській — {{mam urodziny}}, через «мати»."
+  },
+  "1/c-1-7": {
+   "title": "7. Доповни речення — впиши місяць у правильній формі.",
+   "help": "Число в дужках — номер місяця. Якщо перед пропуском стоїть {{W}} або {{We}} — пиши місцевий відмінок: більшість місяців має {{-u}} ({{w maju}}, {{w styczniu}}, {{w marcu}}); {{luty}} відмінюється як прикметник ({{-ym}}), {{listopad}} має {{-dzie}}. Якщо місяць є підметом ({{… to}}, {{… to miesiąc}}) — називний: {{maj}}, {{marzec}}.\nПиши з малої літери й не пропускай діакритику ({{ź}}, {{ś}}, {{ń}}). Порядкові числівники: {{czwarty}} — четвертий, {{dwunasty}} — дванадцятий."
+  },
+  "2/c-2-1": {
+   "title": "1. Послухай і прочитай.",
+   "help": "Погоду описують трьома моделями:\n• {{jest}} + прислівник: {{jest zimno}}, {{jest słonecznie}}, {{jest pochmurno}} — українською просто «холодно», а в польській {{jest}} не пропускають;\n• {{pada}} + іменник: {{pada deszcz}}, {{pada śnieg}} (дослівно «падає дощ»);\n• окремі сполуки: {{świeci słońce}}, {{wieje wiatr}}, {{jest mgła}}, {{jest burza}}.\nХибні друзі: {{burza}} — гроза (не «буря»), {{upał}} — спека, {{mgła}} — туман, {{tęcza}} — веселка. {{zimno}} — холодно, {{chłodno}} — прохолодно, {{gorąco}} — спекотно або гаряче.\nВимова: {{ł}} = [ў]: {{słońce}} [сўоньце], {{mgła}} [мґўа], {{upał}} [упаў]; {{ą}}, {{ę}} перед c, cz звучать як [он], [ен]: {{gorąco}} [ґоронцо], {{tęcza}} [тенча]; {{mróz}} — {{ó}} = [у], кінцеве z оглушується: [мрус]."
+  },
+  "2/c-2-1a": {
+   "title": "ГРАМАТИКА",
+   "help": "Логіка та сама, що в українській. **Прикметник** ({{przymiotnik}}) відповідає на {{jaki? jaka? jakie?}} і узгоджується з іменником у роді: {{ciepły dzień}}, {{ciepła noc}}, {{ciepłe lato}}. **Прислівник** ({{przysłówek}}) відповідає на {{jak?}} і не змінюється: {{jest ciepło}}, {{było ładnie}}.\nЗакінчення прислівника — -o або -ie, надійного правила немає, тому вчи парами:\n• -o: {{zimny}} → {{zimno}}, {{chłodny}} → {{chłodno}}, {{ciepły}} → {{ciepło}}, {{deszczowy}} → {{deszczowo}}, {{pochmurny}} → {{pochmurno}};\n• -ie (приголосний пом’якшується): {{ładny}} → {{ładnie}}, {{słoneczny}} → {{słonecznie}}, {{piękny}} → {{pięknie}}; r → rz: {{dobry}} → {{dobrze}}.\nПастка для українця: «гарно» — це {{ładnie}}, «добре» — {{dobrze}}; закінчення не можна вгадати з українського слова."
+  },
+  "2/c-2-2": {
+   "title": "2. Доповни прогноз погоди.",
+   "help": "Вирішуй за сусіднім словом:\n• перед іменником {{pogoda}} потрібен прикметник: {{zmienna pogoda}} — мінлива погода;\n• після {{będzie}} без іменника — прислівник: {{będzie ciepło}}, {{pochmurno}}, {{chłodno}}, {{zimno}}, {{ładnie}};\n• після {{padać}}, {{wiać}}, {{pojawić się}} — іменник: {{deszcz}}, {{wiatr}}, {{burza}}.\nСторони світу, усі з {{na}} + місцевий: {{na północy}} — на півночі, {{na południu}} — на півдні, {{na wschodzie}} — на сході, {{na zachodzie}} — на заході. Увага: {{południe}} — це і південь, і полудень (12:00), {{północ}} — і північ, і опівніч.\nГрадуси: {{22 stopnie}} (2, 3, 4 → {{stopnie}}), але {{15 stopni}}, {{10 stopni}} (5 і більше → {{stopni}}). {{kraj}} — країна (не «край»), {{w całym kraju}} — по всій країні."
+  },
+  "2/c-2-3": {
+   "title": "3. Яка завтра буде погода? Послухай і добери ілюстрацію до запису.",
+   "help": "Слухай не кожне слово, а опорні: сторону світу ({{na północy}}, {{na południu}}, {{na wschodzie}}, {{na zachodzie}}), явище ({{słonecznie}}, {{burze}}, {{deszcz}}, {{śnieg}}, {{wiatr}}) і температуру: {{od 20 do 24 stopni}} — від 20 до 24 градусів, {{minus dwa}} — мінус два.\nЧасові слова: {{jutro}} — завтра, {{pojutrze}} — післязавтра, {{w niedzielę}} — у неділю, {{w przyszłym tygodniu}} — наступного тижня.\nЯкщо на слух важко, спершу прочитай письмові прогнози у вправі 4 — там та сама лексика."
+  },
+  "2/c-2-4": {
+   "title": "4. Де прислівник? Прочитай текст і познач форми прислівника.",
+   "help": "Шукай слова, які відповідають на питання {{jak?}} і закінчуються на -o або -ie: {{ciepło}}, {{słonecznie}}, {{gorąco}}, {{upalnie}}, {{wietrznie}}, {{chłodno}}, {{pochmurno}}, {{zimno}}, {{mroźno}}. Слово {{bardzo}} («дуже») — теж прислівник, познач і його.\nНе позначай іменники ({{deszcz}}, {{burze}}, {{wiatr}}, {{śnieg}}) і прикметники при них ({{silny wiatr}}, {{możliwe burze}}, {{możliwy deszcz}}).\nКорисні звороти: {{od czasu do czasu}} — час від часу, {{nawet 32 stopnie}} — навіть 32 градуси, {{na południowym wschodzie}} — на південному сході, {{na północnym zachodzie}} — на північному заході."
+  },
+  "2/c-2-5": {
+   "title": "5. Вибери правильну відповідь.",
+   "help": "Перед іменником — прикметник у роді цього іменника: {{ciepły dzień}} (ч.р.), {{małe dziecko}} (с.р.), {{wysoka kobieta}} (ж.р.). Після дієслова — прислівник: {{będzie słonecznie}}, {{jest ładnie}}, {{śpiewa głośno}}, {{czuję się lepiej}}.\nПорівняння кількості: {{dużo}} → {{więcej}} (більше), {{mało}} → {{mniej}} (менше).\nВимова: {{wieczór}} — {{ó}} = [у]: [вєчур]; {{więcej}} — [вєнцей]."
+  },
+  "2/c-2-5a": {
+   "title": "ГРАМАТИКА. Тепло, тепліше, найтепліше…",
+   "help": "Ступені порівняння прислівників:\n• вищий — закінчення **-ej**, часто зі зміною приголосного: {{ciepło}} → {{cieplej}} (ł → l), {{zimno}} → {{zimniej}}, {{drogo}} → {{drożej}} (g → ż), {{tanio}} → {{taniej}}, {{ładnie}} → {{ładniej}}, {{smacznie}} → {{smaczniej}};\n• найвищий — префікс «naj-» + вищий ступінь, як українське «най-»: {{najcieplej}}, {{najdrożej}}, {{najtaniej}}.\nНеправильні форми (вивчи напам’ять): {{dobrze}} → {{lepiej}} → {{najlepiej}}; {{źle}} → {{gorzej}} → {{najgorzej}}; {{dużo}} → {{więcej}} → {{najwięcej}}; {{mało}} → {{mniej}} → {{najmniej}}.\n«Ніж» = {{niż}}: {{Dziś jest cieplej niż wczoraj}}; {{W tym sklepie jest taniej niż w tamtym}}.\nУ другому прикладі курсу одруківка: має бути {{w czwartek}} (у четвер). {{sklep}} — магазин, не «склеп»; {{drogo}} — дорого, {{tanio}} — дешево."
+  },
+  "3/c-3-1": {
+   "title": "1. Прочитай діалог і познач, яка форма правильна.",
+   "help": "Тема станції — **вид дієслова**, і тут українська допомагає: {{robić}} / {{zrobić}} = робити / зробити.\n• Недоконаний ({{niedokonany}}) — процес, тривалість, повторення. Сигнали: {{cały dzień}}, {{długo}}, {{zawsze}}, {{wiele razy}}: {{cały dzień czytałem}}, {{zawsze piłyśmy herbatę}}.\n• Доконаний ({{dokonany}}) — одна завершена дія з результатом. Сигнал: {{już}}: {{już przeczytałem książkę}}, {{mama kupiła bilety}}.\n• Прохання про одну конкретну справу — доконаний інфінітив: {{Czy możesz kupić chleb?}}\nМинулий час у польській має особові закінчення: {{byliśmy}} — «ми були» (чоловіки або мішана група), {{byłyśmy}} — «ми були» (самі жінки); в українській такого розрізнення немає.\nХибні друзі: {{pierogi}} — вареники, {{obraz}} — картина, {{rynek}} — центральна площа міста, {{zwiedzać}} — оглядати (місто, музей). У репліці мами курс дає {{oglądałem}} — це чоловічий рід; жінка скаже {{oglądałam}}."
+  },
+  "3/c-3-2": {
+   "title": "2. Доповни таблицю (пам’ятай про правильну форму).",
+   "help": "Зберігай ту саму особу й рід, що в сусідній клітинці: {{kupowałem}} → {{kupiłem}} (я, чоловік), {{gotowała}} → {{ugotowała}} (вона), {{piłyśmy}} → {{wypiłyśmy}} (ми, жінки).\nЯк утворюється доконаний вид:\n• префіксом: {{pisać}} → {{napisać}}, {{robić}} → {{zrobić}}, {{czytać}} → {{przeczytać}}, {{jeść}} → {{zjeść}}, {{dzwonić}} → {{zadzwonić}}, {{planować}} → {{zaplanować}};\n• зміною основи: {{spotykać}} → {{spotkać}}, {{zwiedzać}} → {{zwiedzić}}, {{sprawdzać}} → {{sprawdzić}};\n• іншим словом: {{oglądać}} → {{obejrzeć}}.\nПрефікс не завжди збігається з українським: «прочитати» — {{przeczytać}}, «з’їсти» — {{zjeść}}, «подзвонити» — {{zadzwonić}}, «подивитися» — {{obejrzeć}}. Зверни увагу: у формах від {{obejrzeć}} перед -li звук a переходить в e — {{obejrzał}}, але {{obejrzeli}}."
+  },
+  "3/x-3-1": {
+   "title": "3. Юлія пише електронного листа Пйотрові. Прочитай, виріши й познач (дієслово доконане чи недоконане).",
+   "help": "Шукай слово-сигнал біля дієслова.\n• Недоконаний (повторення, тривалість): {{codziennie}}, {{zawsze}}, {{zwykle}}, {{często}}, {{cały czas}}, {{długo}}, {{przez kilka dni}} → {{codziennie biegałam}}, {{cały czas padało}}.\n• Доконаний (один раз, результат, раптова зміна): {{wreszcie}}, {{nagle}}, названа кількість → {{nagle zadzwonił telefon}}, {{wreszcie kupiłam bilet}}, {{zjadłam dwa jabłka}}.\nПастка: {{pływać}} і {{płynąć}} — не видова пара, обидва недоконані: {{pływać}} — плавати (взагалі, регулярно), {{płynąć}} — плисти (зараз, в одному напрямку); з {{codziennie}} підходить лише перше.\n{{uczyć się}} — вчитися (процес), {{nauczyć się}} — навчитися (результат). {{się}} пишеться окремо й може стояти перед дієсловом: {{Jak się masz?}}\nУ листах {{Ciebie}}, {{Twój}} пишуть з великої літери — це ввічливість. {{Uściski!}} — «Обіймаю!», дружнє закінчення листа."
+  },
+  "3/c-3-4": {
+   "title": "4. Прочитай текст ще раз і познач правильну відповідь.",
+   "help": "Відповіді — у листі Юлії з попередньої вправи. Зверни увагу на дієслова, які керують інакше, ніж в українській:\n• {{poznać}} + знахідний — познайомитися з кимось: {{poznała koleżankę}} (не «пізнала»);\n• {{odwiedzić}} — відвідати людину: {{odwiedziła ciocię}}; {{zwiedzić}} — оглянути місце: {{zwiedziła miasto}};\n• {{pisać do}} + родовий: {{pisała do kolegi}} — писала другові;\n• {{grać w}} + знахідний: {{grała w tenisa}}.\n{{po}} + місцевий = «після»: {{po śniadaniu}}, {{po spacerze}}. {{kolega}} — приятель, товариш (не лише колега по роботі); слово чоловічого роду, але відмінюється як жіноче: {{do kolegi}}, {{z kolegą}}."
+  },
+  "3/c-3-5": {
+   "title": "5. Прочитай оголошення й познач, правда це чи неправда.",
+   "help": "Таку табличку побачиш на дверях музею, крамниці чи установи. Ключові слова:\n• {{godziny otwarcia}} — години роботи; {{czynne}} або {{otwarte}} — відчинено; {{nieczynne}} або {{zamknięte}} — зачинено;\n• {{bilet normalny}} — повний квиток, {{bilet ulgowy}} — пільговий (діти, студенти, пенсіонери), {{bilet rodzinny}} — сімейний;\n• {{przewodnik}} — екскурсовод (і книжка-путівник), а не провідник у поїзді.\nДні тижня: {{poniedziałek}}, {{wtorek}}, {{środa}}, {{czwartek}}, {{piątek}}, {{sobota}}, {{niedziela}}. «У понеділок» = {{w}} + знахідний: {{w poniedziałek}}, {{w środę}}, {{w piątek}}. {{przed południem}} — до полудня, {{po południu}} — після обіду.\nОголошення має два сезони: {{kwiecień – październik}} і {{październik – kwiecień}} — спершу визнач, який потрібен. Для тверджень 4 і 6 порахуй: 2 × 12 + 3 × 9 та 47 + 62."
+  },
+  "3/c-3-7": {
+   "title": "6. Кейт пакує валізу, бо завтра вони їдуть у Бещади. Виріши, що буде в багажі Кейт.",
+   "help": "Це вправа на розуміння прогнозу: вранці прохолодно ({{chłodno}}, 9–11 градусів), удень сонячно й дуже тепло (23–27), вітряно, а ввечері можливий дощ. Отже, потрібні речі і на холод, і на тепло, і на дощ; можна позначити кілька малюнків.\nНазви речей: {{spodnie}} — штани (лише множина), {{sweter}} — светр, {{koszulka}} — футболка або майка, {{szorty}} — шорти, {{skarpetki}} — шкарпетки, {{buty sportowe}} — кросівки, {{parasol}} — парасолька. Не для гір: {{strój kąpielowy}} — купальник, {{spódnica}} — спідниця, {{sukienka}} — сукня, {{krawat}} — краватка, {{kozaki}} — жіночі чоботи, {{płaszcz}} — пальто.\n{{niewielki deszcz}} — невеликий дощ; {{wycieczka w góry}} — похід у гори; {{około 11.}} — близько одинадцятої."
+  },
+  "4/umiem": {
+   "title": "ЦЕ Я ВМІЮ!",
+   "help": "Чесно познач {{tak}} або {{nie}} біля кожного вміння. Якщо десь {{nie}} — повернися до відповідної станції: місяці й пори року — станція 1, погода й порівняння — станція 2, вид дієслова — станція 3.\nМісця з уроку: {{Bieszczady}} — Бещади, гори на південному сході Польщі біля кордону з Україною; {{Sanok}} — Сянік; {{Łańcut}} — Ланьцут; {{Rzeszów}} — Ряшів (вимова польською: [жешуф])."
+  }
+ },
+ "tr": {
+  "Tak długo czekałem na ten moment!": "Я так довго чекав на цю мить!",
+  "Tato, jak wysoko jesteśmy?": "Тату, як високо ми зараз?",
+  "Nie widzisz? 1 364 metrów.": "Не бачиш? 1 364 метри.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "cudowny, pory roku, pada śnieg, stopnie Celsjusza, niedźwiedź, zwierzę, wilk, mroźno, rodzinne": "чудовий, пори року, іде сніг, градуси Цельсія, ведмідь, тварина, вовк, морозно, сімейне",
+  "1. Co ma na sobie Julka? Julka ma na sobie": "1. У що вдягнена Юлька? На Юльці",
+  "sweter i": "светр і",
+  "2. Jak nazywają się pory roku po polsku? Wiosna,": "2. Як називаються пори року польською? Весна,",
+  "3. Co mama ma w plecaku? Mama ma w plecaku czapkę,": "3. Що в мами в рюкзаку? У мами в рюкзаку шапка,",
+  ". 4. Ile lat miała Kate, kiedy była w Bieszczadach z babcią i dziadkiem? Kate miała": ". 4. Скільки років було Кейт, коли вона була в Бещадах із бабусею й дідусем? Кейт було",
+  "5. Jaka była temperatura, kiedy Kate była w Bieszczadach w zimie? W zimie w Bieszczadach było": "5. Яка була температура, коли Кейт була в Бещадах узимку? Узимку в Бещадах було",
+  "stopni Celsujsza. 6. Jakie zdjęcie chce zrobić Julia? Julia chce zrobić": "градусів Цельсія. 6. Яке фото хоче зробити Юлія? Юлія хоче зробити",
+  "Przeczytaj i sprawdź.": "Прочитай і перевір.",
+  "Ale cudowny widok!": "Який чудовий краєвид!",
+  "Mówiłam wam, że będzie ładnie.": "Я ж вам казала, що буде гарно.",
+  "Miałaś rację, to piękne miejsce.": "Ти мала рацію, це прекрасне місце.",
+  "Tak, ale czy nie jest wam zimno?": "Так, але чи вам не холодно?",
+  "Mamo, ja mam ciepły sweter i kurtkę, a jest lato!": "Мамо, на мені теплий светр і куртка, а зараз літо!",
+  "Lato? Co to znaczy?": "Літо? А що це означає?",
+  "Po polsku mówimy, że są 4 pory roku, czyli 4 sezony.": "Польською ми кажемо, що є 4 пори року, тобто 4 сезони.",
+  "Ja wiem, jak się nazywają. Teraz jest lato, potem jesień, zima i wiosna.": "Я знаю, як вони називаються. Зараз літо, потім осінь, зима й весна.",
+  "Teraz jest lato, a ja mam na sobie kurtkę! Czy to jest normalne?": "Зараз літо, а я в куртці! Це нормально?",
+  "Tak, bo w górach zwykle jest zimno i pogoda szybko się zmienia.": "Так, бо в горах зазвичай холодно і погода швидко змінюється.",
+  "Mama myślała, że będzie padać śnieg i w plecaku ma czapkę, rękawiczki i szalik. Ha,ha": "Мама думала, що йтиме сніг, і має в рюкзаку шапку, рукавички й шарф. Ха-ха",
+  "I parasol.": "І парасольку.",
+  "Mamo, czy byłaś w Bieszczadach w zimie? Jestem ciekawa jaka jest tu temperatura w zimie?": "Мамо, а ти була в Бещадах узимку? Цікаво, яка тут температура взимку?",
+  "Tak, pamiętam, że kiedy miałam 7 lat, byłam z babcią i dziadkiem na feriach w Bieszczadach.": "Так, пам’ятаю: коли мені було 7 років, я була з бабусею й дідусем на зимових канікулах у Бещадах.",
+  "Na feriach? Co to znaczy.": "На «феріях»? Що це означає?",
+  "Ferie to takie wakacje, ale w zimie.": "Ферії — це такі канікули, але взимку.",
+  "I jaka była pogoda?": "І яка була погода?",
+  "Było bardzo mroźno, chyba -20 stopni Celsjusza.": "Було дуже морозно, мабуть, −20 градусів Цельсія.",
+  "To dobrze, że teraz jest lato, bo ja nie lubię, kiedy jest mniej niż 10 stopni – oczywiście +10!": "Добре, що зараз літо, бо я не люблю, коли менше ніж 10 градусів — звісно, +10!",
+  "Dobrze, to nie rozmawiamy już o pogodzie, tylko robimy rodzinne zdjęcie!": "Гаразд, тоді більше не говоримо про погоду, а робимо сімейне фото!",
+  "Jest/była/będzie": "Є / була / буде",
+  "Teraz jestwiosna.": "Зараз весна.",
+  "Potem będzielato.": "Потім буде літо.",
+  "Kiedy to było/ będzie?": "Коли це було / буде?",
+  "na wiosnę": "навесні",
+  "w lecie": "улітку",
+  "w zimie": "узимку",
+  "Wiosną często mam katar i kaszel. / Na wiosnę często mam katar i kaszel.": "Навесні в мене часто нежить і кашель.",
+  "Zimą lubię jeździć na nartach./ W zimie lubię jeździć na nartach.": "Узимку я люблю кататися на лижах.",
+  "w Bieszczadach możemy jeździć na nartach.": "у Бещадах ми можемо кататися на лижах.",
+  "Kate często ma katar, bo ma alergię.": "у Кейт часто нежить, бо в неї алергія.",
+  "Rodzina Rossini była na wakacjach w Polsce.": "родина Россіні була на відпочинку в Польщі.",
+  "3. Niedźwiedź to zwierzę, które śpi w": "3. Ведмідь — це тварина, яка спить у…",
+  ", a budzi się na": ", а прокидається на…",
+  "4. Między wiosną i jesienią jest": "4. Між весною й осінню —",
+  "Julia lubi robić zdjęcia w parku, bo są kolorowe liście.": "Юлія любить фотографувати в парку, бо там кольорове листя.",
+  "bociany mieszkają w Polsce.": "лелеки живуть у Польщі.",
+  "7. Teraz jest lato, a potem będzie": "7. Зараз літо, а потім буде",
+  "Julka często pływa w morzu, bo woda jest ciepła.": "Юлька часто плаває в морі, бо вода тепла.",
+  "urodziny, imieniny": "день народження, іменини",
+  "Mama uczy": "Мама вчить",
+  "W Polsce popularny jest zwyczaj celebrowania imienin. Jeśli jest kilka dat imienin w kalendarzu, obchodzi się je w dniu, który jest pierwszy w kolejności po urodzinach.": "У Польщі поширений звичай святкувати іменини. Якщо в календарі є кілька дат іменин, їх відзначають у той день, який іде першим після дня народження.",
+  "Emilka, dziś są twoje imieniny!": "Емілько, сьогодні твої іменини!",
+  "Nie, to nieprawda, ja mam imieniny w listopadzie, nie pamiętasz?": "Ні, це неправда, у мене іменини в листопаді, не пам’ятаєш?",
+  "Kiedy? W listopadzie? Nie pamiętałam, ale wiem, że urodziny masz we wrześniu.": "Коли? У листопаді? Я не пам’ятала, але знаю, що день народження в тебе у вересні.",
+  "Tak, we wrześniu, to już niedługo! Najpierw są urodziny, a potem imieniny.": "Так, у вересні, це вже скоро! Спочатку день народження, а потім іменини.",
+  "Musimy powtórzyć jak to się mówi: mam urodziny we wrześniu, on ma urodziny w styczniu…": "Треба повторити, як це кажуть: у мене день народження у вересні, у нього день народження в січні…",
+  "0. Czwarty miesiąc roku to": "0. Четвертий місяць року — це",
+  "(8) byliśmy w Bieszczadach. 2. We": "(8) ми були в Бещадах. 2. У",
+  "(9) Emilka będzie mieć urodziny. 3. Ludwik ma imieniny w": "(9) в Емільки буде день народження. 3. У Людвіка іменини в",
+  "(2) planowaliśmy ferie w górach. 5. W": "(2) ми планували зимові канікули в горах. 5. У",
+  "(11) są imieniny Katarzyny. 6.": "(11) іменини Катажини. 6.",
+  "(6) to miesiąc, kiedy Antek ma imieniny. 7. W": "(6) — це місяць, коли в Антека іменини. 7. У",
+  "(7) rodzina Rossini była nad morzem. 8. Dwunasty miesiąc to": "(7) родина Россіні була на морі. 8. Дванадцятий місяць — це",
+  "Ale dziś ciepło.": "Як сьогодні тепло.",
+  "Ciepło??? Nie, nie jest ciepło, jest gorąco!": "Тепло??? Ні, не тепло, а спекотно!",
+  "Tak, straszny dziś upał!": "Так, сьогодні страшенна спека!",
+  "jest gorąco": "спекотно",
+  "świeci słońce/": "світить сонце /",
+  "jest słonecznie": "сонячно",
+  "jest ciepło": "тепло",
+  "jest upał/ jest upalnie": "спека / дуже спекотно",
+  "mróz/ jest mroźno": "мороз / морозно",
+  "jest mgła": "туман",
+  "pada deszcz/": "іде дощ /",
+  "jest deszczowo": "дощово",
+  "wieje wiatr/": "віє вітер /",
+  "jest wietrznie": "вітряно",
+  "jest chłodno": "прохолодно",
+  "jest zimno": "холодно",
+  "pada śnieg": "іде сніг",
+  "jest pochmurno": "хмарно",
+  "Powtarzamy: przymiotnik czy przysłówek?": "Повторюємо: прикметник чи прислівник?",
+  "Jaki? Jaka? Jakie?": "Який? Яка? Яке?",
+  "Przymiotnik łączy się z rzeczownikiem i odmienia się przez rodzaje np.:": "Прикметник поєднується з іменником і змінюється за родами, напр.:",
+  "Dzisiaj jest deszczowy dzień. Wczoraj była ładna pogoda.": "Сьогодні дощовий день. Учора була гарна погода.",
+  "Przysłówek łączy się z czasownikiem i jest formą nieodmienną np.:": "Прислівник поєднується з дієсловом і є незмінною формою, напр.:",
+  "Dzisiaj jest deszczowo. Wczoraj było ładnie.": "Сьогодні дощово. Учора було гарно.",
+  "Przysłówki można tworzyć od przymiotników przez dodanie końcówki": "Прислівники можна утворювати від прикметників, додаючи закінчення",
+  "prognoza, pojawić się": "прогноз, з’явитися",
+  "Jutro w całym kraju będzie": "Завтра по всій країні буде",
+  "pogoda. Na północy będzie": "погода. На півночі буде",
+  ", 22 stopnie Celsjusza i słonecznie, ale w nocy może trochę padać": ", 22 градуси Цельсія й сонячно, але вночі може трохи падати",
+  ". Na zachodzie będzie": ". На заході буде",
+  ", ale nie będzie padać. Będzie": ", але опадів не буде. Буде",
+  "– od 12 do 15 stopni Celsjusza. Na wschodzie będzie deszczowo i będzie wiać": "— від 12 до 15 градусів Цельсія. На сході буде дощово й дутиме",
+  ". Będzie też": ". Також буде",
+  "– od 8 do 10 stopni Celsjusza. W weekend będzie bardzo": "— від 8 до 10 градусів Цельсія. На вихідних буде дуже",
+  "w całej Polsce, ale na południu może pojawić się": "по всій Польщі, але на півдні може з’явитися",
+  "Prognoza nr 1": "Прогноз № 1",
+  "Prognoza nr 4": "Прогноз № 4",
+  "Prognoza nr 3": "Прогноз № 3",
+  "Prognoza nr 2": "Прогноз № 2",
+  "0 Wczoraj byłam chora, ale dziś czuję się": "0. Учора я була хвора, але сьогодні почуваюся",
+  ". 1. Antek czyta dużo książek, ale Ludwik": ". 1. Антек читає багато книжок, але Людвік —",
+  ". 2. Dziś jest": ". 2. Сьогодні",
+  "wieczór. 3. Jutro będzie": "вечір. 3. Завтра буде",
+  ". 4. W Bieszczadach jest": ". 4. У Бещадах",
+  "! 5. Julka zrobiła wczoraj 100 zdjęć, a dziś trochę": "! 5. Юлька зробила вчора 100 фото, а сьогодні трохи",
+  "tylko 50. 6. Sanok to": "— лише 50. 6. Сянік — це",
+  "miasto. 7. Kate ubiera się bardzo": "місто. 7. Кейт одягається дуже",
+  ". 8. Emilka to": ". 8. Емілька — це",
+  "W środę było": "У середу було",
+  ", temperatura to 27 stopni Celsjusza.": ", температура — 27 градусів Цельсія.",
+  "W czwartej będzie": "У четвер буде",
+  ", 33 stopnie Celsjusza!": ", 33 градуси Цельсія!",
+  "W piątek będzie": "У п’ятницю буде",
+  ", 36 stopni Celsjusza.": ", 36 градусів Цельсія.",
+  "Wczoraj było": "Учора було",
+  ", – 10 stopni Celsjusza.": ", −10 градусів Цельсія.",
+  "Dziś jest": "Сьогодні",
+  ", - 14 stopni Celsjusza.": ", −14 градусів Цельсія.",
+  "Jutro będzie": "Завтра буде",
+  ", - 18 stopni Celsjusza.": ", −18 градусів Цельсія.",
+  "W sklepie ABC jest": "У магазині «ABC»",
+  ", w sklepie Maks jest": ", у магазині «Maks» —",
+  ", a w sklepie": ", а в магазині",
+  "jest najdrożej.": "найдорожче.",
+  "W restauracji Polski smak jest": "У ресторані «Polski smak»",
+  ", ale w restauracji Nasza kuchnia jest": ", але в ресторані «Nasza kuchnia» —",
+  ", ale w barze U Ani jest": ", а в барі «U Ani» —",
+  "Tato, co będziemy jutro zwiedzać?": "Тату, що ми завтра будемо оглядати?",
+  "Długo planowałem i mam kilka opcji.": "Я довго планував і маю кілька варіантів.",
+  "Mam nadzieję, że będzie ciekawie.": "Сподіваюся, буде цікаво.",
+  "Tak, będzie intensywnie i interesująco!": "Так, буде насичено й цікаво!",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "spoko = ok., w porządku": "«споко» = окей, усе гаразд",
+  "sprawdzić, obrazy, współczesny, kasza": "перевірити, картини, сучасний, каша (крупа)",
+  "Wczoraj cały dzień": "Учора цілий день ми",
+  "piękny Zamek w Łańcucie, a na jutro": "прекрасний замок у Ланьцуті, а на завтра я",
+  "następną wycieczkę. Antek, czy możesz": "наступну екскурсію. Антеку, можеш",
+  ", jaka będzie jutro pogoda?": ", яка завтра буде погода?",
+  "w internecie i już wiem.": "в інтернеті й уже знаю.",
+  "Jeśli będzie ładna pogoda, to będziemy w Sanoku, żeby zwiedzić miasto i zobaczyć Zamek Królewski.": "Якщо буде гарна погода, то поїдемо до Сянока, щоб оглянути місто й побачити Королівський замок.",
+  "Tak, tak, ja czekam na ten dzień, bo w zamku jest galeria wielkiego, polskiego malarza i chcę zobaczyć jego obrazy. Wiele razy": "Так, так, я чекаю на цей день, бо в замку є галерея великого польського художника, і я хочу побачити його картини. Я багато разів",
+  "te obrazy w albumie.": "ці картини в альбомі.",
+  "Jak on się nazywa?": "Як його звати?",
+  "Zdzisław Beksiński. Jest bardzo znanym malarzem współczesnym.": "Здзіслав Бексінський. Він дуже відомий сучасний художник.",
+  "Aha. To jaka jutro będzie pogoda?": "Ага. То яка завтра буде погода?",
+  "Jutro na południowym wschodzie będzie ciepło i słonecznie. Rano możliwa mgła i trochę chłodno, ale przed południem będzie 15-20 stopni Celsjusza, w południe 25 stopni. Po południu może padać deszcz.": "Завтра на південному сході буде тепло й сонячно. Уранці можливий туман і трохи прохолодно, але до полудня буде 15–20 градусів Цельсія, опівдні — 25 градусів. Після обіду може йти дощ.",
+  "To musimy zmienić plan. Najpierw będziemy w Skansenie, a potem na Zamku.": "Тоді мусимо змінити план. Спочатку будемо в скансені, а потім у замку.",
+  "A co to jest skansen?": "А що таке скансен?",
+  "To takie muzeum na świeżym powietrzu. Mama": "Це такий музей просто неба. Мама",
+  "już do muzeum i": "уже до музею й",
+  "rezerwację biletów.": "бронювання квитків.",
+  "smsa do Patrycji, mojej koleżanki, która mieszka w Sanoku. Zawsze się z nią": "есемеску Патриції, моїй подрузі, яка живе в Сяноку. Я завжди з нею",
+  ", kiedy byłam w Polsce. Na rynku w Sanoku jest restauracja, byłyśmy tam z Patrycją wiele razy i zawsze": ", коли була в Польщі. На площі Ринок у Сяноку є ресторан, ми з Патрицією були там багато разів і завжди",
+  "pierogi z kaszą! Są pyszne!": "вареники з кашею! Вони дуже смачні!",
+  "Wczoraj jedliśmy pierogi z truskawkami i myślę, że to one smakują lepiej.": "Учора ми їли вареники з полуницею, і я думаю, що саме вони смачніші.",
+  "To pakujemy bagaże!": "То пакуємо валізи!",
+  "CZASOWNIKI NIEDOKONANE": "НЕДОКОНАНІ ДІЄСЛОВА",
+  "CZASOWNIKI DOKONANE": "ДОКОНАНІ ДІЄСЛОВА",
+  "spędzać, opalałam, uściski": "проводити (час), я засмагала, обійми",
+  "Cześć Piotrek! Wiem, że długo do Ciebie nie": "Привіт, Пйотреку! Знаю, що я довго тобі не",
+  ", ale te wakacje w Polsce były takie intensywne, że nie miałam dużo czasu. Przepraszam! Codziennie": ", але ці канікули в Польщі були такі насичені, що я не мала багато часу. Вибач! Щодня я",
+  "budziłam się": "прокидалася",
+  "obudziłam się": "прокинулася",
+  "około 7., ale": "близько сьомої, але",
+  "późno, bo mama zdecydowała, że w wakacje możemy długo spać. Po śniadaniu zawsze": "пізно, бо мама вирішила, що на канікулах можна довго спати. Після сніданку ми завжди",
+  ", gdzie będziemy spędzać dzień. Zwykle": ", де будемо проводити день. Зазвичай ми",
+  "nowe miasta, dużo spacerowaliśmy i": "нові міста, багато гуляли й",
+  "polskie jedzenie. Najpierw byliśmy w Warszawie (stolicy Polski), a potem pojechaliśmy nad morze. Tam było pięknie! Codziennie": "польську їжу. Спочатку ми були у Варшаві (столиці Польщі), а потім поїхали на море. Там було чудово! Щодня я",
+  "w morzu, opalałam się na plaży albo": "в морі, засмагала на пляжі або",
+  "książkę. Mama": "книжку. Мама",
+  "5 książek! Tato z Antkiem często": "5 книжок! Тато з Антеком часто",
+  "w tenisa, a Emilka zwykle coś": "у теніс, а Емілька зазвичай щось",
+  "albo spacerowała po plaży. Później": "або гуляла пляжем. Пізніше ми",
+  "babcię i dziadka (rodziców mamy). To było fajne, bo babcia cały czas": "бабусю й дідуся (маминих батьків). Це було класно, бо бабуся весь час",
+  "interesujące historie. Następnie byliśmy w Poznaniu. Tam": "цікаві історії. Далі ми були в Познані. Там я",
+  "koleżanki mamy, których nigdy nie widziałam i wreszcie": "маминих подруг, яких ніколи не бачила, і нарешті",
+  "szkołę, w której": "школу, в якій",
+  "uczyła się": "вчилася",
+  "nauczyła się": "навчилася",
+  "moja mama. Potem nagle Emilka": "моя мама. Потім раптом Емілька",
+  "i przez kilka dni": "і кілька днів",
+  "tabletki, i dlatego nie mogliśmy podróżować. Później": "таблетки, і тому ми не могли подорожувати. Пізніше ми",
+  "ciocię, która": "тітку, яка",
+  "nowy dom w Kielcach. Teraz jesteśmy w Bieszczadach - to piękne, polskie góry. Cały czas": "новий будинок у Кельцях. Зараз ми в Бещадах — це прекрасні польські гори. Я весь час",
+  "dużo zdjęć, więc będziesz mógł zobaczyć, gdzie byliśmy i co zwiedziliśmy. A co u Ciebie? Jak się masz? Jak Twoje wakacje? Jestem ciekawa, co robisz i będę czekać na Twój e-mail! Uściski!!! Julka": "багато фото, тож ти зможеш побачити, де ми були й що оглянули. А що в тебе? Як ти? Як твої канікули? Мені цікаво, що ти робиш, і я чекатиму на твого листа! Обіймаю!!! Юлька",
+  "0. Julia nie pisała do kolegi, bo:": "0. Юлія не писала другові, бо:",
+  "nie miała czasu": "не мала часу",
+  "nie chciała": "не хотіла",
+  "nie miała adresu": "не мала адреси",
+  ". 1. Rodzina Rossinich planowała swój dzień zawsze:": ". 1. Родина Россіні завжди планувала свій день:",
+  "po śniadaniu": "після сніданку",
+  "po spacerze": "після прогулянки",
+  ". 2. Rossini byli najpierw w:": ". 2. Россіні спочатку були в:",
+  ". 3. Nad morzem Julia:": ". 3. На морі Юлія:",
+  "spacerowała po plaży": "гуляла пляжем",
+  "grała w tenisa": "грала в теніс",
+  "czytała książki": "читала книжки",
+  ". 4. W Poznaniu Julia:": ". 4. У Познані Юлія:",
+  "poznała koleżankę": "познайомилася з подругою",
+  "zobaczyła szkołę mamy": "побачила мамину школу",
+  "była chora": "хворіла",
+  ". 5. Rodzina Rossini w Kielcach:": ". 5. Родина Россіні в Кельцях:",
+  "kupiła dom": "купила будинок",
+  "odwiedziła ciocię": "відвідала тітку",
+  "zwiedziła miasto": "оглянула місто",
+  ". 6. Julia robiła zdjęcia:": ". 6. Юлія фотографувала:",
+  "tylko w Kielcach": "лише в Кельцях",
+  "tylko Bieszczadach": "лише в Бещадах",
+  "w każdym miejscu": "у кожному місці",
+  "0. Rodzina Rossini jest w Sanoku w sierpniu.": "0. Родина Россіні перебуває в Сяноку в серпні.",
+  "1. W sierpniu nie można iść do muzeum w poniedziałek po południu.": "1. У серпні не можна піти до музею в понеділок після обіду.",
+  "2. Rossini planują zwiedzanie w piątek przed południem, więc muzeum będzie otwarte.": "2. Россіні планують відвідини в п’ятницю до полудня, тож музей буде відчинений.",
+  "3. Jeśli chcesz zwiedzać muzeum w grudniu, to czynne jest codziennie od 9.00.": "3. Якщо хочеш оглянути музей у грудні, то він працює щодня з 9:00.",
+  "4. Jeśli rodzina kupi bilet rodzinny, to będzie taniej niż 2 bilety normalne i 3 ulgowe.": "4. Якщо родина купить сімейний квиток, це буде дешевше, ніж 2 повні квитки й 3 пільгові.",
+  "5. Przewodnik po polsku kosztuje mniej niż po angielsku.": "5. Екскурсовод польською коштує менше, ніж англійською.",
+  "6. Jeśli rodzina zdecyduje się na przewodnika po polsku i po angielsku, musi zapłacić 100zł.": "6. Якщо родина вирішить узяти екскурсовода і польською, і англійською, то мусить заплатити 100 злотих.",
+  "Jutro w Bieszczadach będzie dobra pogoda na wycieczki w góry. Rano mgły i chłodno, temperatura od 9 – 11 stopni Celsjusza. Przed południem będzie świecić słońce i około 11. będzie cieplej, bo od 13 do 16 stopni Celsjusza, ale wietrznie. Po południu słonecznie i bardzo ciepło od 23 – 27 stopni. Wieczorem może padać niewielki deszcz.": "Завтра в Бещадах буде гарна погода для походів у гори. Уранці тумани й прохолодно, температура 9–11 градусів Цельсія. До полудня світитиме сонце, і близько одинадцятої потеплішає — від 13 до 16 градусів Цельсія, але буде вітряно. Після обіду сонячно й дуже тепло, 23–27 градусів. Увечері можливий невеликий дощ.",
+  "znam niektóre nazwy zwierząt": "знаю деякі назви тварин",
+  "znam zjawiska pogodowe": "знаю погодні явища",
+  "znam nazwy pór roku": "знаю назви пір року",
+  "znam nazwy miesięcy": "знаю назви місяців",
+  "umiem mówić o pogodzie": "умію говорити про погоду",
+  "rozumiem czytany tekst": "розумію прочитаний текст",
+  "umiem rozpoznać przysłówek i przymiotnik w zdaniu": "умію розпізнати прислівник і прикметник у реченні",
+  "umiem rozpoznać czasownik dokonany i niedokonany w zdaniu": "умію розпізнати доконане й недоконане дієслово в реченні",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam następujące miejsca i obiekty:": "Знаю такі місця й об’єкти:",
+  "Sanok (Zamek Królewski, Muzeum Historyczne)": "Сянік (Королівський замок, Історичний музей)",
+  "Zdzisław Beksińskie": "Здзіслав Бексінський",
+  "Sanocka Fabryka Autobusów": "Сяноцька фабрика автобусів",
+  "Zamek w Łańcucie": "Замок у Ланьцуті",
+  "Muzeum Dobranocek w Rzeszowie": "Музей вечірніх казок (мультфільмів на добраніч) у Ряшеві"
+ },
+ "vocab": [
+  {
+   "pl": "styczeń",
+   "uk": "січень",
+   "note": "{{w styczniu}}; [сти́чень]"
+  },
+  {
+   "pl": "luty",
+   "uk": "лютий",
+   "note": "{{w lutym}}; [лу́ти]"
+  },
+  {
+   "pl": "marzec",
+   "uk": "березень",
+   "note": "{{w marcu}}; [ма́жец]"
+  },
+  {
+   "pl": "kwiecień",
+   "uk": "квітень",
+   "note": "{{w kwietniu}}; [кфє́чєнь]"
+  },
+  {
+   "pl": "maj",
+   "uk": "травень",
+   "note": "{{w maju}}"
+  },
+  {
+   "pl": "czerwiec",
+   "uk": "червень",
+   "note": "{{w czerwcu}}; [че́рвєц]"
+  },
+  {
+   "pl": "lipiec",
+   "uk": "липень",
+   "note": "{{w lipcu}}; [лі́пєц]"
+  },
+  {
+   "pl": "sierpień",
+   "uk": "серпень",
+   "note": "{{w sierpniu}}; [шє́рпєнь]"
+  },
+  {
+   "pl": "wrzesień",
+   "uk": "вересень",
+   "note": "{{we wrześniu}}; [вже́шєнь]"
+  },
+  {
+   "pl": "październik",
+   "uk": "жовтень",
+   "note": "{{w październiku}}; [пажьджє́рнік]"
+  },
+  {
+   "pl": "listopad",
+   "uk": "листопад",
+   "note": "{{w listopadzie}}; [лісто́пат]"
+  },
+  {
+   "pl": "grudzień",
+   "uk": "грудень",
+   "note": "{{w grudniu}}; [ґру́джєнь]"
+  },
+  {
+   "pl": "wiosna",
+   "uk": "весна",
+   "note": "{{wiosną}} — навесні; [вьо́сна]"
+  },
+  {
+   "pl": "lato",
+   "uk": "літо",
+   "note": "{{latem}} — улітку; [ла́то]"
+  },
+  {
+   "pl": "jesień",
+   "uk": "осінь",
+   "note": "ж.р.; {{jesienią}} — восени; [є́шєнь]"
+  },
+  {
+   "pl": "zima",
+   "uk": "зима",
+   "note": "{{zimą}} — узимку; [жі́ма]"
+  },
+  {
+   "pl": "miesiąc",
+   "uk": "місяць",
+   "note": "мн. {{miesiące}}; {{5 miesięcy}}; [мє́шьонц]"
+  },
+  {
+   "pl": "pogoda",
+   "uk": "погода",
+   "note": "[поґо́да]"
+  },
+  {
+   "pl": "deszcz",
+   "uk": "дощ",
+   "note": "[дешч]"
+  },
+  {
+   "pl": "śnieg",
+   "uk": "сніг",
+   "note": "[шьнєк]"
+  },
+  {
+   "pl": "słońce",
+   "uk": "сонце",
+   "note": "[сўо́ньце]"
+  },
+  {
+   "pl": "wiatr",
+   "uk": "вітер",
+   "note": "{{wieje wiatr}} — дме вітер; [вятр]"
+  },
+  {
+   "pl": "burza",
+   "uk": "гроза, буря",
+   "note": "[бу́жа]"
+  },
+  {
+   "pl": "mróz",
+   "uk": "мороз",
+   "note": "[мрус]"
+  },
+  {
+   "pl": "stopień",
+   "uk": "градус; ступінь",
+   "note": "ч.р.; {{5 stopni}}; [сто́пєнь]"
+  },
+  {
+   "pl": "zimno",
+   "uk": "холодно",
+   "note": "{{Jest mi zimno.}}; [жі́мно]"
+  },
+  {
+   "pl": "ciepło",
+   "uk": "тепло",
+   "note": "{{Jest ciepło.}}; [чє́пўо]"
+  },
+  {
+   "pl": "lepiej",
+   "uk": "краще",
+   "note": "від {{dobrze}}; [ле́пєй]"
+  },
+  {
+   "pl": "gorzej",
+   "uk": "гірше",
+   "note": "від {{źle}}; [ґо́жей]"
+  },
+  {
+   "pl": "mniej",
+   "uk": "менше",
+   "note": "від {{mało}}; [мнєй]"
+  },
+  {
+   "pl": "taniej",
+   "uk": "дешевше",
+   "note": "від {{tanio}}; [та́нєй]"
+  },
+  {
+   "pl": "drożej",
+   "uk": "дорожче",
+   "note": "від {{drogo}}; [дро́жей]"
+  },
+  {
+   "pl": "lepszy",
+   "uk": "кращий",
+   "note": "від {{dobry}}; гірший — {{gorszy}}; [ле́пши]"
+  },
+  {
+   "pl": "urodziny",
+   "uk": "день народження",
+   "note": "лише множина; [уроджі́ни]"
+  },
+  {
+   "pl": "imieniny",
+   "uk": "іменини",
+   "note": "лише множина; [імєні́ни]"
+  },
+  {
+   "pl": "data",
+   "uk": "дата"
+  },
+  {
+   "pl": "parasol",
+   "uk": "парасолька",
+   "note": "ч.р.; [пара́сол]"
+  },
+  {
+   "pl": "zamknięty",
+   "uk": "зачинений, закритий",
+   "note": "[замкнє́нти]"
+  },
+  {
+   "pl": "sprawdzić",
+   "uk": "перевірити",
+   "note": "{{sprawdzę, sprawdzisz}}; недок. {{sprawdzać}}; [спра́вджічь]"
+  },
+  {
+   "pl": "odwiedzić",
+   "uk": "відвідати (когось)",
+   "note": "{{odwiedzę, odwiedzisz}}; недок. {{odwiedzać}}; [одвє́джічь]"
+  },
+  {
+   "pl": "Pada deszcz.",
+   "uk": "Іде дощ.",
+   "note": "[па́да дешч]"
+  },
+  {
+   "pl": "Pada śnieg.",
+   "uk": "Іде сніг.",
+   "note": "[па́да шьнєк]"
+  },
+  {
+   "pl": "Jest zimno.",
+   "uk": "Холодно.",
+   "note": "[єст жі́мно]"
+  },
+  {
+   "pl": "Świeci słońce.",
+   "uk": "Світить сонце.",
+   "note": "[шьфє́чі сўо́ньце]"
+  },
+  {
+   "pl": "Jaka jest pogoda?",
+   "uk": "Яка погода?",
+   "note": "[я́ка єст поґо́да]"
+  },
+  {
+   "pl": "Wszystkiego najlepszego!",
+   "uk": "Усього найкращого! (вітання)",
+   "note": "[фшисткє́ґо найлепше́ґо]"
+  },
+  {
+   "pl": "Co to znaczy?",
+   "uk": "Що це означає?",
+   "note": "[цо то зна́чи]"
+  },
+  {
+   "pl": "godziny otwarcia",
+   "uk": "години роботи",
+   "note": "[ґоджі́ни отфа́рчя]"
+  },
+  {
+   "pl": "prognoza pogody",
+   "uk": "прогноз погоди",
+   "note": "[проґно́за поґо́ди]"
+  },
+  {
+   "pl": "pora roku",
+   "uk": "пора року"
+  }
+ ]
+}

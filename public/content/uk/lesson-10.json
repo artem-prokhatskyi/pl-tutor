@@ -1,0 +1,771 @@
+{
+ "title": "Котра година?",
+ "intro": "У цьому уроці ти навчишся питати й казати, котра година: офіційно ({{dwudziesta pierwsza trzydzieści}}) — як на вокзалі, в банку чи поліклініці, і розмовно ({{wpół do dziesiątej}}) — як кажуть удома й на вулиці. Також дізнаєшся, як сказати, о котрій щось починається, скільки триває і коли закінчується, як домовитися про зустріч есемескою та як викликати допомогу за номером 112. Без цього не записатися до лікаря, не зрозуміти години роботи установи і не встигнути на потяг.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — У Нью-Йорку зараз глупа ніч!",
+   "sum": [
+    "Я можу спитати й сказати, котра година: {{Która jest godzina?}} — {{Jest dziewiąta.}}",
+    "Я можу назвати час офіційно ({{dziewiąta dziesięć}}, {{dwudziesta pierwsza trzydzieści}}) і додати пору доби: {{dziewiąta rano}}, {{trzecia po południu}}, {{siódma wieczorem}}.",
+    "Я знаю розмовний спосіб: 1–29 хв — {{dziesięć po dziewiątej}} (9:10); 30 хв — {{wpół do dziesiątej}} (9:30); 31–59 хв — {{za dziesięć dziesiąta}} (9:50).",
+    "Я знаю, що на слух треба розрізняти {{dwunasta}} (12) і {{dwudziesta}} (20), {{piąta}} (5) і {{piętnasta}} (15)."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — О котрій годині це було?",
+   "sum": [
+    "Я можу сказати, о котрій щось було: {{o dziewiątej}}, {{o wpół do dziesiątej}}, {{kwadrans po dziewiątej}} (9:15), {{za kwadrans dziesiąta}} (9:45).",
+    "Я можу викликати допомогу за номером 112 ({{Proszę o pomoc.}}, {{Był wypadek.}}, {{Pali się dom!}}) і зрозуміти оператора: {{Co się stało?}}, {{Proszę podać adres.}}",
+    "Я знаю різницю: {{pięć minut temu}} — п’ять хвилин тому; {{za pięć minut}} — через п’ять хвилин.",
+    "Я знаю три моделі з {{dzwonić}}: {{do cioci}} (до людини), {{na policję}} / {{na numer 112}}, {{po pomoc}}."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Мамо, мені нудно!",
+   "sum": [
+    "Я можу сказати, коли щось починається, скільки триває і коли закінчується: {{zaczyna się o}}…, {{trwa dwie godziny}}, {{kończy się o}}…; {{od dziewiątej do siedemnastej}}.",
+    "Я можу зрозуміти години роботи й ціни: {{czynne od 8.00 do 21.00}}, {{otwarte}}, {{wstęp wolny}}, {{za darmo}}, {{kosztuje 5 złotych}}.",
+    "Я можу домовитися про зустріч: {{Może w sobotę po południu?}}, {{O której się spotkamy?}}, {{Masz czas?}}",
+    "Я знаю, як назвати тривалість: {{pół godziny}}, {{godzinę}}, {{półtorej godziny}}, {{dwie godziny}}, {{pięć godzin}}."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу сказати вголос двома способами, офіційно й розмовно, котра зараз година.",
+    "Я знаю опорні конструкції: {{o ósmej}}, {{od ósmej do szesnastej}}, {{za godzinę}} — «через годину»."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Котра година в Нью-Йорку? Послухай і прочитай.",
+   "help": "{{Która jest godzina?}} — «Котра година?». Як і в українській, питають «котра», а не «скільки»: {{ile godzin}} — це лише про тривалість.\n• Назви міст відмінюються: {{w Nowym Jorku}}, {{w Opolu}}, {{w Rzymie}} ({{Rzym}} — Рим). {{Włochy}} — Італія; слово має форму множини, тому {{Włochy są}}.\n• {{zadzwonić do}} + родовий: {{zadzwonić do babci}}, {{do przyjaciółki}} — а не давальний, як в українському «подзвонити бабусі».\n• {{właśnie śpi}} — якраз зараз спить; {{strefa czasowa}} — часовий пояс; {{w tej samej}} — у тому самому, {{w innej}} — в іншому.\n• Вимова: {{Rzymie}} — [жимє], {{która}} — [ктура]."
+  },
+  "1/c-1-2": {
+   "title": "2. Добери числівники.",
+   "help": "Години називають **порядковими** числівниками жіночого роду, бо мається на увазі {{godzina}}: {{pierwsza}}, {{druga}}, {{trzecia}}, {{czwarta}}, {{piąta}}, {{szósta}}, {{siódma}}, {{ósma}}, {{dziewiąta}}, {{dziesiąta}}, {{jedenasta}}, {{dwunasta}}.\n• 13–19: {{trzynasta}}, {{czternasta}}, {{piętnasta}}, {{szesnasta}}, {{siedemnasta}}, {{osiemnasta}}, {{dziewiętnasta}}; 20 — {{dwudziesta}}.\n• 21–24: порядковими стають **обидва** слова: {{dwudziesta pierwsza}}, {{dwudziesta druga}}, {{dwudziesta trzecia}}, {{dwudziesta czwarta}}. В українській інакше — «двадцять перша».\n• Вимова: {{piąta}} — [пьонта] ({{ą}} перед {{t}} = [он]), {{dziewiąta}} — [джєвьонта]; у {{szósta}}, {{siódma}}, {{ósma}} літера {{ó}} = [у]."
+  },
+  "1/c-1-3": {
+   "title": "3. Котра година?",
+   "help": "**Офіційний стиль** — вокзал, аеропорт, банк, поліклініка, радіо: 24-годинний формат, година — порядковий числівник, хвилини — кількісний, жодних прийменників.\n• {{Jest ósma dwadzieścia.}} — 8:20; {{Jest dwudziesta trzydzieści.}} — 20:30.\n• Слово {{godzina}} можна додати: {{Jest godzina ósma.}}; {{punktualnie}} — рівно.\n• Слово {{minut}} зазвичай пропускають: просто {{ósma dwadzieścia}}.\n• Хвилини 01–09 в оголошеннях читають із нулем: {{ósma zero pięć}} (8:05).\nТак читають час у розкладах, талонах до лікаря та годинах роботи."
+  },
+  "1/c-1-4": {
+   "title": "4. Послухай, котра година, і клацни правильний годинник.",
+   "help": "Клацай годинники в тому порядку, в якому звучать години. В офіційному стилі спершу йде година (порядковий числівник на {{-a}}), за нею — хвилини: {{dziesięć}}, {{piętnaście}}, {{dwadzieścia}}, {{trzydzieści}}, {{czterdzieści}}, {{pięćdziesiąt}}.\nНе сплутай схожі числа: {{trzynaście}} (13) — {{trzydzieści}} (30), {{czternaście}} (14) — {{czterdzieści}} (40), {{piętnaście}} (15) — {{pięćdziesiąt}} (50)."
+  },
+  "1/c-1-5": {
+   "title": "5. Dwunasta чи dwudziesta? Послухай і клацни правильний годинник.",
+   "help": "Пара, яку найлегше сплутати на слух: {{dwunasta}} (12:00) і {{dwudziesta}} (20:00). Слухай середину слова: [двуна́ста] чи [двуджє́ста].\nТак само розрізняй {{dwanaście}} (12) і {{dwadzieścia}} (20). Якщо недочув у справжній розмові, перепитай: {{Przepraszam, o której?}} або попроси: {{Proszę powtórzyć.}}"
+  },
+  "1/c-1-5a": {
+   "title": "«Dwudziesta trzydzieści» чи «wpół do dziewiątej»?",
+   "help": "**Розмовний стиль** — 12-годинний, з прийменниками {{po}}, {{do}}, {{za}}.\n• **1–29 хв**: хвилини + {{po}} + година, що **вже минула** (місцевий відмінок, {{-ej}}): 9:10 — {{dziesięć po dziewiątej}}. Це українське «десять по дев’ятій». Пастка: звичне «десять на десяту» називає наступну годину — у польській після {{po}} стоїть попередня.\n• **30 хв**: {{wpół do}} + **наступна** година (родовий, теж {{-ej}}): 9:30 — {{wpół do dziesiątej}}, як «пів на десяту».\n• **31–59 хв**: {{za}} + хвилини + **наступна** година в **називному**: 9:50 — {{za dziesięć dziesiąta}}, точно як українське «за десять десята». Не {{dziesiątej}}!\n• Рівно: {{Jest dziewiąta.}}; {{punktualnie}} = {{dokładnie}} — рівно, точно.\n• 21:10 у розмові — теж {{dziesięć po dziewiątej}}; якщо неясно, додають {{rano}} (вранці), {{po południu}} (по обіді), {{wieczorem}} (увечері), {{w nocy}} (вночі).\nУвага: приклад в останньому рядку таблиці, {{Jest za dziesięć dziewiąta}}, означає 8:50; 9:50 — це {{za dziesięć dziesiąta}}."
+  },
+  "1/c-1-6": {
+   "title": "6. Котра година? Послухай і клацни правильний годинник.",
+   "help": "Якщо час звучить по-розмовному, розшифровуй так:\n• чуєш {{po}} — година названа та, що йде зараз, додай хвилини: {{dwadzieścia po trzeciej}} = 3:20;\n• чуєш {{wpół do}} — відніми одну годину і додай 30 хв: {{wpół do trzeciej}} = 2:30;\n• чуєш {{za}} — відніми хвилини від названої години: {{za dwadzieścia trzecia}} = 2:40.\n{{kwadrans}} — 15 хвилин: {{kwadrans po trzeciej}} = 3:15, {{za kwadrans trzecia}} = 2:45."
+  },
+  "1/c-1-7": {
+   "title": "7. Piętnasta чи piąta? Послухай і клацни правильний годинник.",
+   "help": "{{piąta}} (5:00) і {{piętnasta}} (15:00) починаються схоже, але {{piąta}} — два склади з [он]: [пьон-та], а {{piętnasta}} — три склади: [пєт-на-ста] (носовий звук перед {{t}} тут майже зникає).\nТакі самі пари: {{szósta}} — {{szesnasta}}, {{siódma}} — {{siedemnasta}}, {{ósma}} — {{osiemnasta}}, {{dziewiąta}} — {{dziewiętnasta}}. Орієнтир — {{-nasta}}: якщо чуєш це закінчення, йдеться про другу половину дня."
+  },
+  "1/c-1-8": {
+   "title": "8. Розподіли неофіційні та офіційні форми.",
+   "help": "Розклади вирази у дві колонки. Ознака **офіційної** форми — година + хвилини без прийменників: {{ósma dziesięć}}, {{piętnasta trzydzieści}}; так можна сказати і про ранкову годину ({{trzecia piętnaście}}). Ознака **розмовної** — {{po}}, {{za}} або {{wpół do}}: {{dziesięć po ósmej}}, {{za pięć dziewiąta}}, {{wpół do czwartej}}.\n• Форми після {{po}} і {{do}}: {{pierwszej}}, {{drugiej}}, {{trzeciej}}, {{czwartej}}, {{piątej}}, {{szóstej}}, {{siódmej}}, {{ósmej}}, {{dziewiątej}}, {{dziesiątej}}, {{jedenastej}}, {{dwunastej}}; після {{za}} — називний: {{siódma}}, {{jedenasta}}.\n• Для тренування переведи кожну форму в іншу: 13–24 у розмові стають 1–12 ({{trzynasta}} → {{pierwsza}}, {{dwudziesta druga}} → {{dziesiąta}}); якщо хвилин понад 30 — рахуй, скільки бракує до наступної години."
+  },
+  "1/c-1-10": {
+   "title": "9. Послухай і познач, які речення правдиві, а які хибні.",
+   "help": "Текст цієї розмови є в наступній вправі — спершу спробуй зрозуміти на слух.\n• Пори доби: {{rano}} — вранці, {{w południe}} — опівдні, {{po południu}} — по обіді, {{wieczorem}} — увечері, {{w nocy}} — вночі; {{środek nocy}} — глупа ніч.\n• {{najpierw}} …, {{a potem}} … — спочатку …, а потім …; {{różnica czasu}} — різниця в часі.\n• {{wstawać}} — вставати: {{wstaję}}, {{wstajesz}}, {{wstaje}}.\n• {{dzwonić}} — дзвонити (процес), {{zadzwonić}} — подзвонити (один раз, результат); в обох випадках {{do}} + родовий: {{do cioci}}."
+  },
+  "1/c-1-9": {
+   "title": "10. Прочитай діалог і запиши години цифрами.",
+   "help": "Записуй час так, як його сказано: {{dwadzieścia po ósmej}} → 8:20; {{osiemnasta}} → 18:00; розмовне {{szósta wieczorem}} → 6:00.\n• Пору доби додають, коли з контексту неясно: {{trzecia po południu}} — це {{piętnasta}}, {{siódma wieczorem}} — це {{dziewiętnasta}}, {{dziewiąta rano}} — дев’ята ранку.\n• {{sześć godzin później niż}} … — на шість годин пізніше, ніж …; після 2–4 — {{godziny}}, після 5 і більше — {{godzin}}.\n• {{kiedy będzie ósma}} — коли буде восьма; {{wtedy}} — тоді; {{czyli}} — тобто.\n• {{czekać na}} + знахідний: {{czeka na mój telefon}} — чекає на мій дзвінок ({{telefon}} тут означає «дзвінок»).\n• Кличний відмінок, як в українській: {{Mamo!}}, {{Tato!}}, {{Emilko!}}"
+  },
+  "2/c-2-1": {
+   "title": "1. Добери екстрений номер до ілюстрації.",
+   "help": "Екстрені номери в Польщі: **112** — єдиний європейський ({{numer alarmowy}}), 997 — {{policja}}, 998 — {{straż pożarna}} (пожежна охорона), 999 — {{pogotowie ratunkowe}}, або {{ratownictwo medyczne}} (швидка допомога). Якщо не певен, куди дзвонити, — набирай 112: оператор з’єднає з потрібною службою.\n• Номер читають як число або по цифрах: {{sto dwanaście}} чи {{jeden, jeden, dwa}}.\n• {{straż}} — жіночого роду ({{straż pożarna}}); кінцеве {{ż}} оглушується: [страш]."
+  },
+  "2/c-2-2": {
+   "title": "2. Чи знаєш ти ці слова? Добери слова до ілюстрацій.",
+   "help": "• {{pożar}} — пожежа; у польській слово чоловічого роду: {{duży pożar}}.\n• {{wypadek}} — аварія, нещасний випадок; {{wypadek drogowy}}, {{wypadek samochodowy}} — ДТП. Хибний друг: українське «випадок» — це {{przypadek}}.\n• {{kradzież}} — крадіжка, жіночого роду: {{ta kradzież}}; {{ukraść}} — украсти.\nВимова: {{kradzież}} — [краджєш] (кінцеве {{ż}} оглушується); {{pożar}} — наголос на першому складі."
+  },
+  "2/c-2-3": {
+   "title": "3. Добери слова до діалогів.",
+   "help": "Так починається розмова з оператором 112: {{Numer alarmowy 112, słucham.}} Далі кажи коротко: що сталося і де.\n• {{Jest karambol!}} — масова аварія, зіткнення кількох машин; {{na autostradzie}} — на автомагістралі.\n• {{Pali się dom!}} — горить будинок. {{palić się}} — горіти; {{palić}} без {{się}} — палити, курити.\n• {{Ktoś ukradł mój paszport!}} — хтось украв мій паспорт; {{ktoś}} — хтось.\n• Адреса: {{na ulicy Wrocławskiej 24}} — {{na ulicy}} + назва в місцевому відмінку, номер будинку після назви.\n{{ratownik}} — рятувальник (тут — оператор), {{zgłaszający}} — той, хто повідомляє."
+  },
+  "2/c-2-3a": {
+   "title": "О котрій годині це сталося?",
+   "help": "На питання {{O której?}} / {{O której godzinie?}} відповідають {{o}} + **місцевий** відмінок із закінченням {{-ej}} — як українське «о дев’ятій»:\n• офіційно: {{o dziewiątej}}, {{o dziewiątej dziesięć}}, {{o dwudziestej pierwszej trzydzieści}} — відмінюється лише година, хвилини не змінюються;\n• розмовно: {{o dziewiątej}}, {{o wpół do dziesiątej}}, але зазвичай **без** {{o}}: {{dziesięć po dziewiątej}}, {{za dziesięć dziesiąta}}.\n• {{kwadrans}} = 15 хвилин: {{kwadrans po dziewiątej}} (9:15), {{za kwadrans dziesiąta}} (9:45).\nДві пастки: прийменник тут {{o}}, а не {{w}}; і після нього стоїть порядковий числівник, а не кількісний: {{o piątej}} (не «в п’ять»).\nУ таблиці дві друкарські помилки: «21.00 — O dwudziestej pierwszej dziesięć» насправді означає 21.10; у рядку «9.50 і 21.50» має бути {{Za dziesięć dziesiąta}}, бо {{za dziesięć dziewiąta}} — це 8:50."
+  },
+  "2/c-2-4": {
+   "title": "4. Прочитай діалог і виріши: правда чи неправда?",
+   "help": "Зразок дзвінка на 112 — ці фрази варто знати напам’ять:\n• {{Proszę o pomoc.}} — Прошу допомоги. {{Co się stało?}} — Що сталося?\n• {{Był wypadek samochodowy.}} — Сталася ДТП. {{Proszę podać adres.}} — Назвіть адресу. {{To jest skrzyżowanie.}} — Це перехрестя.\n• {{O której to było godzinie?}} — О котрій це було? {{Trzy minuty temu.}} — Три хвилини тому.\n• **{{za}} + час = «через»**: {{za pięć minut}} — через п’ять хвилин; {{temu}} — тому: {{trzy minuty temu}}.\n• {{około wpół do dziesiątej}} — близько пів на десяту; {{całą dobę}} — цілодобово.\n• {{dzwonić na numer}}, {{na policję}} ({{na}} + знахідний); {{zadzwonić po pomoc}} ({{po}} + знахідний — «по допомогу»).\n• {{pogotowie ratunkowe}} — швидка допомога, середнього роду: {{przyjechało pogotowie}}; {{policja}} — жіночого роду, однина: {{przyjechała policja}}.\nЩоб перевірити твердження про час, переведи години з тексту (21.17, 21.30) у розмовну форму."
+  },
+  "2/c-2-5": {
+   "title": "5. Розподіли за категоріями. Увага: деякі елементи підходять до кількох категорій.",
+   "help": "На 112 дзвонять, коли є загроза життю, здоров’ю чи майну: пожежа, аварія, людина знепритомніла, хтось агресивний і озброєний. Побутові справи — не привід.\n• {{nie ma}} + родовий: {{nie ma prądu}} — немає світла ({{prąd}} — струм, електрика), {{nie ma internetu}}.\n• {{zemdleć}} — знепритомніти: {{mama zemdlała}}.\n• {{zamówić}} — замовити ({{pizzę}}, {{taksówkę}} — знахідний на {{-ę}}); {{zarezerwować}} — забронювати.\n• {{mężczyzna}} — чоловік: закінчення {{-a}}, але рід чоловічий ({{agresywny mężczyzna}}); {{nóż}} — ніж, вимовляється [нуш]."
+  },
+  "3/c-3-1": {
+   "title": "1. Які розваги заплановано на сьогодні? Прочитай текст і добери елементи.",
+   "help": "Текст — зразок оголошень про години роботи й ціни. Шукай, що де можна робити.\n• **Від — до**: {{od}} … {{do}} … + родовий: {{od 15.00 do 21.00}} читається {{od piętnastej do dwudziestej pierwszej}}. Українському «з … до …» відповідає {{od}}, а не {{z}}.\n• {{czynny}} / {{czynna}} / {{czynne}} — «працює, відчинено»: {{czynne od 8.00 do 21.00}}; {{otwarty}} — відчинений; {{nieczynne}} — не працює.\n• Дні тижня: {{w piątek}}, {{w sobotę}} ({{w}} + знахідний); {{w każdą sobotę}} — щосуботи.\n• Ціни й вік: {{kosztuje 5 złotych}}, {{30 złotych za godzinę}}, {{dla dzieci od 3 lat}}; {{wstęp wolny}} — вхід вільний, {{za darmo}} — безкоштовно.\n• Хибні друзі: {{warsztaty}} — майстер-клас, практичні заняття (не «верстати»); {{zajęcia plastyczne}} — заняття з малювання та ліплення; {{bajka}} — казка або мультфільм (не «байка»); {{galeria handlowa}} — торговельний центр."
+  },
+  "3/c-3-2": {
+   "title": "2. Що вибере Емілька? Прочитай записку і познач два місця.",
+   "help": "Зістав те, що Емілька любить, із тим, що пропонують місця з попереднього тексту; зважай на останнє речення — чого їй сьогодні **не** хочеться.\n• {{lubić}} + інфінітив: {{lubię rysować}}, {{lubię tańczyć}}; {{grać w}} + знахідний: {{grać w gry komputerowe}}.\n• {{nie mam na to ochoty}} — мені цього не хочеться; {{nie mam swojego komputera}} — родовий після заперечення.\n• {{nudzę się}} — мені нудно. Хибний друг: {{nudzić się}} — нудьгувати, а не «нудити».\n• {{nie jestem pewna}} — я не впевнена; {{malować farbami}} — малювати фарбами (орудний); {{bawić się z innymi dziećmi}} — гратися з іншими дітьми."
+  },
+  "3/c-3-2a": {
+   "title": "ПОЧАТОК і КІНЕЦЬ.",
+   "help": "Три дієслова для будь-якого розкладу — фільм, прийом у лікаря, робота установи:\n• {{zaczynać się}} — починатися: {{Film zaczyna się o 20.00}} (читай: {{o dwudziestej}});\n• {{trwać}} — тривати: {{trwa dwie godziny}}, {{trwa od 20.00 do 22.00}} ({{od dwudziestej do dwudziestej drugiej}}: {{od}} і {{do}} + родовий);\n• {{kończyć się}} — закінчуватися: {{kończy się o 22.00}}.\nПитання: {{O której zaczyna się film?}}, {{Jak długo trwa film?}}, {{Od której do której?}}, {{O której kończy się film?}}\nТривалість стоїть у знахідному без прийменника: {{godzinę}}, {{pół godziny}}, {{półtorej godziny}} (1,5), {{dwie godziny}}, {{pięć godzin}} (після 5 і більше — родовий множини).\n{{początek}} — початок, {{koniec}} — кінець: {{Początek filmu o 20.00}}.\nУ тексті є технічна помилка: «b> jest początek?» — має бути {{O której godzinie jest początek?}}"
+  },
+  "3/c-3-3": {
+   "title": "3. О котрій починається вистава? Добери.",
+   "help": "Добери підписи до ілюстрацій. Підказки:\n• {{początek o}} … / {{koniec o}} … — початок о … / кінець о …; {{o dwudziestej piętnaście}} = 20:15; розмовне {{o dziesiątej}} може означати і 22:00;\n• {{pół godziny}} = 30 хв, {{godzina}} = {{sześćdziesiąt minut}}, {{półtorej godziny}} = 90 хв, {{dwie i pół godziny}} = 150 хв;\n• після 2–4 — {{godziny}}, після 5 і більше — {{godzin}}: {{dwie godziny}}, {{osiem godzin}};\n• {{czas parkowania}} — час паркування; {{jedną godzinę}} — знахідний: «(на) одну годину».\n{{półtorej}} уживають з іменниками жіночого роду ({{półtorej godziny}}), {{półtora}} — чоловічого й середнього ({{półtora roku}})."
+  },
+  "3/c-3-4": {
+   "title": "4. Туристичні принади Опольського воєводства. Проаналізуй статистику і розклади текст по порядку.",
+   "help": "Порядок підкажуть слова {{na pierwszym miejscu}}, {{na drugim miejscu}}, {{na piątym miejscu}}, {{na ostatnim miejscu}} ({{na}} + місцевий) і числа зі статистики; вступне речення-запитання стоїть першим.\n• Порядкові числівники чол. і с.р. в місцевому мають {{-ym}} / {{-im}}: {{pierwszym}}, {{drugim}}, {{trzecim}}.\n• Після чисел: {{244 osoby}} (число закінчується на 2–4 → називний множини), але {{400 osób}}, {{40 artystów}}, {{365 pomieszczeń}} (родовий множини).\n• {{zamek}} — замок (і фортеця, і дверний замок); {{gród}} — городище, укріплене місто; {{targi}} — ярмарок (множина); {{jezioro}} — озеро; {{ponad}} — понад; {{tzw.}} = {{tak zwany}} — так званий; {{ponieważ}} — оскільки, бо.\n• {{odbywać się}} — відбуватися: {{festiwal odbywa się w Opolu}}; {{zabytek}} — історична пам’ятка; {{pachnący}} — запашний."
+  },
+  "3/c-3-5": {
+   "title": "5. Дай відповіді на запитання (вибери a, b або c).",
+   "help": "Відповіді шукай у тексті з попередньої вправи.\n• Місцевий відмінок назв міст після {{w}}: {{Opole}} → {{w Opolu}}, {{Otmuchów}} → {{w Otmuchowie}}, {{Byczyna}} → {{w Byczynie}}, {{Krasiejów}} → {{w Krasiejowie}}, {{Moszna}} → {{w Mosznej}} (відмінюється як прикметник).\n• {{nad}} + орудний — «на березі»: {{nad jeziorem}}, {{nad rzeką}}, {{nad morzem}}.\n• {{jest dużo}} + родовий множини: {{dużo zabytków}}, {{dużo rycerzy}}, {{dużo artystów}}.\n• {{Stolicą polskiej piosenki jest}} … — орудний після {{być}}; {{przypominać}} — нагадувати; {{znajdować się}} — розташовуватися; {{plener}} — місце натурних зйомок."
+  },
+  "3/c-3-6": {
+   "title": "6. Послухай розмову Антека і Юлії. Куди вони хочуть поїхати?",
+   "help": "• Напрямок: {{do}} + родовий ({{do Mosznej}}, {{do Krasiejowa}}), але на гору — {{na Górę św. Anny}} ({{na}} + знахідний).\n• {{jedziemy}} — їдемо (зараз або як план); {{pojedziemy}}, {{pojadą}} — поїдемо, поїдуть (майбутній час доконаного дієслова). Чим: {{autobusem}}, {{pociągiem}}, {{samochodem}} — орудний.\n• {{interesować się}} + орудний: {{nie interesujesz się historią}}, {{magią}}.\n• Розмовне: {{spoko}} — «окей, нормально, згода»; {{to nie mój klimat}} — «це не моє»; {{niespecjalnie lubię}} — не дуже люблю; {{podobno}} — кажуть, нібито; {{mniej więcej}} — приблизно; {{nie?}} у кінці речення — «правда ж?».\n• {{widziałaś}} — ти бачила (до жінки), {{widziałeś}} — до чоловіка; {{jestem ciekawa}} — мені цікаво (каже жінка)."
+  },
+  "3/c-3-7": {
+   "title": "7. Ідемо на каву! Прочитай есемески і доповни есемеску Кейт словами з рамки.",
+   "help": "Як домовитися про зустріч:\n• {{umówić się}} — домовитися про зустріч, записатися: {{Gdzie i kiedy możemy się umówić?}}; так само {{umówić się do lekarza}} — записатися до лікаря.\n• Пропозиція: {{Może spotkamy się w centrum?}}, {{Może w sobotę po południu?}} Уточнення: {{O której się spotkamy?}}, {{Gdzie to jest?}}, {{Masz czas?}}\n• Згода: {{Zgadzam się.}}, {{Mam czas.}}, {{Super!}}\n• Хибний друг: {{termin}} — призначений день і час (зустрічі, візиту), а також кінцева дата; це не «науковий термін». {{termin wizyty}} — дата й час візиту.\n• {{Nie znam tej kawiarni}} — родовий після заперечення; {{znać}} — знати місце чи людину.\n• {{Cześć Kasiu}} — кличний відмінок; у розмовній мові вживають і називний: {{Cześć Renata}}. {{Kasia}} — польська форма імені Кейт. {{Planowałyśmy}} — «ми планували» (кажуть жінки)."
+  },
+  "3/c-3-8": {
+   "title": "8. Яка з трьох есемесок може бути відповіддю Ренати? Вибери одну.",
+   "help": "Перечитай, що Рената пропонувала раніше: де розташована кав’ярня і на яку пору дня вона кликала. Перевір обидві деталі в кожному варіанті.\n• {{w centrum}} — у центрі ({{centrum}} в однині не відмінюється); {{na peryferiach}} — на околиці.\n• {{po południu}} — по обіді (приблизно до 18-ї), {{wieczorem}} — увечері.\n• {{Proponuję godzinę 16.30}} — пропоную 16.30 (читай: {{szesnastą trzydzieści}}, розмовно — {{wpół do piątej}}).\n• {{znajdować się}} — розташовуватися; {{znajdziesz}} — знайдеш; {{na planie miasta}} — на мапі міста."
+  },
+  "3/c-3-9": {
+   "title": "9. Кася і Рената п’ють каву в кав’ярні Coffemoment і розмовляють про давні часи. Послухай текст і познач, які події згадують Кася і Рената.",
+   "help": "Розмова двох жінок про минуле — зразок **жіночих** форм множини минулого часу:\n• «ми» (самі жінки) — {{-łyśmy}}: {{widziałyśmy}}, {{piłyśmy}}, {{poszłyśmy}}, {{byłyśmy}}, {{spacerowałyśmy}}, {{rozmawiałyśmy}};\n• «ми» (є хоч один чоловік) — {{-liśmy}}: {{byliśmy wszyscy razem}}.\n• Роки: {{rok}}, {{dwa lata}}, {{pięć lat}}: {{12 lat temu}}; вік — через {{mieć}}: {{ma 10 lat}} — «їй 10 років».\n• {{poznać}} — познайомитися, зустріти вперше ({{poznałaś swojego męża}}), а не «пізнати»; {{odprowadzić}} — провести (додому); {{wspominać}} — згадувати.\n• {{w czerwcu}} — у червні ({{czerwiec}}); {{nad Odrą}} — над Одрою ({{nad}} + орудний).\n• Після {{wspominają}} — знахідний: {{wizytę w teatrze}}, {{wycieczkę do Byczyny}}, {{kawiarnię}}.\n• {{Co u Was? Co nowego?}} — Як ви? Що нового?"
+  },
+  "4/umiem": {
+   "title": "Це я вмію!",
+   "help": "Самооцінка: познач {{tak}} або {{nie}}. Швидка перевірка: скажи вголос двома способами, котра зараз година і о котрій ти сьогодні встав.\n• {{liczebniki główne}} — кількісні числівники ({{pięć}}), {{liczebniki porządkowe}} — порядкові ({{piąta}}).\n• {{od}} … {{do}} … + {{dopełniacz}} (родовий): {{od ósmej do szesnastej}}.\n• {{o}} + {{miejscownik}} (місцевий): {{o ósmej}}.\n• {{umówić się na spotkanie}} — домовитися про зустріч; {{udzielić informacji}} — надати інформацію."
+  }
+ },
+ "tr": {
+  "Mama uczy": "Мама навчає",
+  "Włochy - Italy, Rzym - Rome, w Rzymie - in Rome": "Włochy — Італія, Rzym — Рим, w Rzymie — у Римі",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "strefa czasowa, która jest teraz godzina": "часовий пояс, котра зараз година",
+  ": Tato, która jest teraz godzina w Nowym Jorku?": ": Тату, котра зараз година в Нью-Йорку?",
+  ": A w Opolu jest teraz 11.40. Dlaczego?": ": А в Ополі зараз 11.40. Чому?",
+  ": Bo na świecie są strefy czasowe. Opole i cała Polska jest w innej strefie czasowej niż Nowy Jork.": ": Бо у світі є часові пояси. Ополе і вся Польща — в іншому часовому поясі, ніж Нью-Йорк.",
+  ": A w Rzymie? Która jest teraz godzina w Rzymie?": ": А в Римі? Котра зараз година в Римі?",
+  ": Też 11.40. Bo Polska i Włochy są w tej samej strefie czasowej.": ": Теж 11.40. Бо Польща й Італія — в одному часовому поясі.",
+  ": To znaczy, że teraz możemy zadzwonić do babci w Rzymie, bo ona teraz pije capuccino.": ": Тобто зараз ми можемо подзвонити бабусі в Рим, бо вона саме п’є капучино.",
+  ": No tak, ale ja nie mogę zadzwonić do przyjaciółki w Nowym Jorku, bo ona właśnie śpi...": ": Ну так, але я не можу подзвонити подрузі в Нью-Йорк, бо вона якраз спить...",
+  "dwudziesta druga": "двадцять друга",
+  "w telewizji, radiu, w banku, w pracy itp. zwykle używamy systemu 24 godzinnego": "на телебаченні, радіо, в банку, на роботі тощо зазвичай користуються 24-годинною системою",
+  "jest dwudziesta pierwsza,": "двадцять перша година,",
+  "jest punktualnie dwudziesta pierwsza": "рівно двадцять перша",
+  "jest dziewiąta pięćdziesiąt": "дев’ята п’ятдесят",
+  "jest dziewiąta trzydzieści": "дев’ята тридцять",
+  "jest dziewiąta dziesięć": "дев’ята десять",
+  "jest dwudziesta pierwsza trzydzieści": "двадцять перша тридцять",
+  "jest godzina dziewiąta,": "дев’ята година,",
+  "jest punktualnie dziewiąta": "рівно дев’ята",
+  "jest dwudziesta pierwsza pięćdziesiąt": "двадцять перша п’ятдесят",
+  "jest dwudziesta pierwsza dziesięć": "двадцять перша десять",
+  "W stylu oficjalnym podajemy informację o czasie w systemie": "В офіційному стилі час називають за 24-годинною системою",
+  "GODZINY - zawsze liczebnik porządkowy": "ГОДИНИ — завжди порядковий числівник",
+  "MINUTY - zawsze liczebnik główny": "ХВИЛИНИ — завжди кількісний числівник",
+  "w typowych sytuacjach zwykle mówimy 9.00 (dziewiąta) zamiast 21.00 (dwudziesta pierwsza)": "у звичайних ситуаціях здебільшого кажуть 9.00 (дев’ята) замість 21.00 (двадцять перша)",
+  "dokładnie = punktualnie": "точно = рівно, пунктуально",
+  "9.00 - jest godzina dziewiąta; jest punktualnie (dokładnie) dziewiąta": "9.00 — дев’ята година; рівно (точно) дев’ята",
+  "9.10 - jest dziesięć po dziewiątej": "9.10 — десять по дев’ятій (десять на десяту)",
+  "9.30 - jest wpół do dziesiątej": "9.30 — пів на десяту",
+  "9.50 - jest za dziesięć dziesiąta": "9.50 — за десять десята",
+  "21.00 - jest godzina dziewiąta; jest punktualnie (dokładnie) dziewiąta": "21.00 — дев’ята година; рівно (точно) дев’ята",
+  "21.10 - jest dziesięć po dziewiątej": "21.10 — десять по дев’ятій (десять на десяту)",
+  "21.30 - jest wpół do dziesiątej": "21.30 — пів на десяту",
+  "21.50 - jest za dziesięć dziesiąta": "21.50 — за десять десята",
+  "W stylu nieoficjalnym podajemy informację o czasie w systemie 12 h. Czasami możemy dodać informację o porze dnia (np.": "У неофіційному стилі час називають за 12-годинною системою. Іноді можна додати пору доби (напр.,",
+  "dziewiąta rano": "дев’ята ранку",
+  "dziewiąta wieczorem": "дев’ята вечора",
+  "to nie jest obowiązkowe": "це не обов’язково",
+  "(od 1 do 29 minuty)": "(від 1-ї до 29-ї хвилини)",
+  "(dokładnie kiedy jest połowa godziny)": "(коли рівно половина години)",
+  "GODZINA - zawsze liczebnik porządkowy": "ГОДИНА — завжди порядковий числівник",
+  "w miejscowniku": "у місцевому відмінку",
+  "(od 31 do 59 minuty)": "(від 31-ї до 59-ї хвилини)",
+  "Formy oficjalne": "Офіційні форми",
+  "Formy nieoficjalne": "Неофіційні (розмовні) форми",
+  "siódma dziesięć": "сьома десять",
+  "szósta pięćdziesiąt pięć": "шоста п’ятдесят п’ять",
+  "dwudziesta druga czterdzieści": "двадцять друга сорок",
+  "za pięć siódma": "за п’ять сьома",
+  "za dwadzieścia jedenasta": "за двадцять одинадцята",
+  "trzynasta pięć": "тринадцята нуль п’ять",
+  "pięć po pierwszej": "п’ять по першій (п’ять на другу)",
+  "czternasta trzydzieści": "чотирнадцята тридцять",
+  "dziewiąta dwadzieścia pięć": "дев’ята двадцять п’ять",
+  "szesnasta czternaście": "шістнадцята чотирнадцять",
+  "druga trzydzieści": "друга тридцять",
+  "dziesięć po siódmej": "десять по сьомій (десять на восьму)",
+  "wpół do trzeciej": "пів на третю",
+  "czternaście po czwartej": "чотирнадцять по четвертій (чотирнадцять на п’яту)",
+  "dwadzieścia pięć po dziewiątej": "двадцять п’ять по дев’ятій (двадцять п’ять на десяту)",
+  "czwarta czternaście": "четверта чотирнадцять",
+  "0. Emilia chce teraz zadzwonić do cioci.": "0. Емілія хоче зараз подзвонити тітці.",
+  "1. Ciocia mieszka w USA.": "1. Тітка живе у США.",
+  "2. Rodzina planuje zadzwonić do cioci.": "2. Родина планує подзвонити тітці.",
+  "3. Emilia nie może teraz dzwonić do cioci, ponieważ ciocia śpi.": "3. Емілія не може зараз дзвонити тітці, бо тітка спить.",
+  "4. Kiedy w Polsce jest rano, w Nowym Jorku jest środek nocy.": "4. Коли в Польщі ранок, у Нью-Йорку глупа ніч.",
+  "5. Różnica czasu między Opolem i Nowym Jorkiem to 9 godzin.": "5. Різниця в часі між Ополем і Нью-Йорком — 9 годин.",
+  "6. Ciocia wstaje, kiedy jest godzina szósta.": "6. Тітка встає, коли шоста година.",
+  "7. Ciocia idzie na spacer po południu.": "7. Тітка йде на прогулянку по обіді.",
+  "8. Ciocia najpierw idzie na spacer, a potem gotuje obiad.": "8. Тітка спочатку йде на прогулянку, а потім готує обід.",
+  "9. Tata chce najpierw zaplanować dzień, a potem dzwonić do cioci.": "9. Тато хоче спочатку спланувати день, а потім дзвонити тітці.",
+  "środek nocy, wtedy": "глупа ніч (середина ночі), тоді",
+  "Mamo, musimy zadzwonić do cioci Moniki!": "Мамо, ми мусимо подзвонити тітці Моніці!",
+  "A która jest teraz godzina?": "А котра зараз година?",
+  "Dziewiąta piętnaście.": "Дев’ята п’ятнадцять.",
+  "Piętnaście po dziewiątej.": "П’ятнадцять по дев’ятій.",
+  "Emilko, to nie możesz zadzwonić teraz do cioci. W Nowym Jorku jest piętnaście po trzeciej": "Емілько, тоді ти не можеш зараз подзвонити тітці. У Нью-Йорку п’ятнадцять по третій",
+  ". Środek nocy!": ". Глупа ніч!",
+  "Ale ciocia Monika czeka na mój telefon...": "Але тітка Моніка чекає на мій дзвінок...",
+  "Ciocia Monika teraz nie czeka, ciocia Monika teraz śpi. Zadzwonimy po południu, albo wieczorem.": "Тітка Моніка зараз не чекає, тітка Моніка зараз спить. Подзвонимо по обіді або ввечері.",
+  "To która wtedy będzie godzina?": "То котра тоді буде година?",
+  "Jeśli u nas jest piętnaście po dziewiątej": "Якщо в нас п’ятнадцять по дев’ятій",
+  ", a w Nowym Jorku jest piętnaście po trzeciej": ", а в Нью-Йорку п’ятнадцять по третій",
+  "to w Polsce jest sześć godzin później niż w Nowym Jorku, tak?": "то в Польщі на шість годин пізніше, ніж у Нью-Йорку, так?",
+  "Tak. To łatwo policzyć. Jeśli u nas jest trzecia po południu": "Так. Це легко порахувати. Якщо в нас третя по обіді",
+  ", to w Nowym Jorku jest dziewiąta rano": ", то в Нью-Йорку дев’ята ранку",
+  ". Różnica czasu to sześć godzin.": ". Різниця в часі — шість годин.",
+  "Ciocia Monika wtedy wstaje.": "Тітка Моніка тоді встає.",
+  "Jeśli u nas jest piąta": "Якщо в нас п’ята",
+  ", czyli siedemnasta": ", тобто сімнадцята",
+  ", to u cioci jest jedenasta": ", то в тітки одинадцята",
+  ". Ciocia wtedy idzie na spacer.": ". Тітка тоді йде на прогулянку.",
+  "Jeśli u nas jest siódma wieczorem": "Якщо в нас сьома вечора",
+  ", to w Nowym Jorku jest pierwsza w południe": ", то в Нью-Йорку перша дня",
+  "Tak. Dziewiętnasta": "Так. Дев’ятнадцята",
+  "minus sześć godzin, to jest trzynasta": "мінус шість годин — це тринадцята",
+  ". Ciocia gotuje wtedy obiad.": ". Тітка тоді готує обід.",
+  "To dobry moment! To wtedy możemy zadzwonić! Albo może trochę później...": "Це слушна мить! Отоді й можемо подзвонити! Або, може, трохи пізніше...",
+  "Tak, trochę później. Zadzwonimy do cioci, kiedy będzie ósma": "Так, трохи пізніше. Подзвонимо тітці, коли буде восьма",
+  ". A teraz musimy zaplanować nasz dzień.": ". А зараз мусимо спланувати наш день.",
+  "112 - zintegrowany numer alarmowy": "112 — єдиний номер екстреної допомоги",
+  "(Europejski Numer Alarmowy)": "(Європейський номер екстреної допомоги)",
+  "998 - straż pożarna": "998 — пожежна охорона",
+  "999 - ratownictwo medyczne": "999 — екстрена медична допомога",
+  "wypadek drogowy": "дорожньо-транспортна пригода (ДТП)",
+  "Numer alarmowy 112 słucham.": "Екстрений номер 112, слухаю.",
+  "Jestem na autostradzie. Jest karambol!": "Я на автомагістралі. Тут масова аварія!",
+  "Na ulicy Wrocławskiej 24 pali się dom!": "На вулиці Вроцлавській, 24 горить будинок!",
+  "Ktoś ukradł mój paszport!": "Хтось украв мій паспорт!",
+  "Na pytanie \"o której godzinie?\" + czasownik odpowiadamy:": "На питання «о котрій годині?» + дієслово відповідаємо:",
+  "W stylu oficjalnym:": "В офіційному стилі:",
+  "9.00 - O dziewiątej.": "9.00 — О дев’ятій.",
+  "9.10 - O dziewiątej dziesięć.": "9.10 — О дев’ятій десять.",
+  "9.30 - O dziewiątej trzydzieści.": "9.30 — О дев’ятій тридцять.",
+  "9.50 - O dziewiątej pięćdziesiąt.": "9.50 — О дев’ятій п’ятдесят.",
+  "21.00 - O dwudziestej pierwszej.": "21.00 — О двадцять першій.",
+  "21.00 - O dwudziestej pierwszej dziesięć.": "21.10 — О двадцять першій десять. (У польському тексті помилково стоїть «21.00».)",
+  "21.30 - O dwudziestej pierwszej trzydzieści.": "21.30 — О двадцять першій тридцять.",
+  "21.50 - O dwudziestej pierwszej pięćdziesiąt.": "21.50 — О двадцять першій п’ятдесят.",
+  "W stylu nieoficjalnym:": "У неофіційному стилі:",
+  "9.00 i 21.00 - O dziewiątej.": "9.00 і 21.00 — О дев’ятій.",
+  "9.10 i 21.10 - Dziesięć po dziewiątej.": "9.10 і 21.10 — Десять по дев’ятій (десять на десяту).",
+  "9.30 i 21.30 - O wpół do dziesiątej.": "9.30 і 21.30 — О пів на десяту.",
+  "9.50 i 21.50 - Za dziesięć dziewiąta.": "9.50 і 21.50 — За десять десята. (У польському тексті помилка: правильно «Za dziesięć dziesiąta»; «za dziesięć dziewiąta» — це 8.50.)",
+  "piętnaście po = kwadrans po": "п’ятнадцять по = чверть по",
+  "za piętnaście = za kwadrans": "за п’ятнадцять = за чверть",
+  "Wczoraj o godzinie 21.20, Ludwik dzwonił na numer 112. To jest Europejski Numer Alarmowy i można tu dzwonić całą dobę, czyli w dzień i w nocy. Dzwonimy tam, kiedy potrzebujemy pomocy policji, straży pożarnej albo pogotowia ratunkowego. Ludwik dzwonił tam, bo widział na ulicy wypadek samochodowy.": "Учора о 21.20 Людвік дзвонив на номер 112. Це європейський номер екстреної допомоги, і дзвонити на нього можна цілодобово, тобто і вдень, і вночі. Туди дзвонять, коли потрібна допомога поліції, пожежників або швидкої. Людвік дзвонив туди, бо побачив на вулиці ДТП.",
+  ": Numer alarmowy 112, słucham.": ": Екстрений номер 112, слухаю.",
+  ": Dobry wieczór. Proszę o pomoc.": ": Добрий вечір. Прошу допомоги.",
+  ": Co się stało?": ": Що сталося?",
+  ": Na ulicy był wypadek samochodowy.": ": На вулиці сталася ДТП.",
+  ": Gdzie? Proszę podać adres.": ": Де? Назвіть, будь ласка, адресу.",
+  ": To jest skrzyżowanie. Ulica Katowicka i 1 Maja.": ": Це перехрестя. Вулиця Катовицька і 1 Травня.",
+  ": O której to było godzinie?": ": О котрій годині це було?",
+  ": Trzy minuty temu. O 21.17.": ": Три хвилини тому. О 21.17.",
+  ": Za pięć minut będzie pogotowie i policja. Dziękuję za zgłoszenie.": ": Через п’ять хвилин будуть швидка і поліція. Дякую за повідомлення.",
+  ": Dziękuję. Do widzenia.": ": Дякую. До побачення.",
+  "doba = 24 godziny, dzień + noc,potrzebować pomocy,co się stało?, zgłoszenie, przyjechać, wrócić": "доба = 24 години, день + ніч, потребувати допомоги, що сталося?, повідомлення (заявка), приїхати, повернутися",
+  "O godzinie 21.25 na miejsce wypadku przyjechał ambulans. O 21.30 przyjechała też policja. Policjant zrobił zdjęcia i zapytał Ludwika o dane osobowe: te informacje i Ludwik mógł teraz wrócić do domu.": "О 21.25 на місце аварії приїхала швидка. О 21.30 приїхала й поліція. Поліцейський зробив фото і спитав у Людвіка персональні дані; записав цю інформацію, і тепер Людвік міг повернутися додому.",
+  ": Dlaczego wróciłeś tak późno?": ": Чому ти повернувся так пізно?",
+  ": Na ulicy był wypadek. Musiałem zadzwonić po pomoc!": ": На вулиці сталася аварія. Я мусив викликати допомогу!",
+  ": Tato, gdzie dzwoniłeś po pomoc?": ": Тату, куди ти дзвонив по допомогу?",
+  ": Na numer 112. To jest Europejski Numer Alarmowy.": ": На номер 112. Це європейський номер екстреної допомоги.",
+  ": O której godzinie to się stało?": ": О котрій годині це сталося?",
+  ": Około wpół do dziesiątej.": ": Близько пів на десяту.",
+  ": Przyjechała policja?": ": Поліція приїхала?",
+  ": Tak. Najpierw przyjechało pogotowie ratunkowe, a potem policja. 0. Ludwik dzwonił na policję.": ": Так. Спочатку приїхала швидка допомога, а потім поліція. 0. Людвік дзвонив у поліцію.",
+  "1. Ludwik dzwonił na numer alarmowy wieczorem.": "1. Людвік дзвонив на екстрений номер увечері.",
+  "2. Ludwik widział wypadek samochodowy.": "2. Людвік бачив ДТП.",
+  "3. Wypadek był kwadrans po dziewiątej.": "3. Аварія сталася о чверть по дев’ятій.",
+  "4. Ratownik powiedział, że pogotowie i policja będą za dziesięć minut.": "4. Рятувальник сказав, що швидка і поліція будуть через десять хвилин.",
+  "5. Najpierw przyjechała policja.": "5. Спочатку приїхала поліція.",
+  "6. Policja przyjechała o wpół do dziesiątej.": "6. Поліція приїхала о пів на десяту.",
+  "7. Ludwik zrobił zdjęcia z wypadku.": "7. Людвік зробив фото аварії.",
+  "8. Policjant zanotował dane osobowe Ludwika.": "8. Поліцейський записав персональні дані Людвіка.",
+  "Tak, dzwonię na 112": "Так, дзвоню на 112",
+  "Nie, nie dzwonię na 112": "Ні, не дзвоню на 112",
+  "agresywny pies biega po parku": "агресивний пес бігає парком",
+  "widzę pożar domu": "бачу, що горить будинок",
+  "mężczyzna ma nóż i jest agresywny": "чоловік має ніж і поводиться агресивно",
+  "nie ma internetu": "немає інтернету",
+  "nie ma prądu": "немає світла (електрики)",
+  "chcę zarezerwować hotel": "хочу забронювати готель",
+  "chcę zamówić pizzę": "хочу замовити піцу",
+  "mama zemdlała": "мама знепритомніла",
+  "widzę wypadek samochodowy": "бачу ДТП",
+  "chcę zamówić taksówkę": "хочу замовити таксі",
+  "Mamo, nudzę się!": "Мамо, мені нудно!",
+  "Emilia, szukamy czegoś interesującego. W Opolu jest dużo atrakcji na weekend!": "Еміліє, ми шукаємо щось цікаве. В Ополі багато розваг на вихідні!",
+  "Emilia, a dokąd chcesz pójść?": "Еміліє, а куди ти хочеш піти?",
+  "No właśnie, musimy zaplanować nasz dzień.": "Отож-бо, мусимо спланувати наш день.",
+  "Weekendowe atrakcje dla dzieci": "Розваги для дітей на вихідні",
+  "Zaczyna się weekend. Dzieci chcą spędzić interesująco czas. Na szczęście w Opolu jest dużo zajęć zorganizowanych. Już w piątek od 15.00 do 21.00 otwarta jest wypożyczalnia gier i zabawek edukacyjnych. Tutaj możemy wypożyczyć za darmo na cały weekend interesujące gry planszowe. Możemy też grać na miejscu. A przy okazji napić się dobrej herbaty albo porozmawiać. W sobotę od 10.00 są tu także zajęcia muzyczne. O 10.15 chór, a potem, od 11.30 do 12.30 warsztaty taneczne. Warsztaty przeznaczone są dla dzieci od 3 lat i kosztują 30 złotych za godzinę. Dla dzieci, które lubią filmy, od 10.30 w Domu Kultury na ulicy Oleskiej są projekcje interesujących filmów i bajek. Po filmie są warsztaty plastyczne lub wspólne zabawy. Koszt to tylko 8 złotych. W klubie \"Dino\" są warsztaty muzyczno-ruchowe, taneczne i plastyczne. Warsztaty zaczynają się o godzinie 10.00 i trwają dwie godziny. Koszt to 20 złotych. Dla dzieci, które skończyły 5 lat, w prawie każdą sobotę o 16.00 otwarty jest Baśniowy Salonik w opolskim Teatrze Lalki i Aktora. Wstęp kosztuje tylko 5 złotych, a zabawa w teatr trwa dwie godziny. Dla starszych dzieci Miejska Biblioteka Publiczna przygotowała głośne czytanie książek. Od godziny 12.00 do 13.30 można posłuchać bajek, a następnie wziąć udział w zabawach plastycznych. Wstęp wolny. W Opolu w każdym centrum handlowym jest sala zabaw dla dzieci, czynna od 8.00 do 21.00. Mama może zrobić zakupy, a dziecko miło spędzić czas na zabawie z innymi dziećmi. Czasami galerie organizują także zajęcia plastyczne, gry planszowe lub pokazy bajek i filmów dla dzieci.": "Починаються вихідні. Діти хочуть цікаво провести час. На щастя, в Ополі багато організованих занять. Уже в п’ятницю з 15.00 до 21.00 працює прокат навчальних ігор та іграшок. Тут можна безкоштовно взяти на всі вихідні цікаві настільні ігри. Можна також грати на місці. А принагідно випити доброго чаю або порозмовляти. У суботу з 10.00 тут є ще й музичні заняття. О 10.15 — хор, а потім, з 11.30 до 12.30, — танцювальний майстер-клас. Він призначений для дітей від 3 років і коштує 30 злотих за годину. Для дітей, які люблять кіно, з 10.30 у Будинку культури на вулиці Олеській показують цікаві фільми й мультфільми. Після фільму — заняття з малювання або спільні ігри. Коштує це лише 8 злотих. У клубі «Діно» проводять музично-рухові, танцювальні та художні заняття. Вони починаються о 10.00 і тривають дві години. Вартість — 20 злотих. Для дітей, яким уже виповнилося 5 років, майже щосуботи о 16.00 відчинено Казковий салон в опольському Театрі ляльки й актора. Вхід коштує лише 5 злотих, а гра в театр триває дві години. Для старших дітей Міська публічна бібліотека підготувала читання книжок уголос. З 12.00 до 13.30 можна послухати казки, а потім узяти участь у творчих іграх. Вхід вільний. В Ополі в кожному торговельному центрі є дитяча ігрова кімната, яка працює з 8.00 до 21.00. Мама може зробити покупки, а дитина — приємно провести час, граючись з іншими дітьми. Іноді торговельні центри організовують також заняття з малювання, настільні ігри або покази казок і фільмів для дітей.",
+  "spędzić czas, na szczęście, zajęcia, wypożyczalnia, czynna wypożyczyć, zabawka, za darmo, gry planszowe, na miejscu przeznaczone, projekcje, bajki, zabawy, ruchowe, głośne, wziąć udział, wstęp wolny, sala zabaw, spędzić czas na zabawie, pokazy bajek": "провести час, на щастя, заняття, прокат, відчинена (працює), взяти напрокат, іграшка, безкоштовно, настільні ігри, на місці, призначені, кінопокази, казки (мультфільми), ігри, рухливі, гучні (вголос), взяти участь, вхід вільний, ігрова кімната, провести час за грою, покази казок",
+  "Dopasuj elementy do kategorii. Gdzie, co można robić?": "Розподіли елементи за категоріями. Де що можна робити?",
+  "Wypożyczalna gier i zabawek edukacyjnych": "Прокат навчальних ігор та іграшок",
+  "Dom Kultury": "Будинок культури",
+  "Klub \"Dino\"": "Клуб «Діно»",
+  "Teatr Lalki i Aktora": "Театр ляльки й актора",
+  "Miejska Biblioteka Publiczna": "Міська публічна бібліотека",
+  "Galeria handlowa": "Торговельний центр",
+  "napić się herbaty": "випити чаю",
+  "obejrzeć film": "подивитися фільм",
+  "bawić się w teatr": "гратися в театр",
+  "grać w grę planszową": "грати в настільну гру",
+  "się z innymi dziećmi": "(гратися) з іншими дітьми",
+  "słuchać książek, które ktoś głośno czyta": "слухати книжки, які хтось читає вголос",
+  "bawić się z innymi dziećmi": "гратися з іншими дітьми",
+  "obejrzeć bajkę": "подивитися казку (мультфільм)",
+  "wypożyczyć grę planszową": "взяти напрокат настільну гру",
+  "Jesteśmy w Opolu. Dzisiaj jest sobota i trochę się nudzę. Mama pyta, dokąd chcę pójść i co chcę robić, ale ja nie jestem pewna. Lubię grać w gry komputerowe, ale tutaj nie mam swojego komputera. Lubię oglądać filmy i bajki. Lubię rysować i malować farbami. Lubię bawić się z innymi dziećmi. Lubię też tańczyć i śpiewać, ale dzisiaj nie mam na to ochoty.": "Ми в Ополі. Сьогодні субота, і мені трохи нудно. Мама питає, куди я хочу піти і що хочу робити, але я не впевнена. Я люблю грати в комп’ютерні ігри, але тут не маю свого комп’ютера. Люблю дивитися фільми й мультики. Люблю малювати олівцями і фарбами. Люблю гратися з іншими дітьми. Ще люблю танцювати і співати, але сьогодні мені цього не хочеться.",
+  "Co wybierze Emilka? Zaznacz te miejsca.": "Що вибере Емілька? Познач ці місця.",
+  "Każdy proces (na przykład film) trwa: zaczyna się (początek), trwa i kończy się (koniec).": "Кожен процес (наприклад, фільм) має тривалість: він починається (початок), триває і закінчується (кінець).",
+  "Na przykład film ma POCZĄTEK i KONIEC.": "Наприклад, фільм має ПОЧАТОК і КІНЕЦЬ.",
+  "film zaczyna się/ początek": "фільм починається / початок",
+  "film trwa": "фільм триває",
+  "film kończy się/ koniec": "фільм закінчується / кінець",
+  "Jeśli chcesz zapytać o początek procesu, to mówisz:": "Якщо хочеш спитати про початок процесу, кажеш:",
+  "jest film?": "буде фільм?",
+  "O której godzinie": "О котрій годині",
+  "zaczyna się film?": "починається фільм?",
+  "b> jest początek?": "початок?",
+  "Jeśli chcesz zapytać o czas procesu, to mówisz:": "Якщо хочеш спитати про тривалість процесу, кажеш:",
+  "Jak długo": "Як довго",
+  "trwa film?": "триває фільм?",
+  "Od której do której": "Від котрої до котрої",
+  "Jeśli chcesz zapytać o koniec procesu, to mówisz:": "Якщо хочеш спитати про кінець процесу, кажеш:",
+  "kończy się film?": "закінчується фільм?",
+  "jest koniec?": "кінець?",
+  "Film trwa od 20.00 do 22.00.": "Фільм триває з 20.00 до 22.00.",
+  "Film trwa dwie godziny.": "Фільм триває дві години.",
+  "Film zaczyna się o 20.00.": "Фільм починається о 20.00.",
+  "Początek filmu o 20.00.": "Початок фільму о 20.00.",
+  "Film jest o 20.00.": "Фільм о 20.00.",
+  "Film kończy się o 22.00.": "Фільм закінчується о 22.00.",
+  "Koniec filmu o 22.00.": "Кінець фільму о 22.00.",
+  "Prezentacja trwa od 18.00 do 18.30.": "Презентація триває з 18.00 до 18.30.",
+  "pół godziny = 30 minut.": "пів години = 30 хвилин.",
+  "Prezentacja trwa od 18.00 do 19.00.": "Презентація триває з 18.00 до 19.00.",
+  "godzinę (jedną godzinę) = 60 minut": "годину (одну годину) = 60 хвилин",
+  "Prezentacja trwa od 18.00 do 19.30.": "Презентація триває з 18.00 до 19.30.",
+  "półtorej godziny = 90 minut": "півтори години = 90 хвилин",
+  "początek o dwudziestej piętnaście": "початок о двадцятій п’ятнадцять",
+  "/koniec o dziesiątej": "/ кінець о десятій",
+  "pół godziny": "пів години",
+  "półtorej godziny": "півтори години",
+  "czas parkowania - jedną godzinę": "час паркування — одна година",
+  "sześćdziesiąt minut": "шістдесят хвилин",
+  "/dwie i pół godziny": "/ дві з половиною години",
+  "osiem godzin": "вісім годин",
+  "Na pierwszym miejscu jest zamek w Mosznej, który wygląda jak Hogwart - miejsce, gdzie uczył się Harry Potter. Jest tutaj 365 pomieszczeń, a więc tyle, ile dni w roku.": "На першому місці — замок у Мошній, схожий на Гоґвортс, де навчався Гаррі Поттер. Тут 365 приміщень, тобто стільки, скільки днів у році.",
+  "Otmuchów jest na ostatnim miejscu w rankingu. Znajduje się tu zamek, w którym działa hotel i piękne jezioro. Można uprawiać sporty wodne. Od 1973 każdego lata odbywają się tutaj targi kwiatowe, Miasto wtedy jest bardzo kolorowe i pachnące.": "Отмухув — на останньому місці рейтингу. Тут є замок, у якому працює готель, і гарне озеро. Можна займатися водними видами спорту. З 1973 року щоліта тут відбувається квітковий ярмарок, і місто тоді дуже барвисте й запашне.",
+  "Na drugim miejscu jest Jurapark w Krasiejowie. Kiedy tu jesteś, czujesz się jak w filmie Stevena Spielberga \"Jurassic Park\". Jurapark to świetna propozycja na weekend dla całej rodziny. Zwiedzanie zaczynamy od \"Tunelu czasu\". Potem oglądamy ponad 200 modeli dinozaurów. Prawie 400 osób uważa, że atrakcyjna jest Góra św. Anny. Tutaj znajduje się sanktuarium św. Anny.": "На другому місці — Юрапарк у Красейові. Коли ти тут, почуваєшся як у фільмі Стівена Спілберга «Парк Юрського періоду». Юрапарк — чудова ідея на вихідні для всієї родини. Огляд починаємо з «Тунелю часу». Потім розглядаємо понад 200 моделей динозаврів. Майже 400 осіб вважають привабливою Гору Святої Анни. Тут розташований санктуарій Святої Анни.",
+  "244 osoby wybrały Opole. Turyści zwiedzają tu Stare Miasto, kanał rzeki Młynówka, czyli tzw. Opolską Wenecję (domy stoją tutaj nad rzeką, jak w Wenecji), ZOO oraz Aleję Gwiazd. Swoje gwiazdy ma tutaj ponad 40 artystów. Opole jest stolicą polskiej piosenki, ponieważ tutaj odbywa się Festiwal Polskiej Piosenki.": "244 особи вибрали Ополе. Туристи оглядають тут Старе місто, канал річки Млинувки, тобто так звану Опольську Венецію (будинки тут стоять над річкою, як у Венеції), зоопарк та Алею зірок. Свої зірки тут мають понад 40 артистів. Ополе — столиця польської пісні, бо саме тут відбувається Фестиваль польської пісні.",
+  "Na piątym miejscu jest gród rycerski w Byczynie, który leży na północ od Opola. To niewielkie miasteczko za murem. Byczyna ma bardzo dużo średniowiecznych zabytków . Mieszkali tu kiedyś rycerze.": "На п’ятому місці — лицарське городище в Бичині, що лежить на північ від Ополя. Це невелике містечко за муром. У Бичині дуже багато середньовічних пам’яток. Колись тут жили лицарі.",
+  "Jakie atrakcje w województwie opolskim wybierają turyści? Regionalna Organizacja Turystyczna opublikowała statystyki.": "Які принади Опольського воєводства вибирають туристи? Регіональна туристична організація опублікувала статистику.",
+  "wybierać, wyglądać jak, na pierwszym/drugim/ostatnim miejscu, czujesz się jak, ponad, tzw., gwiazda, ponieważ, odbywać się, rycerz, gród rycerski, miasteczko za murem, średniowieczny, targi kwiatowe, pachnące": "вибирати, виглядати як, на першому/другому/останньому місці, почуваєшся як, понад, т. зв. (так званий), зірка, оскільки, відбуватися, лицар, лицарське городище, містечко за муром, середньовічний, квітковий ярмарок, запашні",
+  "1. Pierwsze miejsce w rankingu ma:": "1. Перше місце в рейтингу посідає:",
+  "a. Jurapark w Krasiejowie": "a. Юрапарк у Красейові",
+  "b. Targi kwiatowe w Otmuchowie": "b. Квітковий ярмарок в Отмухові",
+  "c. Zamek w Mosznej": "c. Замок у Мошній",
+  "2. Stolicą polskiej piosenki jest:": "2. Столицею польської пісні є:",
+  "a. Otmuchów": "a. Отмухув",
+  "b. Opole": "b. Ополе",
+  "c. Byczyna": "c. Бичина",
+  "3. Aleja Gwiazd to miejsce:": "3. Алея зірок — це місце:",
+  "a. w Wenecji": "a. у Венеції",
+  "b. w Opolu": "b. в Ополі",
+  "c. w ZOO": "c. у зоопарку",
+  "4. W Byczynie jest dużo:": "4. У Бичині багато:",
+  "a. średniowiecznych zabytków": "a. середньовічних пам’яток",
+  "b. rycerzy": "b. лицарів",
+  "c. artystów": "c. артистів",
+  "5. Jurapark w Krasiejowie:": "5. Юрапарк у Красейові:",
+  "a. to plener filmu Spielberga \"Jurassic Park\"": "a. це місце зйомок фільму Спілберга «Парк Юрського періоду»",
+  "b. przypomina plenery filmu Spielberga \"Jurassic Park\"": "b. нагадує місця зйомок фільму Спілберга «Парк Юрського періоду»",
+  "c. miejsce, gdzie mieszkają dinozaury": "c. місце, де живуть динозаври",
+  "6. \"Tunel czasu\" znajduje się:": "6. «Тунель часу» розташований:",
+  "a. w Opolu": "a. в Ополі",
+  "b. w Byczynie": "b. у Бичині",
+  "c. w Krasiejowie": "c. у Красейові",
+  "7. Targi kwiatowe odbywają się:": "7. Квітковий ярмарок відбувається:",
+  "b. w Otmuchowie": "b. в Отмухові",
+  "8. Otmuchów to miasto:": "8. Отмухув — це місто:",
+  "a. nad jeziorem": "a. над озером",
+  "b. nad rzeką": "b. над річкою",
+  "c. na górze św. Anny": "c. на Горі Святої Анни",
+  "Julia, widziałaś ten ranking? Na pierwszym miejscu jest zamek, który wygląda jak Hogwart.": "Юліє, ти бачила цей рейтинг? На першому місці замок, який виглядає як Гоґвортс.",
+  "Hogwart? Jak ten zamek, gdzie uczył się Harry Potter?": "Гоґвортс? Як той замок, де навчався Гаррі Поттер?",
+  "Tak! I jest tam podobno 365 pomieszczeń.": "Так! І там нібито 365 приміщень.",
+  "Gdzie to jest?": "Де це?",
+  "W Mosznej. To niedaleko. Mniej więcej 35 kilometrów. Można tam pojechać autobusem. To co? Jedziemy?": "У Мошній. Це недалеко. Приблизно 35 кілометрів. Туди можна поїхати автобусом. То що? Їдемо?",
+  "A co jeszcze jest interesującego?": "А що ще є цікавого?",
+  "Jest Jurapark w Krasiejowie. Miejsce jak w filmie Stevena Spielberga \"Jurassic Park\".": "Є Юрапарк у Красейові. Місце як у фільмі Стівена Спілберга «Парк Юрського періоду».",
+  "Niespecjalnie lubię ten film. Nie, dinozaury to nie mój klimat.": "Я не дуже люблю цей фільм. Ні, динозаври — це не моє.",
+  "No i Góra św. Anny. Historyczne miejsce, ale ty nie interesujesz się historią, nie?": "Ну і Гора Святої Анни. Історичне місце, але ж ти не цікавишся історією, правда?",
+  "Dobrze wiesz, że nie. Magią też się nie interesuję, ale jestem ciekawa, jak wygląda ten zamek. A ty?": "Ти добре знаєш, що ні. Магією я теж не цікавлюся, але мені цікаво, як виглядає цей замок. А тобі?",
+  "Spoko. Jedziemy?": "Окей. Їдемо?",
+  "1. Julia i Antek jadą:": "1. Юлія й Антек їдуть:",
+  "a. do Krasiejowa": "a. до Красейова",
+  "b. do Mosznej": "b. до Мошної",
+  "c. na Górę św. Anny": "c. на Гору Святої Анни",
+  "2. Oni pojadą:": "2. Вони поїдуть:",
+  "a. pociągiem": "a. потягом",
+  "b. samochodem": "b. машиною",
+  "c. autobusem": "c. автобусом",
+  "3. Antek analizuje:": "3. Антек аналізує:",
+  "a. historię": "a. історію",
+  "b. ranking atrakcji turystycznych": "b. рейтинг туристичних принад",
+  "c. klimat": "c. клімат",
+  "4. 35 kilometrów od Opola znajduje się:": "4. За 35 кілометрів від Ополя розташована:",
+  "a. Góra św. Anny": "a. Гора Святої Анни",
+  "b. Moszna": "b. Мошна",
+  "c. Hogwart": "c. Гоґвортс",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "to nie mój klimat - to nie mój styl, nie lubię tego; spoko - spokojnie, dobrze, fajnie, interesująco, zgadzam się, lubię": "to nie mój klimat — це не мій стиль, я цього не люблю; spoko — спокійно, добре, класно, цікаво, згоден, подобається",
+  "Cześć Renata,": "Привіт, Ренато,",
+  "jestem teraz w Opolu.": "я зараз в Ополі.",
+  "Planowałyśmy spotkanie,": "Ми планували зустрітися,",
+  "pamiętasz? Gdzie i kiedy": "пам’ятаєш? Де і коли",
+  "możemy się umówić?": "ми можемо зустрітися?",
+  "Cześć Kasiu,": "Привіт, Касю,",
+  "cieszę się, że się spotkamy :)": "я рада, що ми зустрінемося :)",
+  "Oczywiście, pamiętam!": "Звісно, пам’ятаю!",
+  "Może spotkamy się gdzieś": "Може, зустрінемося десь",
+  "w centrum, może w Coffeemoment?": "у центрі, може, в Coffeemoment?",
+  "Tam jest dobra kawa i fajny klimat.": "Там добра кава і приємна атмосфера.",
+  "Może w sobotę po południu?": "Може, в суботу по обіді?",
+  "Masz czas?": "Маєш час?",
+  "Cześć, świetny": "Привіт, чудовий",
+  "W sobotę po południu mam": "У суботу по обіді я маю",
+  "O której się spotkamy? Nie": "О котрій зустрінемося? Я не",
+  "znam tej kawiarni, ale": "знаю цієї кав’ярні, але",
+  "Jeśli tam jest dobra kawa i dobra": "Якщо там добра кава і добра",
+  ", to super :)": ", то супер :)",
+  "zgadzam się": "я згодна",
+  "A. Kasiu, Coffemoment znajduje się na ulicy Koraszewskiego. To jest w centrum Opola. Znajdziesz tę ulicę na planie miasta albo w Google. Proponuję godzinę 19.00.": "A. Касю, Coffemoment розташований на вулиці Корашевського. Це в центрі Ополя. Ти знайдеш цю вулицю на мапі міста або в Google. Пропоную о 19.00.",
+  "B. Kasiu, Coffemoment znajduje się na ulicy Koraszewskiego. To na peryferiach Opola. Znajdziesz tę ulicę na planie miasta albo w Google. Proponuję godzinę 16.30.": "B. Касю, Coffemoment розташований на вулиці Корашевського. Це на околиці Ополя. Ти знайдеш цю вулицю на мапі міста або в Google. Пропоную о 16.30.",
+  "C. Kasiu, Coffemoment znajduje się na ulicy Koraszewskiego. To jest w centrum Opola, Znajdziesz tę ulicę na planie miasta albo w Google. Proponuję godzinę 16.30.": "C. Касю, Coffemoment розташований на вулиці Корашевського. Це в центрі Ополя. Ти знайдеш цю вулицю на мапі міста або в Google. Пропоную о 16.30.",
+  "Poprawna odpowiedź to:": "Правильна відповідь:",
+  "Kasia! Kochana! Tyle lat się nie widziałyśmy!": "Касю! Люба! Стільки років ми не бачилися!",
+  "Tak, myślę że 10? Może trochę więcej?": "Так, думаю, років 10? Може, трохи більше?",
+  "Więcej, więcej. Dokładnie 12. Pamiętam dokładnie, bo moja córka ma 10 lat, a ty byłaś dwa lata przed jej urodzeniem.": "Більше, більше. Рівно 12. Я точно пам’ятаю, бо моїй доньці 10 років, а ти була тут за два роки до її народження.",
+  "Pamiętasz, piłyśmy wtedy kawę w kawiarni \"Pożegnanie z Afryką\".": "Пам’ятаєш, ми тоді пили каву в кав’ярні «Прощання з Африкою».",
+  "Tak, a potem poszłyśmy do teatru.": "Так, а потім ми пішли до театру.",
+  "Tak, kupiłam dwa bilety na spektakl do Teatru im. Jana Kochanowskiego. Ale nie pamiętam, jaki to był spektakl.": "Так, я купила два квитки на виставу до Театру імені Яна Кохановського. Але не пам’ятаю, що це була за вистава.",
+  "Ja też nie pamiętam. Pamiętam, że byłyśmy też na koncercie na festiwalu piosenki.": "Я теж не пам’ятаю. Пам’ятаю, що ми ще були на концерті на фестивалі пісні.",
+  "A więc to był czerwiec. Byłaś w Opolu w czerwcu, bo festiwal jest zawsze w czerwcu.": "Отже, це був червень. Ти була в Ополі в червні, бо фестиваль завжди в червні.",
+  "Tak, a po koncercie spacerowałyśmy nad Odrą. I wtedy poznałaś swojego męża.": "Так, а після концерту ми гуляли над Одрою. І тоді ти познайомилася зі своїм чоловіком.",
+  "Tak, rozmawiałyśmy z Marcinem i jego kolegą. A potem Marcin odprowadził mnie do domu i tak to się zaczęło...": "Так, ми розмовляли з Марціном і його приятелем. А потім Марцін провів мене додому, і так усе почалося...",
+  "Potem jeszcze byliśmy wszyscy razem w Byczynie. Pamiętasz?": "Потім ми ще були всі разом у Бичині. Пам’ятаєш?",
+  "Tak. Oczywiście. Tam Marcin powiedział, że mnie kocha.": "Так. Звісно. Там Марцін сказав, що кохає мене.",
+  "Wasza córka ma dzisiaj 10 lat! Chodzi do gimnazjum?": "Вашій доньці сьогодні вже 10 років! Вона ходить до гімназії?",
+  "Nie, chodzi jeszcze do szkoły podstawowej. A Twoje dzieci?": "Ні, ще ходить до початкової школи. А твої діти?",
+  "Antek ma 19 lat, Julia 16, a Emilka ma 11 lat. Renata, to opowiedz mi co u Was? Co nowego?": "Антекові 19 років, Юлії 16, а Емільці 11. Ренато, то розкажи, як ви? Що нового?",
+  "Nie, nie. Najpierw ty.": "Ні, ні. Спочатку ти.",
+  "Kasia i Renata wspominają.": "Кася і Рената згадують.",
+  "ostatnie spotkanie w Opolu 12 lat temu": "останню зустріч в Ополі 12 років тому",
+  "kawiarnię \"Pożegnanie z Afryką\"": "кав’ярню «Прощання з Африкою»",
+  "kawiarnię im. Jana Kochanowskiego": "кав’ярню імені Яна Кохановського",
+  "wizytę w teatrze": "відвідини театру",
+  "wizytę w kinie": "відвідини кінотеатру",
+  "spektakl \"Pożegnanie z Afryką\"": "виставу «Прощання з Африкою»",
+  "koncert na festiwalu piosenki": "концерт на фестивалі пісні",
+  "festiwal teatralny": "театральний фестиваль",
+  "spacer nad Odrą": "прогулянку над Одрою",
+  "pierwsze spotkanie z Marcinem": "першу зустріч із Марціном",
+  "pierwsze spotkanie z mężem Kate": "першу зустріч із чоловіком Кейт",
+  "wycieczkę do Byczyny": "поїздку до Бичини",
+  "zapytać, która jest godzina": "спитати, котра година",
+  "zapytać, o której godzinie coś się stało/jest/będzie": "спитати, о котрій годині щось сталося/відбувається/буде",
+  "udzielić informacji (która jest godzina? o której godzinie?) w stylu oficjalnym i nieoficjalnym": "відповісти (котра година? о котрій годині?) в офіційному та неофіційному стилі",
+  "umówić się na spotkanie": "домовитися про зустріч",
+  "napisać sms": "написати есемеску",
+  "liczebniki główne i porządkowe (powtórzenie)": "кількісні та порядкові числівники (повторення)",
+  "dopełniacz w konstrukcji od... do... + godzina": "родовий відмінок у конструкції od... do... + година",
+  "miejscownik w konstrukcji o... + godzina": "місцевий відмінок у конструкції o... + година",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "znam numery alarmowe": "знаю екстрені номери",
+  "wiem, kiedy zadzwonić na numer 112": "знаю, коли дзвонити на номер 112",
+  "znam atrakcje turystyczne województwa opolskiego": "знаю туристичні принади Опольського воєводства"
+ },
+ "vocab": [
+  {
+   "pl": "godzina",
+   "uk": "година",
+   "note": "[ґоджі́на]"
+  },
+  {
+   "pl": "minuta",
+   "uk": "хвилина",
+   "note": "{{5 minut}}; [міну́та]"
+  },
+  {
+   "pl": "kwadrans",
+   "uk": "чверть години",
+   "note": "ч.р.; {{za kwadrans}}; [кфа́дранс]"
+  },
+  {
+   "pl": "punktualnie",
+   "uk": "вчасно, пунктуально",
+   "note": "[пунктуа́лнє]"
+  },
+  {
+   "pl": "później",
+   "uk": "пізніше",
+   "note": "від {{późno}}; [пу́жьнєй]"
+  },
+  {
+   "pl": "najpierw",
+   "uk": "спочатку",
+   "note": "[на́йпєрф]"
+  },
+  {
+   "pl": "potem",
+   "uk": "потім",
+   "note": "[по́тем]"
+  },
+  {
+   "pl": "około",
+   "uk": "близько, приблизно",
+   "note": "+ родовий: {{około ósmej}}; [око́ўо]"
+  },
+  {
+   "pl": "prawie",
+   "uk": "майже",
+   "note": "[пра́вє]"
+  },
+  {
+   "pl": "dokładnie",
+   "uk": "точно, рівно",
+   "note": "[докўа́днє]"
+  },
+  {
+   "pl": "już",
+   "uk": "уже",
+   "note": "[юш]"
+  },
+  {
+   "pl": "jeszcze",
+   "uk": "ще",
+   "note": "[є́шче]"
+  },
+  {
+   "pl": "doba",
+   "uk": "доба",
+   "note": "{{całą dobę}} — цілодобово; [до́ба]"
+  },
+  {
+   "pl": "początek",
+   "uk": "початок",
+   "note": "[почо́нтек]"
+  },
+  {
+   "pl": "koniec",
+   "uk": "кінець",
+   "note": "род. {{końca}}; {{do końca}}; [ко́нєц]"
+  },
+  {
+   "pl": "zaczynać się",
+   "uk": "починатися",
+   "note": "{{film zaczyna się o ósmej}}; док. {{zacząć się}}; [зачи́начь шє]"
+  },
+  {
+   "pl": "kończyć się",
+   "uk": "закінчуватися",
+   "note": "док. {{skończyć się}}; [ко́ньчичь шє]"
+  },
+  {
+   "pl": "trwać",
+   "uk": "тривати",
+   "note": "{{film trwa dwie godziny}}; [трвачь]"
+  },
+  {
+   "pl": "zadzwonić",
+   "uk": "подзвонити",
+   "note": "{{zadzwonię, zadzwonisz}}; {{do}} + родовий; [задзво́нічь]"
+  },
+  {
+   "pl": "przyjechać",
+   "uk": "приїхати",
+   "note": "{{przyjadę, przyjedziesz}}; [пшиє́хачь]"
+  },
+  {
+   "pl": "wrócić",
+   "uk": "повернутися",
+   "note": "{{wrócę, wrócisz}}; недок. {{wracać}}; [вру́чічь]"
+  },
+  {
+   "pl": "zarezerwować",
+   "uk": "забронювати",
+   "note": "{{zarezerwuję}}; недок. {{rezerwować}}; [зарезерво́вачь]"
+  },
+  {
+   "pl": "umówić się",
+   "uk": "домовитися (про зустріч); записатися",
+   "note": "{{umówię się}}; {{umówić się do lekarza}}; [уму́вічь шє]"
+  },
+  {
+   "pl": "napisać",
+   "uk": "написати",
+   "note": "{{napiszę, napiszesz}}; недок. {{pisać}}; [напі́сачь]"
+  },
+  {
+   "pl": "pogotowie",
+   "uk": "швидка допомога",
+   "note": "с.р.; повна назва — {{pogotowie ratunkowe}}; [поґото́вє]"
+  },
+  {
+   "pl": "straż pożarna",
+   "uk": "пожежна охорона",
+   "note": "[страш пожа́рна]"
+  },
+  {
+   "pl": "pożar",
+   "uk": "пожежа",
+   "note": "ч.р.; [по́жар]"
+  },
+  {
+   "pl": "wypadek",
+   "uk": "аварія, нещасний випадок",
+   "note": "ч.р.; [випа́дек]"
+  },
+  {
+   "pl": "kradzież",
+   "uk": "крадіжка",
+   "note": "ж.р.; [кра́джєш]"
+  },
+  {
+   "pl": "pomoc",
+   "uk": "допомога",
+   "note": "ж.р.; [по́моц]"
+  },
+  {
+   "pl": "termin",
+   "uk": "термін; призначений час (візиту)",
+   "note": "[те́рмін]"
+  },
+  {
+   "pl": "spotkanie",
+   "uk": "зустріч",
+   "note": "с.р.; [спотка́нє]"
+  },
+  {
+   "pl": "zajęcia",
+   "uk": "заняття",
+   "note": "лише множина; [зає́ньчя]"
+  },
+  {
+   "pl": "za darmo",
+   "uk": "безкоштовно, задарма",
+   "note": "[за да́рмо]"
+  },
+  {
+   "pl": "czynny",
+   "uk": "відчинений, працює",
+   "note": "{{sklep jest czynny od 8 do 20}}; [чи́нни]"
+  },
+  {
+   "pl": "otwarty",
+   "uk": "відчинений, відкритий",
+   "note": "протилежне — {{zamknięty}}; [отфа́рти]"
+  },
+  {
+   "pl": "Która jest godzina?",
+   "uk": "Котра година?",
+   "note": "[кту́ра єст ґоджі́на]"
+  },
+  {
+   "pl": "O której?",
+   "uk": "О котрій?",
+   "note": "{{O której zaczyna się film?}}; [о кту́рей]"
+  },
+  {
+   "pl": "wpół do ósmej",
+   "uk": "о пів на восьму (7:30)",
+   "note": "[фпуў до у́смей]"
+  },
+  {
+   "pl": "za pięć ósma",
+   "uk": "за п’ять восьма (7:55)",
+   "note": "[за пєньчь у́сма]"
+  },
+  {
+   "pl": "pięć po ósmej",
+   "uk": "п’ять по восьмій (8:05)",
+   "note": "[пєньчь по у́смей]"
+  },
+  {
+   "pl": "Co się stało?",
+   "uk": "Що сталося?",
+   "note": "[цо шє ста́ўо]"
+  },
+  {
+   "pl": "Proszę o pomoc.",
+   "uk": "Прошу допомогти.",
+   "note": "[про́ше о по́моц]"
+  },
+  {
+   "pl": "Masz czas?",
+   "uk": "Маєш час?",
+   "note": "[маш час]"
+  },
+  {
+   "pl": "Zgadzam się.",
+   "uk": "Я згоден (згодна).",
+   "note": "[зґа́дзам шє]"
+  },
+  {
+   "pl": "za pięć minut",
+   "uk": "через п’ять хвилин",
+   "note": "[за пєньчь мі́нут]"
+  },
+  {
+   "pl": "pół godziny",
+   "uk": "пів години",
+   "note": "{{półtorej godziny}} — півтори години; [пуў ґоджі́ни]"
+  },
+  {
+   "pl": "w południe",
+   "uk": "опівдні",
+   "note": "[ф поўу́днє]"
+  },
+  {
+   "pl": "w nocy",
+   "uk": "уночі",
+   "note": "{{noc}} — ж.р.; [в но́ци]"
+  },
+  {
+   "pl": "numer alarmowy",
+   "uk": "номер екстреної допомоги",
+   "note": "у Польщі — 112; [ну́мер алармо́ви]"
+  }
+ ]
+}

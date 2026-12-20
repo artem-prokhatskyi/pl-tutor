@@ -1,0 +1,838 @@
+{
+ "id": "mieszkanie",
+ "title": "Оренда житла",
+ "pl": "Mieszkanie",
+ "emoji": "🏠",
+ "intro": "Квартиру шукають за оголошеннями ({{ogłoszenie}}): спершу телефонують або пишуть, питають, чи воно ще актуальне, і домовляються про огляд. У ціні зазвичай кілька частин: плата власникові ({{czynsz najmu}}, в оголошеннях також {{odstępne}}), плата адміністрації будинку ({{czynsz administracyjny}}) і комунальні послуги ({{media}}: {{prąd}}, {{gaz}}, {{woda}}, {{internet}}) за лічильниками — тому завжди питайте, скільки виходить разом на місяць. Перед в’їздом платять заставу ({{kaucja}}), яку повертають після виїзду, і підписують договір оренди ({{umowa najmu}}); власник може запропонувати {{najem okazjonalny}} — тоді потрібен ще візит до нотаріуса і письмова згода власника іншого житла, куди ви зможете переїхати в разі виселення (іноземцям її буває складно знайти). Під час передавання ключів складають акт ({{protokół zdawczo-odbiorczy}}) зі станом квартири й показниками лічильників ({{liczniki}}) — сфотографуйте все, це захистить вашу заставу. Про поломки у квартирі повідомляють власникові ({{właściciel}}), а про ліфт, під’їзд чи опалення в будинку — адміністрації ({{administracja}}, {{spółdzielnia}}); якщо чути запах газу, телефонують на газову аварійну службу 992 або на 112. Сміття в Польщі сортують обов’язково, а нічна тиша ({{cisza nocna}}) у будинках зазвичай триває з 22:00 до 6:00.",
+ "sections": [
+  {
+   "title": "Дзвінок за оголошенням",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, dzwonię w sprawie mieszkania. Czy ogłoszenie jest aktualne?",
+     "uk": "Добрий день, я телефоную щодо квартири. Оголошення ще актуальне?"
+    },
+    {
+     "who": "them",
+     "pl": "Tak, mieszkanie jest jeszcze wolne.",
+     "uk": "Так, квартира ще вільна."
+    },
+    {
+     "who": "me",
+     "pl": "Czy to oferta od właściciela, czy z agencji? Czy jest prowizja?",
+     "uk": "Це пропозиція від власника чи від агенції? Чи є комісія?",
+     "note": "{{prowizja}} — комісія агенції, часто половина або повна місячна плата"
+    },
+    {
+     "who": "me",
+     "pl": "Ile wynosi czynsz?",
+     "uk": "Яка орендна плата?",
+     "note": "{{czynsz}} — щомісячна плата за житло"
+    },
+    {
+     "who": "me",
+     "pl": "Czy media są wliczone w czynsz?",
+     "uk": "Чи входять комунальні послуги в орендну плату?",
+     "note": "{{media}} тут — електрика, газ, вода, інтернет"
+    },
+    {
+     "who": "me",
+     "pl": "Ile wychodzi razem miesięcznie?",
+     "uk": "Скільки виходить разом на місяць?"
+    },
+    {
+     "who": "me",
+     "pl": "Ile wynosi kaucja?",
+     "uk": "Яка сума застави?",
+     "note": "{{kaucja}} — застава, яку повертають після виїзду"
+    },
+    {
+     "who": "me",
+     "pl": "Od kiedy mieszkanie jest wolne?",
+     "uk": "Відколи квартира вільна?"
+    },
+    {
+     "who": "them",
+     "pl": "Ile osób będzie mieszkać?",
+     "uk": "Скільки осіб житиме?"
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy mogę obejrzeć mieszkanie?",
+     "uk": "Коли я можу оглянути квартиру?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy może mi pan wysłać adres SMS-em?",
+     "uk": "Чи можете надіслати мені адресу в SMS?",
+     "note": "до жінки: {{czy może mi pani}}; так ви не помилитеся з назвою вулиці"
+    }
+   ]
+  },
+  {
+   "title": "Огляд квартири",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Zapraszam do środka.",
+     "uk": "Прошу, заходьте.",
+     "tatoeba": 8617147,
+     "audio": "t/747973.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Które to piętro?",
+     "uk": "Який це поверх?",
+     "note": "{{parter}} — це наш перший поверх, {{pierwsze piętro}} — уже другий"
+    },
+    {
+     "who": "me",
+     "pl": "Jakie jest ogrzewanie?",
+     "uk": "Яке тут опалення?",
+     "note": "{{miejskie}} — центральне, зазвичай у платі; {{gazowe}} чи {{elektryczne}} — окремі рахунки"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mieszkanie jest umeblowane?",
+     "uk": "Квартира з меблями?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy w domu jest pralka?",
+     "uk": "Чи є в домі пральна машина?",
+     "note": "про квартиру точніше: {{w mieszkaniu}}",
+     "tatoeba": 8734601,
+     "audio": "t/970220.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy ma pan psa?",
+     "uk": "У вас є собака?",
+     "note": "частіше питають загально: {{Czy ma pan zwierzęta?}} — чи є у вас тварини?",
+     "tatoeba": 1844922,
+     "audio": "t/945952.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Pali pan?",
+     "uk": "Ви курите?",
+     "tatoeba": 367325,
+     "audio": "t/945067.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Pracuje pan?",
+     "uk": "Ви працюєте?",
+     "note": "можна відповісти: {{Tak, mam umowę o pracę}} — так, у мене трудовий договір",
+     "tatoeba": 551751,
+     "audio": "t/945458.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę mieszkać z dzieckiem?",
+     "uk": "Чи можна мешкати з дитиною?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy cena jest do negocjacji?",
+     "uk": "Чи можна домовитися про ціну?"
+    },
+    {
+     "who": "me",
+     "pl": "Muszę pomyśleć.",
+     "uk": "Мені треба подумати.",
+     "tatoeba": 8765622,
+     "audio": "t/975759.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wynająć to mieszkanie.",
+     "uk": "Я хотів би орендувати цю квартиру.",
+     "note": "жінка скаже {{chciałabym}}"
+    }
+   ]
+  },
+  {
+   "title": "Договір, застава, ключі",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Na jak długo jest umowa?",
+     "uk": "На який строк договір?"
+    },
+    {
+     "who": "them",
+     "pl": "Podpisujemy umowę najmu na rok.",
+     "uk": "Підписуємо договір оренди на рік."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym najpierw przeczytać umowę.",
+     "uk": "Я хотів би спершу прочитати договір.",
+     "note": "жінка скаже {{chciałabym}}; не підписуйте того, чого не розумієте"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "note": "про пункт договору: {{Nie rozumiem tego punktu}} — я не розумію цього пункту",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jaki jest okres wypowiedzenia?",
+     "uk": "Який строк попередження про розірвання?",
+     "note": "{{wypowiedzenie}} — письмове повідомлення про розірвання договору"
+    },
+    {
+     "who": "them",
+     "pl": "Kaucję i pierwszy czynsz proszę zapłacić przy podpisaniu umowy.",
+     "uk": "Заставу й першу орендну плату прошу внести під час підписання договору."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić przelewem?",
+     "uk": "Чи можу я заплатити переказом?",
+     "note": "переказ залишає підтвердження оплати"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę się tu zameldować?",
+     "uk": "Чи можу я зареєструвати тут місце проживання?",
+     "note": "{{zameldowanie}} — реєстрація місця проживання в міській чи ґмінній управі ({{urząd miasta}} / {{urząd gminy}})"
+    },
+    {
+     "who": "them",
+     "pl": "Spiszemy protokół i stan liczników.",
+     "uk": "Складемо акт і запишемо показники лічильників."
+    },
+    {
+     "who": "them",
+     "pl": "Oto pańskie klucze.",
+     "uk": "Ось ваші ключі.",
+     "note": "{{pański}} — «ваш» про чоловіка; до жінки: {{pani klucze}}",
+     "tatoeba": 359958,
+     "audio": "t/944844.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Аварія і ремонт",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zgłosić awarię.",
+     "uk": "Я хотів би повідомити про аварію.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Kran kapie.",
+     "uk": "Кран капає.",
+     "note": "якщо тече сильно: {{Cieknie kran}}",
+     "tatoeba": 8498620,
+     "audio": "t/973940.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Zatkała się toaleta.",
+     "uk": "Забився унітаз.",
+     "note": "так само: {{Zatkał się zlew}} — забилася раковина"
+    },
+    {
+     "who": "me",
+     "pl": "Sąsiad z góry mnie zalewa.",
+     "uk": "Мене заливає сусід згори."
+    },
+    {
+     "who": "me",
+     "pl": "Nie ma ciepłej wody.",
+     "uk": "Немає гарячої води.",
+     "note": "гаряча вода з крана — {{ciepła woda}}; після {{nie ma}} — родовий відмінок"
+    },
+    {
+     "who": "me",
+     "pl": "Nie działa ogrzewanie.",
+     "uk": "Не працює опалення.",
+     "note": "{{nie działa}} — «не працює» про будь-яку техніку: {{pralka}}, {{lodówka}}, {{domofon}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie ma prądu.",
+     "uk": "Немає світла (електрики).",
+     "tatoeba": 7432380,
+     "audio": "t/969984.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czuję gaz.",
+     "uk": "Я чую запах газу.",
+     "note": "відчиніть вікна, вийдіть із квартири й телефонуйте на 992 або 112",
+     "tatoeba": 8721204,
+     "audio": "t/991864.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Od kiedy?",
+     "uk": "Відколи?",
+     "note": "відповідь: {{od wczoraj}} — з учора, {{od rana}} — з ранку",
+     "tatoeba": 6729600,
+     "audio": "t/969962.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "To pilne.",
+     "uk": "Це терміново."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy ktoś może przyjść to naprawić?",
+     "uk": "Коли хтось може прийти це полагодити?"
+    },
+    {
+     "who": "them",
+     "pl": "Fachowiec przyjdzie jutro między ósmą a dwunastą.",
+     "uk": "Майстер прийде завтра між восьмою і дванадцятою."
+    }
+   ]
+  },
+  {
+   "title": "Адміністрація, лічильники, рахунки",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, mieszkam pod numerem dwanaście.",
+     "uk": "Добрий день, я мешкаю у квартирі номер дванадцять.",
+     "note": "{{pod numerem}} — дослівно «під номером»"
+    },
+    {
+     "who": "me",
+     "pl": "Nie działa winda.",
+     "uk": "Не працює ліфт.",
+     "note": "{{winda}} — ліфт, ж.р."
+    },
+    {
+     "who": "me",
+     "pl": "Na klatce schodowej nie ma światła.",
+     "uk": "У під’їзді немає світла.",
+     "note": "{{klatka schodowa}} — під’їзд, сходова клітка"
+    },
+    {
+     "who": "them",
+     "pl": "Zgłoszenie przyjęte. Przekażę konserwatorowi.",
+     "uk": "Заявку прийнято. Передам технікові.",
+     "note": "{{konserwator}} — технік, який обслуговує будинок"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę podać stan licznika.",
+     "uk": "Прошу назвати показник лічильника."
+    },
+    {
+     "who": "them",
+     "pl": "Jutro od ósmej do czternastej nie będzie wody.",
+     "uk": "Завтра з восьмої до чотирнадцятої не буде води.",
+     "note": "такі оголошення вішають у під’їзді"
+    },
+    {
+     "who": "me",
+     "pl": "Jaka jest wysokość rachunku?",
+     "uk": "Яка сума рахунку?",
+     "tatoeba": 10609251,
+     "audio": "t/992374.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dlaczego rachunek za prąd jest taki wysoki?",
+     "uk": "Чому рахунок за електрику такий високий?"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym podpisać umowę na internet.",
+     "uk": "Я хотів би укласти договір на інтернет.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Do kogo mam to zgłosić?",
+     "uk": "Кому мені про це повідомити?"
+    }
+   ]
+  },
+  {
+   "title": "Сусіди і сміття",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Właśnie się tu wprowadziłem.",
+     "uk": "Я щойно сюди в’їхав.",
+     "note": "жінка скаже {{wprowadziłam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, czy mógłby pan ściszyć muzykę?",
+     "uk": "Перепрошую, чи могли б ви зробити музику тихіше?",
+     "note": "до жінки: {{czy mogłaby pani}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę spać.",
+     "uk": "Я не можу спати.",
+     "tatoeba": 10585111,
+     "audio": "t/970444.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę o ciszę po dwudziestej drugiej.",
+     "uk": "Прошу тиші після двадцять другої.",
+     "note": "{{cisza nocna}} — нічна тиша"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam za hałas.",
+     "uk": "Вибачте за шум."
+    },
+    {
+     "who": "me",
+     "pl": "U sąsiada jest głośno.",
+     "uk": "У сусіда гучно.",
+     "note": "так можна сказати власникові чи адміністрації",
+     "tatoeba": 579882,
+     "audio": "t/748907.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie wyrzuca się śmieci?",
+     "uk": "Куди викидають сміття?"
+    },
+    {
+     "who": "them",
+     "pl": "Tu trzeba segregować śmieci.",
+     "uk": "Тут треба сортувати сміття."
+    },
+    {
+     "who": "me",
+     "pl": "Do którego pojemnika wyrzucić szkło?",
+     "uk": "У який контейнер викинути скло?"
+    },
+    {
+     "who": "them",
+     "pl": "Szkło do zielonego, plastik do żółtego.",
+     "uk": "Скло — в зелений, пластик — у жовтий.",
+     "note": "ще є синій — {{papier}}, коричневий — {{bio}}, чорний — {{zmieszane}}"
+    }
+   ]
+  },
+  {
+   "title": "Виїзд із квартири",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym wypowiedzieć umowę.",
+     "uk": "Я хотів би розірвати договір.",
+     "note": "жінка скаже {{chciałabym}}; найкраще зробити це письмово"
+    },
+    {
+     "who": "me",
+     "pl": "Wyprowadzam się z końcem miesiąca.",
+     "uk": "Я виїжджаю наприкінці місяця.",
+     "note": "{{wyprowadzać się}} — виїжджати з житла; {{wprowadzać się}} — в’їжджати"
+    },
+    {
+     "who": "them",
+     "pl": "Okres wypowiedzenia to jeden miesiąc.",
+     "uk": "Строк попередження — один місяць."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy mogę oddać klucze?",
+     "uk": "Коли я можу віддати ключі?"
+    },
+    {
+     "who": "them",
+     "pl": "Mieszkanie trzeba posprzątać i oddać klucze.",
+     "uk": "Квартиру треба прибрати й віддати ключі."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy dostanę zwrot kaucji?",
+     "uk": "Коли мені повернуть заставу?"
+    },
+    {
+     "who": "them",
+     "pl": "Kaucję zwrócę przelewem po rozliczeniu mediów.",
+     "uk": "Заставу поверну переказом після розрахунку за комунальні послуги."
+    },
+    {
+     "who": "them",
+     "pl": "Muszę potrącić z kaucji koszt naprawy.",
+     "uk": "Я мушу вирахувати із застави вартість ремонту."
+    },
+    {
+     "who": "me",
+     "pl": "To już było zepsute, kiedy się wprowadziłem.",
+     "uk": "Це вже було зламане, коли я в’їхав.",
+     "note": "жінка скаже {{wprowadziłam}}; тут і стануть у пригоді фото та {{protokół}}"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Дзвінок за оголошенням",
+   "lines": [
+    {
+     "who": "Najemca",
+     "pl": "Dzień dobry, dzwonię w sprawie mieszkania. Czy ogłoszenie jest aktualne?",
+     "uk": "Добрий день, я телефоную щодо квартири. Оголошення ще актуальне?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Dzień dobry. Tak, mieszkanie jest jeszcze wolne.",
+     "uk": "Добрий день. Так, квартира ще вільна."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Ile wynosi czynsz?",
+     "uk": "Яка орендна плата?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Dwa tysiące pięćset złotych plus media według liczników.",
+     "uk": "Дві тисячі п’ятсот злотих плюс комунальні послуги за лічильниками."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Ile wychodzi razem miesięcznie?",
+     "uk": "Скільки виходить разом на місяць?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Około trzech tysięcy. Ile osób będzie mieszkać?",
+     "uk": "Близько трьох тисяч. Скільки осіб житиме?"
+    },
+    {
+     "who": "Najemca",
+     "pl": "Dwie osoby. Ile wynosi kaucja?",
+     "uk": "Двоє. Яка сума застави?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Kaucja to jeden czynsz.",
+     "uk": "Застава — одна місячна плата."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Kiedy mogę obejrzeć mieszkanie?",
+     "uk": "Коли я можу оглянути квартиру?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Jutro o osiemnastej. Pasuje panu?",
+     "uk": "Завтра о вісімнадцятій. Вам підходить?"
+    },
+    {
+     "who": "Najemca",
+     "pl": "Tak, pasuje. Czy może mi pan wysłać adres SMS-em?",
+     "uk": "Так, підходить. Чи можете надіслати мені адресу в SMS?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Oczywiście. Do zobaczenia jutro.",
+     "uk": "Звичайно. До зустрічі завтра."
+    }
+   ]
+  },
+  {
+   "title": "Аварія: дзвінок власникові",
+   "lines": [
+    {
+     "who": "Najemca",
+     "pl": "Dzień dobry, mówi Andrij Kowalenko z mieszkania na Długiej.",
+     "uk": "Добрий день, це Андрій Коваленко з квартири на Длугій."
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Dzień dobry. Co się stało?",
+     "uk": "Добрий день. Що сталося?"
+    },
+    {
+     "who": "Najemca",
+     "pl": "Chciałbym zgłosić awarię. Nie ma ciepłej wody i kran kapie.",
+     "uk": "Я хотів би повідомити про аварію. Немає гарячої води, і кран капає."
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Od kiedy?",
+     "uk": "Відколи?"
+    },
+    {
+     "who": "Najemca",
+     "pl": "Od wczoraj wieczorem.",
+     "uk": "Від учорашнього вечора."
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Rozumiem. Zadzwonię do hydraulika.",
+     "uk": "Розумію. Я зателефоную сантехнікові."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Kiedy ktoś może przyjść to naprawić?",
+     "uk": "Коли хтось може прийти це полагодити?"
+    },
+    {
+     "who": "Właściciel",
+     "pl": "Fachowiec przyjdzie jutro między ósmą a dwunastą. Będzie pan w domu?",
+     "uk": "Майстер прийде завтра між восьмою і дванадцятою. Ви будете вдома?"
+    },
+    {
+     "who": "Najemca",
+     "pl": "Tak, będę w domu. Dziękuję.",
+     "uk": "Так, буду вдома. Дякую."
+    }
+   ]
+  },
+  {
+   "title": "Виїзд і повернення застави",
+   "lines": [
+    {
+     "who": "Najemca",
+     "pl": "Dzień dobry. Chciałbym wypowiedzieć umowę. Wyprowadzam się z końcem przyszłego miesiąca.",
+     "uk": "Добрий день. Я хотів би розірвати договір. Виїжджаю наприкінці наступного місяця."
+    },
+    {
+     "who": "Właścicielka",
+     "pl": "Dobrze. Okres wypowiedzenia to jeden miesiąc, więc wszystko się zgadza.",
+     "uk": "Добре. Строк попередження — один місяць, тож усе сходиться."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Kiedy mogę oddać klucze?",
+     "uk": "Коли я можу віддати ключі?"
+    },
+    {
+     "who": "Właścicielka",
+     "pl": "Trzydziestego po południu. Spiszemy protokół i stan liczników.",
+     "uk": "Тридцятого по обіді. Складемо акт і запишемо показники лічильників."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Kiedy dostanę zwrot kaucji?",
+     "uk": "Коли мені повернуть заставу?"
+    },
+    {
+     "who": "Właścicielka",
+     "pl": "Kaucję zwrócę przelewem po rozliczeniu mediów.",
+     "uk": "Заставу поверну переказом після розрахунку за комунальні послуги."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Dobrze, dziękuję.",
+     "uk": "Добре, дякую."
+    },
+    {
+     "who": "Właścicielka",
+     "pl": "Proszę tylko posprzątać mieszkanie przed oddaniem kluczy.",
+     "uk": "Тільки прошу прибрати квартиру перед тим, як віддасте ключі."
+    },
+    {
+     "who": "Najemca",
+     "pl": "Oczywiście, posprzątam.",
+     "uk": "Звичайно, приберу."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "mieszkanie",
+   "uk": "квартира",
+   "note": "с.р.; {{w mieszkaniu}}"
+  },
+  {
+   "pl": "wynająć",
+   "uk": "орендувати, винайняти",
+   "note": "{{wynająć mieszkanie}} — зняти; {{wynająć komuś}} — здати комусь"
+  },
+  {
+   "pl": "ogłoszenie",
+   "uk": "оголошення",
+   "note": "с.р."
+  },
+  {
+   "pl": "czynsz",
+   "uk": "орендна плата",
+   "note": "ч.р.; також щомісячна плата адміністрації будинку"
+  },
+  {
+   "pl": "media",
+   "uk": "комунальні послуги",
+   "note": "мн.; електрика, газ, вода, інтернет; у родовому — {{mediów}}"
+  },
+  {
+   "pl": "kaucja",
+   "uk": "застава, депозит",
+   "note": "ж.р.; повертається після виїзду"
+  },
+  {
+   "pl": "umowa najmu",
+   "uk": "договір оренди",
+   "note": "{{umowa}} — ж.р.; {{podpisać umowę}}"
+  },
+  {
+   "pl": "wypowiedzenie",
+   "uk": "повідомлення про розірвання договору",
+   "note": "с.р.; {{okres wypowiedzenia}} — строк попередження"
+  },
+  {
+   "pl": "właściciel",
+   "uk": "власник",
+   "note": "жінка — {{właścicielka}}"
+  },
+  {
+   "pl": "najemca",
+   "uk": "орендар",
+   "note": "ч.р., хоч і закінчується на -a"
+  },
+  {
+   "pl": "administracja",
+   "uk": "адміністрація будинку"
+  },
+  {
+   "pl": "spółdzielnia",
+   "uk": "житловий кооператив",
+   "note": "ж.р.; керує будинком"
+  },
+  {
+   "pl": "awaria",
+   "uk": "аварія, поломка",
+   "note": "{{zgłosić awarię}} — повідомити про поломку"
+  },
+  {
+   "pl": "kran",
+   "uk": "кран",
+   "note": "ч.р.; {{kran kapie / cieknie}}"
+  },
+  {
+   "pl": "ogrzewanie",
+   "uk": "опалення",
+   "note": "с.р.; батарея — {{kaloryfer}} або {{grzejnik}}"
+  },
+  {
+   "pl": "prąd",
+   "uk": "електрика, струм",
+   "note": "ч.р.; {{rachunek za prąd}}"
+  },
+  {
+   "pl": "licznik",
+   "uk": "лічильник",
+   "note": "ч.р.; {{stan licznika}} — показник"
+  },
+  {
+   "pl": "rachunek",
+   "uk": "рахунок (до сплати)",
+   "note": "ч.р.; мн. {{rachunki}}"
+  },
+  {
+   "pl": "hydraulik",
+   "uk": "сантехнік",
+   "note": "хибний друг: не «гідравлік»"
+  },
+  {
+   "pl": "fachowiec",
+   "uk": "майстер, фахівець",
+   "note": "ч.р.; той, хто приходить лагодити"
+  },
+  {
+   "pl": "sąsiad",
+   "uk": "сусід",
+   "note": "жінка — {{sąsiadka}}; мн. {{sąsiedzi}}"
+  },
+  {
+   "pl": "klatka schodowa",
+   "uk": "під’їзд, сходова клітка"
+  },
+  {
+   "pl": "piętro",
+   "uk": "поверх",
+   "note": "с.р.; {{parter}} — наш перший поверх"
+  },
+  {
+   "pl": "winda",
+   "uk": "ліфт",
+   "note": "ж.р."
+  },
+  {
+   "pl": "klucz",
+   "uk": "ключ",
+   "note": "ч.р.; мн. {{klucze}}"
+  },
+  {
+   "pl": "pokój",
+   "uk": "кімната",
+   "note": "ч.р.; мн. {{pokoje}}; хибний друг: ще означає «мир», але не «спокій»"
+  },
+  {
+   "pl": "łazienka",
+   "uk": "ванна кімната"
+  },
+  {
+   "pl": "pralka",
+   "uk": "пральна машина",
+   "note": "холодильник — {{lodówka}}"
+  },
+  {
+   "pl": "dywan",
+   "uk": "килим",
+   "note": "хибний друг: диван — це {{kanapa}}"
+  },
+  {
+   "pl": "piwnica",
+   "uk": "підвал, комірчина в підвалі",
+   "note": "хибний друг: не «пивниця»"
+  },
+  {
+   "pl": "śmieci",
+   "uk": "сміття",
+   "note": "мн.; {{wyrzucić śmieci}} — викинути сміття"
+  },
+  {
+   "pl": "pojemnik",
+   "uk": "контейнер (на сміття)",
+   "note": "ч.р."
+  },
+  {
+   "pl": "protokół",
+   "uk": "акт приймання-передавання",
+   "note": "повна назва: {{protokół zdawczo-odbiorczy}}"
+  },
+  {
+   "pl": "zameldowanie",
+   "uk": "реєстрація місця проживання",
+   "note": "с.р.; розмовно {{meldunek}}"
+  },
+  {
+   "pl": "przeprowadzka",
+   "uk": "переїзд",
+   "note": "ж.р.; {{przeprowadzić się}} — переїхати"
+  }
+ ]
+}

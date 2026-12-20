@@ -1,0 +1,606 @@
+{
+ "id": "szkola",
+ "title": "Школа і дитячий садок",
+ "pl": "Szkoła i przedszkole",
+ "emoji": "🏫",
+ "intro": "Діти, які живуть у Польщі, мають ходити до школи незалежно від громадянства; до школи за місцем проживання ({{szkoła rejonowa}}) дитину записують у секретаріаті ({{sekretariat}}), а місця в садку ({{przedszkole}}) розподіляють через набір ({{rekrutacja}}), зазвичай навесні. Зазвичай просять документ дитини, номер {{PESEL}} (якщо є) і свідоцтва з попередньої школи — точний перелік назве секретаріат. Щоденне спілкування зі школою йде через електронний журнал ({{dziennik elektroniczny}}, {{e-dziennik}}): там оцінки, пропуски й повідомлення від класного керівника ({{wychowawca}}). Кожну відсутність дитини батьки мають пояснити ({{usprawiedliwienie}}), найчастіше повідомленням у журналі. Оцінки — від 1 до 6, і найкраща — шістка, а одиниця — незадовільно; у 1–3 класах оцінка описова ({{ocena opisowa}}), цифри з’являються з 4 класу. Кілька разів на рік бувають батьківські збори ({{zebranie}}), обіди й групу продовженого дня ({{świetlica}}) оформлюють окремо, а на екскурсії та заходи потрібна письмова згода батьків ({{zgoda}}).",
+ "sections": [
+  {
+   "title": "Записати дитину",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie jest sekretariat?",
+     "uk": "Де секретаріат?"
+    },
+    {
+     "who": "me",
+     "pl": "Dzień dobry, chciałbym zapisać dziecko do szkoły.",
+     "uk": "Добрий день, я хотів би записати дитину до школи.",
+     "note": "жінка скаже {{chciałabym}}; до садка — {{do przedszkola}}"
+    },
+    {
+     "who": "them",
+     "pl": "Ile lat ma dziecko?",
+     "uk": "Скільки дитині років?"
+    },
+    {
+     "who": "me",
+     "pl": "Syn ma siedem lat.",
+     "uk": "Синові сім років.",
+     "note": "про доньку: {{Córka ma siedem lat}}; у польській вік «мають»"
+    },
+    {
+     "who": "them",
+     "pl": "W której klasie było dziecko w Ukrainie?",
+     "uk": "У якому класі дитина була в Україні?"
+    },
+    {
+     "who": "me",
+     "pl": "Do której klasy syn będzie chodził?",
+     "uk": "До якого класу ходитиме син?"
+    },
+    {
+     "who": "me",
+     "pl": "Jakie dokumenty są potrzebne?",
+     "uk": "Які документи потрібні?"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wypełnić wniosek.",
+     "uk": "Заповніть, будь ласка, заяву.",
+     "note": "{{wniosek}} — заява, бланк"
+    },
+    {
+     "who": "me",
+     "pl": "Czy są wolne miejsca w przedszkolu?",
+     "uk": "Чи є вільні місця в садку?"
+    },
+    {
+     "who": "me",
+     "pl": "Syn słabo mówi po polsku.",
+     "uk": "Син слабко розмовляє польською.",
+     "note": "школа може дати додаткові уроки польської: {{dodatkowe lekcje polskiego}}"
+    },
+    {
+     "who": "me",
+     "pl": "O której zaczynają się lekcje?",
+     "uk": "О котрій починаються уроки?"
+    },
+    {
+     "who": "me",
+     "pl": "O której kończą się lekcje?",
+     "uk": "О котрій закінчуються уроки?"
+    },
+    {
+     "who": "them",
+     "pl": "Szkoła zaczyna się o dziewiątej.",
+     "uk": "Школа починається о дев’ятій.",
+     "note": "це лише приклад: зазвичай уроки починаються о восьмій — дивіться {{plan lekcji}}",
+     "tatoeba": 10605780,
+     "audio": "t/992334.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Розмова з учителем і збори",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, jestem tatą Maksyma z klasy czwartej.",
+     "uk": "Добрий день, я тато Максима з четвертого класу.",
+     "note": "мама скаже {{jestem mamą}}; підставте ім’я дитини в родовому відмінку"
+    },
+    {
+     "who": "me",
+     "pl": "Jak syn radzi sobie w szkole?",
+     "uk": "Як син дає собі раду в школі?"
+    },
+    {
+     "who": "them",
+     "pl": "On się szybko uczy.",
+     "uk": "Він швидко вчиться.",
+     "tatoeba": 1627112,
+     "audio": "t/945934.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Ma problemy z językiem polskim.",
+     "uk": "У нього труднощі з польською мовою."
+    },
+    {
+     "who": "them",
+     "pl": "Syn nie uważa na lekcjach.",
+     "uk": "Син неуважний на уроках.",
+     "note": "{{uważać}} — бути уважним; {{Uwaga!}} — увага!"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest jakiś problem?",
+     "uk": "Чи є якась проблема?",
+     "tatoeba": 9726773,
+     "audio": "t/975787.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jak mogę mu pomóc?",
+     "uk": "Як я можу йому допомогти?",
+     "note": "про доньку: {{jej pomóc}}"
+    },
+    {
+     "who": "me",
+     "pl": "Jakie syn ma oceny?",
+     "uk": "Які в сина оцінки?",
+     "note": "найкраща оцінка — {{szóstka}} (6), найгірша — {{jedynka}} (1)"
+    },
+    {
+     "who": "them",
+     "pl": "Zebranie rodziców jest w środę o siedemnastej.",
+     "uk": "Батьківські збори — в середу о сімнадцятій.",
+     "note": "{{rodzice}} — батьки; хибний друг: родичі — це {{krewni}}"
+    },
+    {
+     "who": "me",
+     "pl": "Niestety, nie mogę przyjść na zebranie. Czy możemy się umówić na inny termin?",
+     "uk": "На жаль, я не можу прийти на збори. Чи можемо домовитися на інший час?"
+    },
+    {
+     "who": "me",
+     "pl": "Jak mogę się skontaktować z wychowawcą?",
+     "uk": "Як я можу зв’язатися з класним керівником?",
+     "note": "до вчительки: {{z wychowawczynią}}"
+    }
+   ]
+  },
+  {
+   "title": "Відсутність, хвороба, електронний журнал",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Syn nie będzie dziś w szkole.",
+     "uk": "Сина сьогодні не буде в школі."
+    },
+    {
+     "who": "me",
+     "pl": "Moje dziecko jest chore.",
+     "uk": "Моя дитина хвора.",
+     "tatoeba": 5188497,
+     "audio": "t/959923.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "On nie może przyjść, ponieważ jest chory.",
+     "uk": "Він не може прийти, бо хворий.",
+     "note": "про доньку: {{Ona nie może przyjść, ponieważ jest chora}}",
+     "tatoeba": 631907,
+     "audio": "t/969922.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę o usprawiedliwienie nieobecności syna w dniach od 3 do 5 marca z powodu choroby.",
+     "uk": "Прошу вважати поважною відсутність сина з 3 до 5 березня через хворобу.",
+     "note": "готова формула для повідомлення в журналі; про доньку: {{nieobecności córki}}; читається: {{od trzeciego do piątego marca}}"
+    },
+    {
+     "who": "them",
+     "pl": "Syn ma nieusprawiedliwione nieobecności.",
+     "uk": "У сина є пропуски без пояснення."
+    },
+    {
+     "who": "them",
+     "pl": "Syn źle się czuje. Proszę go odebrać ze szkoły.",
+     "uk": "Син погано почувається. Заберіть його, будь ласка, зі школи.",
+     "note": "{{odebrać dziecko}} — забрати дитину"
+    },
+    {
+     "who": "me",
+     "pl": "Zaraz po niego przyjadę.",
+     "uk": "Я зараз по нього приїду.",
+     "note": "про доньку: {{po nią}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym zwolnić syna z ostatniej lekcji.",
+     "uk": "Я хотів би відпросити сина з останнього уроку.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam za spóźnienie.",
+     "uk": "Вибачте за запізнення.",
+     "tatoeba": 361638,
+     "audio": "t/944897.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę się zalogować do dziennika.",
+     "uk": "Я не можу увійти в журнал.",
+     "note": "логін і пароль видає секретаріат або класний керівник"
+    },
+    {
+     "who": "me",
+     "pl": "Czy może mi pani to napisać w dzienniku? Słabo rozumiem po polsku.",
+     "uk": "Чи можете написати мені це в журналі? Я слабко розумію польську.",
+     "note": "до чоловіка: {{czy może mi pan}}; написане можна спокійно перекласти"
+    }
+   ]
+  },
+  {
+   "title": "Обіди, продовжена група, заходи і згоди",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zapisać syna na obiady.",
+     "uk": "Я хотів би записати сина на обіди.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Syn ma alergię na orzechy.",
+     "uk": "У сина алергія на горіхи."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym zapisać syna do świetlicy.",
+     "uk": "Я хотів би записати сина до групи продовженого дня.",
+     "note": "{{świetlica}} — хибний друг: не «світлиця»"
+    },
+    {
+     "who": "them",
+     "pl": "Świetlica jest czynna do siedemnastej.",
+     "uk": "Група продовженого дня працює до сімнадцятої.",
+     "note": "{{czynny}} — відчинений, працює"
+    },
+    {
+     "who": "them",
+     "pl": "Kto będzie odbierał dziecko?",
+     "uk": "Хто забиратиме дитину?",
+     "note": "для інших дорослих потрібен письмовий дозвіл — {{upoważnienie}}"
+    },
+    {
+     "who": "me",
+     "pl": "Dzisiaj syna odbierze babcia.",
+     "uk": "Сьогодні сина забере бабуся."
+    },
+    {
+     "who": "them",
+     "pl": "W piątek klasa jedzie na wycieczkę. Proszę podpisać zgodę.",
+     "uk": "У п’ятницю клас їде на екскурсію. Підпишіть, будь ласка, згоду."
+    },
+    {
+     "who": "me",
+     "pl": "Wyrażam zgodę na udział syna w wycieczce.",
+     "uk": "Я даю згоду на участь сина в екскурсії.",
+     "note": "готова формула для письмової згоди"
+    },
+    {
+     "who": "them",
+     "pl": "Jutro obowiązuje strój galowy.",
+     "uk": "Завтра потрібен святковий одяг.",
+     "note": "{{strój galowy}} — біла сорочка чи блузка й темний низ"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przynieść kapcie i ubranie na zmianę.",
+     "uk": "Принесіть, будь ласка, капці та змінний одяг.",
+     "note": "так просять у садку"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "У секретаріаті школи",
+   "lines": [
+    {
+     "who": "Rodzic",
+     "pl": "Dzień dobry, chciałbym zapisać dziecko do szkoły.",
+     "uk": "Добрий день, я хотів би записати дитину до школи."
+    },
+    {
+     "who": "Sekretarka",
+     "pl": "Dzień dobry. Ile lat ma dziecko?",
+     "uk": "Добрий день. Скільки дитині років?"
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Syn ma siedem lat.",
+     "uk": "Синові сім років."
+    },
+    {
+     "who": "Sekretarka",
+     "pl": "W której klasie było dziecko w Ukrainie?",
+     "uk": "У якому класі дитина була в Україні?"
+    },
+    {
+     "who": "Rodzic",
+     "pl": "W pierwszej. Syn słabo mówi po polsku.",
+     "uk": "У першому. Син слабко розмовляє польською."
+    },
+    {
+     "who": "Sekretarka",
+     "pl": "To nie problem. Dziecko może mieć dodatkowe lekcje polskiego.",
+     "uk": "Це не проблема. Дитина може мати додаткові уроки польської."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Jakie dokumenty są potrzebne?",
+     "uk": "Які документи потрібні?"
+    },
+    {
+     "who": "Sekretarka",
+     "pl": "Dokument dziecka i numer PESEL. Proszę wypełnić wniosek.",
+     "uk": "Документ дитини й номер PESEL. Заповніть, будь ласка, заяву."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "O której zaczynają się lekcje?",
+     "uk": "О котрій починаються уроки?"
+    },
+    {
+     "who": "Sekretarka",
+     "pl": "O ósmej. Plan lekcji dostanie pan od wychowawcy.",
+     "uk": "О восьмій. Розклад уроків ви отримаєте від класного керівника."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Dziękuję bardzo.",
+     "uk": "Дуже дякую."
+    }
+   ]
+  },
+  {
+   "title": "Дзвінок зі школи: дитина захворіла",
+   "lines": [
+    {
+     "who": "Wychowawczyni",
+     "pl": "Dzień dobry, mówi Anna Nowak, wychowawczyni Maksyma.",
+     "uk": "Добрий день, це Анна Новак, класна керівниця Максима."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Dzień dobry. Czy jest jakiś problem?",
+     "uk": "Добрий день. Чи є якась проблема?"
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Syn źle się czuje. Boli go brzuch i ma gorączkę. Proszę go odebrać ze szkoły.",
+     "uk": "Син погано почувається. У нього болить живіт і температура. Заберіть його, будь ласка, зі школи."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Rozumiem. Zaraz po niego przyjadę.",
+     "uk": "Розумію. Я зараз по нього приїду."
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Dobrze, syn czeka w gabinecie pielęgniarki.",
+     "uk": "Добре, син чекає в кабінеті медсестри."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Jutro chyba zostanie w domu.",
+     "uk": "Завтра він, мабуть, залишиться вдома."
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Oczywiście. Proszę potem napisać usprawiedliwienie w dzienniku elektronicznym.",
+     "uk": "Звичайно. Потім напишіть, будь ласка, пояснення в електронному журналі."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Dobrze, napiszę. Dziękuję za telefon.",
+     "uk": "Добре, напишу. Дякую за дзвінок."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з класною керівницею",
+   "lines": [
+    {
+     "who": "Rodzic",
+     "pl": "Dzień dobry, jestem tatą Maksyma z klasy czwartej. Jak syn radzi sobie w szkole?",
+     "uk": "Добрий день, я тато Максима з четвертого класу. Як син дає собі раду в школі?"
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Dzień dobry. Maksym szybko się uczy, ale ma jeszcze problemy z językiem polskim.",
+     "uk": "Добрий день. Максим швидко вчиться, але ще має труднощі з польською мовою."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Jak mogę mu pomóc?",
+     "uk": "Як я можу йому допомогти?"
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Proszę więcej czytać z synem po polsku.",
+     "uk": "Більше читайте із сином польською."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Jakie syn ma oceny?",
+     "uk": "Які в сина оцінки?"
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Z matematyki piątki, z polskiego trójki.",
+     "uk": "З математики п’ятірки, з польської трійки."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Czy syn ma kolegów w klasie?",
+     "uk": "Чи є в сина друзі в класі?"
+    },
+    {
+     "who": "Wychowawczyni",
+     "pl": "Tak, dzieci bardzo go lubią.",
+     "uk": "Так, діти його дуже люблять."
+    },
+    {
+     "who": "Rodzic",
+     "pl": "Bardzo dziękuję za rozmowę.",
+     "uk": "Дуже дякую за розмову."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "szkoła podstawowa",
+   "uk": "початкова (основна) школа",
+   "note": "класи 1–8"
+  },
+  {
+   "pl": "przedszkole",
+   "uk": "дитячий садок",
+   "note": "с.р.; {{w przedszkolu}}; ясла — {{żłobek}}"
+  },
+  {
+   "pl": "zerówka",
+   "uk": "підготовчий клас",
+   "note": "ж.р.; рік перед першим класом"
+  },
+  {
+   "pl": "sekretariat",
+   "uk": "секретаріат, канцелярія школи",
+   "note": "ч.р."
+  },
+  {
+   "pl": "wychowawca",
+   "uk": "класний керівник",
+   "note": "жінка — {{wychowawczyni}}"
+  },
+  {
+   "pl": "nauczyciel",
+   "uk": "учитель",
+   "note": "жінка — {{nauczycielka}}"
+  },
+  {
+   "pl": "uczeń",
+   "uk": "учень",
+   "note": "учениця — {{uczennica}}; мн. {{uczniowie}}"
+  },
+  {
+   "pl": "rodzice",
+   "uk": "батьки",
+   "note": "мн.; хибний друг: родичі — це {{krewni}}"
+  },
+  {
+   "pl": "klasa",
+   "uk": "клас",
+   "note": "ж.р.; {{w drugiej klasie}}"
+  },
+  {
+   "pl": "lekcja",
+   "uk": "урок",
+   "note": "ж.р.; {{plan lekcji}} — розклад уроків"
+  },
+  {
+   "pl": "przerwa",
+   "uk": "перерва",
+   "note": "ж.р."
+  },
+  {
+   "pl": "zebranie",
+   "uk": "батьківські збори",
+   "note": "с.р.; розмовно {{wywiadówka}}"
+  },
+  {
+   "pl": "dziennik elektroniczny",
+   "uk": "електронний журнал",
+   "note": "скорочено {{e-dziennik}}"
+  },
+  {
+   "pl": "ocena",
+   "uk": "оцінка",
+   "note": "ж.р.; від 1 до 6, найкраща — 6"
+  },
+  {
+   "pl": "zadanie domowe",
+   "uk": "домашнє завдання",
+   "note": "с.р.; також {{praca domowa}}"
+  },
+  {
+   "pl": "nieobecność",
+   "uk": "відсутність, пропуск",
+   "note": "ж.р."
+  },
+  {
+   "pl": "usprawiedliwienie",
+   "uk": "пояснення відсутності",
+   "note": "с.р.; пишуть батьки"
+  },
+  {
+   "pl": "zwolnienie",
+   "uk": "звільнення (з уроку, з фізкультури)",
+   "note": "с.р.; {{zwolnić z lekcji}}"
+  },
+  {
+   "pl": "świetlica",
+   "uk": "група продовженого дня",
+   "note": "ж.р.; хибний друг: не «світлиця»"
+  },
+  {
+   "pl": "stołówka",
+   "uk": "їдальня",
+   "note": "ж.р.; обіди — {{obiady}}"
+  },
+  {
+   "pl": "wycieczka",
+   "uk": "екскурсія, поїздка",
+   "note": "ж.р."
+  },
+  {
+   "pl": "zgoda",
+   "uk": "згода",
+   "note": "{{wyrażam zgodę}} — даю згоду"
+  },
+  {
+   "pl": "podpis",
+   "uk": "підпис",
+   "note": "ч.р.; {{podpisać}} — підписати"
+  },
+  {
+   "pl": "wyprawka",
+   "uk": "набір шкільного приладдя",
+   "note": "ж.р.; список дають на початку року"
+  },
+  {
+   "pl": "legitymacja szkolna",
+   "uk": "учнівський квиток",
+   "note": "дає право на пільгові квитки"
+  },
+  {
+   "pl": "świadectwo",
+   "uk": "свідоцтво, табель",
+   "note": "с.р.; видають наприкінці року"
+  },
+  {
+   "pl": "ferie",
+   "uk": "зимові канікули",
+   "note": "мн.; літні канікули — {{wakacje}}"
+  },
+  {
+   "pl": "strój galowy",
+   "uk": "святковий шкільний одяг",
+   "note": "біла сорочка чи блузка й темний низ"
+  },
+  {
+   "pl": "kapcie",
+   "uk": "капці, змінне взуття",
+   "note": "мн.; у школі також {{obuwie zmienne}}"
+  },
+  {
+   "pl": "pielęgniarka",
+   "uk": "медсестра",
+   "note": "ж.р."
+  }
+ ]
+}

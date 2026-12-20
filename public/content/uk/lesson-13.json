@@ -1,0 +1,782 @@
+{
+ "title": "У лісі, на лузі й над озером",
+ "intro": "Родина їде на Підляшшя, до Біловезької пущі: ти вивчиш назви тварин і місць на природі, навчишся питати дорогу й купувати квитки в касі — звичайні та пільгові, з оплатою готівкою чи карткою. Граматика уроку — місцевий відмінок після o («про») і po («після») та вибір прийменника для «куди — де — звідки» (do, w, na, z, u, od). Наприкінці — як назвати свої емоції та слова для справ у місті: рахунок у банку, платіжна картка, проїзний.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Їдемо дивитися на зубрів!",
+   "sum": [
+    "Я можу назвати тварин і місця на природі: {{żubr}}, {{bocian}}, {{pszczoła}}, {{motyl}}; {{las}}, {{łąka}}, {{pole}}, {{jezioro}}, {{rzeka}}, {{puszcza}}.",
+    "Я можу сказати, де це: {{w lesie}}, {{w puszczy}}, {{w jeziorze}}, {{na łące}}, {{na polu}}.",
+    "Я можу сказати, що дозволено й що заборонено: {{można}} + інфінітив; {{Nie wolno pływać.}}",
+    "Я знаю, що знахідний множини тварин дорівнює називному: {{zobaczyć żubry}} (українською — «побачити зубрів»)."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Квиток пільговий чи звичайний?",
+   "sum": [
+    "Я можу купити квитки: {{Proszę dwa bilety normalne i jeden ulgowy do Białowieży, na jutro, na dziewiątą rano.}}",
+    "Я можу розпитати про дорогу й пільги: {{Jak dojechać do...?}}, {{Jak długo trwa podróż?}}, {{Dla kogo są ulgowe?}}",
+    "Я можу заплатити: {{Zapłacę kartą. Mogę zbliżeniowo?}}; {{paragon}} — чек, {{potwierdzenie}} — підтвердження оплати.",
+    "Я знаю, що після 2–4 стоїть {{bilety}}, {{złote}}, а від 5 — {{biletów}}, {{złotych}}.",
+    "Я знаю різницю: {{na dziewiątą}} — на котру (квиток, запис); {{o dziewiątej}} — о котрій (відправлення)."
+   ]
+  },
+  "3": {
+   "title": "Про що ти думаєш?",
+   "sum": [
+    "Я можу сказати, про що думаю, мрію чи розмовляю: {{myśleć o}}, {{marzyć o}}, {{rozmawiać o}} — {{O czym myślisz?}}, {{O kim myślisz?}}",
+    "Я можу прочитати простий рецепт: {{przepis}} — рецепт страви (а {{recepta}} — від лікаря), {{pokroić}}, {{wymieszać}}, {{dodać}}.",
+    "Я знаю, що після {{o}} («про») стоїть місцевий, а не знахідний: {{o filmie}}, {{o przyrodzie}}; після k, g, ch та м’яких — **-u**: {{o człowieku}}, {{o kraju}}.",
+    "Я знаю, що множина завжди на **-ach**, а прикметник — на **-ych/-ich**: {{o planach}}, {{o regionalnych tradycjach}}."
+   ]
+  },
+  "4": {
+   "title": "Станція 3 — Ми в Біловезькій пущі.",
+   "sum": [
+    "Я можу сказати, що буде після чого: {{po spacerze}}, {{po obiedzie}}, {{po pracy}}, {{po południu}}.",
+    "Я можу розповісти про послідовність дій: {{Najpierw pójdziemy zobaczyć żubry, a po spacerze zrobimy zakupy.}}",
+    "Я знаю, що після {{po}} («після») стоїть місцевий, а не родовий: {{po obiedzie}}, а не {{po obiadu}}.",
+    "Я знаю, що {{ciasto}} — це і тісто, і солодкий пиріг; регіональний смаколик — {{sękacz}}."
+   ]
+  },
+  "5": {
+   "title": "Іду до лісу, я в лісі",
+   "sum": [
+    "Я можу сказати, куди йду, де я і звідки повертаюся: {{do sklepu}} → {{w sklepie}} → {{ze sklepu}}; {{na pocztę}} → {{na poczcie}} → {{z poczty}}; {{do lekarza}} → {{u lekarza}} → {{od lekarza}}.",
+    "Я знаю, що українське «в магазин, у школу, на роботу» — це {{do sklepu}}, {{do szkoły}}, {{do pracy}}.",
+    "Я знаю, що {{w}} і {{na}} + місцевий відповідають лише на питання «де?», а після {{do}}, {{z}}, {{u}}, {{od}} завжди стоїть родовий."
+   ]
+  },
+  "6": {
+   "title": "Я радію!",
+   "sum": [
+    "Я можу назвати емоцію: {{Cieszę się!}}, {{Smutno mi.}}, {{Jestem zdziwiony / zdziwiona.}}, {{Jest mi wszystko jedno.}}, {{Żartuję.}}",
+    "Я можу сказати, що мені важливо або байдуже: {{Bardzo mi zależy, żeby...}}; {{Nie zależy mi.}}",
+    "Я можу розповісти про справи в місті: {{założyć konto w banku}}, {{bilet miesięczny}}, {{zameldować się}}, {{mieć dużo spraw do załatwienia}}.",
+    "Я знаю, що {{się}} — окреме рухоме слово ({{Cieszę się.}} / {{Ale się cieszę!}}), і розмовне підбадьорення: {{Damy radę!}}, {{Wyluzuj!}}"
+   ]
+  },
+  "7": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу купити квиток і розпитати про дорогу: {{Jak dojechać do...?}}, {{Ile kosztuje bilet?}}, {{normalny}} / {{ulgowy}}.",
+    "Я знаю місцевий після {{o}} («про») і {{po}} («після») та ланцюжки {{do}} — {{w}} — {{z}}, {{na}} — {{na}} — {{z}}, {{do}} — {{u}} — {{od}}."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Яка це тварина?",
+   "help": "Близькі до українських: {{żubr}} — зубр, {{wilk}} — вовк, {{żaba}} — жаба, {{ryba}} — риба, {{sowa}} — сова, {{mysz}} — миша, {{zając}} — заєць. Треба запам’ятати: {{pszczoła}} — бджола, {{motyl}} — метелик, {{bocian}} — лелека, {{mrówka}} — мурашка.\nСаме слово {{zwierzę}} (тварина) — середнього роду, множина {{zwierzęta}}; {{mysz}} — жіночого ({{ta mysz}}), {{motyl}} і {{bocian}} — чоловічого.\nВимова: {{ż}} = [ж] ({{żubr}}, {{żaba}}); {{pszczoła}} [пшчоўа] — {{sz}} і {{cz}} тверді, {{ł}} = [ў]; {{mrówka}} [мруфка] — {{ó}} = [у]; {{zając}} [зайонц] — {{ą}} перед {{c}} звучить як [он]; {{bocian}} [бочян] — {{ci}} = м’яке [чь]."
+  },
+  "1/c-1-2": {
+   "title": "2. Послухай, покажи й повтори.",
+   "help": "Слухай запис, знаходь тварину на малюнку й повторюй назву вголос. Наголос у польській майже завжди на передостанньому складі: у {{pszczoła}} — на «o», у {{mrówka}} — на «ó», у {{bocian}} і {{zając}} — на першому складі. Стеж за {{ł}}: це не [л], а коротке [ў] — {{pszczoła}} [пшчоўа]; а {{w}} перед глухим приголосним звучить як [ф] — {{mrówka}} [мруфка]."
+  },
+  "1/c-1-3": {
+   "title": "3. Що це? Добери назву до визначення.",
+   "help": "Назви місць: {{łąka}} — лука, луг; {{pole}} — поле; {{las}} — ліс; {{jezioro}} — озеро; {{rzeka}} — річка; {{puszcza}} — пуща, великий природний ліс.\nСлова-підказки у визначеннях: {{rolnik}} — фермер, хлібороб; {{ziemniaki}} — картопля; {{drzewo}} — дерево; {{grzyby}} — гриби; {{żaglówka}} — вітрильник; {{największa}} — найбільша (про річку, бо {{rzeka}} жіночого роду).\nВимова: {{rz}} = [ж]: {{rzeka}} [жека], {{grzyby}} [ґжиби]; {{łąka}} [ўонка] — {{ą}} перед {{k}} = [он]; {{jezioro}} [єжьоро] — {{zi}} = м’яке [жь]."
+  },
+  "1/c-1-4": {
+   "title": "4. Де живуть лісові, водні й польові тварини?",
+   "help": "На питання {{gdzie?}} (де?) після {{w}} і {{na}} стоїть **місцевий відмінок** ({{miejscownik}}). Тут він дуже близький до українського:\n• {{las}} → {{w lesie}} (у лісі), {{jezioro}} → {{w jeziorze}} (в озері): тверда основа, закінчення **-e** з пом’якшенням (s → si, r → rz);\n• {{rzeka}} → {{w rzece}}, {{łąka}} → {{na łące}}: k → c, як в укр. «річка — у річці»;\n• {{puszcza}} → {{w puszczy}}: після cz, sz, ż, rz, c у жіночому роді **-y**;\n• {{pole}} → {{na polu}}: середній рід із м’якою основою має **-u** (укр. «на полі» тут не допоможе).\n{{w}} чи {{na}} — як в українській: у лісі, в озері, але на лузі, на полі."
+  },
+  "1/c-1-5": {
+   "title": "5. Де мешкають ці тварини?",
+   "help": "{{mieszkać}} — мешкати, жити десь (про людей — за адресою: {{Mieszkam w Krakowie}}); {{żyć}} — жити взагалі. Про тварин кажуть і так, і так.\nРозкладаючи тварин, промовляй ціле речення з місцевим відмінком: {{Żaba mieszka w jeziorze.}} {{Żubr mieszka w puszczy.}} {{Bocian mieszka na łące.}} {{Sowa mieszka w lesie.}}"
+  },
+  "1/c-1-6": {
+   "title": "6. Прочитай текст і дай відповіді на запитання.",
+   "help": "{{można}} + інфінітив — «можна»; {{nie wolno}} + інфінітив — «не можна, заборонено»: {{Można jeździć konno, ale nie wolno pływać.}} На табличках побачиш {{zabronione}} або {{zakaz}} — заборона.\n{{Symbolem Puszczy Białowieskiej jest żubr}} — іменник при {{jest}} стоїть в орудному ({{symbolem}}), як в укр. «є символом».\n{{ani kajakiem, ani łodzią}} — «ні на байдарці, ні на човні»: {{ani... ani...}} = «ні... ні...», транспорт — в орудному без прийменника.\n{{23 parki narodowe}}: після чисел на 2, 3, 4 — називний множини, як в українській (23 парки), а {{5 parków}} — родовий.\nСлова: {{krajobraz}} — краєвид, {{szlak pieszy}} — пішохідний маршрут, {{jeździć konno}} — їздити верхи.\nУ тексті є друкарська помилка: правильно {{atrakcyjna jest przyroda}}, бо {{przyroda}} — жіночого роду."
+  },
+  "2/c-2-1": {
+   "title": "1. Як туди доїхати? Послухай діалог у пункті туристичної інформації та виріши, чи наведені твердження правдиві (P) чи хибні (F).",
+   "help": "Як спитати дорогу: {{Jak dojechać do Białowieży?}} — «Як доїхати до Біловежі?». Транспорт у відповіді — в орудному без прийменника, як в українській: {{pociągiem}}, {{autobusem}}, {{samochodem}}, {{rowerem}}.\n{{Chcielibyśmy zobaczyć żubry}} — «Ми хотіли б побачити зубрів». Це ввічливий початок будь-якого прохання; про себе: {{chciałbym}} (чоловік) / {{chciałabym}} (жінка).\nУвага на відмінок: {{zobaczyć żubry}}, а не {{żubrów}} — у польській знахідний множини тварин дорівнює називному (українською — «зубрів»).\nСлова: {{dworzec autobusowy}} — автовокзал; {{zwiedzać}} — оглядати (місто, музей, пущу); {{pożyczyć}} — позичити, а взяти напрокат — {{wypożyczyć}}, пункт прокату — {{wypożyczalnia}}; {{na żywo}} — наживо.\nУ твердженні 5 в оригіналі, схоже, друкарська помилка (двічі {{autobusowy}}) — орієнтуйся на те, що в записі кажуть про відстань між вокзалами."
+  },
+  "2/c-2-2": {
+   "title": "2. Послухай ще раз і дай відповіді на запитання.",
+   "help": "Два види квитків: {{bilet normalny}} — звичайний (повний) і {{bilet ulgowy}} — пільговий ({{ulga}} — знижка, пільга). Пільговий діє лише з документом — {{legitymacja}} (учнівська, студентська, пенсійна); контролер може попросити її показати.\nХибні друзі: {{emeryt}} — пенсіонер за віком, {{emerytura}} — його пенсія; {{rencista}} отримує {{renta}} — виплату через стан здоров’я. А польське {{pensja}} — це зарплата, не пенсія.\nЦіни: {{złote}} після 2, 3, 4 і чисел, що на них закінчуються ({{22 złote}}), крім 12–14; в інших випадках {{złotych}} ({{35 złotych}}, {{12 złotych}}).\nЧас відправлення: {{o ósmej piętnaście}} — о 8:15: спершу година ({{o}} + порядковий числівник жіночого роду в місцевому), потім хвилини. {{ze stanowiska piątego}} — «з п’ятої платформи» автовокзалу.\nОплата: {{gotówką}} — готівкою, {{kartą}} — карткою, {{zbliżeniowo}} — безконтактно. {{paragon}} — касовий чек, {{potwierdzenie}} — підтвердження оплати карткою, {{faktura}} — рахунок-фактура для фірми.\nЛіміт оплати без ПІН-коду тепер 100 zł (у курсі — 50)."
+  },
+  "2/c-2-3": {
+   "title": "3. У квитковій касі — послухай діалог і вибери слово, яке чуєш.",
+   "help": "Цей діалог — готовий сценарій для каси. На що зважати:\n• після 5 і більше — родовий множини ({{pięć miejsc}}, {{sześć kanapek}}), після 2–4 — називний ({{dwa miejsca}}, {{trzy kanapki}});\n• {{na}} + знахідний = «на котру» (на коли квиток): {{na ósmą}}; а сам рейс вирушає «о котрій» — {{o}} + місцевий: {{o ósmej}};\n• {{normalny}} / {{ulgowy}} — повний / пільговий; {{Zapłacę kartą. Mogę zbliżeniowo?}}\nКасир каже {{płaci pani}}, {{pani musi}}: до незнайомих звертаються {{pan}} / {{pani}} + дієслово в 3-й особі.\n«Ввести ПІН-код» польською — дієсловом із префіксом {{w-}} («вписати»), а не {{pisać}} / {{napisać}} (вони про текст). Після {{życzyć}} — родовий, як в укр. «бажаю приємної подорожі»: {{życzę dobrego dnia}}; {{podróż}} [подруш] — жіночого роду."
+  },
+  "2/c-2-4": {
+   "title": "4. Роздивися цей автобусний квиток і перетягни інформацію з рамки на відповідне місце.",
+   "help": "Що написано на квитку: {{skąd}} — звідки, {{dokąd}} — куди, {{data podróży}} — дата поїздки, {{godzina odjazdu}} — час відправлення, {{cena}} — ціна.\n{{odjazd}} — відправлення (від {{odjeżdżać}}); на табло вокзалу шукай {{odjazdy}} — відправлення і {{przyjazdy}} — прибуття.\nУ парах {{data podróży}}, {{godzina odjazdu}} друге слово стоїть у родовому — так само, як в українській («дата поїздки»)."
+  },
+  "2/c-2-5": {
+   "title": "5. Який квиток купить ця людина? З’єднай квиток з людиною.",
+   "help": "Для кожної людини визнач дві речі: яким транспортом вона їде ({{pociągiem}}, {{tramwajem}}, {{autobusem}}) і чи має право на знижку. {{emerytka}}, {{rencista}}, {{uczennica}} з документом ({{legitymacja}}) купують {{bilet ulgowy}}, решта — {{bilet normalny}}.\nПісля {{być}} професія чи статус — в орудному: {{jest emerytką}}, {{jest uczennicą}}, {{jest turystą}} (чоловічі іменники на -a теж мають **-ą**: {{turysta}} → {{turystą}}). Українською тут зазвичай називний («вона пенсіонерка»), польською — тільки орудний.\n{{nad morze}} — «на море» (куди? {{nad}} + знахідний); {{nad morzem}} — «на морі» (де? {{nad}} + орудний). Так само {{nad jezioro}} / {{nad jeziorem}}."
+  },
+  "3/c-2-6": {
+   "title": "6. Їдемо автобусом. Добери інформацію до ілюстрації.",
+   "help": "{{o}} + **місцевий відмінок** = «про»: {{myśli o wnukach}}, {{marzy o pierogach}}, {{rozmawiają o przyrodzie}}. Це головна пастка для українця: наше «про» вимагає знахідного (про онуків, про природу), а польське {{o}} — місцевого. Орієнтир: став ту саму форму, що й після {{w}}: {{w filmie}} → {{o filmie}}, {{w planach}} → {{o planach}}.\nХибні друзі: {{marzyć}} — мріяти (не «марити»); {{pierogi}} — вареники (не «пироги»).\nСлова: {{kierowca}} — водій (чоловічий рід, хоч і на -a); {{bezpieczeństwo}} — безпека; {{starsza pani}} — літня жінка (ввічливо); {{chłopak}} — хлопець; {{podróżny}} — пасажир, подорожній."
+  },
+  "3/c-2-6a": {
+   "title": "ГРАМАТИКА",
+   "help": "Закінчення місцевого відмінка ({{miejscownik}}) після {{o}}:\n• множина всіх родів: **-ach**, прикметник **-ych/-ich** — {{o planach}}, {{o wnukach}}, {{o regionalnych tradycjach}} (як укр. «у планах, у традиціях»);\n• однина чоловічого й середнього роду: тверда основа → **-e** з пом’якшенням ({{film}} → {{o filmie}}, {{obiad}} → {{o obiedzie}}); основа на k, g, ch або м’яка → **-u** ({{człowiek}} → {{o człowieku}}, {{kraj}} → {{o kraju}});\n• однина жіночого роду: тверда основа → **-e** з чергуванням ({{pogoda}} → {{o pogodzie}}, {{przyroda}} → {{o przyrodzie}}: d → dzi); м’яка → **-i**, після cz, sz, ż, rz, c → **-y** ({{tradycja}} → {{o tradycji}}, {{podróż}} → {{o podróży}});\n• прикметник в однині: чоловічий і середній рід **-ym/-im** ({{o tym}}, {{o pierwszym}}), жіночий **-ej** ({{o pięknej pogodzie}}).\nПитання: {{o czym?}} — про що, {{o kim?}} — про кого."
+  },
+  "3/c-2-7": {
+   "title": "7. Послухай і повтори.",
+   "help": "Вимова: {{rz}} = [ж] — {{marzy}} [мажи]; після глухого приголосного {{rz}} звучить як [ш] — {{przyrodzie}} [пшироджє]. {{ch}} = [х], {{ł}} = [ў]: {{chłopak}} [хўопак]. {{bezpieczeństwie}} [бєспєченьстфє] — наголос на «e» перед {{ń}}.\nХибний друг: {{księżyc}} [кшєнжиц] — місяць на небі; календарний місяць — {{miesiąc}}. {{na księżycu}} — «на Місяці» (місцевий на **-u** після c)."
+  },
+  "3/c-2-8": {
+   "title": "8. Яка форма правильна?",
+   "help": "Після {{o}} («про») — тільки місцевий. Підказує закінчення слова перед пропуском:\n• прикметник на -ych / -ich ({{o naszych}}, {{o polskich}}) → іменник у множині на **-ach**: {{o nowych książkach}};\n• {{o pierwszym}}, {{o tym}} → однина: після k, g, ch — **-u** ({{o tym roku}}), тверда основа — **-e** ({{o tym sklepie}}).\nФорми на -ami — орудний, а форми як у називному після {{o}} «про» не підходять.\n{{o tym}} — «про це»: {{Nie chcę już o tym rozmawiać.}}\nХибний друг: {{potrawa}} — страва (не «потрава»). {{Kiedy byłam dzieckiem}} — «коли я була дитиною»: каже жінка, чоловік сказав би {{byłem}}."
+  },
+  "3/c-2-9": {
+   "title": "9. Мрію про картачі. Прочитай рецепт.",
+   "help": "У польських рецептах дії подають інфінітивом ({{zetrzeć}} — натерти, {{pokroić}} — порізати, {{dodać}} — додати, {{wymieszać}} — перемішати) або формою «ми» ({{robimy}}, {{gotujemy}}, {{podajemy}}).\nХибні друзі: {{przepis}} — рецепт страви (а рецепт від лікаря — {{recepta}}); {{ciasto}} — тісто, а також солодкий пиріг; {{farsz}} — будь-яка начинка, не лише м’ясний фарш.\nСлова: {{placek}} — корж, млинець; {{surowy}} — сирий; {{danie}} — страва; {{składniki}} — складники, інгредієнти.\n{{ziemniaki}} — картопля, зазвичай у множині; {{z ziemniaków i mięsa}} — «з картоплі та м’яса» ({{z}} + родовий). {{Czego potrzebujesz?}} — {{potrzebować}} вимагає родового: {{potrzebuję mąki}}.\nВимова: {{mąka}} [монка] — борошно; {{ząbki}} [зомпкі] — {{ą}} перед {{b}} звучить як [ом]."
+  },
+  "3/c-2-10": {
+   "title": "10. Як ти гадаєш, який вигляд можуть мати картачі? Вибери ілюстрацію.",
+   "help": "{{wyglądać}} — мати вигляд, виглядати: {{Jak to wygląda?}} — «Який це має вигляд?». Підказка з рецепта: з тіста роблять {{placek}}, кладуть {{farsz}} на середину, закривають ({{robimy kulkę}}) і варять — {{gotujemy}}, а не смажать чи печуть."
+  },
+  "4/c-3-0a": {
+   "title": "ГРАМАТИКА",
+   "help": "{{po}} + **місцевий відмінок** = «після»: {{po spacerze}}, {{po obiedzie}}, {{po podróży}}, {{po pracy}}. Українське «після» вимагає родового (після обіду), тому хочеться сказати {{po obiadu}} — це помилка, тільки {{po obiedzie}}. Порівняй з укр. «по обіді» — та сама конструкція.\nЧергування: {{spacer}} → {{spacerze}} (r → rz), {{obiad}} → {{obiedzie}} (a → e, d → dzi), {{podróż}} → {{podróży}}.\n{{kupimy}} — «купимо»: майбутній час доконаного дієслова, як в українській."
+  },
+  "4/c-3-1": {
+   "title": "1. Вибери правильну форму.",
+   "help": "Після {{po}} («після») обирай місцевий відмінок:\n• чоловічий рід, тверда основа → **-e** з чергуванням: {{po koncercie}}, {{po filmie}};\n• жіночий рід: **-e** з чергуванням ({{szkoła}} → {{po szkole}}, {{przerwa}} → {{po przerwie}}), після м’яких і c, cz, ż — **-i / -y** ({{po lekcji}}, {{po pracy}}); прикметник на **-ej**: {{po długiej przerwie}};\n• середній рід на -ie → **-u**: {{po śniadaniu}}, {{po południu}}.\n{{po południu}} — «після полудня, по обіді»: звична назва другої половини дня.\nСлова: {{drugie danie}} — друга страва; {{zupa}} — суп (жіночий рід); {{drzemka}} — короткий денний сон; {{zmęczony}} — втомлений; {{wypożyczyć rowery}} — взяти велосипеди напрокат."
+  },
+  "5/c-3-1a": {
+   "title": "ГРАМАТИКА",
+   "help": "Три ланцюжки «куди — де — звідки»:\n• будівлі, міста, країни: {{do}} + родовий → {{w}} + місцевий → {{z}} + родовий: {{idę do sklepu}} — {{jestem w sklepie}} — {{wracam ze sklepu}};\n• установи, події, відкриті місця: {{na}} + знахідний → {{na}} + місцевий → {{z}} + родовий: {{idę na pocztę}} — {{jestem na poczcie}} — {{wracam z poczty}};\n• люди: {{do}} → {{u}} → {{od}}, усі з родовим: {{idę do lekarza}} — {{jestem u lekarza}} — {{wracam od lekarza}}.\nДе українська підводить: «іду в магазин, у школу, в банк» польською — тільки {{do sklepu}}, {{do szkoły}}, {{do banku}}; рух до будівлі, міста чи країни передає {{do}}, а не {{w}}. Зате {{na}} здебільшого збігається: на пошту, на вокзал, на концерт, на каву.\nРодовий чоловічого роду треба запам’ятовувати разом зі словом: {{do teatru}}, {{do parku}}, {{do sklepu}}, {{do domu}}, але {{do Krakowa}}, {{do Lublina}} (польські міста здебільшого на **-a**).\n{{ze}}, {{we}} — перед збігом приголосних: {{ze stadionu}}, {{we Włoszech}}."
+  },
+  "5/c-3-2": {
+   "title": "2. Де? Do, na чи w? Познач правильний прийменник.",
+   "help": "Дивись на дієслово перед пропуском і на закінчення слова після нього:\n• рух ({{idzie}}, {{wraca}}) + родовий → {{do}}: {{idzie do sklepu}}, {{wraca do domu}};\n• рух + знахідний → {{na}}: {{idzie na plac}};\n• дія на місці ({{kupuje}}, {{robi}}, {{je}}) + місцевий → {{w}}: {{w piekarni}}, {{w kiosku}}, {{w kuchni}}, {{w jadalni}}; для відкритого простору {{na}}: {{na placu}}.\n{{piekarni}}, {{kuchni}}, {{jadalni}} — це водночас родовий і місцевий, тож вирішує саме дієслово.\nХибні друзі: {{sklep}} — магазин (не «склеп»); {{owoce}} — фрукти, а овочі — {{warzywa}}. {{sklep spożywczy}} — продуктовий магазин. {{plac}} у Кракові означає ще й базар ({{targ}}).\n{{po czterdziestu minutach}} — «через сорок хвилин»: знову {{po}} + місцевий."
+  },
+  "5/c-3-3": {
+   "title": "3. Знахідний, родовий чи місцевий? Познач правильний відмінок.",
+   "help": "Спершу дивись на прийменник:\n• {{do}}, {{z}} / {{ze}} → завжди родовий: {{do kina}}, {{do apteki}}, {{z banku}};\n• {{w}} на питання «де?» → місцевий: {{w kinie}}, {{w aptece}}, {{w banku}};\n• {{na}}: «де?» → місцевий ({{na poczcie}}), «куди?» → знахідний ({{na pocztę}}).\nФорми на -ą та -em — орудний, тут він не потрібен.\nВідмінність від української: «на роботу — на роботі — з роботи» польською — з прийменниками {{do}} — {{w}} — {{z}}.\nУ слові {{miasto}} в місцевому чергуються a → e і st → ści (як {{lato}} → {{w lecie}}).\nХибний друг: {{pieczywo}} — хліб і булки загалом (не «печиво»; печиво — {{ciastka}})."
+  },
+  "6/c-3-4": {
+   "title": "4. Які це емоції?",
+   "help": "{{cieszę się}} — «я радію» (інфінітив {{cieszyć się}}). {{się}} — окреме слово, а не частка в кінці дієслова, і воно може стояти перед ним: {{Ale się cieszę!}}\n{{smutno mi}} — «мені сумно»: давальний {{mi}}, будова як в українській.\n{{jestem zdziwiony}} каже чоловік, {{jestem zdziwiona}} — жінка.\n{{obojętne}} — байдуже, однаково; {{żartuję}} — жартую (інфінітив {{żartować}}).\nВимова: {{cieszę się}} [чєше шє] — {{ci}} = м’яке [чь], {{sz}} = тверде [ш], кінцеве {{ę}} звучить майже як [е]; {{obojętne}} [обоєнтне] — {{ę}} перед {{t}} = [ен]."
+  },
+  "6/c-3-5": {
+   "title": "5. Як сказати це інакше? Добери.",
+   "help": "Шукай пари з однаковим значенням: стан можна назвати прикметником ({{jestem smutny}}, {{jestem wesoły}}) або зворотом ({{smutno mi}}, {{cieszę się}}).\n{{zależy mi na...}} + місцевий — «мені важливо, я дуже цього хочу»: {{Bardzo mi zależy na tej pracy.}} Відповідно {{nie zależy mi}} = {{jest mi wszystko jedno}} — «мені байдуже, все одно». Не плутай з {{to zależy od...}} — «це залежить від...».\n{{dziwi mnie to}} — «мене це дивує»: {{mnie}} тут знахідний (мене), а {{mi}} — давальний (мені).\nЧоловік каже {{smutny}}, {{wesoły}}, жінка — {{smutna}}, {{wesoła}}."
+  },
+  "6/c-3-6": {
+   "title": "6. Біжимо марафон! Послухай діалог і добери ілюстрації до реплік.",
+   "help": "{{Ale się cieszę!}} — {{ale}} на початку вигуку означає «як же»: «Як же я радію!». {{Ja też się \"cieszę\"}} у лапках — іронія: насправді радості немає.\n{{A mnie jest wszystko jedno}} та {{A mi jest trochę smutno}} — обидва слова означають «мені». На початку речення й під наголосом взірцева форма — {{mnie}}; {{mi}} у такій позиції — розмовний варіант.\n{{Naprawdę?}} — «Справді?»: найпростіший спосіб висловити подив.\n{{karmić gołębie}} — «годувати голубів»: знахідний множини тварин дорівнює називному. Вимова: {{gołębie}} [ґоўембє] — {{ę}} перед {{b}} = [ем]."
+  },
+  "6/c-3-7": {
+   "title": "7. Прочитай діалог і вибери правильну відповідь.",
+   "help": "Слова для справ у місті та установах:\n• {{załatwić sprawę}} — владнати справу; {{mamy dużo spraw do załatwienia}} — у нас багато справ (у словничку надруковано {{sprawy}}, але після {{dużo}} потрібен родовий множини — {{spraw}});\n• {{założyć konto w banku}} — відкрити рахунок; {{karta płatnicza}} — платіжна картка;\n• {{zameldować się}} — зареєструвати місце проживання, поселитися; {{akademik}} — гуртожиток (хибний друг: не «академік»);\n• {{bilet miesięczny}} / {{bilet semestralny}} — проїзний на місяць / на семестр.\n{{powinieneś}} — «тобі слід» (до чоловіка; до жінки — {{powinnaś}}). {{będziemy pływać}}, {{będziesz mieć}} — майбутній час недоконаних дієслів: {{być}} + інфінітив, як укр. «будемо плавати».\nРозмовні слова: {{damy radę}} — впораємося, {{ogarniemy}} — розберемося, {{wyluzuj}} — розслабся (тільки до близьких).\nХибні друзі: {{lody}} — морозиво; {{zwiedzać}} — оглядати пам’ятки; {{rynek}} — тут головна площа міста."
+  },
+  "7/umiem": {
+   "title": "Це я вмію!",
+   "help": "Перевір себе вголос, не підглядаючи:\n• спитай дорогу й ціну: {{Jak dojechać do Białowieży?}}, {{Ile kosztuje bilet ulgowy?}};\n• купи квитки: {{Proszę dwa normalne i jeden ulgowy na dziewiątą rano.}};\n• скажи, про що думаєш і що зробиш після обіду: {{Myślę o wakacjach.}} {{Po obiedzie idę na pocztę.}};\n• пройди ланцюжки: {{do sklepu}} — {{w sklepie}} — {{ze sklepu}}; {{do lekarza}} — {{u lekarza}} — {{od lekarza}}.\nЯкщо десь вагаєшся, повернися до відповідної таблиці «ГРАМАТИКА»."
+  }
+ },
+ "tr": {
+  "Tata, tato! Zwierzęta!": "Тату, тату! Тварини!",
+  "Tak. Podlasie to teren bardzo ekologiczny. Zwierzęta mają tutaj dobre warunki.": "Так. Підляшшя — дуже екологічно чистий край. Тварини мають тут добрі умови.",
+  "Dobre warunki? Dlaczego?": "Добрі умови? Чому?",
+  "Są tutaj łąki, pola, lasy, jeziora, rzeki... To jest ich naturalne środowisko.": "Тут є луки, поля, ліси, озера, річки... Це їхнє природне середовище.",
+  "Można je tu spotkać?": "Їх можна тут зустріти?",
+  "Czasami można. Na przykład w Puszczy Białowieskiej.": "Іноді можна. Наприклад, у Біловезькій пущі.",
+  "Co to jest puszcza?": "А що таке пуща?",
+  "Puszcza to bardzo duży las.": "Пуща — це дуже великий ліс.",
+  "0. To miejsce, gdzie rośnie trawa i kwiaty. \"Restauracja\" dla krów i koni.": "0. Це місце, де росте трава й квіти. «Ресторан» для корів і коней.",
+  "1. Rolnik tam pracuje. Rosną tam np. ziemniaki, kapusta, buraki itp.": "1. Там працює фермер. Там ростуть, наприклад, картопля, капуста, буряки тощо.",
+  "2. Miejsce, gdzie jest dużo drzew, mieszkają dzikie zwierzęta i rosną grzyby.": "2. Місце, де багато дерев, живуть дикі тварини й ростуть гриби.",
+  "3. Woda, wakacje, ryby, żaglówka... np. na Mazurach.": "3. Вода, канікули, риба, вітрильник... наприклад, на Мазурах.",
+  "4. Największa w Polsce to Wisła. Znasz jeszcze Odrę. A na Podlasiu - Bug.": "4. Найбільша в Польщі — Вісла. Ти знаєш іще Одру. А на Підляшші — Буг.",
+  "5. Bardzo duży las naturalny. Mogą tam mieszkać rzadkie zwierzęta, np. żubr.": "5. Дуже великий природний ліс. Там можуть жити рідкісні тварини, наприклад зубр.",
+  "Zwierzęta leśne żyją:": "Лісові тварини живуть:",
+  "Zwierzęta wodne żyją:": "Водні тварини живуть:",
+  "Zwierzęta polne żyją:": "Польові тварини живуть:",
+  "w puszczy": "у пущі",
+  "w jeziorze": "в озері",
+  "na łące": "на лузі",
+  "w lesie": "у лісі",
+  "na polu": "на полі",
+  "w rzece": "у річці",
+  "las, puszcza:": "ліс, пуща:",
+  "rzeka, jezioro:": "річка, озеро:",
+  "łąka, pole:": "лука, поле:",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "park narodowy, fauna, flora, krajobraz, pejzaż, szlak pieszy, punkt widokowy, zabronione, zajmować, przyroda": "національний парк, фауна, флора, краєвид, пейзаж, пішохідний маршрут, оглядовий майданчик, заборонено, займати, природа",
+  "W Polsce mamy 23 parki narodowe. Najstarszy jest Białowieski Park Narodowy (BNP). Ten park znajduje się w północno-wschodniej Polsce. BNP leży w centrum Puszczy Białowieskiej i zajmuje tylko 15%. Puszcza Białowieska to teren w Polsce (42%) i Białorusi (58%). Symbolem Puszczy Białowieskiej jest żubr. Mieszkają tu też inne zwierzęta i ptaki oraz motyle. Dla turystów atrakcyjny jest przyroda BNP: krajobraz, fauna i flora. Turyści chcą zobaczyć żubra i inne zwierzęta, rośliny i naturalne pejzaże. W Puszczy Białowieskiej są też inne atrakcje: szlaki piesze i rowerowe, punkty widokowe i miejsca na piknik. Można też jeździć konno, ale nie wolno pływać ani kajakiem, ani łodzią. Pływanie jest zabronione.": "У Польщі є 23 національні парки. Найстаріший — Біловезький національний парк (БНП). Цей парк розташований у північно-східній Польщі. БНП лежить у центрі Біловезької пущі й займає лише 15%. Біловезька пуща — це територія в Польщі (42%) і Білорусі (58%). Символом Біловезької пущі є зубр. Тут живуть також інші тварини, птахи та метелики. Туристів приваблює природа БНП: краєвиди, фауна і флора. Туристи хочуть побачити зубра та інших тварин, рослини й природні пейзажі. У Біловезькій пущі є й інші принади: пішохідні та велосипедні маршрути, оглядові майданчики й місця для пікніка. Можна також їздити верхи, але не можна плавати ні на байдарці, ні на човні. Плавати заборонено.",
+  "a. Gdzie leży Białowieski Park Narodowy?": "a. Де розташований Біловезький національний парк?",
+  "b. Który diagram prezentuje wielkość Białowieskiego Parku Narodowego?": "b. Яка діаграма показує розмір Біловезького національного парку?",
+  "c. W której części Puszczy Białowieskiej leży BNP?": "c. У якій частині Біловезької пущі лежить БНП?",
+  "d. Symbolem Puszczy Białowieskiej jest:": "d. Символом Біловезької пущі є:",
+  "e. Co interesuje turystów w Puszczy Białowieskiej?": "e. Що цікавить туристів у Біловезькій пущі?",
+  "f. Czego nie wolno robić w Puszczy Białowieskiej?": "f. Чого не можна робити в Біловезькій пущі?",
+  "Wiesz, że pierwszy raz w życiu jechałam tramwajem w Polsce?": "Знаєш, що я вперше в житті їхала трамваєм саме в Польщі?",
+  "Ja też, w Warszawie. W Nowym Jorku nie ma tramwajów.": "Я теж, у Варшаві. У Нью-Йорку трамваїв немає.",
+  "Lubię jeździć tramwajem. Ale tak naprawdę nigdy nie wiem, jaki bilet mam kupić.": "Я люблю їздити трамваєм. Але, чесно кажучи, ніколи не знаю, який квиток мені купувати.",
+  "No, tak naprawdę są dwa rodzaje: normalny i ulgowy.": "Ну, насправді є два види: звичайний і пільговий.",
+  "Normalny jest dla wszystkich, tak?": "Звичайний — для всіх, так?",
+  "Tak. Ulgowy dla dzieci. Też dla studentów i dla emerytów albo rencistów. Ale każdy musi mieć legitymację.": "Так. Пільговий — для дітей. А ще для студентів і для пенсіонерів — за віком або за інвалідністю. Але кожен мусить мати посвідчення.",
+  "na żywo, komary, wypożyczalnie, pożyczyć, wziąć, chcielibyśmy/chcieliby": "наживо, комарі, пункти прокату, позичити, взяти, ми хотіли б / вони хотіли б",
+  "0. Rodzina jest w punkcie informacji turystycznej.": "0. Родина — у пункті туристичної інформації.",
+  "1. Oni chcą zobaczyć żubry w internecie.": "1. Вони хочуть побачити зубрів в інтернеті.",
+  "2. Żubry można zobaczyć w Puszczy Białowieskiej.": "2. Зубрів можна побачити в Біловезькій пущі.",
+  "3. Do Białowieży można dojechać pociągiem i samochodem.": "3. До Біловежі можна доїхати потягом і автомобілем.",
+  "4. Bilet na pociąg do Białowieży można kupić w internecie.": "4. Квиток на потяг до Біловежі можна купити в інтернеті.",
+  "5. Dworzec autobusowy daleko od dworca autobusowego.": "5. Автовокзал далеко від автовокзалу.",
+  "6. W puszczy jest dużo komarów.": "6. У пущі багато комарів.",
+  "7. W Białowieży możemy pożyczyć samochód.": "7. У Біловежі ми можемо позичити автомобіль.",
+  "8. Puszczę można zwiedzać samochodem.": "8. Пущу можна оглядати на автомобілі.",
+  "ulgowe, emeryt (emerytura), rencista (renta), gotówka, zbliżeniowo, wpisać, potwierdzenie, odjeżdża, stanowisko": "пільгові, пенсіонер за віком (пенсія за віком), отримувач ренти (рента — пенсія за станом здоров’я), готівка, безконтактно, ввести, підтвердження, від’їжджає, платформа (місце відправлення)",
+  "Mama uczy": "Мама вчить",
+  "W Polsce możesz płacić kartą na dwa sposoby: przez PIN i zbliżeniowo. Transakcje zbliżeniowe do 50 złotych nie wymagają PIN-u. Jeśli płacisz zbliżeniowo więcej niż 50 złotych, musisz wpisać PIN.": "У Польщі карткою можна платити двома способами: з ПІН-кодом і безконтактно. Безконтактні операції до 50 злотих не потребують ПІН-коду. Якщо платиш безконтактно понад 50 злотих, мусиш ввести ПІН-код.",
+  "0. Kasia kupuje bilety:": "0. Кася купує квитки:",
+  "a. normalne": "a. звичайні",
+  "b. ulgowe": "b. пільгові",
+  "c. normalne i ulgowe": "c. звичайні й пільгові",
+  "1. Bilety ulgowe są dla:": "1. Пільгові квитки — для:",
+  "a. wszystkich": "a. усіх",
+  "b. uczniów, studentów i emerytów": "b. учнів, студентів і пенсіонерів",
+  "c. dla wszystkich": "c. для всіх",
+  "2. Autobus odjeżdża:": "2. Автобус від’їжджає:",
+  "a. o dziewiątej": "a. о дев’ятій",
+  "b. o dziewiątej dziesięć": "b. о дев’ятій десять",
+  "c. o dziesiątej dziewięć": "c. о десятій дев’ять",
+  "3. Bilet ulgowy kosztuje:": "3. Пільговий квиток коштує:",
+  "a. 72 złote": "a. 72 злоті",
+  "b. 36 złotych": "b. 36 злотих",
+  "c. 12 złotych": "c. 12 злотих",
+  "4. Bilet normalny kosztuje:": "4. Звичайний квиток коштує:",
+  "5. Kasia płaci:": "5. Кася платить:",
+  "a. gotówką": "a. готівкою",
+  "b. kartą zbliżeniowo": "b. карткою безконтактно",
+  "c. banknotami": "c. банкнотами",
+  "6. Kasia dostaje:": "6. Кася отримує:",
+  "a. bilety i paragon": "a. квитки й касовий чек",
+  "b. bilety i potwierdzenie": "b. квитки й підтвердження оплати",
+  "c. bilety i fakturę": "c. квитки й рахунок-фактуру",
+  "7. Autobus odjeżdża ze stanowiska:": "7. Автобус від’їжджає з платформи:",
+  "a. dziewiątego": "a. дев’ятої",
+  "b. zielonego": "b. зеленої",
+  "c. drugiego": "c. другої",
+  "Dzień dobry.": "Добрий день.",
+  "Dzień dobry. Proszę pięć": "Добрий день. Прошу п’ять",
+  "do Białowieży.": "до Біловежі.",
+  "Na którą": "На котру",
+  "Nie wiem, a jak długo trwa podróż?": "Не знаю, а скільки триває поїздка?",
+  "Dwie godziny.": "Дві години.",
+  "To może na": "Тоді, може, на",
+  "Dziewiątą wieczorem czy rano?": "Дев’яту вечора чи ранку?",
+  "Na jutro, na dziewiątą rano.": "На завтра, на дев’яту ранку.",
+  "Jest autobus o": "Є автобус о",
+  "Dobrze, proszę więc pięć biletów na ten autobus.": "Добре, тоді прошу п’ять квитків на цей автобус.",
+  "normalne czy ulgowe?": "звичайні чи пільгові?",
+  "Dla kogo są ulgowe?": "Для кого пільгові?",
+  "Dla dzieci w wieku szkolnym, dla studentów oraz dla rencistów i emerytów.": "Для дітей шкільного віку, для студентів, а також для пенсіонерів — за інвалідністю та за віком.",
+  "A więc proszę dwa normalne i trzy ulgowe.": "Отже, прошу два звичайні й три пільгові.",
+  "Proszę. Płaci pani 72 złote za dwa bilety normalne i 36 złotych za trzy bilety ulgowe. Razem": "Будь ласка. Ви платите 72 злоті за два звичайні квитки і 36 злотих за три пільгові. Разом",
+  "zł. Gotówka czy karta?": "зл. Готівка чи картка?",
+  "Zapłacę kartą. Mogę zbliżeniowo?": "Заплачу карткою. Можна безконтактно?",
+  "Tak, oczywiście, ale i tak pani musi": "Так, звісно, але Вам усе одно треба",
+  "Tak, wiem.": "Так, я знаю.",
+  "Proszę, teraz PIN i zielony. Proszę, tu są bilety i potwierdzenie z banku. Autobus odjeżdża o dziewiątej dziesięć ze stanowiska drugiego. Życzę": "Прошу, тепер ПІН-код і зелену кнопку. Ось, будь ласка, квитки й підтвердження з банку. Автобус від’їжджає о дев’ятій десять із другої платформи. Бажаю",
+  "Dziękuję bardzo. Do widzenia.": "Щиро дякую. До побачення.",
+  "Do widzenia.": "До побачення.",
+  "ROUTE FROM": "МАРШРУТ: ЗВІДКИ",
+  "ROUTE TO": "МАРШРУТ: КУДИ",
+  "TRAVEL DATE": "ДАТА ПОЇЗДКИ",
+  "TICKET PRICE": "ЦІНА КВИТКА",
+  "data podróży": "дата поїздки",
+  "godzina odjazdu": "час відправлення",
+  "1. Pani Hanna jest emerytką. Chce pojechać nad morze pociągiem.": "1. Пані Ганна — пенсіонерка. Вона хоче поїхати на море потягом.",
+  "2. Pan Roman ma rentę. Chce pojechać tramwajem do centrum.": "2. Пан Роман отримує ренту (пенсію за станом здоров’я). Він хоче поїхати трамваєм до центру.",
+  "3. Julia ma 16 lat i jest uczennicą. Ma legitymację uczniowską. Chce pojechać do Białowieży autobusem.": "3. Юлії 16 років, вона школярка. Має учнівський квиток. Хоче поїхати до Біловежі автобусом.",
+  "4. Ludwik jest turystą w Polsce. Chce pojechać do Białowieży autobusem.": "4. Людвік — турист у Польщі. Він хоче поїхати до Біловежі автобусом.",
+  "5. Kate jest turystką w Polsce. Chce pojechać do Lublina pociągiem.": "5. Кейт — туристка в Польщі. Вона хоче поїхати до Любліна потягом.",
+  "6. Emilia jest turystką w Polsce. Jest uczennicą i ma legitymację. Chce pojechać z mamą do Lublina pociągiem.": "6. Емілія — туристка в Польщі. Вона школярка й має учнівський квиток. Хоче поїхати з мамою до Любліна потягом.",
+  "Emilia marzy o pierogach.": "Емілія мріє про вареники.",
+  "Kierowca myśli o bezpieczeństwie.": "Водій думає про безпеку.",
+  "Starsza pani myśli o wnukach.": "Літня пані думає про онуків.",
+  "Chłopak i dziewczyna rozmawiają": "Хлопець і дівчина розмовляють",
+  "o planach na jutro.": "про плани на завтра.",
+  "Julia i Antek dyskutują o filmie.": "Юлія й Антек дискутують про фільм.",
+  "Mama i tata rozmawiają o przyrodzie.": "Мама й тато розмовляють про природу.",
+  "Podróżny czyta o regionalnych tradycjach.": "Подорожній читає про регіональні традиції.",
+  "Turysta marzy o pięknej pogodzie.": "Турист мріє про гарну погоду.",
+  "rozmawiać o": "розмовляти про",
+  "dyskutować o": "дискутувати про",
+  "czytać o": "читати про",
+  "pisać o": "писати про",
+  "myśleć o": "думати про",
+  "marzyć o": "мріяти про",
+  "O czym myślisz? O wnukach.": "Про що ти думаєш? Про онуків.",
+  "O czym oni rozmawiają? O planach.": "Про що вони розмовляють? Про плани.",
+  "O czym dyskutują? O filmie.": "Про що вони дискутують? Про фільм.",
+  "O czym ona czyta? O regionalnych tradycjach.": "Про що вона читає? Про регіональні традиції.",
+  "O czym on marzy? O pięknej pogodzie.": "Про що він мріє? Про гарну погоду.",
+  "Chłopak i dziewczyna rozmawiają o planach na jutro.": "Хлопець і дівчина розмовляють про плани на завтра.",
+  "marzy (marzyć), podróżny, księżyc, na księżycu": "мріє (мріяти), подорожній (пасажир), місяць (на небі), на Місяці",
+  "0. Podróżnicy często piszą blogi o": "0. Мандрівники часто пишуть блоги про",
+  ". 1. To jest informacja o pierwszym": ". 1. Це інформація про першу",
+  "na księżycu. 2. Dyskusja o tym": "на Місяці. 2. Дискусія про цей",
+  "była bardzo emocjonalna. 3. Ostatnio dużo rozmawialiśmy o naszych": "була дуже емоційною. 3. Останнім часом ми багато розмовляли про наші",
+  "na wakacje. 4. Chętnie przeczytam coś o regionalnych": "на канікули. 4. Я охоче прочитаю щось про регіональні",
+  "Podlasia. 5. Ta starsza pani lubi rozmawiać o polskich": "Підляшшя. 5. Ця літня пані любить розмовляти про польські",
+  ". 6. Kiedy byłam dzieckiem, marzyłam o egzotycznych": ". 6. Коли я була дитиною, я мріяла про екзотичні",
+  ". 7. Nie chcę już o": ". 7. Я більше не хочу про",
+  "przepis, ciasto, surowe, ugotowane, farsz. mąka ziemniaczana, ząbki czosnku, majeranek, do smaku, zetrzeć, wymieszać, pokroić, składniki, małe placki, tłuszcz z boczku": "рецепт, тісто, сирі, варені, начинка, картопляне борошно (крохмаль), зубчики часнику, майоран, до смаку, натерти, перемішати, порізати, складники, малі коржики, жир із грудинки",
+  "Mamo, wiesz co to znaczy \"kartacze\"?": "Мамо, ти знаєш, що означає «картачі»?",
+  "Tak, to regionalne danie z ziemniaków i mięsa.": "Так, це регіональна страва з картоплі та м’яса.",
+  "Mamo, a umiesz to ugotować?": "Мамо, а ти вмієш це приготувати?",
+  "Tak, myślę, że tak. To nie jest trudne, ale trwa długo.": "Так, думаю, що так. Це не складно, але довго.",
+  "Mamo, a to jest smaczne?": "Мамо, а це смачно?",
+  "Bardzo! Możemy zrobić kartacze. Mam przepis.": "Дуже! Можемо зробити картачі. Я маю рецепт.",
+  "Czego potrzebujesz?": "Що тобі потрібно?",
+  "Robimy ciasto: surowe ziemniaki zetrzeć. Wymieszać wszystkie ziemniaki razem blenderem. Dodać mąkę ziemniaczaną.": "Робимо тісто: сиру картоплю натерти. Усю картоплю разом перемішати блендером. Додати картопляне борошно (крохмаль).",
+  "Robimy farsz: cebulę i czosnek pokroić. Dodać mięso, majeranek, wodę, pieprz, sól i chili. Wszystkie składniki wymieszać.": "Робимо начинку: цибулю й часник порізати. Додати м’ясо, майоран, воду, перець, сіль і чилі. Усі складники перемішати.",
+  "Robimy kartacze: robimy małe placki z ciasta, na środek dajemy farsz i zamykamy placek (robimy kulkę). Gotujemy delikatnie około 30 minut. Podajemy z tłuszczem z boczku.": "Робимо картачі: робимо з тіста малі коржики, на середину кладемо начинку й закриваємо коржик (формуємо кульку). Варимо на слабкому вогні близько 30 хвилин. Подаємо з жиром, витопленим із грудинки.",
+  "Jaki duży chleb!": "Який великий хліб!",
+  "Tak, i taki okrągły!": "Так, і такий круглий!",
+  "To chleb regionalny. Tutaj, na Podlasiu, chleb był zawsze okrągły.": "Це регіональний хліб. Тут, на Підляшші, хліб завжди був круглий.",
+  "A to, co to jest?": "А це що таке?",
+  "To jest sękacz. Regionalne ciasto. Bardzo dobre.": "Це сенкач. Регіональний пиріг. Дуже смачний.",
+  "Oczywiście! Najpierw pójdziemy zobaczyć żubry, a po spacerze zrobimy zakupy.": "Звісно! Спочатку підемо подивитися на зубрів, а після прогулянки зробимо покупки.",
+  "Kiedy kupimy chleb?": "Коли ми купимо хліб?",
+  "Po spacerze.": "Після прогулянки.",
+  "po spacerze": "після прогулянки",
+  "po obiedzie": "після обіду",
+  "po podróży": "після подорожі",
+  "okrągły, ciasto, drzemka, zmęczony": "круглий, тісто (пиріг), дрімота (короткий сон), втомлений",
+  "0. Najpierw pójdziemy zobaczyć żubry, a po": "0. Спочатку підемо подивитися на зубрів, а після",
+  "kupimy sękacz i chleb. 1. Ludwik po": "купимо сенкач і хліб. 1. Людвік після",
+  "planuje krótką drzemkę. 2. Po": "планує трохи подрімати. 2. Після",
+  "każdy jest trochę zmęczony. 3. Po krótkiej": "кожен трохи втомлений. 3. Після короткого",
+  "wypożyczymy rowery i pojedziemy do puszczy. 4. Drugie danie jemy zawsze po": "візьмемо напрокат велосипеди й поїдемо до пущі. 4. Другу страву ми завжди їмо після",
+  ". 5. A deser jemy po drugim": ". 5. А десерт їмо після другої",
+  ". 6. Co planujemy robić dzisiaj po": ". 6. Що ми плануємо робити сьогодні після",
+  "z tobą, rozumiem trochę więcej.": "з тобою я розумію трохи більше.",
+  "Czasowniki dynamiczne (oznaczające ruch), np.": "Динамічні дієслова (що означають рух), напр.",
+  "iść, chodzić, jechać, jeździć": "іти, ходити, їхати, їздити",
+  "łączą się z przyimkiem": "поєднуються з прийменником",
+  "+ dopełniacz lub": "+ родовий відмінок або",
+  "Czasowniki statyczne (oznaczające stan), np.": "Статичні дієслова (що означають стан), напр.",
+  "być, mieszkać, znajdować się, leżeć": "бути, мешкати, перебувати, лежати",
+  "łączą się z przyimkiem \"w\" + miejscownik lub \"na\" + miejscownik.": "поєднуються з прийменником «w» + місцевий відмінок або «na» + місцевий відмінок.",
+  "Czasowniki dynamiczne oznaczające kierunek przeciwny do poprzedniego, np. wracać, iść (w znaczeniu wracać), pochodzić łączą się z przyimkiem \"z\" + dopełniacz.": "Динамічні дієслова, що означають напрямок, протилежний попередньому, напр. wracać (повертатися), iść (у значенні «повертатися»), pochodzić (походити), поєднуються з прийменником «z» + родовий відмінок.",
+  "jeśli byłeś u lekarza (osoba) i teraz wracasz, używasz przyimka \"od\" + dopełniacz.": "якщо ти був у лікаря (особа) і тепер повертаєшся, вживай прийменник «od» + родовий відмінок.",
+  "iść do + dopełniacz, być w + miejscownik; wracać z + dopełniacz": "іти до + родовий, бути в + місцевий; повертатися з + родовий",
+  "Kraków, Warszawa": "Краків, Варшава",
+  "obiekt architektury:": "архітектурний об’єкт:",
+  "architektura zielona:": "зелена архітектура (парки, ліси):",
+  "iść, jechać": "іти, їхати",
+  "do + dopełniacz": "do + родовий",
+  "do Polski, do Włoch": "до Польщі, до Італії",
+  "do Krakowa, do Warszawy": "до Кракова, до Варшави",
+  "do domu, do teatru": "додому, до театру",
+  "do parku, do puszczy": "до парку, до пущі",
+  "być, znajdować się": "бути, перебувати",
+  "w + miejscownik": "w + місцевий",
+  "w Polsce, we Włoszech": "у Польщі, в Італії",
+  "w Krakowie, w Warszawie": "у Кракові, у Варшаві",
+  "w domu, w teatrze": "удома, у театрі",
+  "w parku, w puszczy": "у парку, у пущі",
+  "wracać, iść": "повертатися, іти",
+  "z + dopełniacz": "z + родовий",
+  "z Polski, z Włoch": "з Польщі, з Італії",
+  "z Krakowa, z Warszawy": "з Кракова, з Варшави",
+  "z domu, z teatru": "з дому, з театру",
+  "z parku, z puszczy": "з парку, з пущі",
+  "iść na + biernik i być na + miejscownik; wracać z + dopełniacz": "іти на + знахідний і бути на + місцевий; повертатися з + родовий",
+  "ważne instytucje:": "важливі установи:",
+  "poczta, dworzec": "пошта, вокзал",
+  "aktywność sportowa:": "спортивна активність:",
+  "duży teren: parking, stadion": "велика територія: стоянка, стадіон",
+  "koncert, wykład": "концерт, лекція",
+  "film, spektakl": "фільм, вистава",
+  "na + biernik": "na + знахідний",
+  "na pocztę, na dworzec": "на пошту, на вокзал",
+  "na trening,": "на тренування,",
+  "na mecz": "на матч",
+  "na parking,": "на стоянку,",
+  "na stadion": "на стадіон",
+  "na koncert,": "на концерт,",
+  "na wykład": "на лекцію",
+  "na film,": "на фільм,",
+  "na spektakl": "на виставу",
+  "na kawę,": "на каву,",
+  "na obiad": "на обід",
+  "znajdować się": "перебувати",
+  "na + miejscownik": "na + місцевий",
+  "na poczcie, na dworcu": "на пошті, на вокзалі",
+  "na treningu, na meczu": "на тренуванні, на матчі",
+  "na parkingu, na stadionie": "на парковці, на стадіоні",
+  "na koncercie, na wykładzie": "на концерті, на лекції",
+  "na filmie, na spektaklu": "на фільмі, на виставі",
+  "na kawie,": "на каві,",
+  "na obiedzie": "на обіді",
+  "z poczty,": "з пошти,",
+  "z dworca": "з вокзалу",
+  "z treningu,": "з тренування,",
+  "z meczu": "з матчу",
+  "z parkingu,": "з стоянки,",
+  "ze stadionu": "зі стадіону",
+  "z koncertu,": "з концерту,",
+  "z wykładu": "з лекції",
+  "z filmu,": "з фільму,",
+  "ze spektaklu": "з вистави",
+  "z kawy,": "з кави,",
+  "z obiadu": "з обіду",
+  "osoba: iść do + dopełniacz, być u + dopełniacz; wracać od + dopełniacz": "особа: іти до + родовий, бути в (u) + родовий; повертатися від + родовий",
+  "do profesora": "до професора",
+  "do babci": "до бабусі",
+  "do kolegi": "до приятеля",
+  "u profesora": "у професора",
+  "u babci": "у бабусі",
+  "u kolegi": "у приятеля",
+  "od profesora": "від професора",
+  "od babci": "від бабусі",
+  "od kolegi": "від приятеля",
+  "plac/targ": "площа / ринок (базар)",
+  "Codziennie rano Ludwik idzie": "Щоранку Людвік іде",
+  "sklepu i kupuje produkty na śniadanie. Chleb i bułki kupuje": "магазину й купує продукти на сніданок. Хліб і булочки він купує",
+  "piekarni. Potem idzie": "пекарні. Потім іде",
+  "plac, żeby kupić świeże warzywa i owoce. Lubi robić zakupy": "ринок, щоб купити свіжі овочі та фрукти. Він любить робити покупки",
+  "placu. Na koniec idzie": "ринку. Наостанок іде",
+  "sklepu spożywczego i tam kupuje mleko. Gazetę dla Kate kupuje": "продуктового магазину й там купує молоко. Газету для Кейт купує",
+  "kiosku. Wraca": "кіоску. Повертається",
+  "domu po czterdziestu minutach. Rodzina Ludwika razem robi śniadanie": "дому через сорок хвилин. Родина Людвіка разом готує сніданок",
+  "kuchni i potem razem je śniadanie": "кухні, а потім разом снідає",
+  "Rodzina Rossinich spotyka się codziennie rano w": "Родина Россіні щоранку зустрічається в",
+  "żeby zrobić śniadanie. Ludwik kupuje świeże pieczywo i bułki w": "щоб приготувати сніданок. Людвік купує свіжий хліб і булочки в",
+  ". Warzywa i owoce kupuje na": ". Овочі та фрукти він купує на",
+  "sklep spożywczy": "продуктовий магазин",
+  "sklepu spożywczego": "продуктовий магазин",
+  "sklepie spożywczym": "продуктовий магазин",
+  "kupuje mleko, a gazetę dla Kate w": "він купує молоко, а газету для Кейт — у",
+  ". Kiedy wraca do": ". Коли він повертається до",
+  ", wszyscy razem robią śniadanie. Potem idą do": ", усі разом готують сніданок. Потім ідуть до",
+  "i tam jedzą, piją i rozmawiają. Po śniadaniu każdy organizuje swój dzień. Dzieci idą do": "і там їдять, п’ють і розмовляють. Після сніданку кожен планує свій день. Діти йдуть до",
+  ", a rodzice do": ", а батьки — до",
+  ". Po południu wracają ze": ". Після полудня вони повертаються зі",
+  "i z": "і з",
+  "i wspólnie jedzą obiad. A właściwie kolację, bo każdy zjadł już obiad w": "і разом обідають. А власне, вечеряють, бо кожен уже пообідав у",
+  "cieszę się": "я радію",
+  "smutno mi": "мені сумно",
+  "jestem zdziwiony (zdziwiona)": "я здивований (здивована)",
+  "jestem smutny (smutna)": "я сумний (сумна)",
+  "nie zależy mi (jest mi wszystko jedno)": "мені байдуже (мені все одно)",
+  "dziwi mnie to": "мене це дивує",
+  "jestem wesoły (wesoła)": "я веселий (весела)",
+  "to żart": "це жарт",
+  "Ale się cieszę! Lubię biegać!": "Як же я радію! Люблю бігати!",
+  "A mnie jest wszystko jedno.": "А мені все одно.",
+  "Mogę biegać albo nie biegać. Obojętne.": "Можу бігти, а можу й не бігти. Байдуже.",
+  "A mi jest trochę smutno...": "А мені трохи сумно...",
+  "Karmić gołębie? Naprawdę?": "Годувати голубів? Справді?",
+  "Ja też się \"cieszę\" ;)": "Я теж «радію» ;)",
+  "Jutro jedziemy do Lublina, tak?": "Завтра їдемо до Любліна, так?",
+  "Tak, mamy w planie województwo lubelskie. Zarejestrowaliśmy się na maraton, pamiętacie? Wszyscy biegniemy!": "Так, у нас у плані Люблінське воєводство. Ми зареєструвалися на марафон, пам’ятаєте? Біжимо всі!",
+  "A mnie jest wszystko jedno. Mogę biegać albo nie biegać. Nie zależy mi.": "А мені все одно. Можу бігти, а можу й не бігти. Мені байдуже.",
+  "Pamiętacie, mamy jeszcze w planie Zamość? Bardzo mi zależy, żeby zobaczyć to miasto.": "Пам’ятаєте, у нас у плані ще Замостя? Мені дуже важливо побачити це місто.",
+  "A to mała niespodzianka :)": "А це маленький сюрприз :)",
+  "To są nasze ostatnie dni razem. Trochę odpoczniemy w lesie i nad jeziorem. Będziemy pływać, opalać się.": "Це наші останні дні разом. Трохи відпочинемо в лісі й на озері. Будемо плавати, засмагати.",
+  "Jeździć konno i na rowerze.": "Їздити верхи й на велосипеді.",
+  "bardzo mi zależy, niespodzianka, na koniec, karmić, gołębie, akademik, zameldować się, mieć dużo sprawy do załatwienia, założyć, założyć konto, karta płatnicza, bilet miesięczny, bilet semestralny": "мені дуже важливо, сюрприз, наостанок, годувати, голуби, гуртожиток, зареєструватися (поселитися), мати багато справ, які треба владнати, заснувати (відкрити), відкрити рахунок, платіжна картка, місячний проїзний, семестровий проїзний",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "damy radę, ogarniemy, wyluzuj": "впораємося, розберемося, розслабся",
+  "Czytać i rozmawiać!": "Читати й розмовляти!",
+  "A na koniec jedziemy do Krakowa. Musicie zobaczyć Kraków. Będziemy jeść lody w kawiarni na rynku, karmić gołębie, zwiedzać.": "А наостанок їдемо до Кракова. Ви мусите побачити Краків. Будемо їсти морозиво в кав’ярні на Ринку, годувати голубів, оглядати місто.",
+  "Karmić gołębie?": "Годувати голубів?",
+  "Tak, w Krakowie jest dużo gołębi i ludzie chętnie je karmią.": "Так, у Кракові багато голубів, і люди охоче їх годують.",
+  "Ja muszę iść na uniwersytet i muszę też zameldować się w akademiku.": "Мені треба піти до університету, а ще — поселитися в гуртожитку.",
+  "Tak, w Krakowie będziemy mieć dużo spraw do załatwienia.": "Так, у Кракові в нас буде багато справ, які треба владнати.",
+  "Antek, myślę, że musimy założyć ci jeszcze konto w banku. Powinieneś mieć swoją kartę płatniczą.": "Антеку, я думаю, що нам треба ще відкрити тобі рахунок у банку. Тобі слід мати власну платіжну картку.",
+  "Tak, to bardzo praktyczne. Musimy jeszcze kupić mi bilet miesięczny na tramwaje i autobusy.": "Так, це дуже практично. Треба ще купити мені місячний проїзний на трамваї та автобуси.",
+  "Myślę, że lepiej kupić semestralny. Będziesz mieć KKM.": "Думаю, краще купити семестровий. Матимеш KKM.",
+  "KKM? A co to jest?": "KKM? А що це таке?",
+  "To Krakowska Karta Miejska. Abonament na komunikację miejską.": "Це Краківська міська картка. Абонемент на міський транспорт.",
+  "- Mamy bardzo dużo spraw do załatwienia!": "— У нас дуже багато справ, які треба владнати!",
+  "Tato, damy radę :)": "Тату, ми впораємося :)",
+  "Tak, tato, ogarniemy to wszystko!": "Так, тату, ми з усім цим розберемося!",
+  "Emilka, wyluzuj!": "Емілько, розслабся!",
+  "a) lubi biegać": "a) любить бігати",
+  "b) nie chce brać udziału w maratonie": "b) не хоче брати участі в марафоні",
+  "c) jest niezadowolony": "c) невдоволений",
+  "a) jest jej to obojętne": "a) їй це байдуже",
+  "b) nie lubi biegać": "b) не любить бігати",
+  "c) jest zadowolona": "c) задоволена",
+  "a) cieszy się, że zobaczy Zamość": "a) радіє, що побачить Замостя",
+  "b) nie ma ochoty pływać": "b) не має охоти плавати",
+  "c) nie lubi niespodzianek": "c) не любить сюрпризів",
+  "a) nie chce jechać do Krakowa": "a) не хоче їхати до Кракова",
+  "b) nie lubi karmić gołębi": "b) не любить годувати голубів",
+  "c) myśli, co trzeba załatwić w Krakowie": "c) думає, що треба владнати в Кракові",
+  "a) chce mieć swoją kartę płatniczą": "a) хоче мати власну платіжну картку",
+  "b) nie potrzebuje KKM": "b) не потребує KKM",
+  "c) nie chce studiować w Krakowie": "c) не хоче навчатися в Кракові",
+  "Umiem zapytać:": "Я вмію запитати:",
+  "jak dojechać do celu?": "як доїхати до місця призначення?",
+  "ile kosztuje bilet?": "скільки коштує квиток?",
+  "Znam struktury:": "Я знаю конструкції:",
+  "miejscownik w konstrukcjach myśleć o..., rozmawiać o.., marzyć o... itp.": "місцевий відмінок у конструкціях myśleć o... (думати про...), rozmawiać o... (розмовляти про...), marzyć o... (мріяти про...) тощо",
+  "miejscownik w konstrukcjach lokalizujących w czasie, np. po obiedzie": "місцевий відмінок у конструкціях, що вказують на час, напр. po obiedzie (після обіду)",
+  "dopasować przyimki i przypadki po czasownikach statycznych i dynamicznych": "дібрати прийменники й відмінки після статичних і динамічних дієслів",
+  "nazwać podstawowe emocje po polsku": "назвати основні емоції польською",
+  "wybrać przyimek po czasowniku ruchu (iść do + dopełniacz/iść na + biernik)": "вибрати прийменник після дієслова руху (iść do + родовий / iść na + знахідний)",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Białystok, województwo podlaskie, Białowieski Park Narodowy, Puszczę Białowieską, zwierzęta występujące w Puszczy Białowieskiej": "Білосток, Підляське воєводство, Біловезький національний парк, Біловезьку пущу, тварин, які водяться в Біловезькій пущі",
+  "rodzaje biletów komunikacji miejskiej i ulgi": "види квитків міського транспорту та пільги",
+  "regionalne potrawy (kartacze, ser koryciński, sękacz, kwas chlebowy)": "регіональні страви (картачі, корицинський сир, сенкач, хлібний квас)"
+ },
+ "vocab": [
+  {
+   "pl": "kasa biletowa",
+   "uk": "квиткова каса",
+   "note": "[ка́са білето́ва]"
+  },
+  {
+   "pl": "bilet miesięczny",
+   "uk": "місячний проїзний",
+   "note": "[бі́лет мєшє́нчни]"
+  },
+  {
+   "pl": "legitymacja",
+   "uk": "посвідчення (учнівське, студентське)",
+   "note": "дає право на {{bilet ulgowy}}; [леґітима́ц’я]"
+  },
+  {
+   "pl": "karta płatnicza",
+   "uk": "платіжна картка",
+   "note": "[ка́рта пўатні́ча]"
+  },
+  {
+   "pl": "zbliżeniowo",
+   "uk": "безконтактно",
+   "note": "{{płacić zbliżeniowo}}; [збліженьо́во]"
+  },
+  {
+   "pl": "potwierdzenie",
+   "uk": "підтвердження, квитанція",
+   "note": "с.р.; [потфєрдзе́нє]"
+  },
+  {
+   "pl": "faktura",
+   "uk": "рахунок-фактура",
+   "note": "{{Poproszę fakturę.}}; [факту́ра]"
+  },
+  {
+   "pl": "odjeżdżać",
+   "uk": "від’їжджати, відправлятися",
+   "note": "{{autobus odjeżdża o ósmej}}; [од’є́жджачь]"
+  },
+  {
+   "pl": "odjazd",
+   "uk": "відправлення",
+   "note": "ч.р.; прибуття — {{przyjazd}}; [о́д’яст]"
+  },
+  {
+   "pl": "stanowisko",
+   "uk": "платформа (на автовокзалі); посада",
+   "note": "с.р.; [станові́ско]"
+  },
+  {
+   "pl": "podróż",
+   "uk": "подорож",
+   "note": "ж.р.; [по́друш]"
+  },
+  {
+   "pl": "rozkład jazdy",
+   "uk": "розклад руху",
+   "note": "[ро́скўат я́зди]"
+  },
+  {
+   "pl": "konto",
+   "uk": "рахунок (у банку); обліковий запис",
+   "note": "с.р.; [ко́нто]"
+  },
+  {
+   "pl": "załatwić",
+   "uk": "залагодити, владнати (справу)",
+   "note": "{{załatwię, załatwisz}}; [заўа́тфічь]"
+  },
+  {
+   "pl": "sprawa",
+   "uk": "справа",
+   "note": "{{mam sprawę do załatwienia}}; [спра́ва]"
+  },
+  {
+   "pl": "zameldować się",
+   "uk": "зареєструвати місце проживання",
+   "note": "{{zameldowanie}} — реєстрація проживання; [замелдо́вачь шє]"
+  },
+  {
+   "pl": "koniecznie",
+   "uk": "обов’язково",
+   "note": "[конє́чнє]"
+  },
+  {
+   "pl": "powinien",
+   "uk": "повинен",
+   "note": "{{powinienem}} (я, ч.), {{powinnam}} (я, ж.), {{powinna}} (вона); [пові́нєн]"
+  },
+  {
+   "pl": "las",
+   "uk": "ліс",
+   "note": "{{w lesie}}"
+  },
+  {
+   "pl": "jezioro",
+   "uk": "озеро",
+   "note": "{{nad jeziorem}} — на озері; [єжьо́ро]"
+  },
+  {
+   "pl": "rzeka",
+   "uk": "річка",
+   "note": "{{nad rzeką}}; [же́ка]"
+  },
+  {
+   "pl": "morze",
+   "uk": "море",
+   "note": "{{nad morzem}} — на морі; [мо́же]"
+  },
+  {
+   "pl": "zwierzę",
+   "uk": "тварина",
+   "note": "с.р.; мн. {{zwierzęta}}; [звє́же]"
+  },
+  {
+   "pl": "drzewo",
+   "uk": "дерево",
+   "note": "мн. {{drzewa}}; [д-же́во]"
+  },
+  {
+   "pl": "kwiat",
+   "uk": "квітка",
+   "note": "ч.р.; мн. {{kwiaty}}; [кфят]"
+  },
+  {
+   "pl": "wolno",
+   "uk": "можна, дозволено; повільно",
+   "note": "{{nie wolno}} — не можна; хибний друг: не «вільно»; [во́лно]"
+  },
+  {
+   "pl": "można",
+   "uk": "можна",
+   "note": "+ інфінітив: {{Czy można tu usiąść?}}; [мо́жна]"
+  },
+  {
+   "pl": "myśleć",
+   "uk": "думати",
+   "note": "{{myślę, myślisz}}; {{o}} + місцевий: {{myślę o tobie}}; [ми́шьлечь]"
+  },
+  {
+   "pl": "marzyć",
+   "uk": "мріяти",
+   "note": "{{marzę o wakacjach}}; [ма́жичь]"
+  },
+  {
+   "pl": "przepis",
+   "uk": "рецепт (кулінарний); правило, припис",
+   "note": "ч.р.; [пше́піс]"
+  },
+  {
+   "pl": "pokroić",
+   "uk": "порізати, нарізати",
+   "note": "{{pokroję, pokroisz}}; недок. {{kroić}}; [покро́їчь]"
+  },
+  {
+   "pl": "ugotować",
+   "uk": "зварити, приготувати",
+   "note": "{{ugotuję}}; недок. {{gotować}}; [уґото́вачь]"
+  },
+  {
+   "pl": "mąka",
+   "uk": "борошно",
+   "note": "[мо́нка]"
+  },
+  {
+   "pl": "dodać",
+   "uk": "додати",
+   "note": "{{dodam, dodasz}}; недок. {{dodawać}}; [до́дачь]"
+  },
+  {
+   "pl": "zmęczony",
+   "uk": "втомлений",
+   "note": "{{jestem zmęczona}} — про жінку; [зменчо́ни]"
+  },
+  {
+   "pl": "zadowolony",
+   "uk": "задоволений",
+   "note": "{{z}} + родовий: {{zadowolony z pracy}}; [задоволо́ни]"
+  },
+  {
+   "pl": "cieszyć się",
+   "uk": "радіти, тішитися",
+   "note": "{{cieszę się, cieszysz się}}; [чє́шичь шє]"
+  },
+  {
+   "pl": "Jak dojechać do centrum?",
+   "uk": "Як доїхати до центру?",
+   "note": "[як доє́хачь до це́нтрум]"
+  },
+  {
+   "pl": "O czym myślisz?",
+   "uk": "Про що ти думаєш?",
+   "note": "[о чим ми́шьліш]"
+  },
+  {
+   "pl": "Gotówka czy karta?",
+   "uk": "Готівка чи картка?",
+   "note": "[ґоту́фка чи ка́рта]"
+  },
+  {
+   "pl": "Zapłacę kartą.",
+   "uk": "Заплачу карткою.",
+   "note": "[запўа́це ка́ртоў]"
+  },
+  {
+   "pl": "Proszę wpisać PIN.",
+   "uk": "Введіть, будь ласка, PIN-код.",
+   "note": "[про́ше фпі́сачь пін]"
+  },
+  {
+   "pl": "O której odjeżdża autobus?",
+   "uk": "О котрій відправляється автобус?",
+   "note": "[о кту́рей од’є́жджа аўто́бус]"
+  },
+  {
+   "pl": "Damy radę!",
+   "uk": "Упораємося!",
+   "note": "{{dać radę}} — впоратися; [да́ми ра́де]"
+  },
+  {
+   "pl": "Wszystko mi jedno.",
+   "uk": "Мені все одно.",
+   "note": "[фши́стко мі є́дно]"
+  },
+  {
+   "pl": "Tu nie wolno parkować.",
+   "uk": "Тут не можна паркуватися.",
+   "note": "[ту нє во́лно парко́вачь]"
+  },
+  {
+   "pl": "Miłej podróży!",
+   "uk": "Щасливої дороги!",
+   "note": "[мі́ўей подру́жи]"
+  },
+  {
+   "pl": "Chciałbym założyć konto.",
+   "uk": "Я хотів би відкрити рахунок.",
+   "note": "жінка: {{chciałabym}}; [хчя́ўбим заўо́жичь ко́нто]"
+  },
+  {
+   "pl": "Poproszę bilet do Krakowa.",
+   "uk": "Квиток до Кракова, будь ласка.",
+   "note": "{{do}} + родовий; [попро́ше бі́лет до крако́ва]"
+  },
+  {
+   "pl": "Smutno mi.",
+   "uk": "Мені сумно.",
+   "note": "[сму́тно мі]"
+  }
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "title": "По-спортивному!",
+ "intro": "Урок про спорт і активний відпочинок: види спорту, спорядження й місця для занять, а також як описати маршрут, прочитати прайс-лист і винайняти будиночок на озері. Головна граматична тема — вид дієслова (недоконаний і доконаний) у розповіді про минуле: він працює майже як в українській, але видові пари часто утворюються інакше, тож їх треба вчити.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — На старт, увага... Руш!",
+   "sum": [
+    "Я можу розповісти про спорт: {{grać w piłkę nożną}}, {{w tenisa}}; {{jeździć na rowerze}}, {{na nartach}}; {{uprawiać sport}}.",
+    "Я можу сказати, де і як часто займаюся: {{na basenie}}, {{na boisku}}, {{na korcie}}; {{raz w tygodniu}}, {{w poniedziałki}}, {{codziennie}}.",
+    "Я можу описати маршрут: {{prosto}}, {{w lewo}}, {{w prawo}}, {{po lewej stronie}}, {{przez park}}, {{obok}} + родовий, {{aż do}} + родовий.",
+    "Я знаю, що минулий час має закінчення особи: {{biegliśmy}}, {{skręciliśmy}}, {{byliśmy}}.",
+    "Я знаю хибного друга: {{meta}} — фініш, а не «мета»."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Я люблю верхову їзду",
+   "sum": [
+    "Я можу сказати, чого хочу: {{chcę}}, {{chciałbym}} / {{chciałabym}}, {{mam ochotę na}} + знахідний.",
+    "Я можу прочитати прайс-лист: {{cennik}}, {{usługa}}, {{normalny}} / {{ulgowy}}, {{karnet}}, {{zł / osobę}}.",
+    "Я знаю різницю видів: недоконаний — процес, звичка ({{zawsze}}, {{często}}, {{przez godzinę}}); доконаний — одноразовий результат ({{wreszcie}}, {{już}}, {{nagle}}); доконані не мають теперішнього часу: {{zrobię}} — зроблю.",
+    "Я знаю видові пари: {{robić}} — {{zrobić}}, {{pisać}} — {{napisać}}, {{kupować}} — {{kupić}}, {{brać}} — {{wziąć}}, {{mówić}} — {{powiedzieć}}, {{oglądać}} — {{obejrzeć}}, {{widzieć}} — {{zobaczyć}}."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Відпочиваємо... активно!",
+   "sum": [
+    "Я можу винайняти житло: {{Chcemy wynająć domek dla sześciu osób.}} {{Czy są wolne miejsca?}} {{Czy mogę najpierw obejrzeć domek?}} {{Ile to będzie kosztować?}}",
+    "Я можу прочитати прайс-лист: {{doba}} — доба, {{bezpłatnie}} / {{gratis}} — безкоштовно, {{taniej}} — дешевше, {{rabat}} — знижка, {{wypożyczenie}} — прокат.",
+    "Я можу ввічливо звернутися до кількох людей: {{W jakim terminie chcą państwo domek?}}",
+    "Я знаю різницю: {{wynająć}} — винайняти житло; {{wypożyczyć}} — взяти напрокат річ (велосипед, байдарку).",
+    "Я знаю, що в розповіді про минуле тло і звички — недоконаний вид ({{codziennie jedliśmy lody}}), окремі події — доконаний ({{raz pojechaliśmy do parku}})."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про спорт, описати маршрут і винайняти будиночок: {{grać w}}, {{jeździć na}}; {{prosto}}, {{w lewo}}; {{wynająć domek}}.",
+    "Я знаю вид дієслова: процес і звичка — недоконаний, одноразовий результат — доконаний."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Добери назву до ілюстрації.",
+   "help": "Три моделі для видів спорту:\n• {{grać w}} + знахідний — ігри: {{grać w piłkę nożną}}, {{w koszykówkę}}, {{w siatkówkę}}. Назви деяких ігор чоловічого роду мають у знахідному **-a**: {{grać w tenisa}}, {{w golfa}}, {{w hokeja}};\n• {{jeździć na}} + місцевий — усе, на чому їздять і катаються: {{na rowerze}}, {{na nartach}}, {{na łyżwach}} (українське «кататися» — теж {{jeździć}}). Виняток: {{jeździć konno}} — верхи, без прийменника;\n• {{uprawiać}} + знахідний — займатися: {{uprawiać sport}}, {{uprawiać boks}} (українською тут орудний: займатися боксом).\nНазви ігор не схожі на українські: {{piłka nożna}} — футбол (буквально «ножний м’яч»), {{koszykówka}} — баскетбол (від {{kosz}} — кошик), {{siatkówka}} — волейбол (від {{siatka}} — сітка).\nВимова: {{łyżwach}} [ўижвах]; {{jeździć}} [єжьджічь] — обидва приголосні м’які."
+  },
+  "1/c-1-2": {
+   "title": "2. Добери назви речей до ілюстрацій.",
+   "help": "Слова цієї вправи: {{narty}} — лижі, {{łyżwy}} — ковзани, {{kask}} — шолом, {{czepek}} — шапочка для плавання, {{rower}} — велосипед, {{piłka}} — м’яч, {{rakieta tenisowa}} — тенісна ракетка.\nХибні друзі: {{piłka}} — м’яч (не «пилка»); {{buty}} — будь-яке взуття, не лише чоботи ({{buty sportowe}} — кросівки); {{rakieta}} — і ракетка, і ракета.\n{{narty}}, {{łyżwy}}, {{okularki}}, {{rękawice}} — слова в множині, як укр. «лижі, ковзани».\nВимова: {{rękawice}} [ренкавіце] — {{ę}} перед {{k}} = [ен]; {{czepek}} — тверде [ч]."
+  },
+  "1/c-1-3": {
+   "title": "3. Добери назви до визначень.",
+   "help": "{{basen}} (або {{pływalnia}}) — басейн; {{kort}} — тенісний корт; {{boisko}} — спортивний майданчик, поле; {{stok}} — схил гори, лижний спуск.\nЗі спортивними об’єктами вживають {{na}}: куди? {{na basen}}, {{na kort}}, {{na boisko}}, {{na stok}}; де? {{na basenie}}, {{na korcie}}, {{na boisku}}, {{na stoku}}.\n{{gdzie można}} + інфінітив — «де можна...»: {{Gdzie można tu pływać?}}\n{{bawić się}} — гратися, розважатися; {{w wodzie}} — у воді ({{woda}} → {{wodzie}}: d → dzi); {{w górach}} — у горах."
+  },
+  "1/c-1-4": {
+   "title": "4. Родина Россіні дуже любить займатися спортом. Доповни текст Юльки відповідними словами.",
+   "help": "Як часто: {{raz w tygodniu}} — раз на тиждень, {{trzy razy w tygodniu}} — тричі на тиждень (польською {{w}} + місцевий, а не «на»). Регулярні дні — {{w}} + знахідний множини: {{w poniedziałki}}, {{we wtorki}}, {{w środy}}, {{w piątki}} — «по понеділках, вівторках...». {{przez godzinę}} — «протягом години».\nДо пропусків підказує відмінок: після {{chodzi na}} (куди?) — знахідний: {{na basen}}, {{na lodowisko}}, {{na kort}}; на питання «де?» — місцевий: {{na boisku}}, {{na stoku}}; {{jeżdżę na}} + місцевий множини: {{na łyżwach}}, {{na nartach}}; {{grają w}} + знахідний: {{w piłkę nożną}}, {{w koszykówkę}}.\n{{jeździć}} відмінюється {{jeżdżę}}, {{jeździsz}}, {{jeździmy}}.\nСлова: {{pilnować}} — стежити, пильнувати; {{strój kąpielowy}} — купальник; {{wycieczka rowerowa}} — велопрогулянка; {{lodowisko}} — ковзанка; {{poza tym}} — крім того; {{świetnie się bawimy}} — чудово проводимо час."
+  },
+  "1/c-1-5": {
+   "title": "5. Прочитай текст ще раз і дай відповіді на запитання.",
+   "help": "Питальне слово підказує відмінок відповіді:\n• {{z kim?}} → {{z}} + орудний: {{z instruktorem}}, {{z koleżankami}};\n• {{gdzie?}} (де?) → місцевий: {{w parku}}, {{na stoku}};\n• {{w co gra?}} → {{w}} + знахідний: {{w tenisa}}, {{w koszykówkę}}.\nУ питанні 5 {{Gdzie Ludwik chodzi?}} означає «куди ходить?»: у розмовній польській {{gdzie}} часто заступає {{dokąd}}, тому відповідь стоїть у знахідному — {{na basen}}."
+  },
+  "1/c-1-6": {
+   "title": "6. Послухай розмову родини Россіні після марафону й виріши, яке речення правдиве, а яке хибне.",
+   "help": "Хибний друг: {{meta}} — фініш, а не «мета» (мета — {{cel}}): {{przybiec na metę}} — прибігти до фінішу, {{być na mecie}} — бути на фініші.\n{{ukończyć maraton}} — завершити марафон, добігти до кінця; {{dostać medal}} — отримати медаль.\n{{biegać}} — бігати (регулярно, взагалі), {{biec}} — бігти (зараз, в одному напрямку): {{codziennie biega}}, але {{biegnie trasą maratonu}}. Так само {{jeździć}} / {{jechać}}, {{chodzić}} / {{iść}} — як в українській.\n{{biegnie trasą}} — «біжить маршрутом»: орудний шляху без прийменника.\n{{zimą}} — узимку (орудний від {{zima}}); так само {{latem}} — улітку."
+  },
+  "1/c-1-7": {
+   "title": "7. Кейт записала, яким маршрутом вони бігли під час марафону. Розташуй текст у правильному порядку.",
+   "help": "Слова для маршруту — вони ж знадобляться, коли питатимеш дорогу: {{prosto}} — прямо, {{w lewo}} — ліворуч, {{w prawo}} — праворуч, {{skręcić}} — повернути, {{po lewej stronie}} / {{po prawej stronie}} — зліва / справа, {{obok}} — біля, повз, {{przez}} — через, {{aż do}} — аж до, {{z daleka}} — здалеку.\nМинулий час має особові закінчення, тому {{my}} не потрібне: {{biegliśmy}} — ми бігли, {{skręciliśmy}} — ми повернули, {{byliśmy}} — ми були. У формах на {{-liśmy}} наголос падає на третій склад від кінця: у {{biegliśmy}} — на «bie», у {{skręciliśmy}} — на «ci».\nЩоб скласти текст, шукай «шви»: кінець одного шматка має граматично продовжуватися початком іншого ({{Teatr Stary w}} + {{Lublinie}}; {{ulicą Krakowskie}} + {{Przedmieście}}). Починається текст зі слів {{Maraton zaczął się}}.\nСлова: {{rynek}} — головна площа міста; {{zamek}} — замок; {{kościół}} — костел, церква; {{ogród}} — сад."
+  },
+  "1/c-1-8": {
+   "title": "8. Виріши, який прийменник підходить: w/po/na/do/obok/przez",
+   "help": "Прийменник залежить від слова після пропуску:\n• {{w}} + місцевий — де: {{w Parku Saskim}}, {{w Lublinie}}; {{w}} + знахідний — напрямок повороту: {{w lewo}}, {{w prawo}}, {{skręcić w ulicę Jezuicką}};\n• {{po}} + місцевий: {{po lewej stronie}}, {{po prawej stronie}} (з лівого / правого боку) і рух у межах території: {{kółko po parku}};\n• {{na}} + місцевий: {{na starcie}}, {{na mecie}};\n• {{przez}} + знахідний — через: {{przez park}}, {{przez Rynek}};\n• {{do}} + родовий — до: {{aż do Krakowskiego Przedmieścia}}, {{do Ogrodu Saskiego}};\n• {{obok}} + родовий — повз, біля: {{obok Placu Litewskiego}}.\nВідмінності від української: «повернути на вулицю» — {{skręcić w ulicę}}; «зліва, ліворуч» як місце — {{po lewej stronie}}, а як напрямок — {{w lewo}}.\nПрийменник треба вписати самостійно, малими літерами."
+  },
+  "2/c-2-0a": {
+   "title": "ГРАМАТИКА",
+   "help": "Вид дієслова в польській працює так само, як в українській, тож тут можна довіряти мовному чуттю: {{czytałam}} — читала (процес), {{przeczytałam}} — прочитала (результат).\n• **Недоконаний** ({{niedokonany}}): процес, повторення, тривалість — {{Często jeżdżę tramwajem.}} {{Cały dzień czytałam.}} Має три часи: {{czytam}} — {{czytałam}} — {{będę czytać}}.\n• **Доконаний** ({{dokonany}}): одноразова завершена дія — {{Wreszcie przeczytałam.}} {{Nagle zadzwonił telefon.}} Теперішнього часу не має: {{przeczytam}} — це вже майбутнє, «прочитаю».\nДе чуття підводить: префікси в парах не завжди збігаються з українськими ({{robić}} — {{zrobić}}, {{jeść}} — {{zjeść}}, {{pić}} — {{wypić}}), тому пари треба вчити.\nУ минулому часі жінка каже {{czytałam}}, {{skończyłam}}, чоловік — {{czytałem}}, {{skończyłem}}.\nУ тексті правила друкарська помилка в латинському терміні: правильно «imperfectum»."
+  },
+  "2/c-2-1": {
+   "title": "1. Заповни таблицю.",
+   "help": "Три способи утворити пару (ліворуч недоконане, праворуч доконане):\n• A. префікс: {{czytać}} — {{przeczytać}}, {{pisać}} — {{napisać}}, {{robić}} — {{zrobić}};\n• B. зміна основи: {{dawać}} — {{dać}}, {{kupować}} — {{kupić}}; довша форма з -wa- чи -yka- недоконана, як в укр. «давати — дати»;\n• C. зовсім різні слова: {{brać}} — {{wziąć}}, {{mówić}} — {{powiedzieć}}.\nПастки для українця — префікс не той, що в українській: «зробити» — {{zrobić}}, «з’їсти» — {{zjeść}}, «випити» — {{wypić}}, «помитися» — {{umyć się}}, «піти» — {{pójść}}.\nГрупу C треба просто запам’ятати: «сказати» — {{powiedzieć}} (а {{mówić}} — говорити, казати); «подивитися фільм» — {{obejrzeć}}; «побачити» — {{zobaczyć}}; «взяти» — {{wziąć}} (майбутній час: {{wezmę}}, {{weźmiesz}}).\n{{się}} у парі зберігається й пишеться окремо: {{uczyć się}} — {{nauczyć się}}."
+  },
+  "2/c-2-2": {
+   "title": "2. Прочитай фрагмент щоденника дідуся Кейт і познач недоконані дієслова.",
+   "help": "Шукай дієслова, що називають звичку, процес або стан у минулому, — українською вони теж будуть недоконаними: {{lubiłem}} — любив, {{chciałem}} — хотів, {{jeździłem}} — їздив, {{czyściłem}} — чистив, {{dawałem}} — давав, {{zarabiałem}} — заробляв, {{trenowałem}} — тренувався. Слова-сигнали в тексті: {{zawsze}}, {{codziennie}}, {{przez godzinę}}, {{przez cały czas}}.\n{{być}}, {{mieć}}, {{móc}} теж недоконані: {{byłem}}, {{miałem}}, {{mogłem}}.\nХибний друг: {{zawody}} — змагання, а не «заводи» (завод — {{fabryka}}).\nСлова: {{stadnina}} — кінний завод; {{dopiero}} — лише, щойно; {{jako mały chłopiec}} — ще малим хлопцем; {{dawałem im jeść}} — давав їм їсти; {{na udział}} — на участь; {{zdenerwowany}} — схвильований, знервований.\nДідусь пише про себе, тому форми чоловічі: {{lubiłem}}, {{jeździłem}}; жінка написала б {{lubiłam}}, {{jeździłam}}."
+  },
+  "2/c-2-3": {
+   "title": "3. Тепер прочитай фрагмент щоденника дідуся Кейт і познач доконані дієслова.",
+   "help": "Тепер шукай одноразові завершені дії — кроки, що рухають історію вперед: {{zacząłem}} — почав, {{skończyłem}} — закінчив, {{zdecydowałem}} — вирішив, {{zapisałem się}} — записався, {{wygraliśmy}} — ми виграли.\nПорівняй пару в самому тексті: {{zarabiałem pieniądze}} (заробляв — процес) → {{zarobiłem potrzebną sumę}} (заробив — результат).\nЧастий сигнал доконаного виду — {{kiedy}} + завершена подія: {{Kiedy skończyłem szkołę, zdecydowałem...}}\n{{będę robił}} — майбутній час недоконаного дієслова («робитиму»), до доконаних не належить.\nВимова: {{zacząłem}} [зачоўем] — {{ą}} перед {{ł}} звучить як чисте [о]; у {{wygraliśmy}} наголос на «gra»."
+  },
+  "2/c-2-4": {
+   "title": "4. Виріши, яка форма правильна.",
+   "help": "Перевіряй себе українською — вид збігається:\n• {{codziennie}}, {{cały wieczór}}, {{cały dzień}}, {{nigdy}} → недоконаний: «щодня читала» — {{czytałam}}, «увесь день працювали» — {{pracowałyśmy}};\n• одна подія з результатом → доконаний: «учора зробила» — {{zrobiłam}}, «уже написав» — {{napisał}};\n• після {{musisz}}, {{musimy}} про одну конкретну справу — доконаний інфінітив: {{zrobić}}, {{napisać}}.\nХибні друзі: {{telefon}} — це й дзвінок ({{czekać na telefon}} — чекати на дзвінок); {{działać}} — працювати (про техніку: {{komputer działa}}); {{studia}} — навчання у виші (слово в множині).\n{{-łyśmy}} — «ми» для жіночої компанії ({{byłyśmy}}), {{-liśmy}} — якщо є хоч один чоловік ({{byliśmy}}). {{w zeszłym tygodniu}} — минулого тижня."
+  },
+  "2/c-2-5": {
+   "title": "5. Доповни текст словами з рамки.",
+   "help": "Деякі слова в рамці відрізняються лише видом ({{przyjechał}} / {{przyjeżdżał}}, {{odwiedził}} / {{odwiedzał}}) — вибирай за змістом: одна подія ({{pierwszy raz}}, названий рік) → доконаний; повторення чи тривалість ({{zawsze}}, {{raz w roku}}, {{często}}) → недоконаний.\nДивись на рід і число підмета: група, де є чоловіки, → {{-li}} ({{rodzice byli}}), а діти, жінки, тварини й речі → {{-ły}} ({{dzieci były}}).\n{{zakochać się w}} + місцевий: {{zakochał się w Annie}} (українською «в Анну» — знахідний).\nХибні друзі: {{rodzice}} — батьки (родичі — {{krewni}}); {{dziadkowie}} — дідусь і бабуся разом: {{odwiedzić dziadków}}; {{ślub}} — шлюб, вінчання (церемонія; весільна забава — {{wesele}}); {{studia}} — навчання в університеті.\nВ оригіналі герой у першому реченні названий John, а далі Piter — це одна людина."
+  },
+  "2/c-2-6": {
+   "title": "6. Вибери правильну форму.",
+   "help": "Сигнали: {{przez dwie godziny}}, {{regularnie}}, {{zawsze}} → недоконаний; {{wreszcie}}, {{wczoraj}} + одна подія, {{do końca}} → доконаний.\nФорма теперішнього часу від доконаного дієслова означає майбутнє: {{piszę}} — пишу, {{napiszę}} — напишу; тому про звичку зі словом {{zawsze}} доконаний вид неможливий.\nКоли дії взагалі не було («не робили нічого цікавого»), уживають недоконаний — як в українській.\nЗакінчення «ти» в минулому часі: {{-łeś}} — до чоловіка ({{byłeś}}), {{-łaś}} — до жінки ({{byłaś}}).\nПісля заперечення знахідний змінюється на родовий: {{piję kawę}} → {{nie piję kawy}}. {{przeprowadzać się}} — переїжджати на нове житло; {{urodziny}} — день народження (слово в множині)."
+  },
+  "2/c-2-7a": {
+   "title": "На кінному заводі",
+   "help": "Три способи сказати, чого хочеш:\n• {{chcę}} + інфінітив — «хочу», прямо: {{Chcę jeździć konno.}}\n• {{chciałbym}} (чоловік) / {{chciałabym}} (жінка) + інфінітив — «я хотів би / хотіла б»: так варто говорити в магазині чи установі;\n• {{mam ochotę na}} + знахідний — «мені хочеться»: {{Mam ochotę na przejażdżkę}}, {{na kawę}}.\n{{Mogę?}} — «Можна?» (буквально «можу?»).\n{{zobaczyć}} — побачити, {{obejrzeć}} — оглянути, роздивитися: обидва доконані. {{o twoim dziadku}} — {{o}} + місцевий. {{przejażdżka bryczką}} — прогулянка бричкою: орудний, як в українській.\nВимова: {{przejażdżkę}} [пшеяшчке] — {{żdż}} перед {{k}} оглушується; у {{chciałabym}} наголос на «ła»."
+  },
+  "2/c-2-7": {
+   "title": "7. Прочитай пропозицію та прайс-лист кінного заводу й дай відповіді на запитання.",
+   "help": "Слова прайс-листа, які трапляються всюди: {{cennik}} — прайс-лист; {{usługa}} — послуга; {{zwiedzanie z przewodnikiem}} — екскурсія з екскурсоводом; {{na zgłoszenie}} — за попередньою заявкою; {{zamówiony wcześniej}} — замовлений заздалегідь; {{karnet}} — абонемент; {{dorośli}} — дорослі; {{wyłącznie}} — виключно; {{ok.}} = {{około}} — близько; {{godz.}} = {{godzina}}; {{zł / osobę}} — злотих з особи.\nХибний друг: {{pamiątki}} — сувеніри ({{sklep z pamiątkami}}), а історичні пам’ятки — {{zabytki}}.\nВідповіді вписуй коротко, як у таблиці: ціну — цифрами зі скороченням {{zł}}; після {{przy}} («біля») потрібен місцевий відмінок: {{przy sklepie}}; на питання {{Jak długo trwa?}} відповідай знахідним: {{godzinę}}, {{30 minut}}.\n{{Ile zapłaci?}} — «скільки заплатить?»: майбутній час доконаного {{zapłacić}}. {{pokaz koni}} у питанні — те саме, що {{prezentacja koni}} у таблиці."
+  },
+  "3/c-3-1": {
+   "title": "1. Прочитай оголошення й познач, правда це чи неправда.",
+   "help": "Слова з оголошення-картинки: {{cennik}} — прайс-лист; {{czas pobytu}} — тривалість перебування; {{doba}} — доба (24 години); {{cena od poniedziałku do piątku}} — ціна з понеділка до п’ятниці; {{domek 6-osobowy}} — будиночок на 6 осіб; {{pokój}} — кімната; {{dzieci do 3 lat: bezpłatnie}} — діти до 3 років безкоштовно; {{pobyt dłużej niż 7 dni: 10% taniej}} — перебування понад 7 днів на 10% дешевше; {{wypożyczenie}} — прокат; {{rower wodny}} — водний велосипед; {{kajak}} — байдарка.\n{{wynająć}} — винайняти житло ({{wynajmę}}, {{wynajmie}}); {{wypożyczyć}} — взяти напрокат річ.\n{{Jeśli..., to...}} — «якщо..., то...»; {{więc}} — тож, отже.\nЦіна в таблиці — за одну добу, окремо для буднів і вихідних; стоянка — теж за добу, прокат — за годину. Рахуй: кількість × ціна."
+  },
+  "3/c-3-2": {
+   "title": "2. Кейт і Людвік вирішили, що винаймуть будиночок. Встав пропущені слова.",
+   "help": "Діалог-зразок для оренди житла чи бронювання. Слова в рамці вже стоять у потрібній формі — добирай за змістом і за словом перед пропуском:\n• після {{z}} («із чим?») — орудний: {{pokój z balkonem}};\n• після {{do}} — родовий: {{do hotelu}}; {{od… do…}} теж із родовим: {{od poniedziałku do piątku}};\n• {{życzyć}} + родовий: {{życzę dobrego dnia}};\n• після {{czy mogę}}, {{będzie}} — інфінітив.\nХибний друг: {{termin}} — це дата, строк, призначений час (зокрема запис до лікаря чи в установу), а не слово-поняття.\n{{państwo}} — ввічливе звертання до пари чи групи, з дієсловом у 3-й особі множини: {{chcą państwo}}, {{zostają państwo}}.\nСлова: {{wynająć}} — винайняти; {{łazienka}} — ванна кімната; {{łóżko piętrowe}} — двоярусне ліжко; {{uregulować rachunek}} — офіційне «сплатити рахунок»; {{rabat}} — знижка; {{pobyt}} — перебування."
+  },
+  "3/c-3-3": {
+   "title": "3. Прочитай діалог ще раз і дай відповіді на запитання.",
+   "help": "Відповіді короткі: числа пиши цифрами, час — так, як у діалозі, з крапкою.\n{{przed}} + орудний — «до, перед» (про час): {{przed dwunastą}} — до дванадцятої.\n{{Ile pokoi?}} — після {{ile}} родовий множини: {{pokój}} → {{pokoi}}. Порахуй усі кімнати — і внизу, і нагорі.\n{{Co widać?}} — «Що видно?»: {{widać}} не змінюється, як укр. «видно»; відповідь — іменник у називному.\nОстання відповідь стоїть після {{w}}, тобто в місцевому: у діалозі було {{do biura}} (родовий), а тут потрібна форма на -rze, як {{jezioro}} → {{w jeziorze}}."
+  },
+  "3/c-3-4": {
+   "title": "4. Послухай, про що вони розмовляють, і добери ілюстрацію до діалогу.",
+   "help": "Одна ілюстрація зайва — до неї діалогу немає. Що зображено на малюнках: {{ognisko}} — багаття, {{kiełbaski}} — ковбаски, {{gitara}}; {{rowery}} на березі; {{siatkówka}}; {{rower wodny}}; оплата прокату — {{wypożyczalnia}}.\nЗверни увагу на два значення {{grać}}: {{grać w siatkówkę}} — у гру ({{w}} + знахідний), {{grać na gitarze}} — на інструменті ({{na}} + місцевий).\nСлухай ключові іменники й дієслова — цього досить, щоб упізнати ситуацію; розуміти кожне слово не обов’язково."
+  },
+  "3/c-3-5": {
+   "title": "5. Доповни діалог словами з рамки.",
+   "help": "Спершу визнач, хто діє, — закінчення минулого часу показують особу й рід:\n• я: {{-łem}} (чоловік) / {{-łam}} (жінка): {{robiłem}}, {{robiłam}};\n• ти: {{-łeś}} / {{-łaś}};\n• він / вона: {{-ł}} / {{-ła}};\n• ми: {{-liśmy}} / {{-łyśmy}}; вони: {{-li}} / {{-ły}}.\nПотім — вид: {{codziennie}}, {{dużo}}, {{nigdy nie}} → недоконаний (процес, повторення); {{raz}}, {{wtedy}}, {{na koniec pobytu}} → доконаний (одна подія, результат). У рамці є видова пара {{zwiedzić}} / {{zwiedzać}}: «оглянув усе місто» — результат, «оглядали пам’ятки» — процес.\nХибні друзі: {{przewodnik}} — путівник і екскурсовод (провідник у вагоні — {{konduktor}}); {{zabytki}} — історичні пам’ятки; {{uzdrowisko}} — курорт, оздоровниця; {{lody}} — морозиво.\nПісля {{nazywać}} і {{być}} — орудний, як в українській («називають перлиною», «будеш екскурсоводом»)."
+  },
+  "3/c-3-6": {
+   "title": "6. Вибери з тексту недоконані й доконані дієслова.",
+   "help": "Простий тест: переклади дієслово українською — вид буде той самий. {{zwiedzaliśmy}} — оглядали (недоконане), {{zwiedziłem}} — оглянув (доконане); {{zabierali}} — брали з собою, {{zabrała}} — взяла.\nУсі форми {{być}} ({{byłem}}, {{było}}, {{były}}, {{byliśmy}}, {{jest}}, {{będziesz}}) і форми теперішнього часу ({{wiesz}}, {{nazywają}}) — недоконані: доконане дієслово теперішнього часу не має.\nПрефікс часто робить дієслово доконаним ({{jechać}} → {{pojechać}}, {{przyjechać}}), але не завжди: {{opowiadać}}, {{zabierać}}, {{zwiedzać}} мають префікс і лишаються недоконаними — їх видає суфікс -a- після основи (порівняй {{zabrać}} — {{zabierać}})."
+  },
+  "4/umiem": {
+   "title": "Це я вмію!",
+   "help": "Перевір себе вголос:\n• назви три види спорту з дієсловом і місцем: {{Gram w siatkówkę na boisku.}} {{Jeżdżę na rowerze.}} {{Pływam na basenie.}};\n• розкажи про вчора, чергуючи види: {{Cały wieczór czytałem książkę i wreszcie ją przeczytałem.}} (жінка: {{czytałam}}, {{przeczytałam}});\n• згадай пари: {{robić}}, {{brać}}, {{mówić}}, {{kupować}}, {{oglądać}} — яке доконане?\n• винайми будиночок: {{Chcemy wynająć domek dla czterech osób od dzisiaj do niedzieli. Ile to będzie kosztować?}}\nЯкщо пари не згадуються, повернися до таблиці у вправі 1 станції 2."
+  }
+ },
+ "tr": {
+  "Czyj to był pomysł? Ja nigdy nie biegałam w maratonie, nie wiem czy, dam radę.": "Чия це була ідея? Я ніколи не бігала марафон, не знаю, чи впораюся.",
+  "Ja też nie…nie mam dobrej kondycji.": "Я теж ні... я не в найкращій формі.",
+  "Ale marudzicie…ja biegałem w maratonach wiele razy, to świetna zabawa. Poza tym to nie jest prawdziwy maraton. Biegniemy tylko 5 kilometrów.": "Ну ви й скиглите... я бігав марафони багато разів, це чудова розвага. До того ж це не справжній марафон. Ми біжимо лише 5 кілометрів.",
+  "Nie martwcie się... będziemy trzymać się razem i na pewno dobiegniemy.": "Не хвилюйтеся... ми триматимемося разом і точно добіжимо.",
+  "Ja nie biegnę z Wami…ja chcę być pierwszy i wygrać maraton.": "Я з вами не біжу... я хочу бути першим і виграти марафон.",
+  "Ha, ha… już to widzę..": "Ха-ха... ну-ну, вже бачу...",
+  "grać w piłkę nożną": "грати у футбол",
+  "grać w koszykówkę": "грати в баскетбол",
+  "jeździć na łyżwach": "кататися на ковзанах",
+  "uprawiać boks": "займатися боксом",
+  "jeździć na rowerze": "їздити на велосипеді",
+  "jeździć konno": "їздити верхи",
+  "jeździć na nartach": "кататися на лижах",
+  "grać w tenisa": "грати в теніс",
+  "grać w siatkówkę": "грати у волейбол",
+  "buty sportowe": "кросівки (спортивне взуття)",
+  "rakieta tenisowa": "тенісна ракетка",
+  "okularki pływackie": "окуляри для плавання",
+  "rękawice bokserskie": "боксерські рукавиці",
+  "Basen/pływalnia": "Басейн (плавальня)",
+  "Miejsce, gdzie można grać w tenisa.": "Місце, де можна грати в теніс.",
+  "Miejsce, gdzie można grać w piłkę nożną, siatkówkę, koszykówkę itp.": "Місце, де можна грати у футбол, волейбол, баскетбол тощо.",
+  "Specjalne miejsce w górach, gdzie można jeździć na nartach albo na snowboardzie.": "Спеціальне місце в горах, де можна кататися на лижах або на сноуборді.",
+  "Miejsce, gdzie można pływać i bawić się w wodzie.": "Місце, де можна плавати й бавитися у воді.",
+  "Wszyscy w naszej rodzinie lubią uprawiać sport. W weekendy często jeździmy na wycieczki rowerowe.": "Усі в нашій родині люблять займатися спортом. На вихідних ми часто їздимо на велопрогулянки.",
+  "Mama pilnuje, żeby każdy miał na głowie": "Мама стежить, щоб у кожного на голові був",
+  ", a na nogach wygodne": ", а на ногах — зручні",
+  "Jeździmy do lasu albo nad jezioro, często robimy piknik. Poza tym każdy z nas uprawia inny": "Ми їздимо до лісу або на озеро, часто влаштовуємо пікнік. Крім того, кожен із нас займається іншим",
+  "Emilka trzy razy w tygodniu chodzi na": "Емілька тричі на тиждень ходить у",
+  ", tam przez godzinę pływa z instruktorem.": ", там вона годину плаває з інструктором.",
+  "Zabiera zawsze strój kąpielowy,": "Вона завжди бере з собою купальник,",
+  "i okularki pływackie. Antek w poniedziałki, środy": "та окуляри для плавання. Антек по понеділках, середах",
+  "i czwartki biega w parku, a w piątki spotyka się na": "і четвергах бігає в парку, а по п’ятницях зустрічається на",
+  "z kolegami i grają w": "з приятелями, і вони грають у",
+  "Ja we wtorki i piątki chodzę na aerobik, a w środy na": "Я по вівторках і п’ятницях ходжу на аеробіку, а по середах — на",
+  "i tam z koleżankami jeżdżę na": "і там із подругами катаюся на",
+  "Mama też chodzi na aerobik, a poza tym raz w tygodniu gra w tenisa z koleżanką z pracy.": "Мама теж ходить на аеробіку, а крім того, раз на тиждень грає в теніс із колегою з роботи.",
+  "zabiera wygodne buty i": "вона бере зручне взуття та",
+  ". Tata raz w tygodniu chodzi na": ". Тато раз на тиждень ходить у",
+  "basen i": "басейн і",
+  "przez dwie godziny. Poza tym we wtorki wieczorem gra z kolegami w": "дві години. Крім того, по вівторках увечері він грає з приятелями в",
+  "Zimą cała nasza rodzina lubi spędzać czas na": "Узимку вся наша родина любить проводити час на",
+  ". Jeździmy na": ". Ми катаємося на",
+  "i na snowboardzie i świetnie się bawimy.": "і на сноуборді й чудово розважаємося.",
+  "rakietę tenisową": "тенісну ракетку",
+  "piłkę nożną": "футбол",
+  "0. Jaki sport uprawiają wszyscy w rodzinie Rossini raz w tygodniu? Wszyscy jeżdżą na": "0. Яким спортом раз на тиждень займаються всі в родині Россіні? Усі їздять на",
+  "1. Z kim Emilka pływa trzy razy w tygodniu? Z": "1. З ким Емілька плаває тричі на тиждень? З",
+  "2. Gdzie Antek biega trzy razy w tygodniu? W": "2. Де Антек бігає тричі на тиждень? У",
+  "3. Z kim Julka jeździ na łyżwach? Z": "3. З ким Юлька катається на ковзанах? З",
+  "4. W co Kate gra raz w tygodniu? W": "4. У що Кейт грає раз на тиждень? У",
+  "5. Gdzie Ludwik chodzi raz w tygodniu? Na": "5. Куди Людвік ходить раз на тиждень? У",
+  "6. W co Ludwik gra z kolegami? W": "6. У що Людвік грає з приятелями? У",
+  "7. Gdzie rodzina Rossini jeździ na nartach i na snowboardzie? Na": "7. Де родина Россіні катається на лижах і на сноуборді? На",
+  "0. Cała rodzina Rossini ukończyła maraton.": "0. Уся родина Россіні завершила марафон.",
+  "1. Antek przybiegł na metę pierwszy i dostał medal.": "1. Антек прибіг до фінішу першим і отримав медаль.",
+  "2. Antek codziennie biega kilka kilometrów.": "2. Антек щодня бігає кілька кілометрів.",
+  "3. Julka, Emilka i Antek lubią jeździć na rowerze.": "3. Юлька, Емілька й Антек люблять їздити на велосипеді.",
+  "4. Dziewczyny lubią zimą jeździć na łyżwach.": "4. Дівчата люблять узимку кататися на ковзанах.",
+  "5. Julka i Emilka świetnie jeżdżą na nartach.": "5. Юлька й Емілька чудово катаються на лижах.",
+  "6. Emilka bardzo dobrze jeździ na snowboardzie.": "6. Емілька дуже добре катається на сноуборді.",
+  "7. Mama jeszcze raz biegnie trasą maratonu.": "7. Мама ще раз біжить маршрутом марафону.",
+  "prosto i w lewo. I tak zrobiliśmy koło po parku i znowu byliśmy na starcie. Potem skręciliśmy w prawo": "прямо й ліворуч. Так ми зробили коло парком і знову були на старті. Потім ми повернули праворуч",
+  "Lublinie. Potem skręciliśmy w lewo i biegliśmy przez Rynek. Widzieliśmy też z daleka": "Любліні. Потім ми повернули ліворуч і бігли через Ринок. Здалеку ми бачили також",
+  "Zamek Lubelski. Potem znowu biegliśmy obok Placu Litewskiego, ale tym razem był": "Люблінський замок. Потім ми знову бігли повз Литовську площу, але цього разу вона була",
+  "Potem skręciliśmy w prawo w ulicę Jezuicką i po lewej stronie mieliśmy Teatr Stary w": "Потім ми повернули праворуч на вулицю Єзуїтську, і ліворуч від нас був Старий театр у",
+  "Przedmieście, po lewej stronie był Plac Litewski, a trochę dalej, też po lewej stronie, Kościół św. Ducha.": "Передмістя, ліворуч була Литовська площа, а трохи далі, теж ліворуч, — костел Святого Духа.",
+  "Maraton zaczął się w Parku Saskim. Biegliśmy prosto, potem w lewo, znowu": "Марафон почався в Саському парку. Ми бігли прямо, потім ліворуч, знову",
+  "skręciliśmy w lewo, biegliśmy prosto i już byliśmy na mecie.": "повернули ліворуч, бігли прямо — і ось ми вже на фініші.",
+  "po prawej stronie. Ulicą Krakowskie Przedmieście dobiegliśmy do Ogrodu Saskiego,": "праворуч. Вулицею Краківське Передмістя ми добігли до Саського саду,",
+  "i biegliśmy prosto przez park, aż do Krakowskiego Przedmieścia. Następnie biegliśmy prosto ulicą Krakowskie": "і бігли прямо через парк аж до Краківського Передмістя. Далі ми бігли прямо вулицею Краківське",
+  "Maraton zaczął się": "Марафон почався",
+  "Parku Saskim. Biegliśmy prosto, potem": "Саському парку. Ми бігли прямо, потім",
+  "lewo, znowu prosto i": "ліворуч, знову прямо й",
+  "lewo. I tak zrobiliśmy kółko": "ліворуч. Так ми зробили коло",
+  "parku i znowu byliśmy": "парком і знову були",
+  "starcie. Potem skręciliśmy": "старті. Потім ми повернули",
+  "prawo i biegliśmy prosto": "праворуч і бігли прямо",
+  "park, aż": "парк, аж",
+  "Krakowskiego Przedmieścia. Następnie biegliśmy prosto ulicą Krakowskie Przedmieście,": "Краківського Передмістя. Далі ми бігли прямо вулицею Краківське Передмістя,",
+  "lewej stronie był Plac Litewski, a trochę dalej, też po lewej stronie, Kościół św. Ducha. Potem skręciliśmy": "лівому боці була Литовська площа, а трохи далі, теж ліворуч, — костел Святого Духа. Потім ми повернули",
+  "ulicę Jezuicką i": "вулицю Єзуїтську, і",
+  "lewej stronie mieliśmy Teatr Stary": "лівому боці від нас був Старий театр",
+  "Lublinie. Potem skręciliśmy": "Любліні. Потім ми повернули",
+  "lewo i biegliśmy": "ліворуч і бігли",
+  "Rynek. Widzieliśmy też z daleka Zamek Lubelski. Potem znowu biegliśmy": "Ринок. Здалеку ми бачили також Люблінський замок. Потім ми знову бігли",
+  "Placu Litewskiego, ale tym razem był": "Литовської площі, але цього разу вона була",
+  "prawej stronie. Ulicą Krakowskie Przedmieście dobiegliśmy": "правому боці. Вулицею Краківське Передмістя ми добігли",
+  "Ogrodu Saskiego, skręciliśmy": "Саського саду, повернули",
+  "lewo, biegliśmy prosto i już byliśmy": "ліворуч, бігли прямо — і ось ми вже",
+  "Ale piękne te konie.": "Які ж гарні ці коні.",
+  "Naprawdę fantastyczne. To był świetny pomysł, żeby tu przyjechać.": "Справді фантастичні. Це була чудова ідея — приїхати сюди.",
+  "Mamo, mówiłaś, że twój dziadek trenował jazdę konną.": "Мамо, ти казала, що твій дідусь займався верховою їздою.",
+  "Tak, wygrał nawet jeden z konkursów, które odbywały się tu, w Janowie Podlaskim. Tutaj jest wszystko opisane.": "Так, він навіть виграв один із конкурсів, які відбувалися тут, у Янові-Підляському. Тут усе описано.",
+  "Czasowniki w języku polskim mogą mieć aspekt": "Дієслова в польській мові можуть мати вид",
+  "niedokonany (impreferctum)": "недоконаний (імперфектив)",
+  "dokonany (perfectum).": "доконаний (перфектив).",
+  "Czasowniki w aspekcie": "Дієслова у виді",
+  "informują o:": "повідомляють про:",
+  "- czynności, która właśnie trwa,": "- дію, яка саме триває,",
+  "- czynności, która regularnie się powtarza,": "- дію, яка регулярно повторюється,",
+  "- czynności, która się nie skończyła.": "- дію, яка не закінчилася.",
+  "Słowa, które sugerują użycie czasowników niedokonanych, to m.in.:": "Слова, які підказують, що потрібне недоконане дієслово, — це зокрема:",
+  "zawsze, czasami, często, zwykle, rzadko, nigdy, od czasu do czasu": "завжди, іноді, часто, зазвичай, рідко, ніколи, час від часу",
+  "Zawsze czytam książkę wieczorem.": "Я завжди читаю книжку ввечері.",
+  "Czasami chodzę na spacer sama.": "Іноді я ходжу на прогулянку сама.",
+  "Często jeżdżę tramwajem do pracy.": "Я часто їжджу трамваєм на роботу.",
+  "Zwykle jem obiad z mężem.": "Зазвичай я обідаю з чоловіком.",
+  "Rzadko oglądam telewizję.": "Я рідко дивлюся телевізор.",
+  "Nigdy nie piję ciepłego mleka.": "Я ніколи не п’ю теплого молока.",
+  "Od czasu do czasu spotykam się z koleżankami.": "Час від часу я зустрічаюся з подругами.",
+  "Czasowniki w": "Дієслова в",
+  "aspekcie dokonanym": "доконаному виді",
+  "- czynności jednorazowej,": "- одноразову дію,",
+  "- czynności, która się zakończyła.": "- дію, яка завершилася.",
+  "Słowa, które sugerują użycie czasowników dokonanych, to m.in.:": "Слова, які підказують, що потрібне доконане дієслово, — це зокрема:",
+  "wreszcie, już, nagle.": "нарешті, вже, раптом.",
+  "Cały dzień czytałam książkę i wreszcie przeczytałam.": "Я цілий день читала книжку й нарешті прочитала.",
+  "Już skończyłam pracę, teraz mam wolne.": "Я вже закінчила роботу, тепер я вільна.",
+  "Oglądałam film i nagle zadzwonił telefon.": "Я дивилася фільм, і раптом задзвонив телефон.",
+  "A. Dodawanie prefixu": "A. Додавання префікса",
+  "NIEDOKONANY (IMPERFECTUM)": "НЕДОКОНАНИЙ (ІМПЕРФЕКТИВ)",
+  "DOKONANY (PERFECTUM)": "ДОКОНАНИЙ (ПЕРФЕКТИВ)",
+  "myć się": "митися",
+  "uczyć się": "вчитися",
+  "umyć się": "помитися",
+  "nauczyć się": "навчитися",
+  "B. Zmiana tematu czasownika.": "B. Зміна основи дієслова.",
+  "spotkać się": "зустрітися",
+  "ubrać się": "одягнутися",
+  "spotykać się": "зустрічатися",
+  "ubierać się": "одягатися",
+  "C. Inny temat czasownika.": "C. Інша основа дієслова.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "Stadnina, czyścić, dopiero, zarabiać, potrzebna, konkurs, oczywiście, zadowolony, wygrać, zawody": "кінний завод, чистити, лише (щойно), заробляти, потрібна, конкурс, звісно, задоволений, виграти, змагання",
+  "0. W zeszłym tygodniu codziennie": "0. Минулого тижня я щодня",
+  "o siódmej rano. 1. Wczoraj": "о сьомій ранку. 1. Учора я",
+  "nowy komputer. Świetnie działa. 2. Cały wieczór": "новий комп’ютер. Він чудово працює. 2. Увесь вечір ми",
+  "filmy. 3. Musisz": "фільми. 3. Ти мусиш",
+  "tę książkę, jest bardzo interesująca. 4.": "цю книжку, вона дуже цікава. 4.",
+  "na twój telefon cały dzień. 5. Jeszcze nie": "на твій дзвінок цілий день. 5. Він іще не",
+  "jakie studia wybierze. 6. Nigdy nie": "яке навчання обере. 6. Я ніколи не",
+  "soku ananasowego. 7. Musimy": "ананасового соку. 7. Нам треба",
+  "o tej sytuacji.": "про цю ситуацію.",
+  "John pierwszy raz": "Джон уперше",
+  "do Polski, kiedy miał trzy lata. Wtedy pierwszy raz": "до Польщі, коли йому було три роки. Тоді він уперше",
+  "swoich dziadków w Gdyni. Rodzice Pitera": "своїх дідуся й бабусю в Гдині. Батьки Пітера",
+  "do USA zaraz po ślubie.": "до США одразу після весілля.",
+  "w Chicago, tam pracowali, poznali nowych znajomych i": "в Чикаго, там працювали, познайомилися з новими людьми й",
+  "zostać na dłużej.": "залишитися надовше.",
+  "Po pięciu latach": "Через п’ять років",
+  "Piter, ale mama mówiła do niego Piotruś. W przedszkolu i szkole": "Пітер, але мама називала його Пьотрусь. У дитсадку та школі",
+  "po angielsku, a w domu rodzice": "англійською, а вдома батьки",
+  "czasami po polsku, a czasami po": "іноді польською, а іноді",
+  "angielsku. Raz w roku Piter razem z rodzicami": "англійською. Раз на рік Пітер разом із батьками",
+  "do Polski. Zawsze": "до Польщі. Він завжди",
+  "dziadków, ale też podróżował po kraju.": "дідуся й бабусю, але також подорожував країною.",
+  "Gdańsk, Warszawę, Toruń, Wrocław,": "Гданськ, Варшаву, Торунь, Вроцлав,",
+  "Częstochowę, Lublin i Kraków. Kiedy": "Ченстохову, Люблін і Краків. Коли він",
+  "szkołę, postanowił, że nie pójdzie od razu na": "школу, то вирішив, що не піде одразу до",
+  "studia, tylko przyjedzie do Polski na kurs języka polskiego.": "університету, а приїде до Польщі на курс польської мови.",
+  "kurs w Krakowie. Uczył": "курс у Кракові. Він навчався",
+  "się bardzo intensywnie, ale dużo czasu": "дуже інтенсивно, але багато часу",
+  "też z nowymi kolegami i koleżankami.": "також із новими друзями й подругами.",
+  "tutaj Annę, która też miała polską rodzinę, a": "тут Анну, яка теж мала польську родину, а",
+  "w Australii. Piter": "в Австралії. Пітер",
+  "w Annie i nie chciał wracać do USA.": "в Анну й не хотів повертатися до США.",
+  "zakochał się": "закохався",
+  "urodził się": "народився",
+  "0. Ewa wczoraj przez dwie godziny": "0. Ева вчора дві години",
+  "film z koleżankami. 1. Dlaczego mi nie": "фільм із подругами. 1. Чому ти мені не",
+  ", że się przeprowadzasz? 2. Anna i Ola regularnie": ", що переїжджаєш? 2. Анна й Оля регулярно",
+  "spotykają się": "зустрічаються",
+  "spotkały się": "зустрілися",
+  "w parku na spacerze. 3. Zawsze przed snem": "у парку на прогулянці. 3. Я завжди перед сном",
+  "interesującą książkę. 4. Wreszcie": "цікаву книжку. 4. Нарешті ти",
+  "list do babci. Czeka na niego bardzo długo. 5. Wczoraj": "листа бабусі. Вона чекає на нього дуже довго. 5. Учора я",
+  "Tomkowi piękny prezent na urodziny. 6. Nie": "Томекові гарний подарунок на день народження. 6. Ти не",
+  "kawy do końca. Teraz jest zimna. 7. W piątek wieczorem nie": "каву до кінця. Тепер вона холодна. 7. У п’ятницю ввечері ми не",
+  "nic interesującego.": "нічого цікавого.",
+  "Mamo, ale to wspaniała historia o twoim dziadku. Też chcę jeździć konno. Mogę?": "Мамо, яка ж це чудова історія про твого дідуся. Я теж хочу їздити верхи. Можна?",
+  "A ja chciałabym zobaczyć te wszystkie konie i obejrzeć stadninę.": "А я хотіла б побачити всіх цих коней і оглянути кінний завод.",
+  "A ja mam ochotę na przejażdżkę bryczką.": "А мені хочеться покататися бричкою.",
+  "Hmmm..dobrze, musimy to teraz wszystko dokładnie zaplanować…": "Гм... добре, тепер нам треба все це докладно спланувати...",
+  "Cennik usług turystycznych i rekreacyjnych stadniny": "Прайс-лист туристичних і рекреаційних послуг кінного заводу",
+  "Rodzaj usługi": "Вид послуги",
+  "Zwiedzanie stadniny z przewodnikiem (*)": "Екскурсія кінним заводом з екскурсоводом (*)",
+  "Początek trasy przy sklepie z pamiątkami (pierwszy budynek za bramą)": "Початок маршруту — біля сувенірної крамниці (перша будівля за брамою)",
+  "Grupa do 20 osób": "Група до 20 осіб",
+  "ok. 1 godz.": "близько 1 год",
+  "Grupa powyżej 20 osób": "Група понад 20 осіб",
+  "5 zł / osobę": "5 зл з особи",
+  "Rodzina (5 osób) - na zgłoszenie": "Родина (5 осіб) — за попередньою заявкою",
+  "Osoby indywidualne (min. 10 osób) - od 2 maja do 27 września w soboty i w niedziele o godz. 13:00": "Індивідуальні відвідувачі (щонайменше 10 осіб) — з 2 травня до 27 вересня по суботах і неділях о 13:00",
+  "(bilet ulgowy dotyczy młodzieży szkolnej i emerytów)": "(пільговий квиток — для школярів і пенсіонерів)",
+  "normalny - 10 zł / osobę": "звичайний — 10 зл з особи",
+  "ulgowy - 8 zł / osobę": "пільговий — 8 зл з особи",
+  "Prezentacja koni": "Показ коней",
+  "(prezentacja 5 koni - tylko zamówiony wcześniej)": "(показ 5 коней — лише за попереднім замовленням)",
+  "Przejażdżki wozem i bryczką": "Прогулянки возом і бричкою",
+  "Jazda wozem - dorośli (do 10 osób)": "Поїздка возом — дорослі (до 10 осіб)",
+  "Jazda wozem - dzieci (do 12 osób)": "Поїздка возом — діти (до 12 осіб)",
+  "Jazda bryczką (do 5 osób)": "Поїздка бричкою (до 5 осіб)",
+  "Jazda konna - wyłącznie z instruktorem jeździectwa": "Верхова їзда — виключно з інструктором верхової їзди",
+  "Jazda konna - krótka": "Верхова їзда — коротка",
+  "Jazda konna - długa": "Верхова їзда — довга",
+  "Karnet 10 jazd": "Абонемент на 10 занять",
+  "10 x 1 godz.": "10 × 1 год",
+  "1. Ile rodzina Rossini zapłaci za zwiedzanie stadniny z przewodnikiem?": "1. Скільки родина Россіні заплатить за екскурсію кінним заводом з екскурсоводом?",
+  "2. Gdzie zaczyna się zwiedzanie? Przy": "2. Де починається екскурсія? Біля",
+  "3. Ile kosztuje pokaz koni?": "3. Скільки коштує показ коней?",
+  "4. Jak długo trwa przejażdżka bryczką?": "4. Скільки триває прогулянка бричкою?",
+  "5. Ile maksymalnie osób może jechać bryczką?": "5. Скільки щонайбільше осіб може їхати бричкою?",
+  "6. Jak długo trwa krótsza przejażdżka na lonży?": "6. Скільки триває коротша поїздка верхи на корді?",
+  "To fajne zwiedzać miasto na rowerze.": "Класно оглядати місто на велосипеді.",
+  "Najpierw biegaliśmy w Lublinie, a teraz jeździmy w Zamościu.": "Спершу ми бігали в Любліні, а тепер їздимо в Замості.",
+  "Jestem już zmęczona, kiedy będziemy nad jeziorem?": "Я вже втомилася, коли ми будемо на озері?",
+  "Zaraz tam jedziemy.": "Зараз туди поїдемо.",
+  "wynająć, cennik, czas pobytu, bezpłatnie=gratis, wypożyczenie, rower wodny, kajak": "винайняти, прайс-лист, тривалість перебування, безкоштовно, прокат, водний велосипед, байдарка",
+  "0. Rodzina Rossini to 6 osób, więc najlepiej wynająć domek 6- osobowy.": "0. Родина Россіні — це 6 осіб, тож найкраще винайняти будиночок на 6 осіб.",
+  "1. Jeśli rodzina będzie w nad jeziorem w czwartek i piątek, to zapłaci za domek 6 -osobowy 450zł.": "1. Якщо родина буде на озері в четвер і п’ятницю, то заплатить за будиночок на 6 осіб 450 зл.",
+  "2. Wynajęcie domku 6-osobowego na weekend kosztuje 600zł.": "2. Оренда будиночка на 6 осіб на вихідні коштує 600 зл.",
+  "3. Jeśli rodzina wynajmie domek na weekend, to za parking zapłaci 4zł.": "3. Якщо родина винайме будиночок на вихідні, то за стоянку заплатить 4 зл.",
+  "4. Jeśli Julka i Emilka chcą wypożyczyć rowery od 10.do 13.00, to muszą zapłacić 10zł.": "4. Якщо Юлька й Емілька хочуть узяти напрокат велосипеди з 10:00 до 13:00, то мусять заплатити 10 зл.",
+  "5. Ludwik z Antkiem będą chcieli pływać rowerem wodnym 2 godziny, więc zapłacą 30zł.": "5. Людвік з Антеком захочуть плавати на водному велосипеді 2 години, тож заплатять 30 зл.",
+  "6. Kate chce pływać kajakiem 1 godzinę, więc zapłaci 15zł.": "6. Кейт хоче плавати на байдарці 1 годину, тож заплатить 15 зл.",
+  "Dzień dobry. Chcemy wynająć domek dla sześciu osób. Czy są": "Добрий день. Ми хочемо винайняти будиночок на шістьох осіб. Чи є",
+  "Dzień dobry. W jakim": "Добрий день. На який",
+  "chcą państwo domek?": "Ви хочете будиночок?",
+  "do przyszłej środy.": "до наступної середи.",
+  "To aż 9 dni. Proszę poczekać, sprawdzę, czy mamy wolny": "Це аж 9 днів. Зачекайте, будь ласка, я перевірю, чи є в нас вільний",
+  "dla państwa. Tak, mogę zaproponować": "для Вас. Так, можу запропонувати",
+  "domek nr 8, ale będą państwo musieli wyjechać w środę przed 12.00, bo": "будиночок № 8, але Вам доведеться виїхати в середу до 12:00, бо",
+  "będzie już inna rodzina.": "тут уже буде інша родина.",
+  "Świetnie, czy mogę najpierw": "Чудово, чи можу я спершу",
+  "Oczywiście, proszę za mną. Proszę bardzo, tutaj jest wejście, po lewej stronie mała": "Звісно, прошу за мною. Ось, будь ласка: тут вхід, ліворуч — маленька",
+  "a naprzeciwko pokój i obok łazienka. Po schodach na górę i tu dwa": "а навпроти — кімната й поруч ванна. Сходами нагору — і тут дві",
+  ", po lewej stronie trochę większy z łóżkiem": ", ліворуч — трохи більша, з ліжком",
+  ", po prawej mniejszy, z łóżkiem piętrowym.": ", праворуч — менша, з двоярусним ліжком.",
+  "Dobrze. To nam wystarczy, bardzo ładny": "Добре. Цього нам вистачить, дуже гарний",
+  "na jezioro, dzieciom się spodoba.": "на озеро, дітям сподобається.",
+  "Ile to będzie": "Скільки це буде",
+  "Ponieważ zostają państwo ponad 7 dni, będzie rabat - w sumie 2240 zł, parking": "Оскільки Ви залишаєтеся понад 7 днів, буде знижка — разом 2240 зл, стоянка",
+  "Świetnie. Zaraz przyjdę do": "Чудово. Зараз прийду до",
+  "uregulować rachunek.": "сплатити рахунок.",
+  "Zapraszam i życzę": "Запрошую й бажаю",
+  "po południu": "після полудня",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "0. Jaki domek chce wynająć Kate? Dla": "0. Який будиночок хоче винайняти Кейт? На",
+  "osób. 1. Ile dni rodzina Rossini chce spędzić nad jeziorem?": "осіб. 1. Скільки днів родина Россіні хоче провести на озері?",
+  "2. O której godzinie muszą wyjechać w środę? Przed": "2. О котрій годині вони мусять виїхати в середу? До",
+  "3. Ile pokoi jest w tym domku?": "3. Скільки кімнат у цьому будиночку?",
+  "4. Co widać z okien na górze?": "4. Що видно з вікон нагорі?",
+  "5. Gdzie Kate będzie płacić za domek? W": "5. Де Кейт платитиме за будиночок? У",
+  "Posłuchaj. Uwaga jest o jedną ilustrację za dużo.": "Послухай. Увага: одна ілюстрація зайва.",
+  "Niesamowita architektura.": "Неймовірна архітектура.",
+  "Nie bez powodu": "Недарма",
+  "Zamość „perłą renesansu”.": "Замостя «перлиною ренесансу».",
+  "Skąd to": "Звідки ти це",
+  "w przewodniku.": "у путівнику.",
+  "tu w dzieciństwie i dokładnie": "тут у дитинстві й докладно",
+  "całe miasto.": "усе місто.",
+  "Ty? W Zamościu?": "Ти? У Замості?",
+  "Tak, mój dziadek": "Так, мій дідусь",
+  "do uzdrowiska w Nałęczowie, bo lekarz": "на курорт у Наленчуві, бо лікар",
+  "mu zmianę klimatu.": "йому змінити клімат.",
+  "w Nałęczowie trzy tygodnie i na koniec pobytu": "у Наленчуві три тижні й наприкінці перебування",
+  "babcię, a babcia": "бабусю, а бабуся",
+  "mnie ze sobą. Wtedy": "мене з собою. Тоді я",
+  "Nigdy mi o tym nie": "Ти ніколи мені про це не",
+  "Nigdy nie": "Ти ніколи не",
+  "cudowne wakacje.": "чудові канікули.",
+  "tu tydzień w lecie, kiedy": "тут тиждень улітку, коли",
+  "we Włoszech": "в Італії",
+  "bardzo gorąco. Tutaj": "дуже спекотно. Тут",
+  "ciepło i przyjemnie, dziadkowie": "тепло й приємно, дідусь і бабуся",
+  "na długie spacery. Codziennie": "на довгі прогулянки. Щодня ми",
+  "lody i dużo": "морозиво й багато",
+  "też zabytki, a raz": "також пам’ятки, а одного разу",
+  "na rowerze do parku.": "на велосипедах до парку.",
+  "W takim razie": "У такому разі",
+  "naszym przewodnikiem do końca dnia.": "нашим екскурсоводом до кінця дня.",
+  "ASPEKT NIEDOKONANY": "НЕДОКОНАНИЙ ВИД",
+  "ASPEKT DOKONANY": "ДОКОНАНИЙ ВИД",
+  "znam nazwy dyscyplin sportowych": "я знаю назви видів спорту",
+  "znam nazwy podstawowych akcesoriów sportowych": "я знаю назви основного спортивного спорядження",
+  "znam nazwy miejsc, w których można uprawiać sport": "я знаю назви місць, де можна займатися спортом",
+  "umiem relacjonować przeszłość": "я вмію розповідати про минуле",
+  "umiem czytać oferty wynajmu domku i sprzętu turystycznego": "я вмію читати оголошення про оренду будиночка й туристичного спорядження",
+  "znam zwroty i wyrażenia związane z wynajmowaniem domku": "я знаю звороти й вирази, пов’язані з орендою будиночка",
+  "wiem, co to jest aspekt czasownika i wiem, jak go rozpoznać": "я знаю, що таке вид дієслова, і знаю, як його розпізнати",
+  "znam różnicę między czasownikami niedokonanymi i dokonanymi": "я знаю різницю між недоконаними й доконаними дієсловами",
+  "znam zasady używania czasowników niedokonanych i dokonanych": "я знаю правила вживання недоконаних і доконаних дієслів",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam następujące miejsca i obiekty:": "Я знаю такі місця й об’єкти:",
+  "Janów Podlaski": "Янів-Підляський"
+ },
+ "vocab": [
+  {
+   "pl": "zrobić",
+   "uk": "зробити",
+   "note": "{{zrobię, zrobisz}}; недок. {{robić}}; [зро́бічь]"
+  },
+  {
+   "pl": "kupić",
+   "uk": "купити",
+   "note": "{{kupię, kupisz}}; недок. {{kupować}}; [ку́пічь]"
+  },
+  {
+   "pl": "powiedzieć",
+   "uk": "сказати",
+   "note": "{{powiem, powiesz}}; {{powiedzą}}; недок. {{mówić}}; [повє́джєчь]"
+  },
+  {
+   "pl": "obejrzeć",
+   "uk": "подивитися, оглянути",
+   "note": "{{obejrzę, obejrzysz}}; недок. {{oglądać}}; [обе́йжечь]"
+  },
+  {
+   "pl": "przeczytać",
+   "uk": "прочитати",
+   "note": "{{przeczytam}}; недок. {{czytać}}; [пшечи́тачь]"
+  },
+  {
+   "pl": "zjeść",
+   "uk": "з’їсти",
+   "note": "{{zjem, zjesz}}; {{zjedzą}}; недок. {{jeść}}; [з’єшьчь]"
+  },
+  {
+   "pl": "wypić",
+   "uk": "випити",
+   "note": "{{wypiję, wypijesz}}; недок. {{pić}}; [ви́пічь]"
+  },
+  {
+   "pl": "dać",
+   "uk": "дати",
+   "note": "{{dam, dasz}}; {{dadzą}}; недок. {{dawać}}; [дачь]"
+  },
+  {
+   "pl": "zdecydować",
+   "uk": "вирішити",
+   "note": "{{zdecyduję, zdecydujesz}}; недок. {{decydować}}; [здецидо́вачь]"
+  },
+  {
+   "pl": "zapłacić",
+   "uk": "заплатити",
+   "note": "{{zapłacę, zapłacisz}}; недок. {{płacić}}; [запўа́чічь]"
+  },
+  {
+   "pl": "poczekać",
+   "uk": "почекати, зачекати",
+   "note": "{{poczekam}}; недок. {{czekać}}; [поче́качь]"
+  },
+  {
+   "pl": "zaprosić",
+   "uk": "запросити",
+   "note": "{{zaproszę, zaprosisz}}; недок. {{zapraszać}}; [запро́шічь]"
+  },
+  {
+   "pl": "zostać",
+   "uk": "залишитися; стати (кимось)",
+   "note": "{{zostanę, zostaniesz}}; недок. {{zostawać}}; [зо́стачь]"
+  },
+  {
+   "pl": "poznać",
+   "uk": "познайомитися; пізнати",
+   "note": "{{poznam, poznasz}}; недок. {{poznawać}}; [по́значь]"
+  },
+  {
+   "pl": "biegać",
+   "uk": "бігати",
+   "note": "{{biegam, biegasz}}; [бє́ґачь]"
+  },
+  {
+   "pl": "pływać",
+   "uk": "плавати",
+   "note": "{{pływam, pływasz}}; [пўи́вачь]"
+  },
+  {
+   "pl": "basen",
+   "uk": "басейн",
+   "note": "ч.р.; {{na basenie}}; [ба́сен]"
+  },
+  {
+   "pl": "boisko",
+   "uk": "спортивний майданчик, поле",
+   "note": "с.р.; [бої́ско]"
+  },
+  {
+   "pl": "piłka",
+   "uk": "м’яч",
+   "note": "{{piłka nożna}} — футбол; [пі́ўка]"
+  },
+  {
+   "pl": "mecz",
+   "uk": "матч",
+   "note": "[меч]"
+  },
+  {
+   "pl": "trening",
+   "uk": "тренування",
+   "note": "ч.р.; [тре́нінк]"
+  },
+  {
+   "pl": "wygrać",
+   "uk": "виграти, перемогти",
+   "note": "{{wygram, wygrasz}}; недок. {{wygrywać}}; [ви́ґрачь]"
+  },
+  {
+   "pl": "wreszcie",
+   "uk": "нарешті",
+   "note": "[вре́шчє]"
+  },
+  {
+   "pl": "nagle",
+   "uk": "раптом",
+   "note": "[на́ґле]"
+  },
+  {
+   "pl": "dopiero",
+   "uk": "щойно, лише (про час)",
+   "note": "{{dopiero jutro}} — аж завтра; [допє́ро]"
+  },
+  {
+   "pl": "wcześniej",
+   "uk": "раніше",
+   "note": "від {{wcześnie}}; [фче́шьнєй]"
+  },
+  {
+   "pl": "dłużej",
+   "uk": "довше",
+   "note": "від {{długo}}; [дўу́жей]"
+  },
+  {
+   "pl": "cennik",
+   "uk": "прейскурант, цінник",
+   "note": "[це́ннік]"
+  },
+  {
+   "pl": "usługa",
+   "uk": "послуга",
+   "note": "[усўу́ґа]"
+  },
+  {
+   "pl": "wypożyczyć",
+   "uk": "взяти (дати) напрокат, позичити",
+   "note": "{{wypożyczę}}; {{wypożyczalnia}} — прокат; [випожи́чичь]"
+  },
+  {
+   "pl": "bezpłatnie",
+   "uk": "безкоштовно",
+   "note": "[беспўа́тнє]"
+  },
+  {
+   "pl": "grupa",
+   "uk": "група",
+   "note": "[ґру́па]"
+  },
+  {
+   "pl": "pobyt",
+   "uk": "перебування",
+   "note": "ч.р.; [по́бит]"
+  },
+  {
+   "pl": "większy",
+   "uk": "більший",
+   "note": "від {{duży}}; [вє́нкши]"
+  },
+  {
+   "pl": "mniejszy",
+   "uk": "менший",
+   "note": "від {{mały}}; [мнє́йши]"
+  },
+  {
+   "pl": "ślub",
+   "uk": "шлюб, вінчання",
+   "note": "ч.р.; {{wziąć ślub}} — одружитися; [шьлуп]"
+  },
+  {
+   "pl": "zarabiać",
+   "uk": "заробляти",
+   "note": "{{zarabiam}}; док. {{zarobić}}; [зара́бячь]"
+  },
+  {
+   "pl": "wygodny",
+   "uk": "зручний",
+   "note": "хибний друг: «вигідний» — {{korzystny}}; [виґо́дни]"
+  },
+  {
+   "pl": "raz w tygodniu",
+   "uk": "раз на тиждень",
+   "note": "[рас ф тиґо́дню]"
+  },
+  {
+   "pl": "uprawiać sport",
+   "uk": "займатися спортом",
+   "note": "[упра́вячь спорт]"
+  },
+  {
+   "pl": "jeździć na nartach",
+   "uk": "кататися на лижах",
+   "note": "[є́жьджічь на на́ртах]"
+  },
+  {
+   "pl": "grać w siatkówkę",
+   "uk": "грати у волейбол",
+   "note": "[ґрачь ф шятку́фке]"
+  },
+  {
+   "pl": "Czy są wolne pokoje?",
+   "uk": "Чи є вільні номери?",
+   "note": "[чи соў во́лне поко́є]"
+  },
+  {
+   "pl": "Miłego pobytu!",
+   "uk": "Приємного перебування!",
+   "note": "[міўе́ґо поби́ту]"
+  },
+  {
+   "pl": "To wystarczy.",
+   "uk": "Цього досить.",
+   "note": "[то виста́рчи]"
+  },
+  {
+   "pl": "Proszę poczekać.",
+   "uk": "Зачекайте, будь ласка.",
+   "note": "[про́ше поче́качь]"
+  },
+  {
+   "pl": "Zaraz sprawdzę.",
+   "uk": "Зараз перевірю.",
+   "note": "[за́рас спра́вдзе]"
+  },
+  {
+   "pl": "Ile kosztuje wypożyczenie roweru?",
+   "uk": "Скільки коштує прокат велосипеда?",
+   "note": "[і́ле кошту́є випожиче́нє рове́ру]"
+  },
+  {
+   "pl": "wolne miejsca",
+   "uk": "вільні місця",
+   "note": "[во́лне мє́йсца]"
+  },
+  {
+   "pl": "na jedną dobę",
+   "uk": "на одну добу",
+   "note": "[на є́дноў до́бе]"
+  }
+ ]
+}

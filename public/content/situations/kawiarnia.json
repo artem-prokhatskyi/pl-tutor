@@ -1,0 +1,867 @@
+{
+ "id": "kawiarnia",
+ "title": "Кафе і ресторан",
+ "pl": "W kawiarni i restauracji",
+ "emoji": "☕",
+ "intro": "У кав’ярнях, пекарнях і закладах швидкого харчування замовляють і платять біля каси, і вас одразу спитають: {{na miejscu czy na wynos?}} — тут чи з собою. У ресторані з офіціантом ви сідаєте за {{stolik}}, отримуєте {{menu}} (його ще називають {{karta}}), а рахунок треба попросити самому: {{Poproszę rachunek}}. Чайові ({{napiwek}}) не обов’язкові, але за добре обслуговування зазвичай залишають близько десяти відсотків. Пастка: якщо, даючи готівку, сказати {{dziękuję}}, офіціант може зрозуміти це як «решти не треба». Про алергію чи те, чого ви не їсте, кажіть до замовлення — про склад страви можна спитати.",
+ "sections": [
+  {
+   "title": "У кав’ярні біля каси",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Co dla pana?",
+     "uk": "Що для вас?",
+     "note": "До жінки: {{Co dla pani?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę dużą kawę z mlekiem.",
+     "uk": "Велику каву з молоком, будь ласка.",
+     "note": "Після {{poproszę}} — знахідний: {{kawę, herbatę, wodę}}. Мала — {{małą}}, середня — {{średnią}}."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę filiżankę herbaty.",
+     "uk": "Чашку чаю, будь ласка.",
+     "note": "{{herbata}} — чай.",
+     "tatoeba": 357750,
+     "audio": "t/944803.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Na miejscu czy na wynos?",
+     "uk": "Тут чи з собою?"
+    },
+    {
+     "who": "me",
+     "pl": "Na wynos.",
+     "uk": "Із собою.",
+     "note": "Тут — {{na miejscu}}."
+    },
+    {
+     "who": "them",
+     "pl": "Coś jeszcze?",
+     "uk": "Ще щось?"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę jeszcze kawałek sernika.",
+     "uk": "Ще шматок сирника (чизкейку), будь ласка.",
+     "note": "{{sernik}} — солодкий сирний пиріг."
+    },
+    {
+     "who": "me",
+     "pl": "Nie chcę cukru.",
+     "uk": "Я не хочу цукру.",
+     "note": "М’якше: {{Bez cukru, proszę.}} — «Без цукру, будь ласка».",
+     "tatoeba": 8506161,
+     "audio": "t/973978.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest toaleta?",
+     "uk": "Де туалет?",
+     "tatoeba": 732023,
+     "audio": "t/945720.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Kod do toalety jest na paragonie.",
+     "uk": "Код до туалету — на чеку."
+    },
+    {
+     "who": "me",
+     "pl": "Jakie jest hasło do Wi-Fi?",
+     "uk": "Який пароль до Wi-Fi?",
+     "note": "{{hasło}} — пароль"
+    }
+   ]
+  },
+  {
+   "title": "У ресторані: столик і меню",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Czy jest wolny stolik dla dwóch osób?",
+     "uk": "Чи є вільний столик на двох?"
+    },
+    {
+     "who": "them",
+     "pl": "Mają państwo rezerwację?",
+     "uk": "У вас є бронювання?",
+     "note": "Відповідь: {{Tak, na nazwisko Melnyk.}} або {{Nie mamy.}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę tędy.",
+     "uk": "Сюди, будь ласка.",
+     "tatoeba": 1086465,
+     "audio": "t/748924.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to miejsce jest wolne?",
+     "uk": "Це місце вільне?",
+     "note": "Протилежне — {{zajęte}} (зайняте).",
+     "tatoeba": 3452296,
+     "audio": "t/946202.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę menu.",
+     "uk": "Меню, будь ласка.",
+     "note": "Вимовляють «мені́», з наголосом на останньому складі. Те саме — {{karta}}."
+    },
+    {
+     "who": "them",
+     "pl": "Czy mogę przyjąć zamówienie?",
+     "uk": "Можна прийняти замовлення?"
+    },
+    {
+     "who": "me",
+     "pl": "Jeszcze chwilę, proszę.",
+     "uk": "Ще хвилинку, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, możemy zamówić?",
+     "uk": "Перепрошую, можна замовити?",
+     "note": "Так кличуть офіціанта."
+    },
+    {
+     "who": "me",
+     "pl": "Co pan poleca?",
+     "uk": "Що ви порадите?",
+     "note": "До жінки: {{Co pani poleca?}}"
+    },
+    {
+     "who": "them",
+     "pl": "Co podać do picia?",
+     "uk": "Що подати з напоїв?"
+    }
+   ]
+  },
+  {
+   "title": "Замовляємо їжу й напої",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Wezmę żeberka i frytki.",
+     "uk": "Я візьму реберця й картоплю фрі.",
+     "note": "{{wezmę}} — «візьму»; так само можна {{poproszę}}.",
+     "tatoeba": 8379724,
+     "audio": "t/1005514.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dla mnie zupa pomidorowa i pierogi z mięsem.",
+     "uk": "Мені томатний суп і вареники з м’ясом.",
+     "note": "{{pierogi}} — це вареники, а не пироги."
+    },
+    {
+     "who": "me",
+     "pl": "Dla mnie to samo.",
+     "uk": "Мені те саме."
+    },
+    {
+     "who": "me",
+     "pl": "Czerwone wino, proszę.",
+     "uk": "Червоне вино, будь ласка.",
+     "note": "Біле — {{białe}}; пиво — {{piwo}}.",
+     "tatoeba": 8762613,
+     "audio": "t/975735.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę wodę.",
+     "uk": "Води, будь ласка."
+    },
+    {
+     "who": "them",
+     "pl": "Woda gazowana czy niegazowana?",
+     "uk": "Вода газована чи негазована?"
+    },
+    {
+     "who": "them",
+     "pl": "Smacznego!",
+     "uk": "Смачного!",
+     "tatoeba": 349108,
+     "audio": "t/1005173.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy smakuje?",
+     "uk": "Смакує?",
+     "tatoeba": 8511347,
+     "audio": "t/963953.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Tak, bardzo dobre.",
+     "uk": "Так, дуже смачно."
+    },
+    {
+     "who": "me",
+     "pl": "Nie zamawiałem tego.",
+     "uk": "Я цього не замовляв.",
+     "note": "Жінка скаже {{nie zamawiałam}}.",
+     "tatoeba": 6322307,
+     "audio": "t/960545.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jedzenie jest zimne.",
+     "uk": "Їжа холодна.",
+     "tatoeba": 10574134,
+     "audio": "t/970403.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy można to zapakować na wynos?",
+     "uk": "Можна запакувати це з собою?"
+    }
+   ]
+  },
+  {
+   "title": "Склад страв і алергії",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Co to jest?",
+     "uk": "Що це?",
+     "note": "Показуйте назву в меню: {{Co to jest „żurek”?}}",
+     "tatoeba": 557379,
+     "audio": "t/1005291.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Co jest w środku?",
+     "uk": "Що всередині?",
+     "note": "Про вареники, канапки, випічку.",
+     "tatoeba": 440613,
+     "audio": "t/945095.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to jest ostre?",
+     "uk": "Це гостре?"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem uczulony na orzechy.",
+     "uk": "У мене алергія на горіхи.",
+     "note": "Жінка скаже {{uczulona}}. Після {{na}} — знахідний: {{na mleko, na jajka, na gluten}}.",
+     "tatoeba": 10695785,
+     "audio": "t/1005635.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy w tym są orzechy?",
+     "uk": "Чи є в цьому горіхи?"
+    },
+    {
+     "who": "them",
+     "pl": "Zapytam w kuchni.",
+     "uk": "Спитаю на кухні."
+    },
+    {
+     "who": "them",
+     "pl": "To danie zawiera mleko i jajka.",
+     "uk": "Ця страва містить молоко та яйця.",
+     "note": "{{danie}} — страва; {{zawiera}} — містить."
+    },
+    {
+     "who": "me",
+     "pl": "Mam nietolerancję laktozy.",
+     "uk": "У мене непереносність лактози.",
+     "tatoeba": 8763007,
+     "audio": "t/1005596.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie jem mięsa.",
+     "uk": "Я не їм м’яса.",
+     "note": "Так само: {{Nie jem wieprzowiny.}} — «Я не їм свинини».",
+     "tatoeba": 10584399,
+     "audio": "t/992190.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę bez cebuli.",
+     "uk": "Без цибулі, будь ласка.",
+     "note": "Після {{bez}} — родовий: {{bez cukru, bez lodu, bez mięsa}}."
+    }
+   ]
+  },
+  {
+   "title": "Рахунок і чайові",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Poproszę rachunek.",
+     "uk": "Рахунок, будь ласка.",
+     "tatoeba": 349380,
+     "audio": "t/963797.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym zapłacić.",
+     "uk": "Я хотів би заплатити.",
+     "note": "Жінка скаже {{chciałabym}}.",
+     "tatoeba": 8432629,
+     "audio": "t/970057.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Razem czy osobno?",
+     "uk": "Разом чи окремо?"
+    },
+    {
+     "who": "me",
+     "pl": "Osobno, proszę.",
+     "uk": "Окремо, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Ja płacę.",
+     "uk": "Я плачу.",
+     "note": "Коли пригощаєте: «плачу я».",
+     "tatoeba": 2290007,
+     "audio": "t/946015.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Kartą czy gotówką?",
+     "uk": "Карткою чи готівкою?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić kartą?",
+     "uk": "Чи можна заплатити карткою?"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę doliczyć dziesięć złotych napiwku.",
+     "uk": "Додайте, будь ласка, десять злотих чайових.",
+     "note": "Коли платите карткою, про чайові кажуть до того, як офіціант введе суму на терміналі."
+    },
+    {
+     "who": "me",
+     "pl": "Reszty nie trzeba.",
+     "uk": "Решти не треба.",
+     "tatoeba": 357350,
+     "audio": "t/944795.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "W rachunku jest błąd.",
+     "uk": "У рахунку помилка."
+    },
+    {
+     "who": "me",
+     "pl": "Dziękuję za przepyszny posiłek.",
+     "uk": "Дякую за дуже смачну їжу.",
+     "note": "Простіше: {{Było pyszne!}} — «Було дуже смачно!»",
+     "tatoeba": 367626,
+     "audio": "t/945070.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Бронюємо столик телефоном",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zarezerwować stolik.",
+     "uk": "Я хотів би забронювати столик.",
+     "note": "Жінка скаже {{chciałabym}}."
+    },
+    {
+     "who": "them",
+     "pl": "Na kiedy?",
+     "uk": "На коли?"
+    },
+    {
+     "who": "me",
+     "pl": "Na sobotę, na dziewiętnastą.",
+     "uk": "На суботу, на сьому вечора.",
+     "note": "Час кажуть за 24-годинним форматом: {{na dziewiętnastą}} — на 19:00."
+    },
+    {
+     "who": "them",
+     "pl": "Na ile osób?",
+     "uk": "На скільки осіб?"
+    },
+    {
+     "who": "me",
+     "pl": "Na cztery osoby.",
+     "uk": "На чотири особи.",
+     "note": "{{na dwie, trzy, cztery osoby}}, але {{na pięć osób}}."
+    },
+    {
+     "who": "them",
+     "pl": "Na jakie nazwisko?",
+     "uk": "На яке прізвище?"
+    },
+    {
+     "who": "them",
+     "pl": "Niestety, na dziewiętnastą nie ma wolnych stolików.",
+     "uk": "На жаль, на сьому вечора вільних столиків немає."
+    },
+    {
+     "who": "them",
+     "pl": "Może być na dwudziestą?",
+     "uk": "Може бути на восьму вечора?"
+    },
+    {
+     "who": "me",
+     "pl": "Spóźnimy się piętnaście minut.",
+     "uk": "Ми запізнимося на п’ятнадцять хвилин."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym odwołać rezerwację.",
+     "uk": "Я хотів би скасувати бронювання.",
+     "note": "{{odwołać}} — скасувати."
+    }
+   ]
+  },
+  {
+   "title": "Замовляємо доставку телефоном",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zamówić pizzę z dostawą.",
+     "uk": "Я хотів би замовити піцу з доставкою.",
+     "note": "Якщо заберете самі — {{z odbiorem osobistym}}."
+    },
+    {
+     "who": "them",
+     "pl": "Na jaki adres?",
+     "uk": "На яку адресу?"
+    },
+    {
+     "who": "me",
+     "pl": "Ulica Długa pięć, mieszkanie dwanaście.",
+     "uk": "Вулиця Длуга, п’ять, квартира дванадцять.",
+     "note": "Варто додати поверх і код домофона: {{trzecie piętro}}, {{kod do domofonu…}}"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę numer telefonu.",
+     "uk": "Скажіть, будь ласка, номер телефону."
+    },
+    {
+     "who": "them",
+     "pl": "Płatność kartą czy gotówką?",
+     "uk": "Оплата карткою чи готівкою?"
+    },
+    {
+     "who": "me",
+     "pl": "Kartą przy odbiorze.",
+     "uk": "Карткою під час отримання.",
+     "note": "{{przy odbiorze}} — коли кур’єр привезе замовлення."
+    },
+    {
+     "who": "me",
+     "pl": "Jak długo będę czekać?",
+     "uk": "Скільки мені чекати?"
+    },
+    {
+     "who": "them",
+     "pl": "Około czterdziestu minut.",
+     "uk": "Близько сорока хвилин."
+    },
+    {
+     "who": "them",
+     "pl": "Kto tu zamawiał pizzę?",
+     "uk": "Хто тут замовляв піцу?",
+     "note": "Так може спитати кур’єр.",
+     "tatoeba": 10607522,
+     "audio": "t/974188.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Zamówiłem pizzę.",
+     "uk": "Я замовив піцу.",
+     "note": "Жінка скаже {{zamówiłam}}.",
+     "tatoeba": 2757018,
+     "audio": "t/946083.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "У кав’ярні",
+   "lines": [
+    {
+     "who": "Barista",
+     "pl": "Dzień dobry, co dla pana?",
+     "uk": "Добрий день, що для вас?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Poproszę dużą kawę z mlekiem.",
+     "uk": "Добрий день. Велику каву з молоком, будь ласка."
+    },
+    {
+     "who": "Barista",
+     "pl": "Na miejscu czy na wynos?",
+     "uk": "Тут чи з собою?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Na miejscu.",
+     "uk": "Тут."
+    },
+    {
+     "who": "Barista",
+     "pl": "Coś jeszcze?",
+     "uk": "Ще щось?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Poproszę jeszcze kawałek sernika.",
+     "uk": "Ще шматок сирника (чизкейку), будь ласка."
+    },
+    {
+     "who": "Barista",
+     "pl": "Razem trzydzieści cztery złote. Kartą czy gotówką?",
+     "uk": "Разом тридцять чотири злоті. Карткою чи готівкою?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Kartą. Przepraszam, gdzie jest toaleta?",
+     "uk": "Карткою. Перепрошую, де туалет?"
+    },
+    {
+     "who": "Barista",
+     "pl": "Tam, po prawej. Kod do toalety jest na paragonie.",
+     "uk": "Там, праворуч. Код до туалету — на чеку."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję.",
+     "uk": "Дякую."
+    }
+   ]
+  },
+  {
+   "title": "Обід у ресторані",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Czy jest wolny stolik dla dwóch osób?",
+     "uk": "Добрий день. Чи є вільний столик на двох?"
+    },
+    {
+     "who": "Kelner",
+     "pl": "Tak, proszę tędy. Proszę, to jest menu.",
+     "uk": "Так, сюди, будь ласка. Прошу, ось меню."
+    },
+    {
+     "who": "Kelner",
+     "pl": "Czy mogę przyjąć zamówienie?",
+     "uk": "Можна прийняти замовлення?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tak. Przepraszam, co to jest „żurek”?",
+     "uk": "Так. Перепрошую, що таке «żurek»?"
+    },
+    {
+     "who": "Kelner",
+     "pl": "To kwaśna zupa z kiełbasą i jajkiem.",
+     "uk": "Це кислий суп із ковбасою та яйцем."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dobrze. Dla mnie żurek i pierogi z mięsem.",
+     "uk": "Добре. Мені журек і вареники з м’ясом."
+    },
+    {
+     "who": "Kelner",
+     "pl": "Co podać do picia?",
+     "uk": "Що подати з напоїв?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Wodę niegazowaną, proszę.",
+     "uk": "Негазовану воду, будь ласка."
+    },
+    {
+     "who": "Kelner",
+     "pl": "Proszę bardzo. Smacznego!",
+     "uk": "Прошу. Смачного!"
+    },
+    {
+     "who": "Kelner",
+     "pl": "Czy smakowało?",
+     "uk": "Вам смакувало?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, było bardzo dobre. Poproszę rachunek.",
+     "uk": "Дякую, було дуже смачно. Рахунок, будь ласка."
+    },
+    {
+     "who": "Kelner",
+     "pl": "Razem czy osobno?",
+     "uk": "Разом чи окремо?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Razem. Zapłacę kartą.",
+     "uk": "Разом. Я заплачу карткою."
+    }
+   ]
+  },
+  {
+   "title": "Бронювання столика телефоном",
+   "lines": [
+    {
+     "who": "Pracownik",
+     "pl": "Restauracja „Pod Lipą”, słucham.",
+     "uk": "Ресторан «Під липою», слухаю."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, chciałbym zarezerwować stolik.",
+     "uk": "Добрий день, я хотів би забронювати столик."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Na kiedy?",
+     "uk": "На коли?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Na sobotę, na dziewiętnastą.",
+     "uk": "На суботу, на сьому вечора."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Na ile osób?",
+     "uk": "На скільки осіб?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Na cztery osoby.",
+     "uk": "На чотири особи."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Niestety, na dziewiętnastą nie ma wolnych stolików. Może być na dwudziestą?",
+     "uk": "На жаль, на сьому вечора вільних столиків немає. Може бути на восьму?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dobrze, może być.",
+     "uk": "Добре, може бути."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Na jakie nazwisko?",
+     "uk": "На яке прізвище?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Melnyk. Już literuję: M, E, L, N, Y, K.",
+     "uk": "Мельник. Диктую по літерах: M, E, L, N, Y, K."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Dziękuję. Zapraszamy w sobotę o dwudziestej.",
+     "uk": "Дякую. Запрошуємо в суботу о восьмій вечора."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, do widzenia.",
+     "uk": "Дякую, до побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "kawiarnia",
+   "uk": "кав’ярня"
+  },
+  {
+   "pl": "restauracja",
+   "uk": "ресторан",
+   "note": "ж.р."
+  },
+  {
+   "pl": "stolik",
+   "uk": "столик",
+   "note": "ч.р."
+  },
+  {
+   "pl": "rezerwacja",
+   "uk": "бронювання",
+   "note": "{{zarezerwować}} — забронювати"
+  },
+  {
+   "pl": "karta",
+   "uk": "меню; також картка",
+   "note": "{{karta dań}} — перелік страв"
+  },
+  {
+   "pl": "zamówienie",
+   "uk": "замовлення",
+   "note": "с.р.; {{zamówić}} — замовити"
+  },
+  {
+   "pl": "kelner",
+   "uk": "офіціант",
+   "note": "офіціантка — {{kelnerka}}"
+  },
+  {
+   "pl": "rachunek",
+   "uk": "рахунок (у закладі)",
+   "note": "ч.р."
+  },
+  {
+   "pl": "napiwek",
+   "uk": "чайові",
+   "note": "ч.р., однина"
+  },
+  {
+   "pl": "na miejscu",
+   "uk": "тут, у закладі"
+  },
+  {
+   "pl": "na wynos",
+   "uk": "із собою"
+  },
+  {
+   "pl": "dostawa",
+   "uk": "доставка",
+   "note": "{{odbiór osobisty}} — самовивіз"
+  },
+  {
+   "pl": "danie",
+   "uk": "страва",
+   "note": "с.р.; {{danie dnia}} — страва дня"
+  },
+  {
+   "pl": "zupa",
+   "uk": "суп",
+   "note": "ж.р."
+  },
+  {
+   "pl": "drugie danie",
+   "uk": "друга (основна) страва"
+  },
+  {
+   "pl": "przystawka",
+   "uk": "закуска"
+  },
+  {
+   "pl": "deser",
+   "uk": "десерт"
+  },
+  {
+   "pl": "napój",
+   "uk": "напій",
+   "note": "мн. {{napoje}}"
+  },
+  {
+   "pl": "woda niegazowana",
+   "uk": "негазована вода",
+   "note": "газована — {{gazowana}}"
+  },
+  {
+   "pl": "herbata",
+   "uk": "чай",
+   "note": "ж.р."
+  },
+  {
+   "pl": "sok",
+   "uk": "сік"
+  },
+  {
+   "pl": "piwo",
+   "uk": "пиво"
+  },
+  {
+   "pl": "lody",
+   "uk": "морозиво",
+   "note": "множина; {{lód}} — лід"
+  },
+  {
+   "pl": "ciasto",
+   "uk": "пиріг, торт (випічка); тісто",
+   "note": "с.р.; тістечко — {{ciastko}}"
+  },
+  {
+   "pl": "pierogi",
+   "uk": "вареники",
+   "note": "хибний друг: не «пироги»"
+  },
+  {
+   "pl": "frytki",
+   "uk": "картопля фрі",
+   "note": "множина"
+  },
+  {
+   "pl": "uczulony",
+   "uk": "той, хто має алергію",
+   "note": "{{jestem uczulony na…}}; ж.р. {{uczulona}}"
+  },
+  {
+   "pl": "ostry",
+   "uk": "гострий"
+  },
+  {
+   "pl": "słony",
+   "uk": "солоний",
+   "note": "солодкий — {{słodki}}"
+  },
+  {
+   "pl": "pyszny",
+   "uk": "дуже смачний"
+  },
+  {
+   "pl": "śniadanie",
+   "uk": "сніданок",
+   "note": "с.р."
+  },
+  {
+   "pl": "obiad",
+   "uk": "обід",
+   "note": "ч.р.; головний прийом їжі за день"
+  },
+  {
+   "pl": "kolacja",
+   "uk": "вечеря",
+   "note": "ж.р."
+  }
+ ]
+}

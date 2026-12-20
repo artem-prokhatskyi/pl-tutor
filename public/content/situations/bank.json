@@ -1,0 +1,825 @@
+{
+ "id": "bank",
+ "title": "У банку",
+ "pl": "W banku",
+ "emoji": "🏦",
+ "intro": "Щоб відкрити {{konto}} (офіційно — {{rachunek osobisty}}), ідіть до відділення ({{oddział}}) з паспортом; якщо маєте, візьміть також {{karta pobytu}} і номер {{PESEL}} — про них майже завжди питають. Знадобляться польський номер телефону та e-mail: на телефон приходять {{kod SMS}} і тимчасові паролі. У більших відділеннях спершу беруть {{numerek}} в автоматі й чекають, поки номер з’явиться на табло. Готівку дедалі частіше вносять і знімають не в касі, а через {{wpłatomat}} і {{bankomat}}. Головна пастка — шахраї: справжній працівник банку ніколи не просить назвати {{PIN}}, {{hasło}}, {{kod BLIK}} чи код із SMS — ні телефоном, ні в месенджері. Якщо «банк» телефонує сам і квапить — покладіть слухавку й передзвоніть на номер із картки. Якщо загубили картку, одразу блокуйте її ({{zastrzec kartę}}) у застосунку або на інфолінії банку.",
+ "sections": [
+  {
+   "title": "У відділенні: з чого почати",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie jest bank?",
+     "uk": "Де банк?",
+     "tatoeba": 10586178,
+     "audio": "t/964038.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Dzień dobry, w czym mogę pomóc?",
+     "uk": "Добрий день, чим можу допомогти?"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie mogę pobrać numerek?",
+     "uk": "Де можна взяти талончик?",
+     "note": "{{numerek}} — талончик електронної черги з автомата"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę pobrać numerek i poczekać.",
+     "uk": "Візьміть, будь ласка, талончик і зачекайте."
+    },
+    {
+     "who": "them",
+     "pl": "Zapraszam do stanowiska numer trzy.",
+     "uk": "Запрошую до стійки номер три.",
+     "note": "{{stanowisko}} — робоче місце працівника, стійка"
+    },
+    {
+     "who": "me",
+     "pl": "Mam pytanie.",
+     "uk": "У мене є запитання.",
+     "tatoeba": 348817,
+     "audio": "t/944625.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym porozmawiać z doradcą.",
+     "uk": "Я хотів би поговорити з консультантом.",
+     "note": "жінка скаже {{chciałabym}}; {{doradca}} — консультант (ч.р., хоч і на -a)"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę usiąść. Zaraz ktoś do pana podejdzie.",
+     "uk": "Сідайте, будь ласка. Зараз до вас хтось підійде."
+    },
+    {
+     "who": "me",
+     "pl": "Słabo mówię po polsku. Proszę mówić wolniej.",
+     "uk": "Я погано розмовляю польською. Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "me",
+     "pl": "Czy ktoś tu mówi po ukraińsku?",
+     "uk": "Чи хтось тут розмовляє українською?"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym sprawdzić stan konta.",
+     "uk": "Я хотів би перевірити залишок на рахунку.",
+     "note": "жінка скаже {{chciałabym}}; залишок — також {{saldo}}"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę wyciąg z konta.",
+     "uk": "Мені потрібна виписка з рахунку.",
+     "note": "{{wyciąg}} — виписка операцій за період"
+    }
+   ]
+  },
+  {
+   "title": "Відкрити рахунок",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym otworzyć konto.",
+     "uk": "Я хотів би відкрити рахунок.",
+     "note": "жінка скаже {{chciałabym}}; {{konto}} — банківський рахунок, с.р."
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę dokument tożsamości.",
+     "uk": "Прошу документ, що посвідчує особу.",
+     "note": "для іноземця це паспорт або {{karta pobytu}}; {{dowód osobisty}} — польське посвідчення особи"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę, to mój paszport.",
+     "uk": "Прошу, це мій паспорт."
+    },
+    {
+     "who": "them",
+     "pl": "Czy ma pan numer PESEL?",
+     "uk": "Чи маєте ви номер PESEL?",
+     "note": "читається «песель»"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mam jeszcze numeru PESEL.",
+     "uk": "Я ще не маю номера PESEL.",
+     "note": "після заперечення — родовий відмінок: {{numer}} → {{numeru}}"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę numer telefonu i adres e-mail.",
+     "uk": "Прошу номер телефону та адресу електронної пошти."
+    },
+    {
+     "who": "them",
+     "pl": "Jaki jest pana adres zamieszkania?",
+     "uk": "Яка ваша адреса проживання?",
+     "note": "до жінки: {{pani adres}}"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje prowadzenie konta?",
+     "uk": "Скільки коштує обслуговування рахунку?",
+     "note": "усі тарифи банку — у документі {{tabela opłat i prowizji}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy konto jest darmowe?",
+     "uk": "Рахунок безплатний?"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przeczytać umowę i podpisać tutaj.",
+     "uk": "Прочитайте, будь ласка, договір і підпишіть тут.",
+     "note": "{{umowa}} — договір"
+    },
+    {
+     "who": "them",
+     "pl": "Konto jest już aktywne. Numer konta jest w umowie.",
+     "uk": "Рахунок уже активний. Номер рахунку є в договорі.",
+     "note": "польський {{numer konta}} має 26 цифр"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę zaświadczenie o posiadaniu konta.",
+     "uk": "Мені потрібна довідка про наявність рахунку.",
+     "note": "таку довідку іноді просять в установах"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym zamknąć konto.",
+     "uk": "Я хотів би закрити рахунок.",
+     "note": "жінка скаже {{chciałabym}}"
+    }
+   ]
+  },
+  {
+   "title": "Картка і PIN",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zamówić kartę do konta.",
+     "uk": "Я хотів би замовити картку до рахунку.",
+     "note": "хибний друг: {{karta}} — картка, а географічна карта — {{mapa}}"
+    },
+    {
+     "who": "them",
+     "pl": "Kartę wyślemy pocztą na pana adres.",
+     "uk": "Картку ми надішлемо поштою на вашу адресу."
+    },
+    {
+     "who": "them",
+     "pl": "Kartę trzeba aktywować w aplikacji albo w bankomacie.",
+     "uk": "Картку треба активувати в застосунку або в банкоматі."
+    },
+    {
+     "who": "me",
+     "pl": "Jak mogę zmienić PIN?",
+     "uk": "Як я можу змінити PIN?"
+    },
+    {
+     "who": "me",
+     "pl": "Zapomniałem PIN-u.",
+     "uk": "Я забув PIN.",
+     "note": "жінка скаже {{zapomniałam}}; після {{zapomnieć}} — родовий відмінок"
+    },
+    {
+     "who": "me",
+     "pl": "Moja karta nie działa.",
+     "uk": "Моя картка не працює.",
+     "note": "{{działać}} — працювати (про річ); {{pracować}} — лише про людей"
+    },
+    {
+     "who": "me",
+     "pl": "Zgubiłem kartę. Chcę ją zastrzec.",
+     "uk": "Я загубив картку. Хочу її заблокувати.",
+     "note": "жінка скаже {{zgubiłam}}; {{zastrzec}} читається «застшец» — заблокувати картку назавжди; тимчасово заблокувати в застосунку — {{zablokować kartę}}"
+    },
+    {
+     "who": "me",
+     "pl": "Zgubiłem portfel.",
+     "uk": "Я загубив гаманець.",
+     "note": "хибний друг: {{portfel}} — гаманець, а не портфель",
+     "tatoeba": 351549,
+     "audio": "t/1005220.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Bankomat zatrzymał moją kartę.",
+     "uk": "Банкомат забрав мою картку."
+    },
+    {
+     "who": "them",
+     "pl": "Karta została zastrzeżona. Nową kartę dostanie pan pocztą.",
+     "uk": "Картку заблоковано. Нову картку ви отримаєте поштою."
+    }
+   ]
+  },
+  {
+   "title": "Інтернет-банкінг, застосунок, BLIK",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Login i hasło tymczasowe dostanie pan SMS-em.",
+     "uk": "Логін і тимчасовий пароль ви отримаєте в SMS.",
+     "note": "хибний друг: {{hasło}} — пароль"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę się zalogować.",
+     "uk": "Я не можу увійти в систему.",
+     "note": "{{logowanie}} — вхід у систему"
+    },
+    {
+     "who": "me",
+     "pl": "Zapomniałem hasła.",
+     "uk": "Я забув пароль.",
+     "note": "жінка скаже {{zapomniałam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie dostałem kodu SMS.",
+     "uk": "Я не отримав коду з SMS.",
+     "note": "жінка скаже {{nie dostałam}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wpisać kod z SMS-a.",
+     "uk": "Введіть, будь ласка, код із SMS.",
+     "note": "код вводять самі — на сайті чи в застосунку; телефоном його нікому не диктують"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić BLIK-iem?",
+     "uk": "Чи можу я заплатити BLIK-ом?",
+     "note": "{{BLIK}} — шестизначний код із застосунку банку, діє дуже коротко"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wpisać kod BLIK na terminalu.",
+     "uk": "Введіть, будь ласка, код BLIK на терміналі."
+    },
+    {
+     "who": "them",
+     "pl": "Potwierdź płatność w aplikacji.",
+     "uk": "Підтвердь платіж у застосунку.",
+     "note": "напис на екрані; застосунки й банкомати звертаються на «ти»"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym zmienić numer telefonu.",
+     "uk": "Я хотів би змінити номер телефону.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Moje konto jest zablokowane.",
+     "uk": "Мій рахунок заблоковано.",
+     "note": "про вхід у застосунок кажуть: {{dostęp jest zablokowany}} — доступ заблоковано"
+    }
+   ]
+  },
+  {
+   "title": "Перекази",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zrobić przelew.",
+     "uk": "Я хотів би зробити переказ.",
+     "note": "{{przelew}} — безготівковий переказ із рахунку на рахунок"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę numer konta odbiorcy.",
+     "uk": "Прошу номер рахунку отримувача.",
+     "note": "{{odbiorca}} — отримувач; родовий: {{odbiorcy}}"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę nazwę odbiorcy i kwotę.",
+     "uk": "Прошу назву отримувача і суму.",
+     "note": "хибний друг: {{kwota}} — сума грошей, а не квота"
+    },
+    {
+     "who": "them",
+     "pl": "Jaki tytuł przelewu?",
+     "uk": "Яке призначення платежу?",
+     "note": "{{tytuł przelewu}} — короткий опис, за що ви платите"
+    },
+    {
+     "who": "me",
+     "pl": "Tytuł przelewu: czynsz za maj.",
+     "uk": "Призначення платежу: оренда за травень.",
+     "note": "{{czynsz}} — плата за житло"
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy pieniądze będą na koncie?",
+     "uk": "Коли гроші будуть на рахунку?"
+    },
+    {
+     "who": "them",
+     "pl": "Przelew powinien dojść jutro.",
+     "uk": "Переказ має надійти завтра."
+    },
+    {
+     "who": "me",
+     "pl": "Czy za przelew jest prowizja?",
+     "uk": "Чи є комісія за переказ?",
+     "note": "хибний друг: {{prowizja}} — комісія"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wysłać pieniądze do Ukrainy.",
+     "uk": "Я хотів би надіслати гроші в Україну.",
+     "note": "почуєте також {{na Ukrainę}}"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę potwierdzenie przelewu.",
+     "uk": "Прошу підтвердження переказу."
+    }
+   ]
+  },
+  {
+   "title": "Готівка, банкомат, обмін валют",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Szukam bankomatu.",
+     "uk": "Я шукаю банкомат.",
+     "note": "після {{szukać}} — родовий відмінок: {{bankomatu}}",
+     "tatoeba": 10642935,
+     "audio": "t/992445.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest w pobliżu bankomat?",
+     "uk": "Чи є поблизу банкомат?",
+     "tatoeba": 1112248,
+     "audio": "t/945851.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wpłacić pieniądze na konto.",
+     "uk": "Я хотів би внести гроші на рахунок.",
+     "note": "{{wpłacić}} — внести, {{wypłacić}} — зняти"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wypłacić pięćset złotych.",
+     "uk": "Я хотів би зняти п’ятсот злотих."
+    },
+    {
+     "who": "them",
+     "pl": "W tym oddziale nie ma kasy. Proszę skorzystać z wpłatomatu.",
+     "uk": "У цьому відділенні немає каси. Скористайтеся, будь ласка, банкоматом для внесення готівки.",
+     "note": "{{wpłatomat}} — автомат, що приймає готівку на рахунок"
+    },
+    {
+     "who": "them",
+     "pl": "Włóż kartę. Wprowadź PIN. Wybierz kwotę.",
+     "uk": "Встав картку. Введи PIN. Вибери суму.",
+     "note": "написи на екрані банкомата; далі зазвичай {{wypłata gotówki}} — зняття, {{wpłata gotówki}} — внесення"
+    },
+    {
+     "who": "them",
+     "pl": "Odbierz kartę i gotówkę.",
+     "uk": "Забери картку і готівку.",
+     "note": "напис на екрані; {{gotówka}} — готівка"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wymienić euro na złote.",
+     "uk": "Я хотів би обміняти євро на злоті.",
+     "note": "валюту міняють у пункті {{kantor}}"
+    },
+    {
+     "who": "me",
+     "pl": "Jaki jest kurs euro?",
+     "uk": "Який курс євро?",
+     "note": "у {{kantor}} два курси: {{kupno}} — купівля, {{sprzedaż}} — продаж"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest opłata?",
+     "uk": "Чи є плата?",
+     "note": "{{opłata}} — плата за послугу; природніше: {{Czy to jest płatne?}} або {{Ile wynosi opłata?}}",
+     "tatoeba": 8117524,
+     "audio": "t/1005492.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Проблеми, інфолінія, «не розумію»",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Rozmowa jest nagrywana. Proszę czekać na połączenie z konsultantem.",
+     "uk": "Розмова записується. Зачекайте на з’єднання з консультантом.",
+     "note": "автовідповідач інфолінії ({{infolinia}})"
+    },
+    {
+     "who": "me",
+     "pl": "Dzwonię w sprawie karty.",
+     "uk": "Я телефоную щодо картки.",
+     "note": "{{w sprawie}} + родовий відмінок — «щодо»"
+    },
+    {
+     "who": "them",
+     "pl": "Dla bezpieczeństwa muszę zadać panu kilka pytań.",
+     "uk": "З міркувань безпеки я мушу поставити вам кілька запитань.",
+     "note": "питають ім’я, дату народження, PESEL — але ніколи PIN чи пароль"
+    },
+    {
+     "who": "me",
+     "pl": "To nie moja transakcja. To nie ja płaciłem.",
+     "uk": "Це не моя операція. Це платив не я.",
+     "note": "жінка скаже {{płaciłam}}; у банку почуєте {{nieautoryzowana transakcja}}"
+    },
+    {
+     "who": "me",
+     "pl": "Pieniądze jeszcze nie doszły.",
+     "uk": "Гроші ще не надійшли."
+    },
+    {
+     "who": "them",
+     "pl": "Sprawdzę to.",
+     "uk": "Я це перевірю.",
+     "tatoeba": 7680864,
+     "audio": "t/969991.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym złożyć reklamację.",
+     "uk": "Я хотів би подати скаргу.",
+     "note": "{{reklamacja}} — офіційна скарга до банку"
+    },
+    {
+     "who": "me",
+     "pl": "Mógłby to Pan powtórzyć?",
+     "uk": "Чи не могли б ви це повторити?",
+     "note": "до жінки: {{Mogłaby to pani powtórzyć?}}",
+     "tatoeba": 3148186,
+     "audio": "t/946146.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mi to napisać.",
+     "uk": "Напишіть мені це, будь ласка."
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Відкриття рахунку",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, chciałbym otworzyć konto.",
+     "uk": "Добрий день, я хотів би відкрити рахунок."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Dzień dobry. Poproszę dokument tożsamości.",
+     "uk": "Добрий день. Прошу документ, що посвідчує особу."
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę, to mój paszport.",
+     "uk": "Прошу, це мій паспорт."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Czy ma pan numer PESEL?",
+     "uk": "Чи маєте ви номер PESEL?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tak, mam. Proszę.",
+     "uk": "Так, маю. Прошу."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Poproszę numer telefonu i adres e-mail.",
+     "uk": "Прошу номер телефону та адресу електронної пошти."
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę. Ile kosztuje prowadzenie konta?",
+     "uk": "Прошу. Скільки коштує обслуговування рахунку?"
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Wszystkie opłaty są w tabeli opłat i prowizji. Proszę, to dla pana.",
+     "uk": "Усі плати й комісії є в таблиці тарифів. Прошу, це для вас."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Proszę przeczytać umowę i podpisać tutaj.",
+     "uk": "Прочитайте, будь ласка, договір і підпишіть тут."
+    },
+    {
+     "who": "Klient",
+     "pl": "Chciałbym też zamówić kartę do konta.",
+     "uk": "Я хотів би також замовити картку до рахунку."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Dobrze. Kartę wyślemy pocztą na pana adres. Konto jest już aktywne.",
+     "uk": "Добре. Картку ми надішлемо поштою на вашу адресу. Рахунок уже активний."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję bardzo. Do widzenia.",
+     "uk": "Дуже дякую. До побачення."
+    }
+   ]
+  },
+  {
+   "title": "Загублена картка: дзвінок на інфолінію",
+   "lines": [
+    {
+     "who": "Konsultantka",
+     "pl": "Dzień dobry, Anna Nowak, w czym mogę pomóc?",
+     "uk": "Добрий день, Анна Новак, чим можу допомогти?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Zgubiłem kartę. Chcę ją zastrzec.",
+     "uk": "Добрий день. Я загубив картку. Хочу її заблокувати."
+    },
+    {
+     "who": "Konsultantka",
+     "pl": "Rozumiem. Dla bezpieczeństwa muszę zadać panu kilka pytań. Poproszę imię, nazwisko i numer PESEL.",
+     "uk": "Розумію. З міркувань безпеки я мушу поставити вам кілька запитань. Прошу ім’я, прізвище і номер PESEL."
+    },
+    {
+     "who": "Klient",
+     "pl": "Andrij Melnyk. PESEL: dziewięć, zero, zero, jeden…",
+     "uk": "Андрій Мельник. PESEL: дев’ять, нуль, нуль, один…"
+    },
+    {
+     "who": "Konsultantka",
+     "pl": "Dziękuję. Kiedy ostatnio płacił pan kartą?",
+     "uk": "Дякую. Коли ви востаннє платили карткою?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Wczoraj wieczorem, w sklepie.",
+     "uk": "Учора ввечері, у магазині."
+    },
+    {
+     "who": "Konsultantka",
+     "pl": "Karta została zastrzeżona. Nową kartę dostanie pan pocztą.",
+     "uk": "Картку заблоковано. Нову картку ви отримаєте поштою."
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, nie rozumiem. Proszę mówić wolniej.",
+     "uk": "Перепрошую, я не розумію. Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "Konsultantka",
+     "pl": "Stara karta już nie działa. Nowa karta przyjdzie pocztą.",
+     "uk": "Стара картка вже не працює. Нова картка прийде поштою."
+    },
+    {
+     "who": "Klient",
+     "pl": "Już rozumiem. Dziękuję bardzo.",
+     "uk": "Тепер розумію. Дуже дякую."
+    }
+   ]
+  },
+  {
+   "title": "Не можу увійти в застосунок",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Nie mogę się zalogować do aplikacji.",
+     "uk": "Добрий день. Я не можу увійти в застосунок."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Co pan widzi na ekranie?",
+     "uk": "Що ви бачите на екрані?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tu jest napisane: dostęp zablokowany.",
+     "uk": "Тут написано: доступ заблоковано."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Wpisał pan trzy razy błędne hasło. Poproszę dokument tożsamości.",
+     "uk": "Ви тричі ввели неправильний пароль. Прошу документ, що посвідчує особу."
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę. Zapomniałem hasła.",
+     "uk": "Прошу. Я забув пароль."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Nie szkodzi. Nowe hasło tymczasowe dostanie pan SMS-em.",
+     "uk": "Нічого страшного. Новий тимчасовий пароль ви отримаєте в SMS."
+    },
+    {
+     "who": "Klient",
+     "pl": "Już mam SMS.",
+     "uk": "SMS уже прийшов."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Proszę się zalogować i ustawić nowe hasło.",
+     "uk": "Увійдіть, будь ласка, і встановіть новий пароль."
+    },
+    {
+     "who": "Klient",
+     "pl": "Działa. Dziękuję za pomoc.",
+     "uk": "Працює. Дякую за допомогу."
+    },
+    {
+     "who": "Pracownik banku",
+     "pl": "Proszę pamiętać: hasła i kodu BLIK nie podajemy nikomu, także przez telefon.",
+     "uk": "Пам’ятайте, будь ласка: пароль і код BLIK не називаємо нікому, і телефоном теж."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "bank",
+   "uk": "банк",
+   "note": "у банку — {{w banku}}"
+  },
+  {
+   "pl": "oddział",
+   "uk": "відділення",
+   "note": "ч.р."
+  },
+  {
+   "pl": "konto",
+   "uk": "рахунок (банківський)",
+   "note": "с.р.; на рахунку — {{na koncie}}"
+  },
+  {
+   "pl": "rachunek osobisty",
+   "uk": "особистий рахунок",
+   "note": "офіційна назва; {{rachunek}} — також рахунок до оплати"
+  },
+  {
+   "pl": "numer konta",
+   "uk": "номер рахунку",
+   "note": "26 цифр"
+  },
+  {
+   "pl": "umowa",
+   "uk": "договір",
+   "note": "ж.р."
+  },
+  {
+   "pl": "dokument tożsamości",
+   "uk": "документ, що посвідчує особу"
+  },
+  {
+   "pl": "karta debetowa",
+   "uk": "дебетова картка",
+   "note": "хибний друг: карта — {{mapa}}"
+  },
+  {
+   "pl": "zastrzec kartę",
+   "uk": "заблокувати картку (назавжди)",
+   "note": "читається «застшец»; минулий час: {{zastrzegłem}}"
+  },
+  {
+   "pl": "hasło",
+   "uk": "пароль",
+   "note": "хибний друг: не лише «гасло»"
+  },
+  {
+   "pl": "logowanie",
+   "uk": "вхід у систему",
+   "note": "увійти — {{zalogować się}}"
+  },
+  {
+   "pl": "kod SMS",
+   "uk": "код із SMS"
+  },
+  {
+   "pl": "aplikacja",
+   "uk": "застосунок"
+  },
+  {
+   "pl": "przelew",
+   "uk": "переказ (безготівковий)",
+   "note": "ч.р."
+  },
+  {
+   "pl": "odbiorca",
+   "uk": "отримувач",
+   "note": "ч.р., хоч і на -a"
+  },
+  {
+   "pl": "tytuł przelewu",
+   "uk": "призначення платежу"
+  },
+  {
+   "pl": "kwota",
+   "uk": "сума",
+   "note": "хибний друг: не «квота»"
+  },
+  {
+   "pl": "saldo",
+   "uk": "залишок на рахунку",
+   "note": "с.р."
+  },
+  {
+   "pl": "wpłata",
+   "uk": "внесення грошей"
+  },
+  {
+   "pl": "wypłata",
+   "uk": "зняття грошей",
+   "note": "також «зарплата»"
+  },
+  {
+   "pl": "gotówka",
+   "uk": "готівка"
+  },
+  {
+   "pl": "bankomat",
+   "uk": "банкомат"
+  },
+  {
+   "pl": "wpłatomat",
+   "uk": "банкомат, що приймає готівку"
+  },
+  {
+   "pl": "opłata",
+   "uk": "плата (за послугу)"
+  },
+  {
+   "pl": "prowizja",
+   "uk": "комісія",
+   "note": "хибний друг: не «провізія»"
+  },
+  {
+   "pl": "kantor",
+   "uk": "пункт обміну валют",
+   "note": "хибний друг: не «контора»"
+  },
+  {
+   "pl": "kurs",
+   "uk": "курс (валюти)"
+  },
+  {
+   "pl": "waluta",
+   "uk": "валюта"
+  },
+  {
+   "pl": "reklamacja",
+   "uk": "скарга, претензія"
+  },
+  {
+   "pl": "zablokowany",
+   "uk": "заблокований"
+  },
+  {
+   "pl": "infolinia",
+   "uk": "гаряча лінія"
+  },
+  {
+   "pl": "potwierdzenie",
+   "uk": "підтвердження",
+   "note": "с.р."
+  },
+  {
+   "pl": "oszust",
+   "uk": "шахрай"
+  }
+ ]
+}

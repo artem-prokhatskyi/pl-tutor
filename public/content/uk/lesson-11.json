@@ -1,0 +1,658 @@
+{
+ "title": "Як ти почуваєшся?",
+ "intro": "У цьому уроці ти навчишся розповідати про самопочуття, називати частини тіла й симптоми, записуватися до лікаря та розуміти його запитання і призначення. Граматика уроку — конструкція «boli mnie» (у мене болить) і прислівники: як? — dobrze, źle, świetnie. Усе це потрібно в поліклініці, в аптеці та в щоденній розмові про здоров’я.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Що в тебе болить?",
+   "sum": [
+    "Я можу спитати {{Jak się czujesz?}} і відповісти: {{świetnie}}, {{dobrze}}, {{tak sobie}}, {{źle}}, {{fatalnie}}.",
+    "Я можу поскаржитися на біль ({{Boli mnie głowa}} — {{Bolą mnie plecy}}) і сказати {{Jest mi zimno}} / {{Jest mi gorąco}}.",
+    "Я знаю, що той, кому болить, стоїть у знахідному без прийменника: {{mnie}}, {{cię}}, {{go}}, {{ją}}; {{Antka boli brzuch}} — не «u mnie boli».",
+    "Я знаю хибного друга: {{plecy}} — це спина; плечі — {{ramiona}}."
+   ]
+  },
+  "2": {
+   "title": "Що Вас турбує?",
+   "sum": [
+    "Я можу назвати симптоми: {{Mam gorączkę}}, {{Mam kaszel i katar}}.",
+    "Я можу зрозуміти запитання й прохання лікаря: {{Co panu / pani dolega?}}, {{Jak długo?}}, {{Proszę otworzyć usta}}.",
+    "Я можу зрозуміти, як приймати ліки: {{raz dziennie}}, {{dwa razy dziennie}}, {{co trzy godziny}}, {{przez tydzień}}, {{po jedzeniu}}.",
+    "Я знаю, що {{się}} і короткі займенники ({{mnie}}, {{cię}}, {{ci}}) не стоять на початку речення: {{Dziś źle się czuję}}."
+   ]
+  },
+  "3": {
+   "title": "Станція 2 — Емілія йде до лікаря",
+   "sum": [
+    "Я можу записатися до лікаря телефоном: {{O której przyjmuje dziś doktor…?}}, {{Chcę zarejestrować córkę}}.",
+    "Я можу звернутися в реєстратурі й до лікаря: {{Mam wizytę u doktora Piechowicza o 11.30}}; {{Panie doktorze}} / {{Pani doktor}}.",
+    "Я знаю, що назви лікарів на {{-a}} — чоловічого роду, але відмінюються як жіночий: {{do pediatry}}, {{u dentysty}}.",
+    "Я знаю, що після заперечення стоїть родовий ({{Nie ma gorączki}}), а рецепт — це {{recepta na}} + знахідний: {{recepta na syrop}}."
+   ]
+  },
+  "4": {
+   "title": "Як ти сьогодні почуваєшся? Добре чи погано?",
+   "sum": [
+    "Я можу сказати, як почуваюся і яке щось є: {{dobrze się czuję}}, {{jest zimno}} — {{Emilka jest zdrowa}}, {{dobre piwo}}.",
+    "Я знаю, що прислівник ({{przysłówek}}) відповідає на питання {{jak?}}, не змінюється й закінчується на {{-o}} або {{-(i)e}}: {{zimno}}, {{ładnie}}; напам’ять — {{dobrze}}, {{źle}}.",
+    "Я знаю, що українське -о не завжди дорівнює польському {{-o}}: гарно — {{ładnie}}, чудово — {{świetnie}}, серйозно — {{poważnie}}."
+   ]
+  },
+  "5": {
+   "title": "Станція 3 — Гарно й цікаво!",
+   "sum": [
+    "Я можу розрізнити на слух прикметник і прислівник: {{ciepłą herbatę}} (яку?) — {{czuję się świetnie}} (як?).",
+    "Я знаю, що після {{jest}} / {{będzie}} без підмета стоїть прислівник: {{Ale tu jest ładnie!}}, {{Będzie interesująco}}.",
+    "Я знаю два значення слова {{kolejka}}: канатна дорога і черга ({{kolejka do lekarza}})."
+   ]
+  },
+  "6": {
+   "title": "Це був цікавий тиждень!",
+   "sum": [
+    "Я можу розповісти про минулий тиждень: {{byliśmy}}, {{widzieliśmy}}, {{pojechaliśmy}}; якщо говорять самі жінки — {{byłyśmy}}, {{jadłyśmy}}.",
+    "Я можу оцінити враження й погоду: {{Było pięknie}}, {{To była długa, ale interesująca wycieczka}}; {{ładna pogoda}}, {{było zimno}}.",
+    "Я знаю, що {{blisko}} і {{niedaleko}} вимагають родового: {{blisko naszego hotelu}}, {{niedaleko Katowic}}."
+   ]
+  },
+  "7": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу назвати частини тіла, поговорити з лікарем і розповісти про самопочуття.",
+    "Я знаю різницю {{boli mnie}} / {{bolą mnie}} і розрізняю прикметник ({{jaki?}}) та прислівник ({{jak?}})."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Емілька хвора. Послухай і прочитай.",
+   "help": "Ключові фрази: {{Jak się czujesz?}} — {{Źle}} / {{Tak sobie}} / {{Świetnie}}; {{Boli mnie głowa}} — у мене болить голова. У польській тут немає прийменника: особа стоїть у знахідному ({{mnie}}, {{cię}}), а не «u mnie».\n{{Jest mi gorąco}}, {{jest mi zimno}} — мені жарко, холодно (давальний {{mi}}, як в українській).\nХибні друзі: {{chyba}} = мабуть; {{lody}} = морозиво (множина); {{bajka}} = казка, а в розмові ще й мультфільм.\nВимова: {{przeziębienie}} [пшежємбє́нє] — {{ę}} перед {{b}} звучить як [ем]; {{gardło}} [ґа́рдўо]; {{do łóżka}} [до ўу́шка] — {{ó}} = [у], {{ż}} перед {{k}} оглушується."
+  },
+  "1/c-1-2": {
+   "title": "2. Послухай і прочитай.",
+   "help": "Запам’ятай неправильну множину: {{ucho}} — {{uszy}}, {{oko}} — {{oczy}}, {{ręka}} — {{ręce}}; {{ramiona}} — це множина від {{ramię}} (плече).\nХибні друзі: {{plecy}} — спина (тільки множина: {{bolą mnie plecy}}), а не плечі; {{pupa}} — сідниці (дитяче слово), пуп — {{pępek}}.\n{{dłoń}} і {{pierś}} — жіночого роду, {{łokieć}} і {{palec}} — чоловічого. {{włosy}} (волосся) у польській — множина.\nВимова: {{dłoń}} [дўонь], {{łokieć}} [ўо́кєчь], {{szyja}} [ши́я] — {{sz}} тверде.\nІдіоми: {{wstać lewą nogą}} — встати не з тієї ноги; {{mieć dwie lewe ręce}} — про людину, у якої все валиться з рук."
+  },
+  "1/c-1-2a": {
+   "title": "Граматика",
+   "help": "Дієслово {{boleć}} узгоджується з тим, що болить: одна частина тіла — {{boli}} ({{Boli mnie ząb}}), кілька або слово у множині — {{bolą}} ({{Bolą mnie zęby}}, {{Bolą mnie plecy}}). Назва частини тіла стоїть у називному відмінку.\nЛюдина — у знахідному, без прийменника: {{mnie, cię, go, ją, nas, was, ich, je}}; з іменем: {{Antka boli brzuch}}, {{Emilkę boli głowa}}; на «Ви»: {{Co pana boli?}}, {{Co panią boli?}}\n{{ich}} — про чоловіків або мішану групу, {{je}} — про жінок чи дітей.\nВимова: {{bolą}} [бо́льоў] — кінцеве {{ą}} носове; {{ząb}} [зомп], {{zęby}} [зе́мби]."
+  },
+  "1/c-1-3": {
+   "title": "3. В Антека болить живіт. Доповни речення.",
+   "help": "Дивись на дієслово: після {{boli}} потрібна однина ({{ręka}}, {{gardło}}), після {{bolą}} — множина ({{ręce}}, {{zęby}}); {{plecy}} (спина) — завжди множина. Слово вписуй у називному відмінку.\nДва запитання лікаря з різними відмінками: {{Co pana / panią boli?}} (знахідний) і {{Co panu / pani dolega?}} (давальний; {{dolegać}} — турбувати, непокоїти).\nХибний друг: {{katar}} — це звичайний нежить: {{mam katar}}."
+  },
+  "2/c-1-4": {
+   "title": "4. Що це? Послухай і повтори.",
+   "help": "Про симптоми кажуть через {{mieć}} + знахідний: {{Mam gorączkę}}, {{Mam kaszel}}, {{Mam katar}}, {{Mam biegunkę}}, {{Mam wymioty}}. Про алергію: {{Mam uczulenie na}} + знахідний ({{na penicylinę}}).\n{{gorączka}} — підвищена температура, жар; {{wymioty}} мають лише множину; {{kaszel}} — чоловічого роду. {{plaster}} — пластир, але також скибка ({{plaster sera}}).\nУ житті замість {{ambulans}} частіше кажуть {{karetka}} або {{pogotowie}}; телефон екстреної допомоги — 112.\nВимова: {{gorączka}} [ґоро́нчка] — {{ą}} перед {{cz}} звучить як [он]; {{chusteczki}} [хусте́чкі]; {{kaszel}} [ка́шель]."
+  },
+  "2/c-1-5": {
+   "title": "5. Послухай, прочитай і виріши, які речення правдиві, а які — ні.",
+   "help": "Лікар звертається {{pan}} / {{pani}} + дієслово в 3-й особі: {{Czy ma pan temperaturę?}}, {{Musi pan leżeć w łóżku}}. Прохання — {{Proszę}} + інфінітив: {{Proszę otworzyć usta}}, {{Proszę zmierzyć}}.\n{{Jak często mam zażywać?}} — {{mieć}} + інфінітив означає «як мені слід»; так само {{Chory ma brać tabletki}}.\nДозування: {{raz dziennie}}, {{dwa razy dziennie}}, {{co trzy godziny}}, {{przez tydzień}}, {{po jedzeniu}} (після їди).\nХибні друзі: {{recepta}} — тільки лікарський рецепт (кулінарний — {{przepis}}); {{zażywać}} — приймати ліки; {{usta}} — рот, губи.\n{{Nie mierzyłem}} — у минулому часі є особове закінчення: {{-łem}} каже чоловік, {{-łam}} — жінка.\nУ тексті одруківка: {{skęcić}} — правильно {{skręcić}} (повернути)."
+  },
+  "2/c-1-6": {
+   "title": "6. Склади речення.",
+   "help": "Починай із великої літери, закінчуй словом із крапкою чи знаком питання.\n{{się}} і короткі займенники {{mnie}}, {{cię}}, {{ci}} ніколи не починають речення; вони стоять біля дієслова, зазвичай перед ним або одразу після: {{Dziś Antek źle się czuje}}, {{Czy coś cię boli?}}, {{Co ci dolega?}}\nЗагальне питання починається з {{Czy}}: {{Czy ma pan temperaturę?}}\n{{od wczoraj}} — від учора; {{tabletki do ssania}} — таблетки для розсмоктування."
+  },
+  "3/c-1-7": {
+   "title": "1. Розташуй репліки діалогів у правильному порядку, а потім послухай.",
+   "help": "Шукай пари «запитання — відповідь»: розмова починається з привітання ({{Przychodnia lekarska, słucham}}; {{Dzień dobry}}) і закінчується прощанням.\nКорисні фрази: {{O której przyjmuje doktor…?}} ({{przyjmować}} — вести прийом), {{Chcę zarejestrować córkę}}, {{Mam wizytę u doktora… o 11.30}}, {{Czy to wygląda poważnie?}}, {{wypisać receptę na}} + знахідний.\nДо дитини лікар каже на «ти»: {{Co ci dolega?}}; дорослому скаже {{Co panu / pani dolega?}}\nПісля заперечення — родовий: {{Nie ma gorączki}}, {{Nie musi zażywać antybiotyku}}.\n{{przychodnia}} — поліклініка, {{gabinet}} — кабінет лікаря, {{internista}} — терапевт. {{Panie doktorze}} — кличний відмінок; до лікарки звертаються {{Pani doktor}}."
+  },
+  "3/c-1-8": {
+   "title": "2. Добери відповідник.",
+   "help": "{{leczyć}} — лікувати ({{leczę}}, {{leczysz}}, {{leczy}}); {{lekarz}} — лікар; {{lekarstwo}} або {{lek}} — ліки.\n{{pediatra}}, {{ortopeda}}, {{okulista}}, {{dentysta}} — іменники чоловічого роду на {{-a}}: прикметник при них чоловічий ({{dobry dentysta}}), а відмінюються вони як жіночі: {{do dentysty}}, {{u okulisty}}. {{kardiolog}}, {{laryngolog}} відмінюються звичайно: {{do kardiologa}}.\n{{laryngolog}} — це ЛОР; {{okulista}} лікує {{oczy}}.\n{{który}} узгоджується з іменником: {{lekarz, który leczy}}."
+  },
+  "4/c-2-2a": {
+   "title": "Граматика",
+   "help": "**Прислівник** відповідає на {{jak?}} і не змінюється. Утворюється від прикметника:\n• {{-o}} — зокрема після {{k}}, {{g}}, {{ch}}: {{niski}} → {{nisko}}, {{długi}} → {{długo}}; також {{gorący}} → {{gorąco}}, {{mały}} → {{mało}}, {{wesoły}} → {{wesoło}};\n• {{-ie}} / {{-e}} — здебільшого після {{-ny}}: {{ładny}} → {{ładnie}}, {{świetny}} → {{świetnie}};\n• винятки: {{dobry}} → {{dobrze}}, {{zły}} → {{źle}}, {{zimny}} → {{zimno}}.\nПастка для українця: де в нас -о, у польській часто {{-ie}}: гарно — {{ładnie}}, чудово — {{świetnie}}, смачно — {{smacznie}}.\nПеревірка питанням: {{jaki film?}} — {{świetny}} (прикметник); {{jak się czujesz?}} — {{świetnie}} (прислівник).\n{{Mam się dobrze}} означає те саме, що {{Czuję się dobrze}}."
+  },
+  "4/c-1-9": {
+   "title": "3. Прочитай діалоги ще раз, знайди прислівники й познач їх.",
+   "help": "Шукай слова, що відповідають на {{jak?}} і закінчуються на {{-o}} або {{-e}}: вони стоять біля дієслова ({{źle się czuję}}, {{głęboko oddychać}}) або після {{jest mi}} ({{jest mi zimno}}).\n{{bardzo}} (дуже) і {{długo}} (довго) — теж прислівники. {{Naturalnie}} тут означає «звісно».\nНе познач помилково іменники на {{-o}}: {{gardło}} — це горло."
+  },
+  "4/c-1-10": {
+   "title": "4. Добери прислівники до прикметників.",
+   "help": "Орієнтуйся на основу: {{prosty}} → {{prosto}}, {{głęboki}} → {{głęboko}}, {{gorący}} → {{gorąco}}; {{naturalny}} → {{naturalnie}}, {{poważny}} → {{poważnie}}; винятки {{zły}} → {{źle}} і {{zimny}} → {{zimno}}.\nУ рядку 1 прикметника немає: {{bardzo}} (дуже) не утворений від прикметника.\nХибні друзі: {{poważny}}, {{poważnie}} — серйозний, серйозно (не «поважний»); {{prosto}} — прямо: {{Proszę iść prosto}}.\nВимова: {{gorąco}} [ґоро́нцо], {{głęboko}} [ґўембо́ко] — {{ę}} перед {{b}} = [ем]."
+  },
+  "4/c-1-11": {
+   "title": "5. Прикметник чи прислівник? Познач правильні форми.",
+   "help": "Прикметник описує іменник і узгоджується з ним у роді: {{Marek jest wysoki}}, {{Ewa jest miła}}, {{ciekawy film}}, {{zimne mleko}}.\nПрислівник описує дію: {{dobrze się uczy}}, {{szybko biega}}, {{mówi cicho}}.\nЯкщо підмета немає і йдеться про стан чи місце — теж прислівник: {{Tu jest ciepło i ładnie}}; {{To jest blisko}}.\nХибні друзі: {{danie}} — страва; {{szczupły}} — стрункий (це комплімент)."
+  },
+  "5/c-2-1": {
+   "title": "1. Послухай і впиши пропущені слова.",
+   "help": "Пропущено прикметники та прислівники — слухай закінчення. Перед іменником жіночого роду у знахідному прикметник має {{-ą}}: {{zimną wodę}}, {{smaczną kanapkę}}; після {{jest}} — називний: {{droga jest długa}}, {{jesteś miła}}; при дієслові — прислівник: {{czuję się dobrze}}, {{tu jest cicho}}.\n{{kolejka}} тут — канатна дорога (фунікулер); {{wrócimy kolejką}} — орудний відмінок: чим повернемося. У місті {{kolejka}} — це черга.\nХибний друг: {{wygodnie}} — зручно (не «вигідно»).\nВимова: кінцеве {{ą}} носове — {{zimną}} [жі́мноў]; {{świetny}} [шьфє́тни]; наголос майже завжди на передостанньому складі: {{kolejka}} [колє́йка]."
+  },
+  "5/c-2-2": {
+   "title": "2. Прочитай діалог ще раз, знайди 6 прислівників і познач їх.",
+   "help": "Потрібні слова на {{-o}} / {{-ie}}, що відповідають на {{jak?}}: наприклад, {{wygodnie}} у {{jesteśmy ubrani wygodnie}}. Одне слово повторюється двічі — познач обидва рази.\n{{wysoka}}, {{zdrowa}}, {{ciepłą}}, {{smaczną}} відповідають на {{jaka?}} / {{jaką?}} — це прикметники, їх не чіпай.\nУсі шість шуканих слів утворені від прикметників; {{bardzo}}, {{już}}, {{tu}} у цій вправі не рахуються."
+  },
+  "6/c-2-3": {
+   "title": "3. Виріши, що підходить, і доповни текст.",
+   "help": "Перед іменником потрібен прикметник у тому самому роді й відмінку: {{ładna pogoda}}, {{świetną atrakcję}} (знахідний ж.р.), {{z polskim jedzeniem}} (орудний с.р.). Біля дієслова та після {{było}} — прислівник: {{było pięknie}}, {{smakowały pysznie}}, {{szybko wróciłyśmy}}.\n{{blisko}} + родовий: {{blisko naszego hotelu}}, {{blisko Katowic}}.\nМинулий час множини: {{byliśmy}}, {{jedli}} — коли в групі є чоловік; {{wróciłyśmy}}, {{jadłyśmy}} — коли самі жінки (мама й Емілька; Емілька і Юлія).\nХибні друзі: {{browar}} — пивоварня; {{rynek}} — ринкова площа в центрі міста; {{niedobry syrop}} — несмачний сироп; {{brzydka pogoda}} — погана погода; {{cudowny obraz}} — чудотворний образ."
+  },
+  "6/c-2-4": {
+   "title": "4. Прочитай ще раз і виріши, які речення правдиві, а які — ні.",
+   "help": "Звір дні тижня із заголовками щоденника: {{w poniedziałek}}, {{w środę}}, {{w czwartek}} — після {{w}} назва дня стоїть у знахідному.\nНазви міст відмінюються: {{w Żywcu}}, {{do Wisły}}, {{w Częstochowie}}, {{w Katowicach}} (ця назва — множина), {{w Bielsku-Białej}} (змінюються обидві частини).\n{{rodzina Rossinich}} — прізвище в родовому множини: родина Россіні. {{znajduje się}} — розташований, міститься."
+  },
+  "6/c-2-5": {
+   "title": "5. Виріши, що підходить: прислівник чи прикметник?",
+   "help": "Постав питання до пропуску. {{jaki? jaka?}} → прикметник у роді підмета: {{Antek jest wysportowany}}, {{Dlaczego jesteś smutna?}} (до жінки), {{długi e-mail}}. {{jak?}} → прислівник: {{mam się fatalnie}}, {{opowiadała interesująco}}, {{ubierać się kolorowo}}.\nБезособові речення про ціни й погоду — з прислівником: {{W tej restauracji jest drogo}}, {{Wczoraj było zimno}}, {{dziś jest ciepło}}.\nХибний друг: {{przystojny}} — вродливий (про чоловіка), а не «пристойний». {{wysportowany}} — спортивний, у добрій формі."
+  },
+  "7/umiem": {
+   "title": "Це я вмію!",
+   "help": "Три дієслова, які українською всі перекладаються як «знаю / вмію»:\n• {{znam}} + іменник — знаю щось, знайомий із цим: {{znam części ciała}};\n• {{wiem}} + підрядне речення — знаю, що / як / де: {{wiem, co to jest przysłówek}};\n• {{umiem}} і {{potrafię}} + інфінітив — вмію, можу зробити: {{umiem przeprowadzić dialog}}, {{potrafię odpowiedzieć}}.\nПеревір себе вголос: назви десять частин тіла і скажи лікареві, що в тебе болить та відколи."
+  }
+ },
+ "tr": {
+  "Jak się czujesz?": "Як ти почуваєшся?",
+  "Fatalnie. Boli mnie głowa i gardło i…": "Жахливо. У мене болить голова, і горло, і…",
+  "A ty?": "А ти?",
+  "A mnie boli brzuch.": "А в мене болить живіт.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "Jak się czujesz?, boleć, głowa, gardło, gorąco, zimno, brzuch, przeziębienie, pomaga, rolada, zobaczyć, opowiadałaś, bajka, wiele": "Як ти почуваєшся?, боліти, голова, горло, жарко, холодно, живіт, застуда, допомагає, м’ясний рулет, побачити, ти розповідала, казка (мультфільм), багато",
+  "Źle, wszystko mnie boli.": "Погано, у мене все болить.",
+  "Boli cię głowa?": "У тебе болить голова?",
+  "Boli mnie głowa i gardło. Jest mi gorąco, a potem zimno.": "У мене болить голова й горло. Мені жарко, а потім холодно.",
+  "A ty Antek? Jak się czujesz?": "А ти, Антеку? Як почуваєшся?",
+  "Tak sobie. Boli mnie brzuch!": "Так собі. У мене болить живіт!",
+  "Emilko, musimy iść do lekarza. To chyba przeziębienie. A teraz zrobię herbatę z miodem i z cytryną. To zawsze pomaga. A ty Antek idź do łóżka!": "Емілько, нам треба йти до лікаря. Це, мабуть, застуда. А зараз я зроблю чай з медом і лимоном. Це завжди допомагає. А ти, Антеку, йди в ліжко!",
+  "Dobrze, idę.": "Добре, йду.",
+  "A ja czuję się świetnie, bo nie jadłam tak dużo lodów jak ty Emilko i tak dużej porcji rolady z kluskami śląskimi jak ty Antek, to dlatego boli cię brzuch!": "А я почуваюся чудово, бо не їла стільки морозива, як ти, Емілько, і такої великої порції рулету із сілезькими клюсками, як ти, Антеку, — ось чому в тебе болить живіт!",
+  "Mamo, a co z naszą wycieczką do Bielska-Białej? Chciałam zobaczyć to Studio Filmów Rysunkowych, o którym opowiadałaś.": "Мамо, а як же наша поїздка до Бельська-Бялої? Я хотіла побачити ту Студію мальованих фільмів, про яку ти розповідала.",
+  "Zobaczysz, jak będziesz zdrowa, a teraz możesz oglądać bajkę pt. Bolek i Lolek. To moja ulubiona, oglądałam ją wiele razy, byłam wtedy mała.": "Побачиш, коли одужаєш, а зараз можеш подивитися мультфільм «Болек і Льолек». Це мій улюблений, я дивилася його багато разів, тоді я була маленька.",
+  "pierś/piersi": "груди (одн./мн.)",
+  "dłoń/dłonie": "долоня/долоні",
+  "kolano/kolana": "коліно/коліна",
+  "stopa/stopy": "ступня/ступні",
+  "ucho/uszy": "вухо/вуха",
+  "łokieć/łokcie": "лікоть/лікті",
+  "palec/palce": "палець/пальці",
+  "noga/nogi": "нога/ноги",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "idiomy: mieć dwie lewe ręce, czyli nie umieć nic robić;": "ідіоми: мати дві ліві руки, тобто нічого не вміти робити;",
+  "mieć mocną głowę – móc pić dużo alkoholu i czuć się dobrze;": "мати міцну голову — могти випити багато алкоголю й добре почуватися;",
+  "mieć twarde serce – być nieczułym, niewrażliwym;": "мати тверде серце — бути нечулим, байдужим;",
+  "wstać lewą nogą – być w złym humorze": "встати з лівої ноги — бути в поганому настрої",
+  "Co cię boli?": "Що в тебе болить?",
+  "Boli mnie brzuch, noga, gardło, ząb….": "У мене болить живіт, нога, горло, зуб…",
+  "Bolą mnie nogi, zęby, plecy…": "У мене болять ноги, зуби, спина…",
+  "mnie/cię/go/ją/nas/was/ich/je +": "мене/тебе/його/її/нас/вас/їх (чоловіків)/їх (жінок, дітей) +",
+  "głowa/ ręka/ ząb (+ mianownik l. poj.)": "голова/ рука/ зуб (+ називний відмінок однини)",
+  "uszy/ plecy/ zęby (+ mianownik l. mn.)": "вуха/ спина/ зуби (+ називний відмінок множини)",
+  "Co pani/panu dolega?, katar": "Що Вас турбує? (до пані/до пана), нежить",
+  "0. Emilkę boli": "0. В Емільки болить",
+  "1. Boli mnie": "1. У мене болить",
+  "2. Antka boli": "2. В Антека болить",
+  "3. Babcia nosi okulary, bo bolą ją": "3. Бабуся носить окуляри, бо в неї болять",
+  "4. Rodzina Rossini długo dziś spacerowała, więc wszystkich bolą": "4. Родина Россіні сьогодні довго гуляла, тож у всіх болять",
+  "5. Ludwik musi iść do dentysty, bo boli go": "5. Людвік мусить іти до стоматолога, бо в нього болить",
+  "6. Kate często pracuje przy komputerze, więc bolą ją": "6. Кейт часто працює за комп’ютером, тож у неї болить",
+  "7. Zosia i Ela leżą w łóżku i źle się czują, bo bolą je": "7. Зося й Еля лежать у ліжку й погано почуваються, бо в них болять",
+  "8. Julia ma katar i boli ją": "8. У Юлії нежить, і в неї болить",
+  "chusteczki higieniczne": "паперові носовички",
+  "gorączka/temperatura": "гарячка/температура",
+  "boli gardło": "болить горло",
+  "uczulenie/alergia": "алергія",
+  "Zapraszam następnego pacjenta.": "Запрошую наступного пацієнта.",
+  "Dzień dobry.": "Добрий день.",
+  "Dzień dobry. Co się dzieje?": "Добрий день. Що сталося?",
+  "Nie wiem, ale źle się czuję.": "Не знаю, але я погано почуваюся.",
+  "Jak długo?": "Як довго?",
+  "Dwa dni.": "Два дні.",
+  "Co pana boli?": "Що у Вас болить?",
+  "Boli mnie głowa i gardło.": "У мене болить голова й горло.",
+  "A psik!": "Апчхи!",
+  "Na zdrowie!": "Будьте здорові!",
+  "zapraszam, temperatura/gorączka, zmierzyć, zbadać, otworzyć usta, angina, leżeć w łóżku, brać, do ssania, ssać, zażywać, recepta.": "запрошую, температура/гарячка, виміряти, оглянути (обстежити), відкрити рот, ангіна, лежати в ліжку, брати (приймати), для розсмоктування, смоктати, приймати (ліки), рецепт.",
+  "Mama uczy": "Мама вчить",
+  "W Polsce, kiedy osoba kicha": "У Польщі, коли людина чхає",
+  "(A psik)": "(Апчхи)",
+  ", mówimy: NA ZDROWIE! lub STO LAT!": ", ми кажемо: NA ZDROWIE! («На здоров’я!») або STO LAT! («Сто років!»)",
+  "A bolą pana uszy?": "А вуха у Вас болять?",
+  "Nie, nie bolą. Ale mam katar i kaszel.": "Ні, не болять. Але в мене нежить і кашель.",
+  "Czy ma pan temperaturę?": "У Вас є температура?",
+  "Nie wiem. Nie mierzyłem.": "Не знаю. Я не міряв.",
+  "Proszę zmierzyć. Tu jest termometr.": "Виміряйте, будь ласка. Ось термометр.",
+  "O, ma pan wysoką gorączkę. 39 stopni. Muszę pana zbadać. Proszę otworzyć usta i pokazać gardło. To angina. Musi pan leżeć w łóżku, brać antybiotyk, witaminę C , tabletki do ssania i dużo pić.": "О, у Вас висока температура. 39 градусів. Я мушу Вас оглянути. Відкрийте, будь ласка, рот і покажіть горло. Це ангіна. Вам треба лежати в ліжку, приймати антибіотик, вітамін C, таблетки для розсмоктування й багато пити.",
+  "Jak często mam zażywać te tabletki? Jak długo?": "Як часто мені приймати ці таблетки? Як довго?",
+  "Proszę zażywać antybiotyk przez tydzień, dwa razy dziennie. Rano i wieczorem po jedzeniu. Witaminę proszę brać raz dziennie i co trzy godziny ssać tabletkę. Tu jest recepta.": "Приймайте антибіотик протягом тижня, двічі на день. Уранці та ввечері після їди. Вітамін приймайте раз на день і кожні три години розсмоктуйте таблетку. Ось рецепт.",
+  "Dziękuję. A gdzie jest apteka?": "Дякую. А де аптека?",
+  "Apteka jest niedaleko gabinetu. Proszę iść prosto i skęcić w lewo.": "Аптека недалеко від кабінету. Ідіть прямо й поверніть ліворуч.",
+  "Dziękuję bardzo i do widzenia.": "Дуже дякую, до побачення.",
+  "Do widzenia.": "До побачення.",
+  "0. Pacjent jest u lekarza, bo źle się czuje.": "0. Пацієнт у лікаря, бо погано почувається.",
+  "1. Pacjent źle się czuje jeden dzień.": "1. Пацієнт погано почувається один день.",
+  "2. Mężczyznę boli głowa i uszy.": "2. У чоловіка болить голова й вуха.",
+  "3. Pacjent nie mierzył temperatury w domu.": "3. Пацієнт не міряв температуру вдома.",
+  "4. Mężczyzna ma 37 stopni gorączki.": "4. У чоловіка температура 37 градусів.",
+  "5. Lekarz mówi, że pacjent ma anginę.": "5. Лікар каже, що в пацієнта ангіна.",
+  "6. Chory ma brać tabletki przez tydzień.": "6. Хворий має приймати таблетки протягом тижня.",
+  "7. Mężczyzna musi zażywać antybiotyk raz dziennie.": "7. Чоловік мусить приймати антибіотик раз на день.",
+  "8. Lekarz mówi, że apteka nie jest daleko.": "8. Лікар каже, що аптека недалеко.",
+  "przychodnia,przyjmuje, zarejestrować, wizyta, leczy, zimno, gorąco, głęboko, wyglądać, poważnie, wypisać, tabletki przeciwbólowe, życzyć": "поліклініка, приймає, записати (зареєструвати), візит, лікує, холодно, жарко, глибоко, виглядати, серйозно, виписати, знеболювальні таблетки, бажати",
+  "A. Rozmowa telefoniczna": "A. Телефонна розмова",
+  "Dziękuję i do widzenia.": "Дякую, до побачення.",
+  "Chcę zarejestrować moją córkę Emilię Rossini.": "Я хочу записати на прийом свою доньку Емілію Россіні.",
+  "Przychodnia lekarska, słucham.": "Поліклініка, слухаю.",
+  "Dzień dobry. O której przyjmuje dziś doktor Piechowicz?": "Добрий день. О котрій сьогодні приймає лікар Пєхович?",
+  "Pan doktor będzie dziś od 10.00 do 16.30.": "Лікар буде сьогодні з 10.00 до 16.30.",
+  "Dobrze, proszę być z córką o 11.30.": "Добре, будьте з донькою об 11.30.",
+  "B. W przychodni": "B. У поліклініці",
+  "Dzień dobry. Nazywam się Kate Rossini. Moja córka ma wizytę u doktora Piechowicza o 11.30.": "Добрий день. Мене звати Кейт Россіні. Моя донька записана до лікаря Пєховича на 11.30.",
+  "Proszę bardzo.": "Будь ласка.",
+  "Mamo, tu jest gabinet internisty, dentysty, ortopedy, a do jakiego specjalisty my idziemy?": "Мамо, тут кабінет терапевта, стоматолога, ортопеда, а до якого спеціаліста йдемо ми?",
+  "My idziemy do pediatry. To lekarz, który leczy dzieci.": "Ми йдемо до педіатра. Це лікар, який лікує дітей.",
+  "Dzień dobry. Tak, lekarz jest w gabinecie nr 5. Proszę iść prosto. Gabinet jest po prawej stronie.": "Добрий день. Так, лікар у кабінеті № 5. Ідіть прямо. Кабінет праворуч.",
+  "C. W gabinecie": "C. У кабінеті",
+  "Tak. Proszę leżeć minimum 3 dni w łóżku i brać tabletki.": "Так. Треба лежати в ліжку щонайменше 3 дні й приймати таблетки.",
+  "Wczoraj córka czuła się dobrze.": "Учора донька почувалася добре.",
+  "Panie doktorze, czy to wygląda poważnie?": "Пане лікарю, це щось серйозне?",
+  "Mama i Emilka:": "Мама й Емілька:",
+  "Muszę zbadać córkę.": "Я мушу оглянути доньку.",
+  "A co cię boli?": "А що в тебе болить?",
+  "To przeziębienie, ale córka nie musi zażywać antybiotyku. Zaraz wypiszę receptę na tabletki przeciwbólowe i syrop.": "Це застуда, але доньці не потрібно приймати антибіотик. Зараз я випишу рецепт на знеболювальні таблетки й сироп.",
+  "Boli mnie gardło i głowa, i raz jest mi zimno, a raz gorąco.": "У мене болить горло й голова, і мені то холодно, то жарко.",
+  "Córka będzie leżeć i zażywać lekarstwa. Bardzo dziękujemy.": "Донька лежатиме й прийматиме ліки. Дуже дякуємо.",
+  "Proszę bardzo. Życzę zdrowia!": "Будь ласка. Бажаю здоров’я!",
+  "Nie, nie ma gorączki. Ale kaszle.": "Ні, температури немає. Але вона кашляє.",
+  "Czy muszę leżeć w łóżku?": "Мені треба лежати в ліжку?",
+  "Źle się czuję.": "Я погано почуваюся.",
+  "A czy ma temperaturę?": "А температура в неї є?",
+  "Dzień dobry. Co ci dolega?": "Добрий день. Що тебе турбує?",
+  "A od kiedy źle się czujesz?": "А відколи ти погано почуваєшся?",
+  "Proszę pokazać plecy i głęboko oddychać.": "Покажи, будь ласка, спину й дихай глибоко.",
+  "Dziękujemy i do widzenia.": "Дякуємо, до побачення.",
+  "leczy (leczyć), serce": "лікує (лікувати), серце",
+  "0. Lekarz, który leczy zęby to": "0. Лікар, який лікує зуби, — це",
+  "dentysta/stomatolog": "дантист/стоматолог",
+  "1. Lekarz, który leczy nogi, stopy to": "1. Лікар, який лікує ноги, ступні, — це",
+  "2. Lekarz, który leczy gardło, uszy to": "2. Лікар, який лікує горло, вуха, — це",
+  "3. Lekarz, który leczy serce to": "3. Лікар, який лікує серце, — це",
+  "4. Lekarz, który leczy oczy": "4. Лікар, який лікує очі, — це",
+  "5. Lekarz, który leczy dzieci": "5. Лікар, який лікує дітей, — це",
+  "JAK? GDZIE? KIEDY?": "ЯК? ДЕ? КОЛИ?",
+  "W języku polskim na pytania:": "У польській мові на питання:",
+  "To nieodmienna część mowy, to znaczy, że nie zmienia swojej formy. Przysłówka używamy do określenia czasownika:": "Це незмінна частина мови, тобто вона не змінює своєї форми. Прислівник уживаємо, щоб схарактеризувати дієслово:",
+  "się dziś": "почуваюся сьогодні",
+  "lub przymiotnika:": "або прикметник:",
+  "Emilka jest": "Емілька",
+  "Większość przysłówków tworzymy od przymiotników, przez dodanie końcówek: -o lub -(i)e np.:": "Більшість прислівників утворюємо від прикметників, додаючи закінчення -o або -(i)e, наприклад:",
+  "wesoły-wesoło": "веселий — весело",
+  "niski-nisko": "низький — низько",
+  "mały-mało": "малий — мало",
+  "świetny-świetnie": "чудовий — чудово",
+  "ładny-ładnie": "гарний — гарно",
+  "dobry-dobrze": "добрий — добре",
+  "zły-źle": "поганий — погано",
+  "Wczoraj obejrzałam świetny film.": "Учора я подивилася чудовий фільм.",
+  "Jaki film wczoraj obejrzałaś?": "Який фільм ти вчора подивилася?",
+  "Wczoraj byłam chora, ale dziś czuję się świetnie.": "Учора я була хвора, але сьогодні почуваюся чудово.",
+  "(Jaki? Jaka? Jakie?)": "(Який? Яка? Яке?)",
+  "0. dobry/ a/e/": "0. добрий/ -а/ -е",
+  "0. Antek jest": "0. Антек",
+  "się uczy. 1. Julia je": "вчиться. 1. Юлія їсть",
+  ", dlatego jest": ", тому вона",
+  ". 2. Czy wczoraj": ". 2. Ти вчора",
+  "pracowałeś? 3. W Wiśle mieszka": "працював? 3. У Віслі живе",
+  "sportowiec Adam Małysz. 4. Pustynia Błędowska jest": "спортсмен Адам Малиш. 4. Блендовська пустеля розташована",
+  "od Krakowa. 5. Spodek w Katowicach to miejsce, gdzie będzie": "від Кракова. 5. «Сподек» у Катовіце — це місце, де буде",
+  "koncert. 6. Kluski śląskie to": "концерт. 6. Сілезькі клюски — це",
+  "danie, które jest": "страва, яка",
+  "na Śląsku. 7. Żywiec to miasto, w którym produkuje się": "в Сілезії. 7. Живець — це місто, де варять",
+  "piwo. 8. Na szczycie góry Żar jest": "пиво. 8. На вершині гори Жар",
+  "wygodnie, termos, kolejka": "зручно, термос, канатна дорога (фунікулер)",
+  "Czy wszystko już mamy? Możemy iść?": "У нас уже все є? Можемо йти?",
+  "Tak, mamy plecaki, jesteśmy ubrani wygodnie, więc startujemy.": "Так, рюкзаки в нас є, одягнені ми зручно, тож вирушаємо.",
+  "Mam też dla każdego smaczną kanapkę i": "У мене ще є для кожного смачна канапка і",
+  "herbatę w termosie.": "чай у термосі.",
+  "Mamo, czy ta góra jest": "Мамо, а ця гора",
+  "Nie, nie jest bardzo wysoka, ma 761 metrów. Ty jesteś już": "Ні, не дуже висока, 761 метр. Ти вже",
+  ", Antek też, więc nie ma problemu.": ", Антек теж, тож проблем немає.",
+  "Tak, czuję się już": "Так, я вже почуваюся",
+  "Tato, ale wrócimy kolejką, prawda?": "Тату, але назад ми поїдемо фунікулером, правда?",
+  "Tak, bo nie jechaliśmy jeszcze kolejką, więc myślę, że będzie interesująco.": "Так, бо ми ще не їздили фунікулером, тож, думаю, буде цікаво.",
+  "To idziemy, szybko, szybko!": "То ходімо, швидко, швидко!",
+  "Ale tu jest": "Як же тут",
+  "zamek, browar, synagoga, okropne, pokazać": "замок, пивоварня, синагога, жахливе, показати",
+  "a. Poniedziałek (03.08.2015 r.)": "a. Понеділок (03.08.2015 р.)",
+  "Byliśmy w Żywcu. To": "Ми були в Живці. Це",
+  "ładne miasto. Widzieliśmy zamek, browar, małą synagogę i spacerowaliśmy": "гарне місто. Ми бачили замок, пивоварню, маленьку синагогу й гуляли",
+  "w parku – było": "в парку — було",
+  "! Wieczorem jedliśmy lody na rynku – smakowały": "! Увечері ми їли морозиво на ринковій площі — воно смакувало",
+  "Następnego dnia, nie było już tak": "Наступного дня вже не було так",
+  ", bo bolało mnie gardło i": ", бо в мене боліло горло і я",
+  "się czułam.": "почувалася.",
+  "Mama zdecydowała, że musimy iść do lekarza. Przychodnia była": "Мама вирішила, що нам треба йти до лікаря. Поліклініка була",
+  "naszego hotelu, więc po wizycie": "від нашого готелю, тож після візиту",
+  "u lekarza,": "до лікаря ми",
+  "wróciłyśmy z tabletkami i syropem. Musiałam leżeć w łóżku trzy dni, zażywać": "повернулися з таблетками й сиропом. Мені довелося три дні лежати в ліжку, приймати",
+  "tabletki i pić niedobry syrop. To było okropne! Mama pokazała mi polską bajkę, którą oglądała, kiedy była mała.": "таблетки й пити несмачний сироп. Це було жахливо! Мама показала мені польський мультфільм, який вона дивилася, коли була маленька.",
+  "Ta bajka to \"Bolek i Lolek\" i była bardzo popularna w Polsce.": "Цей мультфільм — «Болек і Льолек», він був дуже популярний у Польщі.",
+  "znane, Studio Filmów Rysunkowych, powstał, inne, pogoda, szybowiec": "відоме, Студія мальованих фільмів, був створений (виник), інші, погода, планер",
+  "b. Czwartek (06.08.2015 r.)": "b. Четвер (06.08.2015 р.)",
+  "W czwartek byłam już": "У четвер я вже була",
+  ", więc pojechaliśmy do miasta Bielsko-Biała. Jest tam": ", тож ми поїхали до міста Бельсько-Бяла. Там є",
+  "Filmów Rysunkowych, w którym powstał \"Bolek i Lolek\" i inne bajki. Po południu tato zdecydował, że": "мальованих фільмів, де створили «Болека і Льолека» та інші мультфільми. Після обіду тато вирішив, що",
+  "pogoda, więc musimy zobaczyć Górę Żar i lotnisko szybowców. To była": "погода, тож нам треба побачити гору Жар і планерний аеродром. Це була",
+  "zaplanował, skocznia, skakał, sportowiec, krótko, na miejscu, cudowny, ważne, religijna": "запланував, лижний трамплін, стрибав, спортсмен, недовго, на місці, чудотворний (чудовий), важливе, релігійна",
+  "c. Piątek (07.08.2015 r.)": "c. П’ятниця (07.08.2015 р.)",
+  "Na piątek tato zaplanował wycieczkę do Wisły. Dlaczego do Wisły? - tato interesuje się sportem": "На п’ятницю тато запланував поїздку до Вісли. Чому до Вісли? Тато цікавиться спортом",
+  "i chciał zobaczyć Skocznię Malinkę. Skakał tam": "і хотів побачити трамплін «Малинка». Там стрибав",
+  "polski sportowiec Adam Małysz.": "польський спортсмен Адам Малиш.",
+  "W Wiśle byliśmy": "У Віслі ми були",
+  ", tylko 4 godziny, bo była": ", лише 4 години, бо була",
+  "chciała jechać do Częstochowy, więc pojechaliśmy autostradą i": "хотіла поїхати до Ченстохови, тож ми поїхали автострадою і",
+  "na miejscu. W Częstochowie widzieliśmy Bazylikę Jasnogórską i": "на місці. У Ченстохові ми бачили Ясногірську базиліку та",
+  "obraz Matki Boskiej.": "образ Матері Божої.",
+  "Pamiętam jak babcia mówiła, że to": "Пам’ятаю, як бабуся казала, що це",
+  "miasto dla Polaków i": "місто для поляків і",
+  "stolica Polski.": "столиця Польщі.",
+  "PRZYMIOTNIKI I PRZYSŁÓWKI": "ПРИКМЕТНИКИ І ПРИСЛІВНИКИ",
+  "słynny, mecze (mecz)": "славетний (відомий), матчі (матч)",
+  "d. Sobota (08.08.2015 r.)": "d. Субота (08.08.2015 р.)",
+  "W sobotę byliśmy w Katowicach i dużo spacerowaliśmy, bo była": "У суботу ми були в Катовіце й багато гуляли, бо була",
+  "i bardzo": "і дуже",
+  "Nikiszowiec, zabytkowe osiedle górnicze": "Нікішовець, історичне шахтарське селище",
+  "i Spodek,": "і «Сподек»,",
+  "halę, gdzie często są koncerty i mecze. Byliśmy też w restauracji,": "арену, де часто бувають концерти й матчі. Ми також були в ресторані",
+  "jedzeniem. Ja i Julia jadłyśmy kluski śląskie, a mama, tato i Antek jedli żurek.": "їжею. Ми з Юлією їли сілезькі клюски, а мама, тато й Антек — журек.",
+  "Wszystko smakowało": "Усе смакувало",
+  "pojechaliśmy, zamek , Park Linowy": "ми поїхали, замок, мотузковий парк",
+  "e. Niedziela (09.08.2015 r.)": "e. Неділя (09.08.2015 р.)",
+  "W niedzielę byliśmy na Pustyni Błędowskiej - to taka": "У неділю ми були в Блендовській пустелі — це така",
+  "Pustynia jest": "Пустеля розташована",
+  "Katowic, więc podróż nie była": "від Катовіце, тож дорога не була",
+  ". Potem pojechaliśmy": ". Потім ми поїхали",
+  "jeszcze do Ogrodzieńca, gdzie kiedyś był": "ще до Огродзенця, де колись був",
+  "zamek. A po południu mieliśmy": "замок. А після обіду в нас була",
+  "atrakcję – byliśmy w Parku Linowym. To był": "розвага — ми були в мотузковому парку. Це був",
+  "lubię te wakacje w Polsce!!!": "мені подобаються ці канікули в Польщі!!!",
+  "0. W poniedziałek rodzina Rossinich była w Żywcu.": "0. У понеділок родина Россіні була в Живці.",
+  "1. Emilka była chora, ale nie musiała leżeć w łóżku.": "1. Емілька була хвора, але їй не треба було лежати в ліжку.",
+  "2. W środę rodzina Rossinich była w Bielsku-Białej.": "2. У середу родина Россіні була в Бельську-Бялій.",
+  "3. Ludwik chciał jechać do Wisły, bo interesuje się sportem.": "3. Людвік хотів поїхати до Вісли, бо цікавиться спортом.",
+  "4. Adam Małysz to popularny sportowiec.": "4. Адам Малиш — популярний спортсмен.",
+  "5. Częstochowa to miasto, gdzie znajduje się słynna bazylika.": "5. Ченстохова — це місто, де розташована славетна базиліка.",
+  "6. W Katowicach była ładna pogoda.": "6. У Катовіце була гарна погода.",
+  "7. W restauracji Emilka jadła żurek.": "7. У ресторані Емілька їла журек.",
+  "8. Pustynia Błędowska jest niedaleko Katowic.": "8. Блендовська пустеля розташована недалеко від Катовіце.",
+  "0. Dziś mam się": "0. Сьогодні я почуваюся",
+  ", bo boli mnie brzuch.": ", бо в мене болить живіт.",
+  "1. W tej restauracji jest": "1. У цьому ресторані",
+  ", ale wszystko smakuje": ", але все смакує",
+  "2. Wczoraj było": "2. Учора було",
+  ", a dziś świeci słońce i jest": ", а сьогодні світить сонце й",
+  "3. Babcia długo i": "3. Бабуся довго й",
+  "opowiadała historię naszej rodziny.": "розповідала історію нашої родини.",
+  "4. Antek jest": "4. Антек",
+  ", bo biega w parku.": ", бо бігає в парку.",
+  "5. Dlaczego jesteś": "5. Чому ти",
+  "się czujesz?": "почуваєшся?",
+  "6. Ludwik to": "6. Людвік —",
+  "7. Emilka pisze": "7. Емілька пише",
+  "e-mail do koleżanki.": "електронний лист подрузі.",
+  "8. Kate lubi ubierać się": "8. Кейт любить одягатися",
+  "i oryginalnie.": "й оригінально.",
+  "znam części ciała": "я знаю частини тіла",
+  "umiem przeprowadzić dialog z lekarzem": "я вмію провести розмову з лікарем",
+  "potrafię odpowiedzieć na pytanie: jak się czujesz?": "я можу відповісти на питання: як ти почуваєшся?",
+  "znam nazwy dolegliwości i chorób": "я знаю назви недуг і хвороб",
+  "znam konstrukcję: boli mnie + mianownik (l.poj. i mn.)": "я знаю конструкцію: boli mnie + називний відмінок (однини і множини)",
+  "wiem, co to jest przysłówek i jakie ma funkcje": "я знаю, що таке прислівник і які в нього функції",
+  "umiem rozpoznać przysłówek i przymiotnik w zdaniu": "я вмію розпізнати прислівник і прикметник у реченні",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam następujące miejsca i obiekty:": "Я знаю такі місця й об’єкти:",
+  "Góra Żar": "Гора Жар",
+  "Bielsko – Biała": "Бельсько-Бяла",
+  "Bolek i Lolek": "Болек і Льолек",
+  "Pustynia Błędowska": "Блендовська пустеля"
+ },
+ "vocab": [
+  {
+   "pl": "głowa",
+   "uk": "голова",
+   "note": "[ґўо́ва]"
+  },
+  {
+   "pl": "gardło",
+   "uk": "горло",
+   "note": "[ґа́рдўо]"
+  },
+  {
+   "pl": "brzuch",
+   "uk": "живіт",
+   "note": "ч.р.; [бжух]"
+  },
+  {
+   "pl": "plecy",
+   "uk": "спина",
+   "note": "лише множина; хибний друг: «плечі» — {{ramiona}}; [пле́ци]"
+  },
+  {
+   "pl": "ręka",
+   "uk": "рука",
+   "note": "мн. {{ręce}}; [ре́нка]"
+  },
+  {
+   "pl": "noga",
+   "uk": "нога",
+   "note": "[но́ґа]"
+  },
+  {
+   "pl": "ząb",
+   "uk": "зуб",
+   "note": "мн. {{zęby}}; [зомп]"
+  },
+  {
+   "pl": "ucho",
+   "uk": "вухо",
+   "note": "мн. {{uszy}}; [у́хо]"
+  },
+  {
+   "pl": "oko",
+   "uk": "око",
+   "note": "мн. {{oczy}}; [о́ко]"
+  },
+  {
+   "pl": "serce",
+   "uk": "серце",
+   "note": "[се́рце]"
+  },
+  {
+   "pl": "chory",
+   "uk": "хворий",
+   "note": "{{jestem chora}} — про жінку; [хо́ри]"
+  },
+  {
+   "pl": "zdrowy",
+   "uk": "здоровий",
+   "note": "[здро́ви]"
+  },
+  {
+   "pl": "przeziębienie",
+   "uk": "застуда",
+   "note": "с.р.; [пшежємбє́нє]"
+  },
+  {
+   "pl": "gorączka",
+   "uk": "гарячка, висока температура",
+   "note": "[ґоро́нчка]"
+  },
+  {
+   "pl": "kaszel",
+   "uk": "кашель",
+   "note": "[ка́шел]"
+  },
+  {
+   "pl": "katar",
+   "uk": "нежить",
+   "note": "ч.р.; [ка́тар]"
+  },
+  {
+   "pl": "ból",
+   "uk": "біль",
+   "note": "ч.р.; {{ból głowy}}; [бул]"
+  },
+  {
+   "pl": "przychodnia",
+   "uk": "поліклініка, амбулаторія",
+   "note": "[пшихо́дня]"
+  },
+  {
+   "pl": "wizyta",
+   "uk": "візит, прийом у лікаря",
+   "note": "{{umówić wizytę}}; [візи́та]"
+  },
+  {
+   "pl": "recepta",
+   "uk": "рецепт (від лікаря)",
+   "note": "ж.р.; кулінарний рецепт — {{przepis}}; [реце́пта]"
+  },
+  {
+   "pl": "lekarstwo",
+   "uk": "ліки",
+   "note": "с.р., однина; також {{lek}}; [лека́рстфо]"
+  },
+  {
+   "pl": "tabletka",
+   "uk": "таблетка",
+   "note": "{{tabletka przeciwbólowa}} — знеболювальна"
+  },
+  {
+   "pl": "pacjent",
+   "uk": "пацієнт",
+   "note": "[па́ц’єнт]"
+  },
+  {
+   "pl": "dentysta",
+   "uk": "стоматолог",
+   "note": "ч.р. попри -a; [денти́ста]"
+  },
+  {
+   "pl": "skierowanie",
+   "uk": "направлення (до лікаря)",
+   "note": "с.р.; [скєрова́нє]"
+  },
+  {
+   "pl": "boleć",
+   "uk": "боліти",
+   "note": "{{boli mnie głowa}}, {{bolą mnie plecy}} — без «у»; [бо́лечь]"
+  },
+  {
+   "pl": "czuć się",
+   "uk": "почуватися",
+   "note": "{{czuję się, czujesz się}}; [чучь шє]"
+  },
+  {
+   "pl": "leczyć",
+   "uk": "лікувати",
+   "note": "{{leczę, leczysz}}; [ле́чичь]"
+  },
+  {
+   "pl": "zbadać",
+   "uk": "обстежити, оглянути",
+   "note": "{{lekarz zbada pacjenta}}; недок. {{badać}}; [зба́дачь]"
+  },
+  {
+   "pl": "zmierzyć",
+   "uk": "виміряти",
+   "note": "{{zmierzyć temperaturę}}; недок. {{mierzyć}}; [змє́жичь]"
+  },
+  {
+   "pl": "zażywać",
+   "uk": "приймати (ліки)",
+   "note": "{{zażywam tabletki}}; [зажи́вачь]"
+  },
+  {
+   "pl": "leżeć",
+   "uk": "лежати",
+   "note": "{{leżę, leżysz}}; {{leżeć w łóżku}}; [ле́жечь]"
+  },
+  {
+   "pl": "otworzyć",
+   "uk": "відчинити, відкрити",
+   "note": "{{otworzę, otworzysz}}; недок. {{otwierać}}; [отфо́жичь]"
+  },
+  {
+   "pl": "umieć",
+   "uk": "уміти",
+   "note": "{{umiem, umiesz}}; {{umieją}}; [у́мєчь]"
+  },
+  {
+   "pl": "gorąco",
+   "uk": "гаряче, спекотно",
+   "note": "{{Jest mi gorąco.}}; [ґоро́нцо]"
+  },
+  {
+   "pl": "blisko",
+   "uk": "близько",
+   "note": "{{blisko stąd}}; [блі́ско]"
+  },
+  {
+   "pl": "Jak się czujesz?",
+   "uk": "Як ти почуваєшся?",
+   "note": "на «Ви»: {{Jak się pan czuje?}}; [як шє чу́єш]"
+  },
+  {
+   "pl": "Źle się czuję.",
+   "uk": "Я погано почуваюся.",
+   "note": "[жьле шє чу́є]"
+  },
+  {
+   "pl": "Boli mnie głowa.",
+   "uk": "У мене болить голова.",
+   "note": "[бо́лі мнє ґўо́ва]"
+  },
+  {
+   "pl": "Co panu dolega?",
+   "uk": "Що Вас турбує?",
+   "note": "до жінки: {{Co pani dolega?}}; [цо па́ну доле́ґа]"
+  },
+  {
+   "pl": "Na zdrowie!",
+   "uk": "Будьте здорові!; Будьмо!",
+   "note": "коли хтось чхнув або як тост; [на здро́вє]"
+  },
+  {
+   "pl": "Życzę zdrowia!",
+   "uk": "Бажаю здоров’я!",
+   "note": "[жи́че здро́вя]"
+  },
+  {
+   "pl": "dwa razy dziennie",
+   "uk": "двічі на день",
+   "note": "[два ра́зи джє́ннє]"
+  },
+  {
+   "pl": "po jedzeniu",
+   "uk": "після їжі",
+   "note": "{{przed jedzeniem}} — перед їжею; [по єдзе́ню]"
+  },
+  {
+   "pl": "na czczo",
+   "uk": "натщесерце",
+   "note": "[на ччо]"
+  },
+  {
+   "pl": "Mam gorączkę.",
+   "uk": "У мене температура.",
+   "note": "[мам ґоро́нчке]"
+  },
+  {
+   "pl": "Proszę otworzyć usta.",
+   "uk": "Відкрийте, будь ласка, рота.",
+   "note": "{{usta}} — лише множина; [про́ше отфо́жичь у́ста]"
+  },
+  {
+   "pl": "Co cię boli?",
+   "uk": "Що в тебе болить?",
+   "note": "[цо чє бо́лі]"
+  },
+  {
+   "pl": "lekarz rodzinny",
+   "uk": "сімейний лікар",
+   "note": "[ле́каш роджі́нни]"
+  },
+  {
+   "pl": "izba przyjęć",
+   "uk": "приймальне відділення (лікарні)",
+   "note": "[і́зба пши́єньчь]"
+  }
+ ]
+}

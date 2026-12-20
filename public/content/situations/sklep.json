@@ -1,0 +1,854 @@
+{
+ "id": "sklep",
+ "title": "У магазині",
+ "pl": "W sklepie",
+ "emoji": "🛒",
+ "intro": "На касі супермаркету майже завжди звучать ті самі три запитання: чи маєте картку або застосунок мережі, чи потрібна {{reklamówka}} (пакет платний) і як платите — {{kartą czy gotówką}}. Карткою та {{BLIK-iem}} (одноразовий код із банківського застосунку) можна платити майже всюди, а на базарі буває лише готівка. Ковбасу, сир і м’ясо на вагу замовляють у {{deka}}: одне {{deko}} — це 10 грамів, тож {{dwadzieścia deka}} — 200 г. {{Paragon}} (чек) варто зберігати: з ним найпростіше повернути товар або подати {{reklamację}}. Повернення справного товару у звичайному магазині залежить від правил самого магазину, а рекламація товару з вадою — ваше право. Більшість великих магазинів у неділю зачинена — це {{niedziela niehandlowa}} (крім кількох торговельних неділь на рік, зокрема перед Різдвом і Великоднем); працюють малі крамниці та заправки.",
+ "sections": [
+  {
+   "title": "Де це лежить?",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Przepraszam, gdzie znajdę cukier?",
+     "uk": "Перепрошую, де мені знайти цукор?"
+    },
+    {
+     "who": "them",
+     "pl": "W alejce numer pięć, obok pieczywa.",
+     "uk": "У проході номер п’ять, біля хліба.",
+     "note": "{{alejka}} — прохід між полицями; {{pieczywo}} — хліб і булки."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę iść prosto, potem w prawo.",
+     "uk": "Ідіть прямо, потім праворуч.",
+     "note": "Хибний друг: {{prosto}} — «прямо», а не «просто». Ліворуч — {{w lewo}}."
+    },
+    {
+     "who": "me",
+     "pl": "Szukam baterii.",
+     "uk": "Я шукаю батарейки.",
+     "note": "Після {{szukam}} — родовий відмінок: {{szukam mleka, chleba, masła}}.",
+     "tatoeba": 9226348,
+     "audio": "t/952972.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest jeszcze mleko?",
+     "uk": "Чи є ще молоко?",
+     "tatoeba": 6398062,
+     "audio": "t/960562.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Nie ma już mleka.",
+     "uk": "Молока вже немає.",
+     "note": "Після {{nie ma}} — родовий: {{nie ma chleba, nie ma jajek}}.",
+     "tatoeba": 882918,
+     "audio": "t/748920.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "them",
+     "pl": "Zaraz panu pokażę.",
+     "uk": "Зараз вам покажу.",
+     "note": "{{zaraz}} — «за мить», а не «саме зараз»."
+    },
+    {
+     "who": "me",
+     "pl": "Ile to kosztuje?",
+     "uk": "Скільки це коштує?",
+     "note": "Якщо немає цінника: {{Nie ma tu ceny.}} Ціну можна перевірити на сканері — {{czytnik cen}}.",
+     "tatoeba": 350051,
+     "audio": "t/952885.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Do której jest dziś otwarte?",
+     "uk": "До котрої сьогодні відчинено?"
+    },
+    {
+     "who": "me",
+     "pl": "Nie rozumiem. Może mi pan pokazać?",
+     "uk": "Я не розумію. Можете мені показати?",
+     "note": "До жінки: {{Może mi pani pokazać?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie są kasy?",
+     "uk": "Де каси?"
+    }
+   ]
+  },
+  {
+   "title": "На вагу: ковбаса, сир, хліб",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Co podać?",
+     "uk": "Що вам подати?",
+     "note": "Також: {{Słucham pana.}} — «Слухаю вас»."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę dziesięć deka szynki.",
+     "uk": "Дайте, будь ласка, сто грамів шинки.",
+     "note": "{{deka}} не відмінюється: {{dziesięć deka}} = 100 г, {{dwadzieścia deka}} = 200 г. Назва товару — в родовому: {{szynki, sera, kiełbasy}}."
+    },
+    {
+     "who": "them",
+     "pl": "W kawałku czy w plasterkach?",
+     "uk": "Шматком чи скибочками?"
+    },
+    {
+     "who": "me",
+     "pl": "W plasterkach, proszę.",
+     "uk": "Скибочками, будь ласка.",
+     "note": "Точна кількість: {{sześć plasterków}} — шість скибочок."
+    },
+    {
+     "who": "them",
+     "pl": "Może być trochę więcej?",
+     "uk": "Може бути трохи більше?",
+     "note": "Питають, коли на вазі вийшло більше, ніж ви просили. Відповідь: {{Tak, może być.}}"
+    },
+    {
+     "who": "me",
+     "pl": "Może być.",
+     "uk": "Може бути. / Гаразд.",
+     "tatoeba": 2680627,
+     "audio": "t/952936.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę pół kilo tego sera.",
+     "uk": "Дайте, будь ласка, пів кіло цього сиру.",
+     "note": "Можна показати рукою: {{tego}} — цього, {{tamtego}} — отого."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę chleb i cztery bułki.",
+     "uk": "Дайте, будь ласка, хліб і чотири булки."
+    },
+    {
+     "who": "them",
+     "pl": "Pokroić chleb?",
+     "uk": "Нарізати хліб?"
+    },
+    {
+     "who": "me",
+     "pl": "To wszystko.",
+     "uk": "Це все.",
+     "note": "Відповідь на {{Coś jeszcze?}} — «Ще щось?»",
+     "tatoeba": 540622,
+     "audio": "t/945444.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Kto jest ostatni?",
+     "uk": "Хто останній?",
+     "note": "Так питають, стаючи в чергу до прилавка чи на базарі."
+    }
+   ]
+  },
+  {
+   "title": "На касі",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Ma pan naszą kartę albo aplikację?",
+     "uk": "Маєте нашу картку або застосунок?",
+     "note": "Ідеться про {{karta lojalnościowa}} — картку постійного покупця. Відповідь: {{Nie mam.}} або {{Tak, w telefonie.}}"
+    },
+    {
+     "who": "them",
+     "pl": "Potrzebuje pan reklamówki?",
+     "uk": "Вам потрібен пакет?",
+     "note": "На касі це звучить коротко: {{Reklamówkę?}} або {{Siatkę doliczyć?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie, dziękuję, mam swoją torbę.",
+     "uk": "Ні, дякую, маю свою торбу."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę reklamówkę.",
+     "uk": "Дайте, будь ласка, пакет."
+    },
+    {
+     "who": "them",
+     "pl": "Kartą czy gotówką?",
+     "uk": "Карткою чи готівкою?"
+    },
+    {
+     "who": "me",
+     "pl": "Kartą.",
+     "uk": "Карткою.",
+     "note": "Готівкою — {{gotówką}}. Якщо картку треба лише прикласти — {{zbliżeniowo}} (безконтактно)."
+    },
+    {
+     "who": "me",
+     "pl": "Zapłacę BLIK-iem.",
+     "uk": "Я заплачу BLIK-ом.",
+     "note": "Шестизначний код із банківського застосунку вводите на терміналі."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przyłożyć kartę.",
+     "uk": "Прикладіть, будь ласка, картку.",
+     "note": "Далі можуть сказати: {{Proszę wpisać PIN.}} — «Введіть PIN»."
+    },
+    {
+     "who": "them",
+     "pl": "Paragon czy faktura?",
+     "uk": "Чек чи рахунок-фактура?",
+     "note": "Звичайному покупцеві — {{paragon}}. Якщо потрібна {{faktura}} на фірму, скажіть про це до оплати й назвіть {{NIP}}."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę fakturę na firmę.",
+     "uk": "Мені потрібен рахунок-фактура на фірму."
+    },
+    {
+     "who": "them",
+     "pl": "Ma pan drobne?",
+     "uk": "Маєте дрібні?",
+     "note": "{{drobne}} — дрібні гроші, монети. {{reszta}} — решта.",
+     "tatoeba": 8771385,
+     "audio": "t/970258.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mam drobnych.",
+     "uk": "У мене немає дрібних."
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, ile płacę?",
+     "uk": "Перепрошую, скільки з мене?",
+     "note": "Суму завжди видно на екрані каси або термінала."
+    }
+   ]
+  },
+  {
+   "title": "Каса самообслуговування",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Zeskanuj kartę lub aplikację.",
+     "uk": "Проскануй картку або застосунок.",
+     "note": "Каса звертається на «ти». Формулювання в різних мережах трохи відрізняються."
+    },
+    {
+     "who": "them",
+     "pl": "Zeskanuj produkty.",
+     "uk": "Проскануй товари."
+    },
+    {
+     "who": "them",
+     "pl": "Umieść produkt w strefie pakowania.",
+     "uk": "Поклади товар у зону пакування.",
+     "note": "Зона пакування — це вага: каса перевіряє, що ви поклали саме сканований товар."
+    },
+    {
+     "who": "them",
+     "pl": "Nieoczekiwany przedmiot w strefie pakowania.",
+     "uk": "Неочікуваний предмет у зоні пакування.",
+     "note": "Каса заблокувалася: приберіть зайве або покличте працівника."
+    },
+    {
+     "who": "them",
+     "pl": "Poczekaj na obsługę.",
+     "uk": "Зачекай на працівника.",
+     "note": "З’являється, зокрема, коли купуєте алкоголь: вік має підтвердити працівник."
+    },
+    {
+     "who": "them",
+     "pl": "Wybierz formę płatności.",
+     "uk": "Обери спосіб оплати."
+    },
+    {
+     "who": "them",
+     "pl": "Zabierz paragon.",
+     "uk": "Забери чек.",
+     "note": "У деяких магазинах чек треба просканувати на виході, щоб відчинилася брамка."
+    },
+    {
+     "who": "me",
+     "pl": "To nie działa.",
+     "uk": "Це не працює.",
+     "note": "Про пристрій кажуть {{działa}} / {{nie działa}}.",
+     "tatoeba": 6467253,
+     "audio": "t/960570.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Zeskanowałem to dwa razy.",
+     "uk": "Я просканував це двічі.",
+     "note": "Жінка скаже {{zeskanowałam}}."
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę znaleźć bułek na ekranie.",
+     "uk": "Не можу знайти булки на екрані.",
+     "note": "Хліб, овочі й фрукти без штрихкоду вибирають зі списку на екрані."
+    }
+   ]
+  },
+  {
+   "title": "Одяг і взуття",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Czy mogę pomóc?",
+     "uk": "Чи можу я допомогти?",
+     "note": "Також: {{W czym mogę pomóc?}} — «Чим можу допомогти?»",
+     "tatoeba": 8432618,
+     "audio": "t/970055.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dziękuję, tylko się rozglądam.",
+     "uk": "Дякую, я тільки дивлюся."
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję nowych butów.",
+     "uk": "Мені потрібне нове взуття.",
+     "note": "{{but}} — черевик, {{buty}} — взуття. Після {{potrzebuję}} — родовий.",
+     "tatoeba": 5961828,
+     "audio": "t/960468.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Jaki ma pan rozmiar?",
+     "uk": "Який у вас розмір?",
+     "tatoeba": 10642927,
+     "audio": "t/992442.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Rozmiar czterdzieści trzy.",
+     "uk": "Розмір сорок три.",
+     "note": "Одяг: {{rozmiar M}}, {{rozmiar L}} — літери читають {{em}}, {{el}}."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę to przymierzyć?",
+     "uk": "Чи можна це приміряти?"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest przymierzalnia?",
+     "uk": "Де примірювальна?"
+    },
+    {
+     "who": "me",
+     "pl": "To za małe.",
+     "uk": "Це замале.",
+     "note": "Завелике — {{za duże}}.",
+     "tatoeba": 349205,
+     "audio": "t/944638.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest większy rozmiar?",
+     "uk": "Чи є більший розмір?",
+     "note": "Менший — {{mniejszy}}; інший колір — {{inny kolor}}."
+    },
+    {
+     "who": "me",
+     "pl": "Wezmę to.",
+     "uk": "Я це візьму.",
+     "tatoeba": 3425954,
+     "audio": "t/946196.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Повернення і рекламація",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym to zwrócić.",
+     "uk": "Я хотів би це повернути.",
+     "note": "Жінка скаже {{chciałabym}}. {{zwrot}} — повернення."
+    },
+    {
+     "who": "them",
+     "pl": "Ma pan paragon?",
+     "uk": "Маєте чек?"
+    },
+    {
+     "who": "me",
+     "pl": "Kupiłem to w zeszłym tygodniu.",
+     "uk": "Я купив це минулого тижня.",
+     "note": "Жінка скаже {{kupiłam}}. Учора — {{wczoraj}}.",
+     "tatoeba": 3502766,
+     "audio": "t/946217.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Co jest nie tak?",
+     "uk": "Що не так?"
+    },
+    {
+     "who": "me",
+     "pl": "To jest zepsute.",
+     "uk": "Це зламане.",
+     "note": "Про їжу {{zepsute}} означає «зіпсоване».",
+     "tatoeba": 10565674,
+     "audio": "t/992054.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Niestety te spodnie mi nie pasują. Czy mogę je wymienić?",
+     "uk": "На жаль, ці штани мені не підходять. Чи можу я їх обміняти?",
+     "note": "{{wymienić}} — обміняти; {{wymiana}} — обмін.",
+     "tatoeba": 8770659,
+     "audio": "t/970252.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym złożyć reklamację.",
+     "uk": "Я хотів би подати рекламацію.",
+     "note": "{{reklamacja}} — скарга на товар із вадою."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wypełnić formularz reklamacyjny.",
+     "uk": "Заповніть, будь ласка, рекламаційний формуляр."
+    },
+    {
+     "who": "them",
+     "pl": "Zwrot na kartę czy gotówką?",
+     "uk": "Повернути на картку чи готівкою?"
+    },
+    {
+     "who": "me",
+     "pl": "Chcę zwrotu pieniędzy.",
+     "uk": "Я хочу повернення грошей.",
+     "note": "Звучить рішуче. М’якше: {{Poproszę o zwrot pieniędzy.}}",
+     "tatoeba": 10542194,
+     "audio": "t/944006.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "На базарі",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Czy ma pan jabłka?",
+     "uk": "У вас є яблука?",
+     "note": "До жінки: {{Czy ma pani jabłka?}}",
+     "tatoeba": 8766419,
+     "audio": "t/974152.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Po ile pomidory?",
+     "uk": "По чому помідори?"
+    },
+    {
+     "who": "them",
+     "pl": "Osiem złotych za kilo.",
+     "uk": "Вісім злотих за кіло.",
+     "note": "{{za kilo}} — за кілограм; {{za sztukę}} — за штуку."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę spróbować?",
+     "uk": "Можна скуштувати?",
+     "tatoeba": 8379989,
+     "audio": "t/970032.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "To jest bardzo świeże.",
+     "uk": "Це дуже свіже.",
+     "tatoeba": 4735300,
+     "audio": "t/959829.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę kilo ziemniaków i pół kilo pomidorów.",
+     "uk": "Дайте, будь ласка, кіло картоплі й пів кіло помідорів.",
+     "note": "Хибний друг: {{owoce}} — це фрукти, а овочі — {{warzywa}}."
+    },
+    {
+     "who": "me",
+     "pl": "To jest za drogie!",
+     "uk": "Це задорого!",
+     "tatoeba": 10585006,
+     "audio": "t/964037.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić kartą?",
+     "uk": "Чи можна заплатити карткою?"
+    },
+    {
+     "who": "them",
+     "pl": "Niestety, tylko gotówka.",
+     "uk": "На жаль, тільки готівка."
+    },
+    {
+     "who": "them",
+     "pl": "Razem dwadzieścia trzy złote.",
+     "uk": "Разом двадцять три злоті."
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "На касі в супермаркеті",
+   "lines": [
+    {
+     "who": "Kasjerka",
+     "pl": "Dzień dobry. Ma pan naszą kartę albo aplikację?",
+     "uk": "Добрий день. Маєте нашу картку або застосунок?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Nie mam.",
+     "uk": "Добрий день. Не маю."
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Potrzebuje pan reklamówki?",
+     "uk": "Вам потрібен пакет?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Nie, dziękuję, mam swoją torbę.",
+     "uk": "Ні, дякую, маю свою торбу."
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Sześćdziesiąt trzy złote czterdzieści groszy. Kartą czy gotówką?",
+     "uk": "Шістдесят три злоті сорок грошів. Карткою чи готівкою?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, ile płacę?",
+     "uk": "Перепрошую, скільки з мене?"
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Sześćdziesiąt trzy czterdzieści.",
+     "uk": "Шістдесят три сорок."
+    },
+    {
+     "who": "Klient",
+     "pl": "Kartą.",
+     "uk": "Карткою."
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Proszę przyłożyć kartę. Dziękuję, proszę paragon.",
+     "uk": "Прикладіть, будь ласка, картку. Дякую, ось чек."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, do widzenia.",
+     "uk": "Дякую, до побачення."
+    }
+   ]
+  },
+  {
+   "title": "У м’ясному відділі",
+   "lines": [
+    {
+     "who": "Sprzedawczyni",
+     "pl": "Dzień dobry, co podać?",
+     "uk": "Добрий день, що вам подати?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Poproszę dwadzieścia deka szynki.",
+     "uk": "Добрий день. Дайте, будь ласка, двісті грамів шинки."
+    },
+    {
+     "who": "Sprzedawczyni",
+     "pl": "W kawałku czy w plasterkach?",
+     "uk": "Шматком чи скибочками?"
+    },
+    {
+     "who": "Klient",
+     "pl": "W plasterkach, proszę.",
+     "uk": "Скибочками, будь ласка."
+    },
+    {
+     "who": "Sprzedawczyni",
+     "pl": "Dwadzieścia dwa deka. Może być trochę więcej?",
+     "uk": "Двісті двадцять грамів. Може бути трохи більше?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tak, może być.",
+     "uk": "Так, може бути."
+    },
+    {
+     "who": "Sprzedawczyni",
+     "pl": "Coś jeszcze?",
+     "uk": "Ще щось?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Poproszę pół kilo tego sera.",
+     "uk": "Дайте, будь ласка, пів кіло цього сиру."
+    },
+    {
+     "who": "Sprzedawczyni",
+     "pl": "Proszę bardzo. Coś jeszcze?",
+     "uk": "Прошу. Ще щось?"
+    },
+    {
+     "who": "Klient",
+     "pl": "To wszystko, dziękuję.",
+     "uk": "Це все, дякую."
+    }
+   ]
+  },
+  {
+   "title": "Рекламація взуття",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Chciałbym złożyć reklamację.",
+     "uk": "Добрий день. Я хотів би подати рекламацію."
+    },
+    {
+     "who": "Sprzedawca",
+     "pl": "Dzień dobry. Co jest nie tak?",
+     "uk": "Добрий день. Що не так?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Kupiłem te buty w zeszłym tygodniu. Jeden but jest uszkodzony.",
+     "uk": "Я купив це взуття минулого тижня. Один черевик пошкоджений."
+    },
+    {
+     "who": "Sprzedawca",
+     "pl": "Ma pan paragon?",
+     "uk": "Маєте чек?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tak, proszę.",
+     "uk": "Так, прошу."
+    },
+    {
+     "who": "Sprzedawca",
+     "pl": "Proszę wypełnić formularz reklamacyjny. Czego pan oczekuje: naprawy, wymiany czy zwrotu pieniędzy?",
+     "uk": "Заповніть, будь ласка, рекламаційний формуляр. Чого ви очікуєте: ремонту, обміну чи повернення грошей?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Poproszę o wymianę albo zwrot pieniędzy.",
+     "uk": "Прошу обміняти або повернути гроші."
+    },
+    {
+     "who": "Sprzedawca",
+     "pl": "Dobrze. Odpowiedź dostanie pan mailem.",
+     "uk": "Добре. Відповідь ви отримаєте електронною поштою."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję. Do widzenia.",
+     "uk": "Дякую. До побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "sklep",
+   "uk": "магазин, крамниця",
+   "note": "хибний друг: не «склеп»; {{magazyn}} — це склад"
+  },
+  {
+   "pl": "kasa",
+   "uk": "каса",
+   "note": "{{kasa samoobsługowa}} — каса самообслуговування"
+  },
+  {
+   "pl": "koszyk",
+   "uk": "кошик",
+   "note": "візок — {{wózek}}"
+  },
+  {
+   "pl": "paragon",
+   "uk": "касовий чек",
+   "note": "ч.р."
+  },
+  {
+   "pl": "faktura",
+   "uk": "рахунок-фактура",
+   "note": "для фірми; потрібен {{NIP}}"
+  },
+  {
+   "pl": "reklamówka",
+   "uk": "пакет (поліетиленовий)",
+   "note": "також {{siatka}}, {{torba}}"
+  },
+  {
+   "pl": "gotówka",
+   "uk": "готівка",
+   "note": "{{gotówką}} — готівкою"
+  },
+  {
+   "pl": "karta",
+   "uk": "картка",
+   "note": "{{kartą}} — карткою; {{karta lojalnościowa}} — картка постійного покупця"
+  },
+  {
+   "pl": "zbliżeniowo",
+   "uk": "безконтактно"
+  },
+  {
+   "pl": "reszta",
+   "uk": "решта"
+  },
+  {
+   "pl": "drobne",
+   "uk": "дрібні гроші",
+   "note": "множина"
+  },
+  {
+   "pl": "cena",
+   "uk": "ціна",
+   "note": "{{promocja}} — акція, знижена ціна"
+  },
+  {
+   "pl": "zwrot",
+   "uk": "повернення",
+   "note": "ч.р.; {{zwrócić}} — повернути"
+  },
+  {
+   "pl": "reklamacja",
+   "uk": "рекламація, скарга на товар із вадою",
+   "note": "{{złożyć reklamację}} — подати рекламацію"
+  },
+  {
+   "pl": "wymiana",
+   "uk": "обмін",
+   "note": "{{wymienić}} — обміняти"
+  },
+  {
+   "pl": "rozmiar",
+   "uk": "розмір",
+   "note": "ч.р."
+  },
+  {
+   "pl": "przymierzalnia",
+   "uk": "примірювальна",
+   "note": "{{przymierzyć}} — приміряти"
+  },
+  {
+   "pl": "pieczywo",
+   "uk": "хліб і булки (хлібні вироби)",
+   "note": "с.р.; {{piekarnia}} — пекарня"
+  },
+  {
+   "pl": "nabiał",
+   "uk": "молочні продукти",
+   "note": "ч.р.; тут також шукайте яйця"
+  },
+  {
+   "pl": "wędliny",
+   "uk": "ковбаси та шинка (м’ясні вироби)",
+   "note": "множина"
+  },
+  {
+   "pl": "mięso",
+   "uk": "м’ясо"
+  },
+  {
+   "pl": "warzywa",
+   "uk": "овочі",
+   "note": "множина; одн. {{warzywo}}"
+  },
+  {
+   "pl": "owoce",
+   "uk": "фрукти",
+   "note": "хибний друг: не «овочі»; одн. {{owoc}}"
+  },
+  {
+   "pl": "ziemniaki",
+   "uk": "картопля",
+   "note": "множина; одн. {{ziemniak}}"
+  },
+  {
+   "pl": "plasterek",
+   "uk": "скибочка",
+   "note": "{{w plasterkach}} — скибочками"
+  },
+  {
+   "pl": "kawałek",
+   "uk": "шматок",
+   "note": "{{w kawałku}} — одним шматком"
+  },
+  {
+   "pl": "deko",
+   "uk": "10 грамів (декаграм)",
+   "note": "у розмові {{deka}}: {{dziesięć deka}} = 100 г"
+  },
+  {
+   "pl": "pół kilo",
+   "uk": "пів кіло"
+  },
+  {
+   "pl": "sztuka",
+   "uk": "штука",
+   "note": "{{za sztukę}} — за штуку; те саме слово означає і «мистецтво»"
+  },
+  {
+   "pl": "kaucja",
+   "uk": "застава (за пляшку чи бляшанку)",
+   "note": "повертають, коли здаєте тару"
+  },
+  {
+   "pl": "termin ważności",
+   "uk": "термін придатності"
+  },
+  {
+   "pl": "otwarte",
+   "uk": "відчинено",
+   "note": "зачинено — {{zamknięte}}"
+  },
+  {
+   "pl": "tani",
+   "uk": "дешевий",
+   "note": "дорогий — {{drogi}}"
+  },
+  {
+   "pl": "świeży",
+   "uk": "свіжий"
+  }
+ ]
+}

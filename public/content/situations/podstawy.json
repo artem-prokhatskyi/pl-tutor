@@ -1,0 +1,930 @@
+{
+ "id": "podstawy",
+ "title": "Базові фрази",
+ "pl": "Podstawy",
+ "emoji": "👋",
+ "intro": "З незнайомими дорослими — продавцями, урядовцями, лікарями — у Польщі говорять на {{pan}} / {{pani}} з дієсловом у третій особі: {{Czy ma pan…?}}, {{Czy może pani…?}}. На «ти» переходять лише зі знайомими, і {{cześć}} кажуть тільки їм. {{Dzień dobry}} годиться від ранку до вечора, окремого «доброго ранку» немає. Якщо чогось не зрозуміли — кажіть про це одразу: попросити повторити, говорити повільніше чи записати на папері цілком нормально. Ціни, дати й години поляки вимовляють швидко й скорочено, тому їх варто окремо потренувати на слух. Свої дані — ім’я, прізвище, адресу, дату народження, номер телефону — найкраще завчити напам’ять і вміти продиктувати по літерах.",
+ "sections": [
+  {
+   "title": "Привітання і прощання",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry!",
+     "uk": "Добрий день!",
+     "note": "Універсальне ввічливе привітання від ранку до вечора; так вітаються, заходячи до крамниці, кабінету, ліфта.",
+     "tatoeba": 403047,
+     "audio": "t/945084.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dobry wieczór!",
+     "uk": "Добрий вечір!",
+     "tatoeba": 5951352,
+     "audio": "t/963909.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Do widzenia.",
+     "uk": "До побачення.",
+     "tatoeba": 6160573,
+     "audio": "t/960509.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Cześć.",
+     "uk": "Привіт. / Бувай.",
+     "note": "Тільки на «ти» — знайомим, колегам, дітям. Означає і «привіт», і «бувай».",
+     "tatoeba": 405641,
+     "audio": "t/747798.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "them",
+     "pl": "Jak się masz?",
+     "uk": "Як справи? / Як ти?",
+     "note": "На «ти»; частіше кажуть {{Co słychać?}}. До знайомого, з яким ви на «пан»: {{Co u pana słychać?}} / {{Co u pani słychać?}} Незнайомих про це не питають.",
+     "tatoeba": 349992,
+     "audio": "t/944652.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Do zobaczenia.",
+     "uk": "До зустрічі.",
+     "tatoeba": 457337,
+     "audio": "t/959636.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Do jutra.",
+     "uk": "До завтра.",
+     "tatoeba": 6154754,
+     "audio": "t/960499.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dobranoc.",
+     "uk": "На добраніч.",
+     "note": "Лише прощання перед сном, а не вечірнє привітання.",
+     "tatoeba": 1068122,
+     "audio": "t/945840.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Miłego dnia!",
+     "uk": "Гарного дня!",
+     "note": "Часто чути на касі. Відповідь: {{Dziękuję, nawzajem!}}",
+     "tatoeba": 564055,
+     "audio": "t/959651.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nawzajem!",
+     "uk": "Навзаєм! / І вам так само!"
+    }
+   ]
+  },
+  {
+   "title": "Дякую, прошу, вибачте",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dziękuję.",
+     "uk": "Дякую.",
+     "note": "Вимова приблизно «дзєнкує»: кінцеве {{ę}} звучить майже як звичайне «е».",
+     "tatoeba": 1414772,
+     "audio": "t/1005580.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dziękuję bardzo!",
+     "uk": "Дуже дякую!",
+     "tatoeba": 477030,
+     "audio": "t/945103.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę.",
+     "uk": "Будь ласка. / Прошу.",
+     "note": "Одне слово на все: «будь ласка», «прошу, візьміть», «заходьте», а у відповідь на {{dziękuję}} — «нема за що».",
+     "tatoeba": 403035,
+     "audio": "t/945083.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę bardzo!",
+     "uk": "Прошу дуже! / Будь ласка!",
+     "tatoeba": 8608352,
+     "audio": "t/974090.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Nie ma za co.",
+     "uk": "Нема за що.",
+     "tatoeba": 349369,
+     "audio": "t/944640.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam.",
+     "uk": "Вибачте. / Перепрошую.",
+     "note": "І коли завинили, і коли хочете звернутися до когось або пройти.",
+     "tatoeba": 507551,
+     "audio": "t/945113.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Nic nie szkodzi.",
+     "uk": "Нічого страшного."
+    },
+    {
+     "who": "me",
+     "pl": "Tak, proszę.",
+     "uk": "Так, будь ласка.",
+     "tatoeba": 716024,
+     "audio": "t/945713.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie, dziękuję.",
+     "uk": "Ні, дякую.",
+     "tatoeba": 369059,
+     "audio": "t/959632.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Nie ma problemu.",
+     "uk": "Без проблем.",
+     "tatoeba": 535177,
+     "audio": "t/963832.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dobrze.",
+     "uk": "Добре. / Гаразд."
+    }
+   ]
+  },
+  {
+   "title": "Пан і пані: як звертатися",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Czy mogę panu pomóc?",
+     "uk": "Чи можу я вам допомогти?",
+     "note": "{{panu}} — «вам» до чоловіка; до жінки — {{pani}}: {{Czy mogę pani pomóc?}}",
+     "tatoeba": 10605653,
+     "audio": "t/974179.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może pan pomóc?",
+     "uk": "Можете допомогти?",
+     "note": "До жінки: {{Może pani pomóc?}} Дієслово в третій особі: {{pan może}}, а не «ви можете». Повніше: {{Czy może mi pan pomóc?}}",
+     "tatoeba": 10614890,
+     "audio": "t/986910.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, gdzie jest wyjście?",
+     "uk": "Перепрошую, де вихід?",
+     "note": "Із {{Przepraszam, …}} починають будь-яке звернення до незнайомої людини.",
+     "tatoeba": 6329814,
+     "audio": "t/1005405.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mogę zadać pytanie?",
+     "uk": "Можна поставити запитання?",
+     "tatoeba": 355541,
+     "audio": "t/748873.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Dzień dobry państwu.",
+     "uk": "Добрий день (вам усім).",
+     "note": "{{państwo}} — ввічливе «ви» до кількох людей або до пари."
+    },
+    {
+     "who": "them",
+     "pl": "Jak masz na imię?",
+     "uk": "Як тебе звати?",
+     "note": "На «ти». Офіційно: {{Jak ma pan na imię?}} — тільки про ім’я, без прізвища.",
+     "tatoeba": 406682,
+     "audio": "t/945086.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Miło Pana poznać.",
+     "uk": "Приємно з вами познайомитися.",
+     "note": "До жінки: {{Miło panią poznać.}} У листах і повідомленнях {{Pan}} / {{Pani}} пишуть з великої літери.",
+     "tatoeba": 3148069,
+     "audio": "t/946144.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "A Pan?",
+     "uk": "А ви?",
+     "note": "До жінки: {{A Pani?}} Наприклад: {{Dziękuję, dobrze. A pan?}}",
+     "tatoeba": 3463019,
+     "audio": "t/1005353.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę poczekać.",
+     "uk": "Зачекайте, будь ласка.",
+     "note": "{{Proszę}} + неозначена форма — ввічливе прохання або розпорядження: {{proszę wejść}}, {{proszę siadać}}, {{proszę podpisać}}.",
+     "tatoeba": 8617199,
+     "audio": "t/747975.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "them",
+     "pl": "Słucham?",
+     "uk": "Слухаю? / Перепрошую, що?",
+     "note": "Так відповідають на звернення, беруть слухавку або перепитують. Часто: {{Słucham pana.}} — «Слухаю вас».",
+     "tatoeba": 5627179,
+     "audio": "t/1005383.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Не розумію: рятівні фрази",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Nie rozumiem.",
+     "uk": "Я не розумію.",
+     "tatoeba": 348672,
+     "audio": "t/959627.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie wiem.",
+     "uk": "Не знаю.",
+     "tatoeba": 348673,
+     "audio": "t/944617.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Słabo mówię po polsku.",
+     "uk": "Я погано розмовляю польською."
+    },
+    {
+     "who": "me",
+     "pl": "Mógłby to Pan powtórzyć?",
+     "uk": "Чи могли б ви це повторити?",
+     "note": "До жінки: {{Mogłaby to pani powtórzyć?}} Найпростіше: {{Proszę powtórzyć.}}",
+     "tatoeba": 3148186,
+     "audio": "t/946146.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę powtórzyć.",
+     "uk": "Повторіть, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mówić wolniej.",
+     "uk": "Говоріть, будь ласка, повільніше.",
+     "note": "{{wolniej}} — «повільніше» (не «вільніше»)."
+    },
+    {
+     "who": "me",
+     "pl": "Mówi pan szybko.",
+     "uk": "Ви швидко говорите.",
+     "note": "До жінки: {{Mówi pani szybko.}} Точніше — «надто швидко»: {{Mówi pan za szybko.}}",
+     "tatoeba": 10574012,
+     "audio": "t/970397.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy może mi pan to zapisać?",
+     "uk": "Чи можете ви мені це записати?",
+     "note": "До жінки: {{Czy może mi pani to zapisać?}} Знайомому на «ти»: {{Możesz mi to zapisać?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jak to się mówi po polsku?",
+     "uk": "Як це сказати польською?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mówi pan po angielsku?",
+     "uk": "Ви розмовляєте англійською?",
+     "note": "Українською — {{po ukraińsku}}. До жінки: {{Czy mówi pani…?}}"
+    },
+    {
+     "who": "them",
+     "pl": "Mówi pan po ukraińsku czy po rosyjsku?",
+     "uk": "Ви розмовляєте українською чи російською?",
+     "note": "Відповідь: {{Po ukraińsku.}} До жінки: {{Mówi pani…?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Już rozumiem.",
+     "uk": "Тепер зрозумів.",
+     "note": "{{już}} — «уже». Просто «розумію» — {{Rozumiem.}}",
+     "tatoeba": 8101868,
+     "audio": "t/970012.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Ім’я, прізвище, особисті дані",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Imię i nazwisko?",
+     "uk": "Ім’я та прізвище?",
+     "note": "{{imię}} — ім’я, {{nazwisko}} — прізвище. Повним реченням: {{Jak się pan nazywa?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nazywam się Tom.",
+     "uk": "Мене звати Том.",
+     "note": "Замість {{Tom}} — ваші ім’я та прізвище. {{Nazywam się…}} — звичайна відповідь в установі.",
+     "tatoeba": 8750985,
+     "audio": "t/988352.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem z Ukrainy.",
+     "uk": "Я з України."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przeliterować nazwisko.",
+     "uk": "Продиктуйте, будь ласка, прізвище по літерах."
+    },
+    {
+     "who": "me",
+     "pl": "Już literuję: M, E, L, N, Y, K.",
+     "uk": "Диктую по літерах: M, E, L, N, Y, K.",
+     "note": "Назви літер: {{em, e, el, en, igrek, ka}}. Підступні: {{W}} — «ву», {{Y}} — «іґрек», {{J}} — «йот», {{H}} — «ха». Часто уточнюють іменами: {{M jak Maria}}."
+    },
+    {
+     "who": "them",
+     "pl": "Data urodzenia?",
+     "uk": "Дата народження?"
+    },
+    {
+     "who": "me",
+     "pl": "Urodziłem się piątego maja tysiąc dziewięćset dziewięćdziesiątego roku.",
+     "uk": "Я народився п’ятого травня тисяча дев’ятсот дев’яностого року.",
+     "note": "Жінка скаже {{urodziłam się}}. У році порядкову форму мають лише десятки й одиниці: {{tysiąc dziewięćset dziewięćdziesiątego piątego}} — 1995; {{dwa tysiące pierwszego}} — 2001. {{maj}} — травень."
+    },
+    {
+     "who": "them",
+     "pl": "Adres zamieszkania?",
+     "uk": "Адреса проживання?"
+    },
+    {
+     "who": "me",
+     "pl": "Ulica Długa pięć przez dwanaście, Kraków.",
+     "uk": "Вулиця Длуга, п’ять, квартира дванадцять, Краків.",
+     "note": "«Будинок 5, квартира 12» пишуть {{5/12}} і кажуть {{pięć przez dwanaście}} або {{pięć, mieszkanie dwanaście}}."
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę numer telefonu.",
+     "uk": "Скажіть, будь ласка, номер телефону."
+    },
+    {
+     "who": "me",
+     "pl": "Tu jest mój numer.",
+     "uk": "Ось мій номер.",
+     "note": "Можна просто показати на екрані. Диктують трійками: {{pięćset jeden, dwieście trzydzieści cztery, pięćset sześćdziesiąt siedem}} — 501 234 567.",
+     "tatoeba": 2784778,
+     "audio": "t/946091.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Числа і ціни на слух",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Ile to kosztuje?",
+     "uk": "Скільки це коштує?",
+     "tatoeba": 350051,
+     "audio": "t/952885.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Jeden złoty.",
+     "uk": "Один злотий.",
+     "note": "1 — {{złoty}}; 2, 3, 4 — {{złote}}; від 5 — {{złotych}}."
+    },
+    {
+     "who": "them",
+     "pl": "Dwa złote pięćdziesiąt.",
+     "uk": "Два злоті п’ятдесят (грошів).",
+     "note": "Слово {{groszy}} наприкінці зазвичай пропускають."
+    },
+    {
+     "who": "them",
+     "pl": "Pięć złotych.",
+     "uk": "П’ять злотих.",
+     "note": "Від 5 до 21 — завжди {{złotych}}, зокрема 12, 13, 14: {{dwanaście złotych}}."
+    },
+    {
+     "who": "them",
+     "pl": "Dwadzieścia dwa złote.",
+     "uk": "Двадцять два злоті.",
+     "note": "Числа, що закінчуються на 2, 3, 4 (22, 33, 54, 104…, але не 12–14), знову мають {{złote}}; решта — {{złotych}}."
+    },
+    {
+     "who": "them",
+     "pl": "Dwanaście dziewięćdziesiąt dziewięć.",
+     "uk": "Дванадцять дев’яносто дев’ять (12,99 зл).",
+     "note": "Найчастіше ціну називають саме так — двома числами, без слів {{złotych}} і {{groszy}}."
+    },
+    {
+     "who": "them",
+     "pl": "Dziewięćdziesiąt dziewięć groszy.",
+     "uk": "Дев’яносто дев’ять грошів.",
+     "note": "1 — {{grosz}}; 2, 3, 4 — {{grosze}}; від 5 — {{groszy}}."
+    },
+    {
+     "who": "them",
+     "pl": "Sto pięćdziesiąt złotych.",
+     "uk": "Сто п’ятдесят злотих.",
+     "note": "Сотні: {{sto, dwieście, trzysta, czterysta, pięćset}}; тисяча — {{tysiąc}}."
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, piętnaście czy pięćdziesiąt?",
+     "uk": "Перепрошую, п’ятнадцять чи п’ятдесят?",
+     "note": "{{-naście}} (11–19) і {{-dziesiąt}} (50–90) легко сплутати на слух — перепитати не соромно."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę napisać cenę.",
+     "uk": "Напишіть, будь ласка, ціну."
+    }
+   ]
+  },
+  {
+   "title": "Дні, дати й години: домовитися про зустріч",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Dzisiaj jest poniedziałek.",
+     "uk": "Сьогодні понеділок.",
+     "note": "Дні тижня: {{poniedziałek, wtorek, środa, czwartek, piątek, sobota, niedziela}}.",
+     "tatoeba": 4455678,
+     "audio": "t/959765.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Którego dzisiaj mamy?",
+     "uk": "Яке сьогодні число?",
+     "note": "Відповідь: {{Dwunastego marca.}} — «Дванадцяте березня»."
+    },
+    {
+     "who": "them",
+     "pl": "Kiedy panu pasuje?",
+     "uk": "Коли вам зручно?",
+     "note": "До жінки: {{Kiedy pani pasuje?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy może być w piątek rano?",
+     "uk": "Чи можна в п’ятницю вранці?",
+     "note": "{{rano}} — «вранці»; «рано» (не пізно) — {{wcześnie}}. Після обіду — {{po południu}}."
+    },
+    {
+     "who": "them",
+     "pl": "Zapraszam we wtorek, piętnastego maja.",
+     "uk": "Запрошую у вівторок, п’ятнадцятого травня.",
+     "note": "{{we wtorek}}, але {{w poniedziałek, w środę, w czwartek, w piątek, w sobotę, w niedzielę}}."
+    },
+    {
+     "who": "me",
+     "pl": "O której mam przyjść?",
+     "uk": "О котрій мені прийти?",
+     "tatoeba": 935352,
+     "audio": "t/945781.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "O dziewiątej trzydzieści.",
+     "uk": "О дев’ятій тридцять.",
+     "note": "В установах час називають за 24-годинним форматом: {{o czternastej piętnaście}} — о 14:15."
+    },
+    {
+     "who": "me",
+     "pl": "W piątek nie mogę. Może być w poniedziałek?",
+     "uk": "У п’ятницю я не можу. Можна в понеділок?"
+    },
+    {
+     "who": "them",
+     "pl": "Do zobaczenia w przyszłą środę.",
+     "uk": "До зустрічі наступної середи.",
+     "note": "{{w przyszłą środę}} — наступної середи; {{w przyszłym tygodniu}} — наступного тижня.",
+     "tatoeba": 973146,
+     "audio": "t/973859.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Która jest godzina?",
+     "uk": "Котра година?",
+     "tatoeba": 2783031,
+     "audio": "t/946089.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "В установі: особисті дані",
+   "lines": [
+    {
+     "who": "Urzędniczka",
+     "pl": "Dzień dobry. Imię i nazwisko?",
+     "uk": "Добрий день. Ім’я та прізвище?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Nazywam się Taras Melnyk.",
+     "uk": "Добрий день. Мене звати Тарас Мельник."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Proszę przeliterować nazwisko.",
+     "uk": "Продиктуйте, будь ласка, прізвище по літерах."
+    },
+    {
+     "who": "Klient",
+     "pl": "Już literuję: M, E, L, N, Y, K.",
+     "uk": "Диктую по літерах: M, E, L, N, Y, K."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Data urodzenia?",
+     "uk": "Дата народження?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Urodziłem się piątego maja tysiąc dziewięćset dziewięćdziesiątego roku.",
+     "uk": "Я народився п’ятого травня тисяча дев’ятсот дев’яностого року."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Adres zamieszkania?",
+     "uk": "Адреса проживання?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Ulica Długa pięć przez dwanaście, Kraków.",
+     "uk": "Вулиця Длуга, п’ять, квартира дванадцять, Краків."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Poproszę numer telefonu.",
+     "uk": "Скажіть, будь ласка, номер телефону."
+    },
+    {
+     "who": "Klient",
+     "pl": "Pięćset jeden, dwieście trzydzieści cztery, pięćset sześćdziesiąt siedem.",
+     "uk": "П’ятсот один, двісті тридцять чотири, п’ятсот шістдесят сім."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Dziękuję. Proszę tu podpisać.",
+     "uk": "Дякую. Підпишіть, будь ласка, тут."
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę.",
+     "uk": "Прошу."
+    }
+   ]
+  },
+  {
+   "title": "Коли не розумієте",
+   "lines": [
+    {
+     "who": "Pracownik",
+     "pl": "Proszę wypełnić formularz i podejść do okienka numer trzy.",
+     "uk": "Заповніть, будь ласка, формуляр і підійдіть до віконця номер три."
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, nie rozumiem. Jestem z Ukrainy i słabo mówię po polsku.",
+     "uk": "Вибачте, я не розумію. Я з України і погано розмовляю польською."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Nic nie szkodzi. Proszę wypełnić formularz.",
+     "uk": "Нічого страшного. Заповніть, будь ласка, формуляр."
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę mówić wolniej. Co to znaczy „formularz”?",
+     "uk": "Говоріть, будь ласка, повільніше. Що означає «formularz»?"
+    },
+    {
+     "who": "Pracownik",
+     "pl": "To jest ten dokument. Proszę tu wpisać imię i nazwisko.",
+     "uk": "Це ось цей документ. Впишіть тут, будь ласка, ім’я та прізвище."
+    },
+    {
+     "who": "Klient",
+     "pl": "Już rozumiem. A potem? Mógłby to pan powtórzyć?",
+     "uk": "Тепер зрозумів. А потім? Чи могли б ви повторити?"
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Potem proszę podejść do okienka numer trzy.",
+     "uk": "Потім підійдіть, будь ласка, до віконця номер три."
+    },
+    {
+     "who": "Klient",
+     "pl": "Okienko numer trzy. Dziękuję bardzo!",
+     "uk": "Віконце номер три. Дуже дякую!"
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Proszę bardzo.",
+     "uk": "Будь ласка."
+    }
+   ]
+  },
+  {
+   "title": "Домовляємося про день і годину",
+   "lines": [
+    {
+     "who": "Recepcjonistka",
+     "pl": "Dzień dobry, słucham pana.",
+     "uk": "Добрий день, слухаю вас."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Chciałbym się umówić na wizytę.",
+     "uk": "Добрий день. Я хотів би записатися на прийом."
+    },
+    {
+     "who": "Recepcjonistka",
+     "pl": "Kiedy panu pasuje?",
+     "uk": "Коли вам зручно?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Czy może być w piątek rano?",
+     "uk": "Чи можна в п’ятницю вранці?"
+    },
+    {
+     "who": "Recepcjonistka",
+     "pl": "W piątek nie ma wolnych terminów. Zapraszam we wtorek, piętnastego maja.",
+     "uk": "На п’ятницю вільних годин немає. Запрошую у вівторок, п’ятнадцятого травня."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dobrze. O której mam przyjść?",
+     "uk": "Добре. О котрій мені прийти?"
+    },
+    {
+     "who": "Recepcjonistka",
+     "pl": "O dziewiątej trzydzieści.",
+     "uk": "О дев’ятій тридцять."
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, o dziewiątej czy o dziesiątej? Proszę mi to zapisać.",
+     "uk": "Перепрошую, о дев’ятій чи о десятій? Запишіть мені це, будь ласка."
+    },
+    {
+     "who": "Recepcjonistka",
+     "pl": "O dziewiątej trzydzieści. Proszę, tu jest kartka.",
+     "uk": "О дев’ятій тридцять. Прошу, ось папірець."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję. Ile kosztuje wizyta?",
+     "uk": "Дякую. Скільки коштує прийом?"
+    },
+    {
+     "who": "Recepcjonistka",
+     "pl": "Sto pięćdziesiąt złotych.",
+     "uk": "Сто п’ятдесят злотих."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, do widzenia.",
+     "uk": "Дякую, до побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "pan",
+   "uk": "пан; ввічливе «ви» до чоловіка",
+   "note": "{{pana}} — вас, {{panu}} — вам"
+  },
+  {
+   "pl": "pani",
+   "uk": "пані; ввічливе «ви» до жінки",
+   "note": "{{panią}} — вас, {{pani}} — вам"
+  },
+  {
+   "pl": "państwo",
+   "uk": "ввічливе «ви» до кількох людей",
+   "note": "також «держава»"
+  },
+  {
+   "pl": "proszę",
+   "uk": "будь ласка; прошу"
+  },
+  {
+   "pl": "przepraszam",
+   "uk": "вибачте; перепрошую"
+  },
+  {
+   "pl": "imię",
+   "uk": "ім’я",
+   "note": "с.р.; мн. {{imiona}}"
+  },
+  {
+   "pl": "nazwisko",
+   "uk": "прізвище",
+   "note": "с.р.; не «назва» і не «ім’я»"
+  },
+  {
+   "pl": "adres",
+   "uk": "адреса",
+   "note": "ч.р.: {{mój adres}}"
+  },
+  {
+   "pl": "ulica",
+   "uk": "вулиця",
+   "note": "в адресі скорочують {{ul.}}"
+  },
+  {
+   "pl": "mieszkanie",
+   "uk": "квартира",
+   "note": "с.р."
+  },
+  {
+   "pl": "kod pocztowy",
+   "uk": "поштовий індекс",
+   "note": "формат 00-000"
+  },
+  {
+   "pl": "data urodzenia",
+   "uk": "дата народження"
+  },
+  {
+   "pl": "numer telefonu",
+   "uk": "номер телефону"
+  },
+  {
+   "pl": "PESEL",
+   "uk": "особистий ідентифікаційний номер у Польщі",
+   "note": "11 цифр; питають майже в кожній установі"
+  },
+  {
+   "pl": "podpis",
+   "uk": "підпис",
+   "note": "ч.р.; {{podpisać}} — підписати"
+  },
+  {
+   "pl": "złoty",
+   "uk": "злотий",
+   "note": "1 {{złoty}}, 2–4 {{złote}}, 5+ {{złotych}}; скорочено {{zł}}"
+  },
+  {
+   "pl": "grosz",
+   "uk": "грош (сота частина злотого)",
+   "note": "1 {{grosz}}, 2–4 {{grosze}}, 5+ {{groszy}}; скорочено {{gr}}"
+  },
+  {
+   "pl": "cena",
+   "uk": "ціна"
+  },
+  {
+   "pl": "tydzień",
+   "uk": "тиждень",
+   "note": "ч.р.; {{w tym tygodniu}} — цього тижня"
+  },
+  {
+   "pl": "miesiąc",
+   "uk": "місяць",
+   "note": "ч.р."
+  },
+  {
+   "pl": "rok",
+   "uk": "рік",
+   "note": "мн. {{lata}}: {{dwa lata}}, {{pięć lat}}"
+  },
+  {
+   "pl": "dzisiaj",
+   "uk": "сьогодні",
+   "note": "коротко {{dziś}}"
+  },
+  {
+   "pl": "jutro",
+   "uk": "завтра",
+   "note": "післязавтра — {{pojutrze}}"
+  },
+  {
+   "pl": "wczoraj",
+   "uk": "учора"
+  },
+  {
+   "pl": "rano",
+   "uk": "вранці",
+   "note": "хибний друг: «рано» (не пізно) — {{wcześnie}}"
+  },
+  {
+   "pl": "zaraz",
+   "uk": "за хвилинку, ось-ось",
+   "note": "хибний друг: «зараз» (у цю мить) — {{teraz}}"
+  },
+  {
+   "pl": "wolno",
+   "uk": "повільно",
+   "note": "хибний друг: не «вільно»; ще означає «дозволено»: {{nie wolno}} — не можна"
+  },
+  {
+   "pl": "marzec",
+   "uk": "березень",
+   "note": "не плутати з {{maj}} — травень"
+  },
+  {
+   "pl": "maj",
+   "uk": "травень"
+  },
+  {
+   "pl": "październik",
+   "uk": "жовтень",
+   "note": "{{listopad}} — листопад, як в українській"
+  },
+  {
+   "pl": "piętnaście",
+   "uk": "п’ятнадцять",
+   "note": "на слух схоже на {{pięćdziesiąt}} — 50"
+  },
+  {
+   "pl": "dwanaście",
+   "uk": "дванадцять",
+   "note": "не плутати з {{dwadzieścia}} — 20 і {{dwieście}} — 200"
+  },
+  {
+   "pl": "powtórzyć",
+   "uk": "повторити",
+   "note": "{{Proszę powtórzyć.}}"
+  },
+  {
+   "pl": "przeliterować",
+   "uk": "продиктувати по літерах"
+  }
+ ]
+}

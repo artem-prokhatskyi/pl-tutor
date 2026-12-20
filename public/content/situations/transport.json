@@ -1,0 +1,834 @@
+{
+ "id": "transport",
+ "title": "Транспорт",
+ "pl": "Transport",
+ "emoji": "🚌",
+ "intro": "У місті квиток купують до поїздки або відразу в салоні: в автоматі ({{biletomat}}) на зупинці чи в транспорті, у застосунку або в кіоску; у водія квитки продають не всюди. Паперовий квиток зазвичай треба закомпостувати в {{kasownik}} — незакомпостований квиток під час перевірки ({{kontrola biletów}}) вважають недійсним, і контролер випише штраф (розмовно {{mandat}}). Квитки бувають {{jednorazowy}}, {{czasowy}} (на певну кількість хвилин) і {{miesięczny}}; {{normalny}} — повний, {{ulgowy}} — пільговий, лише за наявності документа, що дає право на пільгу. На залізниці квиток беруть у касі ({{kasa biletowa}}), в автоматі або онлайн; у далеких поїздах він одразу з місцем ({{miejscówka}}). На вокзалі стежте за {{peron}} і {{tor}} — це різні номери — та за оголошеннями про запізнення ({{opóźnienie}}). На заправках здебільшого самообслуговування: заправляєте самі й платите в касі, називаючи номер колонки; у центрі міст паркування платне ({{strefa płatnego parkowania}}).",
+ "sections": [
+  {
+   "title": "Квиток на міський транспорт",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie mogę kupić bilet?",
+     "uk": "Де я можу купити квиток?"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę bilet jednorazowy.",
+     "uk": "Мені разовий квиток, будь ласка."
+    },
+    {
+     "who": "them",
+     "pl": "Normalny czy ulgowy?",
+     "uk": "Повний чи пільговий?",
+     "note": "{{ulgowy}} — лише з документом, що дає право на пільгу; якщо його немає, беріть {{normalny}}"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę bilet czasowy na dwadzieścia minut.",
+     "uk": "Мені часовий квиток на двадцять хвилин, будь ласка.",
+     "note": "тривалість часових квитків у кожному місті своя"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje bilet?",
+     "uk": "Скільки коштує квиток?",
+     "tatoeba": 8765547,
+     "audio": "t/975757.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę bilet miesięczny.",
+     "uk": "Мені місячний квиток, будь ласка.",
+     "note": "зазвичай іменний: його записують на міську картку або в застосунок"
+    },
+    {
+     "who": "them",
+     "pl": "Wybierz rodzaj biletu.",
+     "uk": "Оберіть вид квитка.",
+     "note": "напис на екрані автомата; автомат звертається на «ти»"
+    },
+    {
+     "who": "them",
+     "pl": "Zbliż kartę do czytnika.",
+     "uk": "Прикладіть картку до зчитувача."
+    },
+    {
+     "who": "them",
+     "pl": "Płatność tylko kartą.",
+     "uk": "Оплата лише карткою.",
+     "note": "частий напис на автоматах у салоні"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę skasować bilet.",
+     "uk": "Прошу закомпостувати квиток.",
+     "note": "{{skasować bilet}} — закомпостувати, а не «скасувати»; квиток вкладають у {{kasownik}}"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest kasownik?",
+     "uk": "Де компостер?"
+    }
+   ]
+  },
+  {
+   "title": "Зупинка, маршрут, пересадка",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Przepraszam, gdzie jest przystanek autobusowy?",
+     "uk": "Перепрошую, де автобусна зупинка?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy ten autobus jedzie do centrum?",
+     "uk": "Чи їде цей автобус до центру?"
+    },
+    {
+     "who": "me",
+     "pl": "O której jest następny autobus?",
+     "uk": "О котрій наступний автобус?"
+    },
+    {
+     "who": "me",
+     "pl": "Który tramwaj jedzie na dworzec?",
+     "uk": "Який трамвай їде на вокзал?",
+     "note": "{{dworzec}} — вокзал (пор. західноукраїнське «двірець»)"
+    },
+    {
+     "who": "them",
+     "pl": "Tramwaj numer cztery, w kierunku centrum.",
+     "uk": "Трамвай номер чотири, у напрямку центру.",
+     "note": "напрямок ({{kierunek}}) написано на табло трамвая — це назва кінцевої зупинки"
+    },
+    {
+     "who": "me",
+     "pl": "Na którym przystanku mam wysiąść?",
+     "uk": "На якій зупинці мені вийти?"
+    },
+    {
+     "who": "them",
+     "pl": "Musi pan wysiąść na następnym przystanku.",
+     "uk": "Вам треба вийти на наступній зупинці.",
+     "note": "до жінки: {{musi pani}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy muszę się przesiadać?",
+     "uk": "Чи треба мені пересідати?"
+    },
+    {
+     "who": "them",
+     "pl": "Następny przystanek: Dworzec Główny.",
+     "uk": "Наступна зупинка: Головний вокзал.",
+     "note": "оголошення в салоні"
+    },
+    {
+     "who": "me",
+     "pl": "Wysiadam na następnej stacji.",
+     "uk": "Я виходжу на наступній станції.",
+     "note": "{{stacja}} — у метро й на залізниці; в автобусі й трамваї кажуть {{na następnym przystanku}}",
+     "tatoeba": 440597,
+     "audio": "t/963820.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, wysiadam.",
+     "uk": "Перепрошую, я виходжу.",
+     "note": "так кажуть, щоб пройти до дверей"
+    },
+    {
+     "who": "them",
+     "pl": "Przystanek na żądanie.",
+     "uk": "Зупинка на вимогу.",
+     "note": "у салоні треба натиснути кнопку «stop», а на зупинці — махнути водієві рукою"
+    }
+   ]
+  },
+  {
+   "title": "Контроль квитків",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Dzień dobry, kontrola biletów.",
+     "uk": "Добрий день, контроль квитків."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przygotować bilety do kontroli.",
+     "uk": "Прошу приготувати квитки до перевірки."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę, to mój bilet.",
+     "uk": "Прошу, ось мій квиток."
+    },
+    {
+     "who": "me",
+     "pl": "Mam bilet w telefonie.",
+     "uk": "У мене квиток у телефоні."
+    },
+    {
+     "who": "them",
+     "pl": "Ten bilet jest nieważny.",
+     "uk": "Цей квиток недійсний.",
+     "note": "{{nieważny}} тут — недійсний, а не «неважливий»"
+    },
+    {
+     "who": "them",
+     "pl": "Nie skasował pan biletu.",
+     "uk": "Ви не закомпостували квиток.",
+     "note": "після заперечення — родовий відмінок: {{biletu}}; до жінки: {{nie skasowała pani}}"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, nie wiedziałem, że trzeba skasować bilet.",
+     "uk": "Вибачте, я не знав, що квиток треба закомпостувати.",
+     "note": "жінка скаже {{nie wiedziałam}}"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę dokument ze zdjęciem.",
+     "uk": "Прошу документ із фотографією."
+    },
+    {
+     "who": "them",
+     "pl": "Muszę wystawić panu wezwanie do zapłaty.",
+     "uk": "Я мушу виписати вам вимогу про сплату.",
+     "note": "розмовно це називають {{mandat}} або {{kara}}; офіційно — {{opłata dodatkowa}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić kartą?",
+     "uk": "Чи можу я заплатити карткою?"
+    }
+   ]
+  },
+  {
+   "title": "Потяг: квиток у касі",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Poproszę bilet do Warszawy.",
+     "uk": "Мені квиток до Варшави, будь ласка.",
+     "note": "{{do}} + родовий: {{do Krakowa}}, {{do Gdańska}}, {{do Łodzi}}",
+     "tatoeba": 10696222,
+     "audio": "t/1005715.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "W jedną stronę czy powrotny?",
+     "uk": "В один бік чи туди й назад?"
+    },
+    {
+     "who": "me",
+     "pl": "W jedną stronę.",
+     "uk": "В один бік."
+    },
+    {
+     "who": "me",
+     "pl": "O której odjeżdża pociąg do Krakowa?",
+     "uk": "О котрій відправляється потяг до Кракова?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to pociąg bezpośredni?",
+     "uk": "Це прямий потяг?"
+    },
+    {
+     "who": "them",
+     "pl": "Nie, z przesiadką w Poznaniu.",
+     "uk": "Ні, з пересадкою в Познані."
+    },
+    {
+     "who": "them",
+     "pl": "Pierwsza czy druga klasa?",
+     "uk": "Перший чи другий клас?",
+     "note": "{{klasa}} у польській жіночого роду"
+    },
+    {
+     "who": "me",
+     "pl": "Druga klasa, miejsce przy oknie.",
+     "uk": "Другий клас, місце біля вікна."
+    },
+    {
+     "who": "them",
+     "pl": "Wagon numer siedem, miejsce czterdzieści dwa.",
+     "uk": "Вагон номер сім, місце сорок два.",
+     "note": "це {{miejscówka}} — номер вагона й місця надруковано на квитку"
+    },
+    {
+     "who": "them",
+     "pl": "Na ten pociąg nie ma już miejsc.",
+     "uk": "На цей потяг місць уже немає."
+    }
+   ]
+  },
+  {
+   "title": "На вокзалі та в дорозі",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie jest dworzec kolejowy?",
+     "uk": "Де залізничний вокзал?",
+     "tatoeba": 676842,
+     "audio": "t/1005578.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Z którego peronu odjeżdża pociąg do Gdańska?",
+     "uk": "З якої платформи відправляється потяг до Гданська?"
+    },
+    {
+     "who": "them",
+     "pl": "Pociąg do Gdańska wjedzie na tor piąty przy peronie trzecim.",
+     "uk": "Потяг до Гданська прибуде на п’яту колію біля третьої платформи.",
+     "note": "{{peron}} — платформа, {{tor}} — колія; на табло це дві різні цифри"
+    },
+    {
+     "who": "them",
+     "pl": "Pociąg z Krakowa przyjedzie z opóźnieniem około dwudziestu minut.",
+     "uk": "Потяг із Кракова прибуде із запізненням близько двадцяти хвилин.",
+     "note": "часто додають: {{Opóźnienie może ulec zmianie}} — запізнення може змінитися"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, nie zrozumiałem komunikatu. Co powiedzieli?",
+     "uk": "Перепрошую, я не зрозумів оголошення. Що сказали?",
+     "note": "жінка скаже {{nie zrozumiałam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to pociąg do Gdańska?",
+     "uk": "Це потяг до Гданська?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy ten pociąg zatrzymuje się w Poznaniu?",
+     "uk": "Цей потяг зупиняється в Познані?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to miejsce jest wolne?",
+     "uk": "Це місце вільне?",
+     "tatoeba": 3452296,
+     "audio": "t/946202.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, to chyba moje miejsce.",
+     "uk": "Перепрошую, це, здається, моє місце."
+    },
+    {
+     "who": "me",
+     "pl": "Spóźniłem się na pociąg. Czy mogę wymienić bilet?",
+     "uk": "Я спізнився на потяг. Чи можу я обміняти квиток?",
+     "note": "жінка скаже {{spóźniłam się}}"
+    },
+    {
+     "who": "me",
+     "pl": "Z którego stanowiska odjeżdża autobus do Lublina?",
+     "uk": "З якої платформи відправляється автобус до Любліна?",
+     "note": "на автовокзалі платформа — {{stanowisko}}"
+    }
+   ]
+  },
+  {
+   "title": "Як пройти",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Przepraszam, jak dojść do dworca?",
+     "uk": "Перепрошую, як дійти до вокзалу?",
+     "note": "{{dojść}} — пішки; транспортом — {{jak dojechać}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to daleko stąd?",
+     "uk": "Це далеко звідси?"
+    },
+    {
+     "who": "them",
+     "pl": "To niedaleko.",
+     "uk": "Це недалеко.",
+     "tatoeba": 600996,
+     "audio": "t/945568.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "To za daleko.",
+     "uk": "Це задалеко.",
+     "note": "далі часто радять: {{Lepiej pojechać autobusem}} — краще поїхати автобусом",
+     "tatoeba": 6321718,
+     "audio": "t/973895.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę iść prosto, a potem skręcić w lewo.",
+     "uk": "Ідіть прямо, а потім поверніть ліворуч.",
+     "note": "{{prosto}} — прямо; {{w lewo}} — ліворуч, {{w prawo}} — праворуч"
+    },
+    {
+     "who": "them",
+     "pl": "Idź prosto.",
+     "uk": "Іди прямо.",
+     "note": "форма на «ти» — так каже навігація в телефоні та знайомі",
+     "tatoeba": 6768827,
+     "audio": "t/969970.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Za rogiem, po prawej stronie.",
+     "uk": "За рогом, праворуч."
+    },
+    {
+     "who": "me",
+     "pl": "Zgubiłem się.",
+     "uk": "Я заблукав.",
+     "note": "жінка скаже {{zgubiłam się}}",
+     "tatoeba": 6320869,
+     "audio": "t/747941.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Jak się nazywa ta ulica?",
+     "uk": "Як називається ця вулиця?",
+     "tatoeba": 351944,
+     "audio": "t/1005235.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może mi pan pokazać na mapie?",
+     "uk": "Можете показати мені на карті?",
+     "note": "до жінки: {{może mi pani}}"
+    }
+   ]
+  },
+  {
+   "title": "Таксі й автомобіль",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Na lotnisko, proszę.",
+     "uk": "В аеропорт, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje kurs na lotnisko?",
+     "uk": "Скільки коштує поїздка до аеропорту?",
+     "note": "{{kurs}} тут — поїздка на таксі"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę się tutaj zatrzymać.",
+     "uk": "Зупиніться тут, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Reszty nie trzeba.",
+     "uk": "Решти не треба.",
+     "tatoeba": 357350,
+     "audio": "t/944795.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Do pełna, proszę.",
+     "uk": "Повний бак, будь ласка.",
+     "note": "там, де заправляє працівник; на більшості заправок заправляєте самі",
+     "tatoeba": 8749621,
+     "audio": "t/988345.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Stanowisko numer trzy.",
+     "uk": "Колонка номер три.",
+     "note": "так кажуть у касі, коли платять за пальне"
+    },
+    {
+     "who": "them",
+     "pl": "Paragon czy faktura?",
+     "uk": "Чек чи рахунок-фактура?",
+     "note": "{{faktura}} потрібна фірмам; вам вистачить {{paragon}}"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie mogę zaparkować?",
+     "uk": "Де я можу припаркуватися?",
+     "tatoeba": 8734935,
+     "audio": "t/970221.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Tu nie wolno parkować.",
+     "uk": "Тут не можна паркуватися.",
+     "note": "{{nie wolno}} — заборонено; не плутайте з {{wolno}} «повільно»"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę prawo jazdy.",
+     "uk": "Прошу посвідчення водія.",
+     "note": "{{prawo jazdy}} — посвідчення водія"
+    },
+    {
+     "who": "me",
+     "pl": "Dostałem mandat za parkowanie.",
+     "uk": "Я отримав штраф за паркування.",
+     "note": "жінка скаже {{dostałam}}; {{mandat}} — штраф, хибний друг"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "У касі на вокзалі",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, poproszę bilet do Warszawy.",
+     "uk": "Добрий день, мені квиток до Варшави, будь ласка."
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Na kiedy?",
+     "uk": "На коли?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Na jutro, około ósmej rano.",
+     "uk": "На завтра, близько восьмої ранку."
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Jest pociąg o ósmej dziesięć. W jedną stronę czy powrotny?",
+     "uk": "Є потяг о восьмій десять. В один бік чи туди й назад?"
+    },
+    {
+     "who": "Klient",
+     "pl": "W jedną stronę. Czy to pociąg bezpośredni?",
+     "uk": "В один бік. Це прямий потяг?"
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Tak, bezpośredni. Pierwsza czy druga klasa?",
+     "uk": "Так, прямий. Перший чи другий клас?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Druga klasa, miejsce przy oknie.",
+     "uk": "Другий клас, місце біля вікна."
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Wagon numer siedem, miejsce czterdzieści dwa. Płaci pan kartą czy gotówką?",
+     "uk": "Вагон номер сім, місце сорок два. Платите карткою чи готівкою?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Kartą. Z którego peronu odjeżdża pociąg?",
+     "uk": "Карткою. З якої платформи відправляється потяг?"
+    },
+    {
+     "who": "Kasjerka",
+     "pl": "Peron proszę sprawdzić jutro na tablicy odjazdów.",
+     "uk": "Платформу перевірте завтра на табло відправлень."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, do widzenia.",
+     "uk": "Дякую, до побачення."
+    }
+   ]
+  },
+  {
+   "title": "Контроль квитків у трамваї",
+   "lines": [
+    {
+     "who": "Kontroler",
+     "pl": "Dzień dobry, kontrola biletów. Proszę przygotować bilety do kontroli.",
+     "uk": "Добрий день, контроль квитків. Прошу приготувати квитки до перевірки."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Proszę, to mój bilet.",
+     "uk": "Прошу, ось мій квиток."
+    },
+    {
+     "who": "Kontroler",
+     "pl": "Ten bilet jest nieważny. Nie skasował pan biletu.",
+     "uk": "Цей квиток недійсний. Ви не закомпостували квиток."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Przepraszam, nie wiedziałem, że trzeba skasować bilet.",
+     "uk": "Вибачте, я не знав, що квиток треба закомпостувати."
+    },
+    {
+     "who": "Kontroler",
+     "pl": "Niestety, muszę wystawić panu wezwanie do zapłaty. Poproszę dokument ze zdjęciem.",
+     "uk": "На жаль, я мушу виписати вам вимогу про сплату. Прошу документ із фотографією."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Proszę. Czy mogę zapłacić kartą?",
+     "uk": "Прошу. Чи можу я заплатити карткою?"
+    },
+    {
+     "who": "Kontroler",
+     "pl": "Tak, może pan zapłacić kartą teraz albo później przelewem.",
+     "uk": "Так, можете заплатити карткою зараз або пізніше переказом."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Zapłacę teraz kartą.",
+     "uk": "Я заплачу зараз карткою."
+    }
+   ]
+  },
+  {
+   "title": "Як доїхати до вокзалу",
+   "lines": [
+    {
+     "who": "Pasażer",
+     "pl": "Przepraszam, jak dojść do dworca?",
+     "uk": "Перепрошую, як дійти до вокзалу?"
+    },
+    {
+     "who": "Przechodzień",
+     "pl": "Pieszo to za daleko. Lepiej pojechać tramwajem.",
+     "uk": "Пішки це задалеко. Краще поїхати трамваєм."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Który tramwaj jedzie na dworzec?",
+     "uk": "Який трамвай їде на вокзал?"
+    },
+    {
+     "who": "Przechodzień",
+     "pl": "Tramwaj numer cztery, w kierunku centrum.",
+     "uk": "Трамвай номер чотири, у напрямку центру."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Czy muszę się przesiadać?",
+     "uk": "Чи треба мені пересідати?"
+    },
+    {
+     "who": "Przechodzień",
+     "pl": "Nie, ten tramwaj jedzie bezpośrednio na dworzec.",
+     "uk": "Ні, цей трамвай їде прямо до вокзалу, без пересадок."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Na którym przystanku mam wysiąść?",
+     "uk": "На якій зупинці мені вийти?"
+    },
+    {
+     "who": "Przechodzień",
+     "pl": "Na przystanku Dworzec Główny. To czwarty przystanek.",
+     "uk": "На зупинці «Головний вокзал». Це четверта зупинка."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "A gdzie mogę kupić bilet?",
+     "uk": "А де я можу купити квиток?"
+    },
+    {
+     "who": "Przechodzień",
+     "pl": "W biletomacie na przystanku albo w tramwaju. W tramwaju płatność tylko kartą.",
+     "uk": "В автоматі на зупинці або в трамваї. У трамваї оплата лише карткою."
+    },
+    {
+     "who": "Pasażer",
+     "pl": "Bardzo dziękuję!",
+     "uk": "Дуже дякую!"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "bilet",
+   "uk": "квиток",
+   "note": "ч.р.; мн. {{bilety}}"
+  },
+  {
+   "pl": "bilet miesięczny",
+   "uk": "місячний квиток"
+  },
+  {
+   "pl": "bilet powrotny",
+   "uk": "квиток туди й назад"
+  },
+  {
+   "pl": "ulgowy",
+   "uk": "пільговий",
+   "note": "повний квиток — {{normalny}}"
+  },
+  {
+   "pl": "biletomat",
+   "uk": "автомат із квитками",
+   "note": "ч.р.; {{w biletomacie}}"
+  },
+  {
+   "pl": "kasownik",
+   "uk": "компостер, валідатор",
+   "note": "ч.р."
+  },
+  {
+   "pl": "kasować",
+   "uk": "компостувати (квиток)",
+   "note": "док. {{skasować}}; хибний друг: не «скасовувати поїздку»"
+  },
+  {
+   "pl": "przystanek",
+   "uk": "зупинка",
+   "note": "ч.р.; {{na przystanku}}, мн. {{przystanki}}"
+  },
+  {
+   "pl": "przesiadka",
+   "uk": "пересадка",
+   "note": "{{przesiadać się}} — пересідати"
+  },
+  {
+   "pl": "kierunek",
+   "uk": "напрямок",
+   "note": "ч.р.; {{w kierunku centrum}}"
+  },
+  {
+   "pl": "rozkład jazdy",
+   "uk": "розклад руху"
+  },
+  {
+   "pl": "kontrola biletów",
+   "uk": "контроль квитків",
+   "note": "контролер — {{kontroler}}"
+  },
+  {
+   "pl": "mandat",
+   "uk": "штраф",
+   "note": "хибний друг: не «мандат»"
+  },
+  {
+   "pl": "dworzec",
+   "uk": "вокзал",
+   "note": "ч.р.; {{na dworcu}}, {{do dworca}}"
+  },
+  {
+   "pl": "peron",
+   "uk": "платформа, перон"
+  },
+  {
+   "pl": "tor",
+   "uk": "колія",
+   "note": "ч.р.; {{tor piąty}}"
+  },
+  {
+   "pl": "pociąg",
+   "uk": "потяг",
+   "note": "ч.р.; {{pociągiem}} — потягом"
+  },
+  {
+   "pl": "miejscówka",
+   "uk": "резервація місця (номер вагона й місця на квитку)",
+   "note": "ж.р."
+  },
+  {
+   "pl": "opóźnienie",
+   "uk": "запізнення",
+   "note": "с.р.; {{pociąg jest opóźniony}}"
+  },
+  {
+   "pl": "odjazd",
+   "uk": "відправлення",
+   "note": "табло: {{odjazdy}}"
+  },
+  {
+   "pl": "przyjazd",
+   "uk": "прибуття",
+   "note": "табло: {{przyjazdy}}"
+  },
+  {
+   "pl": "wsiadać",
+   "uk": "сідати (в транспорт)",
+   "note": "док. {{wsiąść}}; {{wsiadam do autobusu}}"
+  },
+  {
+   "pl": "wysiadać",
+   "uk": "виходити (з транспорту)",
+   "note": "док. {{wysiąść}}; {{wysiadam z tramwaju}}"
+  },
+  {
+   "pl": "prosto",
+   "uk": "прямо"
+  },
+  {
+   "pl": "skręcić",
+   "uk": "повернути",
+   "note": "{{skręcić w lewo}} / {{w prawo}}"
+  },
+  {
+   "pl": "skrzyżowanie",
+   "uk": "перехрестя",
+   "note": "с.р."
+  },
+  {
+   "pl": "światła",
+   "uk": "світлофор",
+   "note": "мн.; {{na światłach w prawo}} — на світлофорі праворуч"
+  },
+  {
+   "pl": "taksówka",
+   "uk": "таксі",
+   "note": "ж.р.; {{taksówką}} — на таксі"
+  },
+  {
+   "pl": "lotnisko",
+   "uk": "аеропорт",
+   "note": "с.р.; {{na lotnisko}}, {{na lotnisku}}"
+  },
+  {
+   "pl": "stacja benzynowa",
+   "uk": "автозаправка"
+  },
+  {
+   "pl": "paliwo",
+   "uk": "пальне",
+   "note": "с.р.; {{tankować}} — заправлятися"
+  },
+  {
+   "pl": "parking",
+   "uk": "стоянка, парковка",
+   "note": "ч.р.; автомат для оплати — {{parkomat}}"
+  },
+  {
+   "pl": "prawo jazdy",
+   "uk": "посвідчення водія",
+   "note": "с.р.; дослівно «право їзди»"
+  },
+  {
+   "pl": "korek",
+   "uk": "затор",
+   "note": "ч.р.; {{stoję w korku}} — стою в заторі"
+  },
+  {
+   "pl": "bagaż",
+   "uk": "багаж",
+   "note": "ч.р.; валіза — {{walizka}}"
+  }
+ ]
+}
