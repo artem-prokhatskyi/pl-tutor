@@ -1,0 +1,720 @@
+{
+ "title": "Ким ти будеш? ПЛАНУЄМО!",
+ "intro": "У цьому уроці ти вчишся говорити про плани й майбутнє — що будеш робити завтра, наступного тижня, за рік, — а також купувати квитки (повний чи пільговий) і називати професії. Граматика: майбутній час недоконаних дієслів (będę + інфінітив або форма на -ł), майбутній час дієслів móc, chcieć, musieć та орудний відмінок після być (Jestem kierowcą). У житті це потрібно, щоб домовитися про зустріч чи візит, пояснити в установі, що ти зможеш або муситимеш зробити, і відповісти на запитання про свою професію.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Що ми будемо оглядати?",
+   "sum": [
+    "Я можу говорити про плани: {{Jutro będziemy zwiedzać miasto}}; сигнали майбутнього — {{jutro}}, {{pojutrze}}, {{za tydzień}}, {{w przyszłym roku}}.",
+    "Я можу купити квиток: {{Proszę dwa bilety normalne i jeden ulgowy}}, {{Ile płacę?}}, {{Będę płacić kartą}}.",
+    "Я можу сказати про вік: {{Mam 19 lat}}, {{Ile lat mają dzieci?}}",
+    "Я знаю майбутній час: {{będę}}, {{będziesz}}, {{będzie}}, {{będziemy}}, {{będziecie}}, {{będą}} + інфінітив недоконаного дієслова — як українське «буду робити»."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Це буде чудовий день!",
+   "sum": [
+    "Я можу розповісти про плани на день: {{Jutro rano będę…}}, {{po południu}}, {{wieczorem}}.",
+    "Я можу відрізнити майбутнє від минулого за сигналами: {{jutro}}, {{za tydzień}}, {{w przyszłym roku}} — {{wczoraj}}, {{przedwczoraj}}, {{w zeszłym roku}}.",
+    "Я знаю два рівнозначні варіанти майбутнього часу: {{będę czytać}} = {{będę czytał}} (чоловік) / {{będę czytała}} (жінка).",
+    "Я знаю, що {{móc}}, {{chcieć}}, {{musieć}} зазвичай уживають із формою на {{-ł}}: {{będę mógł}} / {{będę mogła}}, {{będziemy mogli}} (є чоловіки) / {{będziemy mogły}} (самі жінки)."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Ким ти будеш за фахом?",
+   "sum": [
+    "Я можу спитати й сказати про професію: {{Kim pan jest z zawodu?}} / {{Kim pani jest z zawodu?}} — {{Jestem kierowcą}}, {{Jestem nauczycielką}}.",
+    "Я знаю, що після {{być}} стоїть орудний ({{On jest dobrym lekarzem}}, {{Ona jest dobrą aktorką}}), а після {{to}} — називний ({{To jest dobry lekarz}}); орудний потрібен і після {{interesować się}} та {{z}}.",
+    "Я знаю закінчення орудного: ч.р. і с.р. — {{-em}} / {{-iem}} (прикметник {{-ym}} / {{-im}}); ж.р. і чоловічі слова на {{-a}} — {{-ą}} ({{kierowcą}}); множина — {{-ymi}} / {{-imi}} + {{-ami}}, виняток {{dziećmi}}.",
+    "Я знаю хибного друга: {{zawód}} — це професія, а не «завод»."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про свої плани, купити квиток і сказати, хто я за фахом.",
+    "Я знаю: плани — {{będę}} + інфінітив; професія — {{jestem}} + орудний."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. «Мануфактура». Послухай, прочитай і вибери правильну відповідь.",
+   "help": "Плани на майбутнє: {{będziemy}} + інфінітив недоконаного дієслова — {{będziemy zwiedzać}}, {{będziemy spacerować}}, {{gdzie będziemy jeść obiad?}} Це будується так само, як українське «будемо оглядати».\nЗаперечення змінює знахідний на родовий: {{robić zakupy}} → {{nie będziemy robić zakupów}}. Після {{jest}} — орудний: {{stolicą Polski jest Warszawa}}.\nСлова: {{zwiedzać}} — оглядати місто чи музей; {{robić zakupy}} — робити покупки; {{pomysł}} — ідея; {{przy ulicy Piotrkowskiej}} — на вулиці Пйотрковській (так кажуть про адресу).\n**Вимова:** {{Łódź}} [ўучь] — {{ł}} = [ў], {{ó}} = [у], кінцеве {{dź}} оглушується; {{w Łodzi}} [в ўо́джі]; {{zwiedzać}} [звє́дзачь]."
+  },
+  "1/c-1-2": {
+   "title": "2. Купуємо квитки. Послухай діалог і виріши, які речення правдиві (P), а які — хибні (F).",
+   "help": "Спершу просто послухай розмову в касі (її текст буде в наступному завданні) і познач, що правда.\n{{bilet normalny}} — повний квиток (не «нормальний»), {{bilet ulgowy}} — пільговий ({{ulga}} — пільга, знижка).\nВік польською «мають»: {{Antek ma 19 lat}}; {{Ile masz lat?}} — {{Mam 30 lat}}. Після 2, 3, 4 кажуть {{lata}} ({{22 lata}}), після 1 — {{rok}}.\nЧислівник + іменник — як в українській: {{2 bilety}}, {{3 bilety}}, але {{5 biletów}}; {{40 złotych}}.\n{{płacić kartą}} — платити карткою, {{płacić gotówką}} — готівкою (орудний відмінок)."
+  },
+  "1/c-1-3": {
+   "title": "3. Послухай ще раз і впиши пропущені числа.",
+   "help": "Вписуй числа цифрами. Числівники на {{-naście}} (11–19) легко сплутати на слух: {{jedenaście}} [єдена́шьчє], {{dwanaście}} [двана́шьчє], {{szesnaście}} [шесна́шьчє], {{dziewiętnaście}} [джєвєтна́шьчє] — тут {{ę}} звучить як звичайне [е].\nКількість: після 2–4 — називний множини ({{4 bilety}}), від 5 — родовий множини ({{6 biletów}}, {{12 lat}}).\nФрази для каси: {{Słucham pana}} / {{Słucham panią}} — слухаю Вас; {{Proszę dwa bilety}}; {{Ile płacę?}} — скільки з мене?; {{razem}} — разом; {{Będę płacić kartą}}; {{Proszę bardzo}} — будь ласка.\n{{emeryt}} — пенсіонер, {{emerytura}} — пенсія. **Хибний друг:** {{pensja}} — це зарплата."
+  },
+  "1/c-1-3a": {
+   "title": "ГРАМАТИКА. МАЙБУТНІЙ ЧАС (недоконаний вид)",
+   "help": "Майбутній час недоконаних дієслів — це {{być}} у майбутньому + інфінітив: {{będę}}, {{będziesz}}, {{będzie}}, {{będziemy}}, {{będziecie}}, {{będą}} + {{pisać}} — точно як українське «буду писати». Форми одним словом, як «писатиму», польська не має.\nТак утворюють майбутній лише від недоконаних дієслів: {{będę pisać}}. Доконані мають просту форму: {{napiszę}} — «напишу»; сполучати {{będę}} з {{napisać}} не можна — як і в українській.\n{{się}} стоїть окремо й може пересуватися: {{będziemy spotykać się}} = {{będziemy się spotykać}}.\n**Вимова:** {{będę}} [бе́нде] — {{ę}} перед {{d}} = [ен], кінцеве {{ę}} ≈ [е]; {{będzie}} [бе́ньджє]; {{będą}} [бе́ндоў] — кінцеве {{ą}} носове.\n{{za tydzień}} — через тиждень; {{w przyszłym tygodniu}} — наступного тижня; {{pojutrze}} — післязавтра."
+  },
+  "1/c-1-4": {
+   "title": "4. Познач форми майбутнього часу.",
+   "help": "Шукай пари «форма {{być}} + інфінітив»: {{będziemy robić}}, {{będziemy zwiedzać}}. Вони можуть стояти не поруч ({{Co tu będziemy robić?}}), а одне {{będziemy}} може обслуговувати два інфінітиви: {{będziemy spacerować i oglądać}}.\nНе плутай із минулим часом ({{chciał}}, {{studiowali}}, {{dostali}}) та з модальними конструкціями теперішнього часу: {{musimy zobaczyć}}, {{możemy iść}}.\n{{kupujemy bilety}} — теперішній час, хоч ідеться про найближчу дію."
+  },
+  "1/c-1-5": {
+   "title": "5. Познач правильну форму.",
+   "help": "Форма {{być}} залежить від підмета: {{ja będę}}, {{ty będziesz}}, {{on będzie}} / {{ona będzie}}, {{my będziemy}}, {{wy będziecie}}, {{oni będą}} / {{one będą}}.\nПастка: {{rodzina}} — однина, як «родина буде»; два імені — множина.\nСлова: {{robić zdjęcia}} — фотографувати; {{studiować}} — навчатися у виші; {{kartka}} — листівка або аркуш (банківська картка — {{karta}}); {{koleżanka}} — подруга, колежанка; {{znajomi}} — знайомі; {{odpoczywać}} — відпочивати.\n**Вимова:** {{będziecie}} [беньджє́чє]; {{zdjęcia}} [здє́ньчя] — {{ę}} перед {{ci}} = [ень]."
+  },
+  "2/c-1-6": {
+   "title": "1. Що вони будуть робити? Доповни словами з рамки. Увага! Слів більше, ніж потрібно.",
+   "help": "У кожному місці дві частини: форма {{być}} + інфінітив. {{on}} / {{ona}} → {{będzie}}; двоє й більше → {{będą}}; {{ja}} → {{będę}}; {{ty}} → {{będziesz}}; {{ja i tata}}, {{ja i Julka}} — це «ми» → {{będziemy}}.\nІнфінітив добирай за словами після пропуску: {{w tenisa}} вимагає {{grać}}, {{muzyki}} — {{słuchać}} (воно керує родовим: {{słuchać muzyki}}), {{do domu}} — {{wracać}}, {{z kolegą}} — {{spotykać się}}.\nЧастини дня: {{rano}} — вранці, {{przed południem}} — до полудня, {{po południu}} — після полудня, {{wieczorem}} — увечері; {{po obiedzie}} — після обіду.\n{{grać w}} + знахідний — про спорт та ігри ({{grać w tenisa}}); {{uprawiać sport}} — займатися спортом; {{budzić się}} — прокидатися; {{jeść obiad}} — обідати. {{one}} — «вони» про самих жінок."
+  },
+  "2/c-1-6a": {
+   "title": "ГРАМАТИКА. MÓC, CHCIEĆ, MUSIEĆ — МАЙБУТНІЙ ЧАС",
+   "help": "Другий спосіб не має українського відповідника: {{być}} + форма на {{-ł}} (та сама, що в 3-й особі минулого часу). Вона показує рід і число: {{będę czytał}} (каже чоловік) / {{będę czytała}} (жінка), {{będziemy czytali}} (серед нас є чоловіки) / {{będziemy czytały}} (самі жінки). Значення те саме, що в {{będę czytać}}.\nОсобове закінчення має лише {{będę}}, {{będziesz}}…; до форми на {{-ł}} нічого не додають.\n{{móc}}, {{chcieć}}, {{musieć}} — майже завжди цим способом: {{będę mógł}} / {{będę mogła}}, {{będę chciał}} / {{będę chciała}}, {{będę musiał}} / {{będę musiała}}; множина: {{mogli}} / {{mogły}}, {{chcieli}} / {{chciały}}, {{musieli}} / {{musiały}}.\nЧергування: {{mógł}} [мук], але {{mogła}}, {{mogli}}; {{chciał}} → {{chcieli}}, {{musiał}} → {{musieli}}.\nЗнадобиться в установі чи на роботі: {{Czy będę mógł przyjść jutro?}} / {{Czy będę mogła przyjść jutro?}}, {{Będę musiał wyjść wcześniej}}."
+  },
+  "2/c-1-7": {
+   "title": "2. Впиши правильну форму й послухай.",
+   "help": "У кожному місці два слова: спершу форма {{być}} за підметом (як у попередній вправі), потім форма на {{-ł}} від дієслова в дужках.\nПідказки в дужках: {{r. męskoosobowy}} — чоловічо-особова форма (у групі є хоч один чоловік) → {{-li}}: {{chcieli}}; {{r. żeński}} — жіночий рід → {{-ła}}: {{mogła}}. Де підказки немає, дивися на підмет: один чоловік → {{-ł}} ({{chciał}}); кілька жінок → {{-ły}} ({{chciały}}).\nПиши з діакритикою: {{ę}}, {{ą}}, {{ó}}, {{ł}}.\nСлова: {{wycieczka}} — екскурсія, поїздка; {{pamiątka}} — сувенір (**хибний друг**, не «пам’ятка»); {{wieś}} — село, {{na wsi}} — у селі; {{zdjęcie}} — фото; {{wcześnie}} — рано; {{wziąć}} [вжьоньчь] — взяти; {{jak wyglądała}} — який вигляд мала."
+  },
+  "2/c-1-8": {
+   "title": "3. Познач, що пасує: майбутній час чи минулий?",
+   "help": "Дивися на дієслово. {{będziemy}}, {{będzie}}, {{będziecie}} + інфінітив або форма на {{-ł}} — це майбутнє: {{jutro}}, {{za tydzień}}, {{w przyszłym roku}}. Форма на {{-ł}} без {{być}} ({{była}}, {{jadłem}}, {{kupiła}}) — минуле: {{dawno}}, {{tydzień temu}}, {{w zeszłym roku}}.\nПастка: у {{będziecie musieli}}, {{będziemy mogły}} є форма на {{-li}} / {{-ły}}, але разом із {{będziecie}}, {{będziemy}} це майбутній час.\n{{za}} + знахідний — «через» (про час): {{za tydzień}}, {{za godzinę}}. {{przyszły}} — наступний, {{zeszły}} — минулий; після {{w}} — місцевий: {{w przyszłym roku}}, {{w zeszłym roku}}; {{tydzień}} має форму {{tygodniu}}.\n{{przedwczoraj}} [пшетфчо́рай] — позавчора; {{pojutrze}} [пою́тше] — післязавтра."
+  },
+  "3/c-2-1": {
+   "title": "1. Прочитай і клацни на іменники у формі орудного відмінка.",
+   "help": "Шукай іменники після {{być}}: {{był pisarzem}}, {{chcę być poetką}}, {{będę artystą}}. Орудний однини: чоловічий рід — {{-em}} ({{pisarzem}}, {{lekarzem}}), після {{k}}, {{g}} — {{-iem}} ({{muzykiem}}); жіночий рід і чоловічі слова на {{-a}} — {{-ą}} ({{poetką}}, {{dziennikarką}}, {{poetą}}, {{artystą}}).\nКлацай лише на іменники: {{popularnym}}, {{polskim}} — це прикметники. Форми після {{w}} та {{o}} ({{w Muzeum}}, {{o Łodzi}}) — місцевий відмінок, не орудний.\nВ українській можна сказати «він письменник»; у польській після {{jest}}, {{był}}, {{będzie}} потрібен орудний, а називний — лише з {{to}}: {{To Julian Tuwim}}.\n**Хибні друзі:** {{pisarz}} — письменник (не «писар»); {{chłopi}} — селяни (хлопець — {{chłopak}}, {{chłopiec}}); {{dziennikarka}} — журналістка."
+  },
+  "3/c-2-1a": {
+   "title": "ГРАМАТИКА. КИМ ВІН / ВОНА Є ЗА ФАХОМ?",
+   "help": "Дві моделі: {{To jest}} + називний ({{To jest dobry lekarz}}) і {{on jest}} / {{ona jest}} + орудний ({{On jest dobrym lekarzem}}, {{Ona jest dobrą aktorką}}). Прикметник теж в орудному: чоловічий і середній рід — {{-ym}} / {{-im}}, жіночий — {{-ą}}.\nЧоловічі іменники на {{-a}} мають {{-ą}}, але прикметник при них чоловічий: {{wysokim kierowcą}}.\nУкраїнське «я водій», «вона вчителька» польською — лише з {{być}} та орудним: {{Jestem kierowcą}}, {{Ona jest nauczycielką}}.\nТак питають в установі чи на співбесіді: {{Kim pan jest z zawodu?}} / {{Kim pani jest z zawodu?}}\n**Хибний друг:** {{zawód}} — професія, а не «завод» (завод — {{fabryka}}). **Вимова:** кінцеве {{-ą}} носове — {{aktorką}} [акто́ркоў]; не скорочуй його до [а]."
+  },
+  "3/c-2-2": {
+   "title": "2. Послухай і прочитай.",
+   "help": "**Хибні друзі та корисні слова:** {{urzędnik}} — службовець, чиновник (працює в установі — {{urząd}}); {{kierowca}} — водій (керівник — {{kierownik}}); {{pisarz}} — письменник; {{dziennikarz}} — журналіст; {{rolnik}} — фермер; {{kelnerka}} — офіціантка; {{fryzjerka}} — перукарка. {{lekarz}} — назва професії, а звертаються {{panie doktorze}} / {{pani doktor}}.\n{{poeta}}, {{dentysta}}, {{kierowca}} — чоловічий рід, хоч і на {{-a}}.\n**Вимова:** кінцеве {{rz}} оглушується до [ш]: {{lekarz}} [ле́каш], {{pisarz}} [пі́саш], {{dziennikarz}} [джєнні́каш]; {{urzędnik}} [уже́нднік] — {{ę}} перед {{d}} = [ен]; {{kierowca}} [кєро́фца]; {{nauczycielka}} [научичє́лька]."
+  },
+  "3/c-2-3": {
+   "title": "3. Заповни таблицю.",
+   "help": "Орудний однини після {{jest}}:\n• чоловічий рід на приголосний — {{-em}}: {{aktor}} → {{aktorem}}, {{lekarz}} → {{lekarzem}}; після {{k}}, {{g}} — {{-iem}}: {{rolnik}} → {{rolnikiem}};\n• чоловічі на {{-a}} та всі жіночі — {{-ą}}: {{dentysta}} → {{dentystą}}, {{aktorka}} → {{aktorką}}.\nПорівняй з українською: «лікарем», «акторкою» — у польській чоловіче закінчення завжди {{-em}}, а жіноче коротке: {{-ą}}.\nЧастина назв професій у цій таблиці однакова для чоловіка й жінки ({{rolnik}}, {{muzyk}}, {{kierowca}}): {{Ona jest kierowcą}}.\nПиши з діакритикою — {{ą}} наприкінці обов’язкове."
+  },
+  "3/c-2-4": {
+   "title": "4. Куди пасують ці слова?",
+   "help": "Вибирай слово за місцем роботи й за родом: про жінку — форма на {{-ką}} ({{kelnerką}}, {{pisarką}}), про чоловіка — на {{-em}} / {{-iem}}.\n{{interesować się}} + орудний, як українське «цікавитися чимось»: {{interesuje się literaturą}}, {{interesował się medycyną}}.\nДе працюю: {{pracować w}} + місцевий — {{w restauracji}}, {{w szkole}}, {{w biurze}}, {{w telewizji}}; але {{na wsi}}, {{na Akademii}}.\n**Хибні друзі:** {{wakacje}} — канікули, літній відпочинок; {{biuro}} — офіс.\nПро себе: {{Z zawodu jestem…}} + орудний або {{Pracuję jako}} + називний: {{Pracuję jako kierowca}}."
+  },
+  "3/c-2-5": {
+   "title": "5. Яка форма правильна?",
+   "help": "Подивися, що стоїть перед пропуском. Після {{jest}}, {{jestem}}, {{jesteś}} — орудний і в прикметника, і в іменника: {{On jest dobrym lekarzem}}. Після {{to}} — називний: {{To dobry lekarz}}.\nПрикметник в орудному: чоловічий і середній рід — {{-ym}}, після {{k}}, {{g}} — {{-im}} ({{włoskim}}, {{wysokim}}); жіночий — {{-ą}}.\n{{mężczyzna}}, {{kierowca}} — іменник на {{-ą}}, прикметник чоловічий на {{-ym}}.\n**Хибні друзі:** {{włoski}} — італійський ({{Włochy}} — Італія); {{ładny}} — гарний (не «ладний»); {{szczupły}} — стрункий; {{wysportowany}} — спортивний, підтягнутий; {{pracowity}} — працьовитий."
+  },
+  "3/c-2-6": {
+   "title": "6. Що пасує?",
+   "help": "Добирай підпис до малюнка. Орудний множини має одні закінчення для всіх родів: іменник — {{-ami}}, прикметник — {{-ymi}} / {{-imi}}: {{dobrymi lekarzami}}, {{polskimi aktorkami}}. Це близько до українського «-ими … -ами».\nВиняток: {{dzieci}} → {{dziećmi}} (як «дітьми»); так само {{ludzie}} → {{ludźmi}}.\n{{oni}} — група, де є хоч один чоловік; {{one}} — жінки, діти, предмети.\n**Хибні друзі:** {{przystojny}} — вродливий (про чоловіка), а не «пристойний»; {{niski}} — низький на зріст; {{smutny}} — сумний."
+  },
+  "3/c-2-7": {
+   "title": "7. Впиши форми орудного відмінка.",
+   "help": "Орудного тут вимагають три речі: дієслово {{być}} ({{jest lekarzem}}), прийменник {{z}} — «з кимось» ({{z dziećmi}}, {{z Julią}}) і {{interesować się}} ({{interesuje się sportem}}). Усе це збігається з українською.\nПрикметник узгоджуй з іменником: {{-ym}} / {{-im}} + {{-em}}, {{-ą}} + {{-ą}}.\nУважно: {{Antek}} → {{Antkiem}} і {{chłopiec}} → {{chłopcem}} (випадає {{e}}); {{dziecko}} → {{dzieckiem}}; іменники на {{-ia}} → {{-ią}} ({{Julia}} → {{Julią}}); множина — {{-ami}}, але {{dzieci}} → {{dziećmi}}; {{mężczyzna}} → {{mężczyzną}} з прикметником на {{-ym}}.\n**Хибні друзі:** {{Włoch}} — італієць; {{sztuka}} — мистецтво; {{rodzice}} — батьки (тато й мама)."
+  },
+  "3/c-2-9": {
+   "title": "8. Доповни формою в орудному відмінку.",
+   "help": "Прикметник уже стоїть в орудному ({{utalentowanym}}, {{znanym}}, {{popularną}}) — добери до нього форму іменника: чоловічий рід — {{-em}}, після {{k}}, {{g}} — {{-iem}}; слова на {{-a}} й жіночі — {{-ą}}.\n{{kierowca}} має {{-ą}}, хоча прикметники при ньому чоловічі: {{znanym}}, {{rajdowym}}.\nУ парі двох іменників змінюється лише перший, другий лишається в родовому: {{autor wiersza}} → {{jest autorem wiersza}}.\nСлова: {{znany}} — відомий; {{wiersz}} — вірш; {{kierowca rajdowy}} — автогонщик-раліст.\n**Вимова:** {{Wałęsa}} [ваўе́нса]; {{Chopin}} [шо́пен] — поляки пишуть і {{Szopen}}."
+  },
+  "4/umiem": {
+   "title": "ЦЕ Я ВМІЮ!",
+   "help": "Перевір себе вголос. Про плани: {{Jutro będę pracować}}, {{W przyszłym tygodniu będę musiał iść do urzędu}} / {{będę musiała iść do urzędu}}. Про професію: {{Z zawodu jestem kierowcą}}, {{Jestem nauczycielką}}.\nЗнайди в словнику назву власної професії й одразу завчи її в орудному — про це питають в установах і на співбесідах: {{Kim pan jest z zawodu?}} / {{Kim pani jest z zawodu?}}\nЯкщо десь відповідь «ні» — повернися до відповідної станції."
+  }
+ },
+ "tr": {
+  "Zawsze chciałem zwiedzić Łódź.": "Я завжди хотів побувати в Лодзі.",
+  "Mamo, co to jest Manufaktura?": "Мамо, що таке «Мануфактура»?",
+  "Co będziemy tu robić?": "Що ми тут будемо робити?",
+  "Będziemy zwiedzać, spacerować i…": "Будемо оглядати місто, гуляти і…",
+  "… będziemy robić zakupy?": "… будемо робити покупки?",
+  "Mamo, co to jest Manufaktura? Co tu będziemy robić?": "Мамо, що таке «Мануфактура»? Що ми тут будемо робити?",
+  "Będziemy zwiedzać. Tato chciał zobaczyć Łódź, bo to jest bardzo ciekawe miasto. Czy wiecie, że wielu ludzi nazywa Łódź stolicą polskiego kina?": "Будемо оглядати. Тато хотів побачити Лодзь, бо це дуже цікаве місто. Чи знаєте ви, що багато людей називає Лодзь столицею польського кіно?",
+  "Ja myślałam, że stolicą Polski jest Warszawa.": "А я думала, що столиця Польщі — Варшава.",
+  "Tak, to prawda, ale Łódź to miasto, w którym jest świetna Szkoła Filmowa i studiują tu osoby, które chcą być reżyserami i aktorami, dlatego to takie ważne miasto dla polskiego kina. Studiowali tu np. Roman Polański i Andrzej Wajda. Oni dostali Oskara!": "Так, це правда, але Лодзь — це місто, де є чудова Кіношкола й де навчаються ті, хто хоче стати режисерами та акторами, тому це таке важливе місто для польського кіно. Тут навчалися, наприклад, Роман Полянський і Анджей Вайда. Вони отримали «Оскар»!",
+  "Tak, jest tu też Aleja Gwiazd, podobna do tej w Hollywood.": "Так, тут є ще Алея зірок, схожа на ту, що в Голлівуді.",
+  "Naprawdę? Musimy to zobaczyć.": "Справді? Ми мусимо це побачити.",
+  "Dobry pomysł! Ta Aleja znajduje się przy ulicy Piotrkowskiej – najdłuższej ulicy handlowej w Europie.": "Гарна ідея! Ця Алея розташована на вулиці Пйотрковській — найдовшій торговій вулиці Європи.",
+  "Świetnie, to jest tam też dużo sklepów. To mi się podoba!": "Чудово, то там ще й багато магазинів. Це мені подобається!",
+  "Nie, znowu zakupy?": "Ні, знову покупки?",
+  "Nie, nie będziemy robić zakupów. Będziemy spacerować i oglądać.": "Ні, ми не будемо робити покупок. Будемо гуляти й роздивлятися.",
+  "A gdzie będziemy jeść obiad?": "А де ми будемо обідати?",
+  "Przy ulicy Piotrkowskiej jest dużo restauracji, więc nie ma problemu. Możemy tam iść na obiad.": "На вулиці Пйотрковській багато ресторанів, тож це не проблема. Можемо піти туди на обід.",
+  "Dobry plan. A po obiedzie musimy zobaczyć jeszcze jedno ważne miejsce – Cmentarz Żydowski, bo to jest jeden z największych takich cmentarzy w Europie.": "Добрий план. А після обіду мусимо побачити ще одне важливе місце — Єврейський цвинтар, бо це один із найбільших таких цвинтарів у Європі.",
+  "Dobrze. A teraz kupujemy bilety i będziemy zwiedzać.": "Добре. А зараз купуємо квитки й будемо оглядати.",
+  "0. Rodzina Rossinich jest": "0. Родина Россіні зараз",
+  "w Muzeum Miasta Łodzi": "у Музеї міста Лодзі",
+  "w Szkole Filmowej": "у Кіношколі",
+  "w restauracji": "у ресторані",
+  ". 1. Ludwik chciał zwiedzić Łódź, bo": ". 1. Людвік хотів побувати в Лодзі, бо",
+  "to stolica Polski": "це столиця Польщі",
+  "to interesujące miasto": "це цікаве місто",
+  "chciał być reżyserem": "хотів бути режисером",
+  ". 2. W Łodzi jest": ". 2. У Лодзі є",
+  "Szkoła Handlowa": "Торговельна школа",
+  "Szkoła Filmowa": "Кіношкола",
+  "Szkoła Muzyczna": "Музична школа",
+  ". 3. Ulica Piotrkowska to miejsce,": ". 3. Вулиця Пйотрковська — це місце,",
+  "gdzie jest dużo sklepów": "де багато магазинів",
+  "podobne do ulicy w Hollywood": "схоже на вулицю в Голлівуді",
+  "gdzie nie ma kawiarni i restauracji": "де немає кав’ярень і ресторанів",
+  ". 4. Julia chce": ". 4. Юлія хоче",
+  "zobaczyć Aleję Gwiazd": "побачити Алею зірок",
+  "iść do restauracji": "піти до ресторану",
+  "robić zakupy": "робити покупки",
+  ". 5. Po obiedzie Rodzina Rossinich planuje": ". 5. Після обіду родина Россіні планує",
+  "zobaczyć Cmentarz Żydowski": "побачити Єврейський цвинтар",
+  "0. Ludwik kupuje bilety do kina.": "0. Людвік купує квитки в кіно.",
+  "1. Antek ma 19 lat.": "1. Антекові 19 років.",
+  "2. Emilia ma 12 lat.": "2. Емілії 12 років.",
+  "3. Antek musi kupić bilet normalny.": "3. Антек мусить купити повний квиток.",
+  "4. Ludwik kupuje 2 bilety normalne i trzy ulgowe.": "4. Людвік купує 2 повні квитки й три пільгові.",
+  "5. Bilety kosztują 40 złotych.": "5. Квитки коштують 40 злотих.",
+  "6. Ludwik płaci kartą.": "6. Людвік платить карткою.",
+  "Mama uczy": "Мама пояснює",
+  "Bilet normalny kosztuje 100% ceny. Bilet ulgowy jest tańszy (na przykład 50% ceny). Często bilet ulgowy mogą kupować dzieci, studenci albo emeryci.": "Повний квиток коштує 100% ціни. Пільговий квиток дешевший (наприклад, 50% ціни). Часто пільговий квиток можуть купувати діти, студенти або пенсіонери.",
+  "Dzień dobry.": "Добрий день.",
+  "Dzień dobry. Słucham pana.": "Добрий день. Слухаю Вас.",
+  "Jakie bilety? Normalne czy ulgowe?": "Які квитки? Повні чи пільгові?",
+  "Nie wiem, chyba": "Не знаю, мабуть,",
+  "normalne, a dla dzieci ulgowe, tak?": "повні, а для дітей пільгові, так?",
+  "A ile lat mają dzieci?": "А скільки років дітям?",
+  "Antek ma": "Антекові",
+  "lat, Julia": "років, Юлії",
+  ", a Emilia": ", а Емілії",
+  "Jeśli syn ma już": "Якщо синові вже",
+  "lat, to musi kupić bilet normalny, a dla córek może być ulgowy.": "років, то він мусить купити повний квиток, а для доньок може бути пільговий.",
+  "Dobrze, to": "Добре, тоді",
+  "bilety normalne i": "повні квитки і",
+  "Proszę bardzo.": "Будь ласка.",
+  "Ile płacę?": "Скільки з мене?",
+  "Będę płacić kartą, dobrze?": "Я платитиму карткою, добре?",
+  "(to be)": "(бути)",
+  "w klubie.": "у клубі.",
+  "będziesz pisać": "будеш писати",
+  "on, ona": "він, вона",
+  "On/ona/ono": "Він / вона / воно",
+  "będzie oglądać": "буде дивитися",
+  "będziemy spotykać": "будемо зустрічатися",
+  "się ze znajomymi.": "зі знайомими.",
+  "będziecie słuchać": "будете слухати",
+  "oni/one": "вони (чоловіки) / вони (решта)",
+  "Oni/one": "Вони",
+  "będą podróżować": "будуть подорожувати",
+  "po Europie.": "Європою.",
+  "Słowa, które sugerują użycie czasu przyszłego:": "Слова, які підказують, що потрібен майбутній час:",
+  "jutro, pojutrze, za tydzień, za miesiąc, za rok, w przyszłym tygodniu, w przyszłym miesiącu, w przyszłym roku.": "завтра, післязавтра, за тиждень, за місяць, за рік, наступного тижня, наступного місяця, наступного року.",
+  "czytać książkę. 1. Julia": "читати книжку. 1. Юлія",
+  "robić zdjęcia. 2. W przyszłości (ja)": "фотографувати. 2. У майбутньому (я)",
+  "studiować medycynę. 3. Rodzina Rossinich": "вивчати медицину. 3. Родина Россіні",
+  "zwiedzać miasto. 4. Jutro (oni)": "оглядати місто. 4. Завтра (вони)",
+  "spotykać się ze znajomymi. 5. Czy wy": "зустрічатися зі знайомими. 5. Чи ви",
+  "podróżować po Polsce? 6. Pojutrze my": "подорожувати Польщею? 6. Післязавтра ми",
+  "odpoczywać na plaży. 7. Co Antek": "відпочивати на пляжі. 7. Що Антек",
+  "robić wieczorem? 8. Julia i Emilia": "робити ввечері? 8. Юлія та Емілія",
+  "pisać kartki do koleżanek.": "писати листівки подругам.",
+  "Przykład: Jutro rano Ludwik": "Приклад: Завтра вранці Людвік",
+  "będzie biegać": "бігатиме",
+  "Po południu on": "Пополудні він",
+  "Wieczorem Ludwik i Antek": "Увечері Людвік і Антек",
+  "grać w tenisa": "грати в теніс",
+  "czytać gazetę": "читати газету",
+  "Jutro rano Kate": "Завтра вранці Кейт",
+  "Przed południem ona": "До полудня вона",
+  "Po południu Kate, Ludwik, Julia, Emilka i Antek": "Пополудні Кейт, Людвік, Юлія, Емілька й Антек",
+  "Po obiedzie Katarzyna": "Після обіду Катажина",
+  "Wieczorem ona": "Увечері вона",
+  "w parku.": "в парку.",
+  "czytać książkę": "читати книжку",
+  "budzić się": "прокидатися",
+  "jeść obiad": "обідати",
+  "słuchać muzyki": "слухати музику",
+  "Jutro Julia": "Завтра Юлія",
+  "bardzo długo.": "дуже довго.",
+  "Przed południem": "До полудня",
+  "przez telefon i": "по телефону й",
+  "Po południu Julia i Emilka": "Пополудні Юлія та Емілька",
+  "w kinie.": "у кіно.",
+  "Wieczorem one": "Увечері вони",
+  "do domu.": "додому.",
+  "oglądać film": "дивитися фільм",
+  "Antek i Emilka": "Антек і Емілька",
+  "Antek, co ty": "Антеку, що ти",
+  "robić jutro?": "робити завтра?",
+  "Jutro rano": "Завтра вранці",
+  "z kolegą.": "з товаришем.",
+  "Po południu": "Пополудні",
+  "muzyki. Ja i tata": "музику. Ми з татом",
+  "w tenisa.": "у теніс.",
+  ", a ty?": ", а ти?",
+  "kartki pocztowe do koleżanek w Ameryce.": "листівки подругам в Америку.",
+  "Po południu ja i Julka": "Пополудні ми з Юлькою",
+  "film w kinie.": "фільм у кіно.",
+  "spotykać się": "зустрічатися",
+  "uprawiać sport": "займатися спортом",
+  "W języku polskim czas przyszły tworzymy na dwa sposoby:": "У польській мові майбутній час утворюємо двома способами:",
+  "SPOSÓB I.": "СПОСІБ I.",
+  "w odpowiedniej formie osobowej +": "у відповідній особовій формі +",
+  "będzie czytać": "буде читати",
+  "Jutro my": "Завтра ми",
+  "będziemy tańczyć": "будемо танцювати",
+  "W przyszłym roku wy": "Наступного року ви",
+  "będziecie podróżować.": "будете подорожувати.",
+  "SPOSÓB II.": "СПОСІБ II.",
+  "3 osoba liczby pojedynczej/mnogiej czasu przeszłego": "3-тя особа однини / множини минулого часу",
+  "będzie czytała": "буде читати (дослівно «буде читала»)",
+  "będziemy tańczyli/ tańczyły": "будемо танцювати (чоловіки / жінки)",
+  "będziecie podróżowali/ podróżowały.": "будете подорожувати (чоловіки / жінки).",
+  "móc, chcieć, musieć": "могти, хотіти, мусити",
+  "występują w czasie przyszłym tylko w wersji:": "у майбутньому часі вживаються лише у варіанті:",
+  "być + 3 os. liczby pojedynczej/ mnogiej czasu przeszłego": "być + 3-тя особа однини / множини минулого часу",
+  "będę mogła": "зможу (каже жінка)",
+  "tańczyć w klubie.": "танцювати в клубі.",
+  "będziesz mógł": "зможеш (до чоловіка)",
+  "się ze mną dziś spotkać?": "сьогодні зі мною зустрітися?",
+  "Niestety nie": "На жаль, ви не",
+  "będziecie mogli": "зможете",
+  "oglądać tego filmu. To film dla dorosłych, a wy nie macie jeszcze 18 lat.": "дивитися цей фільм. Це фільм для дорослих, а вам ще немає 18 років.",
+  "Za miesiąc": "За місяць",
+  "będę chciał": "я хотітиму (каже чоловік)",
+  "jechać na urlop.": "їхати у відпустку.",
+  "To dziecko": "Ця дитина",
+  "będzie chciało": "хотітиме",
+  "bawić się z mamą.": "гратися з мамою.",
+  "Państwo Rossini": "Пан і пані Россіні",
+  "zwiedzić miasto Łowicz.": "оглянути місто Лович.",
+  "będę musiała": "муситиму (каже жінка)",
+  "pracować bardzo długo.": "працювати дуже довго.",
+  "Za tydzień wy": "За тиждень ви",
+  "będziecie musieli": "муситимете",
+  "uczyć się do egzaminu.": "готуватися до іспиту.",
+  "będą musiały": "муситимуть (жінки)",
+  "rozmawiać z nami po polsku.": "розмовляти з нами польською.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "wycieczka, pomóc, wziąć, np. - na przykład, kartki pocztowe, sprawdzić, pojechać, wyglądała (wyglądać), dawna, wieś, pokazać, wspaniała": "екскурсія (поїздка), допомогти, взяти, напр. — наприклад, листівки, перевірити, поїхати, мала вигляд (мати вигляд), давня, село, показати, чудова",
+  "(musieć, r. męskoosobowy) wcześnie wstać, bo planujemy wycieczkę do Łowicza. Ja": "(musieć, чол.-особова форма) рано встати, бо плануємо поїздку до Ловича. Я",
+  "(chcieć, r. żeński) zrobić smaczne śniadanie, tato": "(chcieć, ж.р.) приготувати смачний сніданок, тато",
+  "(musieć) przygotować samochód, a Antek": "(musieć) підготувати машину, а Антек",
+  "(móc) mu pomóc. Julia i Emilka": "(móc) йому допомогти. Юлія та Емілька",
+  "(musieć) wziąć aparat fotograficzny i plan miasta. W Łowiczu my": "(musieć) взяти фотоапарат і план міста. У Ловичі ми",
+  "(móc, r. męskoosobowy) zwiedzać miasto, Emilka, jeśli": "(móc, чол.-особова форма) оглядати місто, Емілька, якщо",
+  "(chcieć), może kupić jakieś pamiątki dla koleżanek, np. kartki pocztowe z wycinanką łowicką. Potem ja": "(chcieć), може купити якісь сувеніри для подруг, наприклад, листівки з ловицькою витинанкою. Потім я",
+  "(musieć, r. żeński) sprawdzić, jak daleko od Łowicza jest wieś Lipce Reymontowskie, bo tam znajduje się bardzo interesujące muzeum i (my)": "(musieć, ж.р.) перевірити, як далеко від Ловича село Ліпце-Реймонтовські, бо там є дуже цікавий музей і (ми)",
+  "(móc, r. męskoosobowy) zobaczyć jak wyglądała dawna wieś. (my)": "(móc, чол.-особова форма) побачити, який вигляд мало давнє село. (ми)",
+  "(musieć) robić dużo zdjęć, żeby pokazać znajomym w Ameryce. To będzie wspaniała wycieczka!": "(musieć) робити багато фотографій, щоб показати знайомим в Америці. Це буде чудова поїздка!",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "wczoraj będziemy zwiedzać": "вчора будемо оглядати",
+  "Za tydzień": "За тиждень",
+  "W zeszłym tygodniu": "Минулого тижня",
+  "rodzina Rossini była w Toruniu. 2.": "родина Россіні була в Торуні. 2.",
+  "W przyszłym miesiącu": "Наступного місяця",
+  "W zeszłym miesiącu": "Минулого місяця",
+  "będziemy mieć egzamin z języka polskiego. 3.": "ми матимемо іспит з польської мови. 3.",
+  "Za rok": "За рік",
+  "W zeszłym roku": "Минулого року",
+  "Antek będzie studentem. 4.": "Антек буде студентом. 4.",
+  "jadłem smaczne pierniki. 5.": "я їв смачні пряники. 5.",
+  "będziecie musieli wracać do USA. 6.": "ви муситимете повертатися до США. 6.",
+  "Emilka kupiła ładny prezent dla koleżanki. 7. Co będziesz chciała robić w": "Емілька купила гарний подарунок для подруги. 7. Що ти хотітимеш робити",
+  "przyszłym tygodniu": "наступного тижня",
+  "w zeszłym tygodniu": "минулого тижня",
+  "będziemy mogły spotkać się ze znajomymi.": "ми зможемо зустрітися зі знайомими.",
+  "Kto to jest?": "Хто це?",
+  "To jest Władysław Reymont – polski pisarz.": "Це Владислав Реймонт — польський письменник.",
+  "Bardzo dobry! Napisał świetną książkę o Łodzi, „Ziemia obiecana”, a za książkę „Chłopi” dostał Nagrodę Nobla!": "Дуже добрий! Він написав чудову книжку про Лодзь — «Земля обітована», а за книжку «Селяни» отримав Нобелівську премію!",
+  "Kiedy pytamy o zawód, używamy form narzędnika:": "Коли питаємо про професію, вживаємо форми орудного відмінка:",
+  "Kim on|ona jest?": "Хто він | вона? (дослівно: Ким він | вона є?)",
+  "Kim jest|był|będzie z zawodu?": "Ким є | був | буде за фахом?",
+  "używamy narzędnika (instrumental)": "вживаємо орудний відмінок",
+  "MIANOWNIK/NOMINATIVE": "НАЗИВНИЙ ВІДМІНОК",
+  "NARZĘDNIK/INSTRUMENTAL": "ОРУДНИЙ ВІДМІНОК",
+  "to jest": "це",
+  "To jest popularny pisarz.": "Це популярний письменник.",
+  "To jest dobry lekarz.": "Це добрий лікар.",
+  "To jest wysoki kierowca.": "Це високий водій.",
+  "to jest?": "це?",
+  "To jest dobra aktorka.": "Це добра акторка.",
+  "To jest sympatyczna nauczycielka.": "Це приємна вчителька.",
+  "To jest miłe dziecko.": "Це мила дитина.",
+  "on jest?": "він є?",
+  "On jest popularnym pisarzem.": "Він популярний письменник.",
+  "On jest dobrym lekarzem.": "Він добрий лікар.",
+  "On jest wysokim kierowcą.": "Він високий водій.",
+  "ona jest?": "вона є?",
+  "Ona jest dobrą aktorką.": "Вона добра акторка.",
+  "Ona jest sympatyczną nauczycielką.": "Вона приємна вчителька.",
+  "ono jest?": "воно є?",
+  "Ono jest miłym dzieckiem.": "Воно мила дитина.",
+  "lekarz/doktor": "лікар / доктор",
+  "RODZAJ MĘSKI (masculine)": "ЧОЛОВІЧИЙ РІД",
+  "RODZAJ ŻEŃSKI (feminine)": "ЖІНОЧИЙ РІД",
+  "0. rolnik On jest": "0. фермер. Він —",
+  "0. rolnik Ona jest": "0. фермерка. Вона —",
+  "1. aktor On jest": "1. актор. Він —",
+  "1. aktorka Ona jest": "1. акторка. Вона —",
+  "2. dentysta On jest": "2. стоматолог. Він —",
+  "2. dentystka Ona jest": "2. стоматологиня. Вона —",
+  "3. nauczyciel On jest": "3. вчитель. Він —",
+  "3. nauczycielka Ona jest": "3. вчителька. Вона —",
+  "4. muzyk On jest": "4. музикант. Він —",
+  "4. muzyk Ona jest": "4. музикантка. Вона —",
+  "5. kelner On jest": "5. офіціант. Він —",
+  "5. kelnerka Ona jest": "5. офіціантка. Вона —",
+  "6. dziennikarz On jest": "6. журналіст. Він —",
+  "6. dziennnikarka Ona jest": "6. журналістка. Вона —",
+  "7. poeta On jest": "7. поет. Він —",
+  "7. poetka Ona jest": "7. поетка. Вона —",
+  "8. kierowca On jest": "8. водій. Він —",
+  "8. kierowca Ona jest": "8. водійка. Вона —",
+  "9. fryzjer On jest": "9. перукар. Він —",
+  "9. fryzjerka Ona jest": "9. перукарка. Вона —",
+  "10. policjant On jest": "10. поліцейський. Він —",
+  "10. policjantka Ona jest": "10. поліцейська. Вона —",
+  "11. lekarz On jest": "11. лікар. Він —",
+  "11. lekarka Ona jest": "11. лікарка. Вона —",
+  "12. urzędnik On jest": "12. службовець. Він —",
+  "12. urzędniczka Ona jest": "12. службовиця. Вона —",
+  "0. Ludwik interesował się medycyną i chciał być": "0. Людвік цікавився медициною й хотів бути",
+  "1. Na wakacjach Julia chce pracować w restauracji. Ona będzie": "1. На канікулах Юлія хоче працювати в ресторані. Вона буде",
+  "2. Emilka interesuje się literaturą. Ona chce być": "2. Емілька цікавиться літературою. Вона хоче бути",
+  "3. Czy wiesz, kim z zawodu jest Paweł? On pracuje w biurze projektowym i jest": "3. Ти знаєш, хто Павел за фахом? Він працює в проєктному бюро, він —",
+  "4. Wiktoria pracuje w szkole. Ona jest": "4. Вікторія працює в школі. Вона —",
+  "5. Kamil studiuje na Akademii Muzycznej. On będzie": "5. Каміль навчається в Музичній академії. Він буде",
+  "6. Agnieszka pracuje w salonie fryzjerskim. Ona jest": "6. Агнешка працює в перукарні. Вона —",
+  "7. Tomasz pracuje w telewizji. On jest": "7. Томаш працює на телебаченні. Він —",
+  "8. Ja mieszkam na wsi. Jestem": "8. Я живу в селі. Я —",
+  "0. Julka jest": "0. Юлька —",
+  "sympatyczna dziewczyna": "приємна дівчина",
+  "sympatyczną dziewczyną": "приємною дівчиною",
+  ". 1. Ludwik jest": ". 1. Людвік —",
+  "włoskim lekarzem": "італійський лікар",
+  "włoski lekarz": "італійський лікар",
+  ". 2. Emilka to": ". 2. Емілька — це",
+  "miłe dziecko": "мила дитина",
+  "miłym dzieckiem": "мила дитина",
+  ". 3. Czy ty jesteś": ". 3. Чи ти",
+  "pracowita studentka": "працьовита студентка",
+  "pracowitą studentką": "працьовита студентка",
+  "? 4. Mikołaj to": "? 4. Миколай — це",
+  "wysportowanym chłopakiem": "спортивний хлопець",
+  "wysportowany chłopak": "спортивний хлопець",
+  ". 5. Ja jestem": ". 5. Я —",
+  "szczupły mężczyzna": "стрункий чоловік",
+  "szczupłym mężczyzną": "стрункий чоловік",
+  ". 6. Magda to": ". 6. Магда — це",
+  "ładną kobietą": "гарна жінка",
+  "ładna kobieta": "гарна жінка",
+  ". 7. On jest": ". 7. Він —",
+  "popularnym aktorem": "популярний актор",
+  "popularny aktor": "популярний актор",
+  ". 8. Ja jestem": ". 8. Я —",
+  "dobrym kierowcą": "добрий водій",
+  "dobry kierowca": "добрий водій",
+  "1. One są": "1. Вони (one) —",
+  "2. Oni są": "2. Вони (oni) —",
+  "3. Oni są": "3. Вони (oni) —",
+  "4. Wy jesteście": "4. Ви —",
+  "5. Oni są": "5. Вони (oni) —",
+  "6. My jesteśmy": "6. Ми —",
+  "7. Oni są": "7. Вони (oni) —",
+  "8. Wy jesteście": "8. Ви —",
+  "smutnymi urzędnikami": "сумними службовцями",
+  "niskimi kobietami": "невисокими жінками",
+  "wysokimi policjantami": "високими поліцейськими",
+  "małymi dziećmi": "малими дітьми",
+  "przystojnymi mężczyznami": "вродливими чоловіками",
+  "ambitnymi studentami": "амбітними студентами",
+  "utalentowanymi muzykami": "талановитими музикантами",
+  "sympatycznymi dziewczynami": "приємними дівчатами",
+  "najmłodszym, w przyszłości": "наймолодшим, у майбутньому",
+  "Ludwik i Katarzyna są": "Людвік і Катажина —",
+  "(rodzice) i razem z": "(батьки) і разом із",
+  "(dzieci), czyli z": "(діти), тобто з",
+  "(Antek, Julia, Emilka) podróżują po Polsce. Ludwik jest": "(Антек, Юлія, Емілька) подорожують Польщею. Людвік —",
+  "(Włoch), a Katarzyna jest": "(італієць), а Катажина —",
+  "(Polka), ale teraz mieszkają w Ameryce. Ludwik z zawodu jest": "(полька), але зараз вони живуть в Америці. Людвік за фахом —",
+  "(lekarz), a Kate jest": "(лікар), а Кейт —",
+  "(architekt). On jest": "(архітектор). Він —",
+  "(optymista) i bardzo": "(оптиміст) і дуже",
+  "(przystojny mężczyzna). Interesuje się": "(вродливий чоловік). Цікавиться",
+  "(sport i polityka). Katarzyna interesuje się": "(спорт і політика). Катажина цікавиться",
+  ". (moda, kuchnia i polska kultura). Antek jest": ". (мода, кухня і польська культура). Антек —",
+  "(kreatywny chłopiec), interesuje się": "(креативний хлопець), цікавиться",
+  "(sztuka) i za rok będzie": "(мистецтво) і за рік буде",
+  "(student). Julia jest": "(студент). Юлія —",
+  "(starsza córka). Interesuje się": "(старша донька). Цікавиться",
+  "(psychologia i fotografia), a Emila jest": "(психологія і фотографія), а Емілія —",
+  "(najmłodsze dziecko). Ona jest": "(наймолодша дитина). Вона —",
+  "(wesoła dziewczynka). Interesuje się": "(весела дівчинка). Цікавиться",
+  "(literatura), a w przyszłości chce być": "(література), а в майбутньому хоче бути",
+  "kompozytor, rajdowy, polityk": "композитор, ралійний, політик",
+  "0. Fryderyk Chopin był utalentowanym": "0. Фридерик Шопен був талановитим",
+  "(kompozytor). 1. Władysław Reymont jest popularnym polskim": "(композитор). 1. Владислав Реймонт є популярним польським",
+  "(pisarz). 2. Krzysztof Hołowczyc jest znanym": "(письменник). 2. Кшиштоф Головчиць є відомим",
+  "(kierowca) rajdowym. 3. Julian Tuwim jest": "(гонщик) ралі. 3. Юліан Тувім є",
+  "(autor) wiersza Lokomotywa. 4. Anja Rubik jest popularną": "(автор) вірша «Локомотив». 4. Аня Рубік є популярною",
+  "(modelka). 5. Lech Wałęsa jest polskim": "(модель). 5. Лех Валенса є польським",
+  "umiem mówić o przyszłości": "вмію говорити про майбутнє",
+  "rozumiem, kiedy ktoś mówi o przyszłości": "розумію, коли хтось говорить про майбутнє",
+  "znam nazwy zawodów": "знаю назви професій",
+  "umiem mówić, kim jestem/kim będę z zawodu": "вмію сказати, хто я / ким буду за фахом",
+  "znam zasady tworzenia czasu przyszłego": "знаю правила творення майбутнього часу",
+  "znam zasady używania czasu przyszłego": "знаю правила вживання майбутнього часу",
+  "umiem tworzyć czas przyszły czasowników chcieć, móc, musieć": "вмію утворювати майбутній час дієслів chcieć, móc, musieć",
+  "znam narzędnik liczby pojedynczej i mnogiej rzeczownika i przymiotnika": "знаю орудний відмінок однини та множини іменника й прикметника",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam następujące miejsca i obiekty i osoby:": "Знаю такі місця, об’єкти й особи:",
+  "Łódzka Szkoła Filmowa": "Лодзька кіношкола",
+  "Julian Tuwim": "Юліан Тувім",
+  "Władysław Reymont": "Владислав Реймонт"
+ },
+ "vocab": [
+  {
+   "pl": "móc",
+   "uk": "могти",
+   "note": "{{mogę, możesz}}; {{mogą}}; [муц]"
+  },
+  {
+   "pl": "musieć",
+   "uk": "мусити",
+   "note": "{{muszę, musisz}}; {{muszą}}; [му́шєчь]"
+  },
+  {
+   "pl": "wziąć",
+   "uk": "взяти",
+   "note": "{{wezmę, weźmiesz}}; недок. {{brać}}; [вжьоньчь]"
+  },
+  {
+   "pl": "wstać",
+   "uk": "встати",
+   "note": "{{wstanę, wstaniesz}}; недок. {{wstawać}}; [фстачь]"
+  },
+  {
+   "pl": "zobaczyć",
+   "uk": "побачити",
+   "note": "{{zobaczę, zobaczysz}}; недок. {{widzieć}}; [зоба́чичь]"
+  },
+  {
+   "pl": "spotkać się",
+   "uk": "зустрітися",
+   "note": "{{spotkam się}}; недок. {{spotykać się}}; [спо́ткачь шє]"
+  },
+  {
+   "pl": "przygotować",
+   "uk": "приготувати, підготувати",
+   "note": "{{przygotuję, przygotujesz}}; [пшиґото́вачь]"
+  },
+  {
+   "pl": "zwiedzić",
+   "uk": "оглянути (місто, музей)",
+   "note": "недок. {{zwiedzać}}; [звє́джічь]"
+  },
+  {
+   "pl": "pojutrze",
+   "uk": "післязавтра",
+   "note": "[пою́тше]"
+  },
+  {
+   "pl": "przyszłość",
+   "uk": "майбутнє",
+   "note": "ж.р.; [пши́шўошьчь]"
+  },
+  {
+   "pl": "przyszły",
+   "uk": "наступний, майбутній",
+   "note": "{{w przyszłym roku}}; [пши́шўи]"
+  },
+  {
+   "pl": "bilet",
+   "uk": "квиток",
+   "note": "ч.р.; {{bilet do kina}}; [бі́лет]"
+  },
+  {
+   "pl": "cena",
+   "uk": "ціна",
+   "note": "[це́на]"
+  },
+  {
+   "pl": "tańszy",
+   "uk": "дешевший",
+   "note": "від {{tani}}; [та́ньши]"
+  },
+  {
+   "pl": "dorosły",
+   "uk": "дорослий",
+   "note": "мн. {{dorośli}}; [доро́сўи]"
+  },
+  {
+   "pl": "emeryt",
+   "uk": "пенсіонер",
+   "note": "жінка — {{emerytka}}; [еме́рит]"
+  },
+  {
+   "pl": "zawód",
+   "uk": "професія, фах",
+   "note": "ч.р.; хибний друг: «завод» — {{fabryka}}; [за́вут]"
+  },
+  {
+   "pl": "lekarz",
+   "uk": "лікар",
+   "note": "жінка — {{lekarka}}; [ле́каш]"
+  },
+  {
+   "pl": "kierowca",
+   "uk": "водій",
+   "note": "ч.р. попри -a; [кєро́фца]"
+  },
+  {
+   "pl": "urzędnik",
+   "uk": "службовець, чиновник",
+   "note": "{{urząd}} — установа; [уже́нднік]"
+  },
+  {
+   "pl": "dziennikarz",
+   "uk": "журналіст",
+   "note": "[джєнні́каш]"
+  },
+  {
+   "pl": "fryzjer",
+   "uk": "перукар",
+   "note": "{{iść do fryzjera}}; [фри́з’єр]"
+  },
+  {
+   "pl": "kelner",
+   "uk": "офіціант",
+   "note": "жінка — {{kelnerka}}; [ке́лнер]"
+  },
+  {
+   "pl": "policjant",
+   "uk": "поліцейський",
+   "note": "[полі́ц’янт]"
+  },
+  {
+   "pl": "sprzedawca",
+   "uk": "продавець",
+   "note": "ч.р. попри -a; жінка — {{sprzedawczyni}}; [спшеда́фца]"
+  },
+  {
+   "pl": "aktor",
+   "uk": "актор",
+   "note": "жінка — {{aktorka}}; [а́ктор]"
+  },
+  {
+   "pl": "wieś",
+   "uk": "село",
+   "note": "ж.р.; {{na wsi}} — у селі; [вєшь]"
+  },
+  {
+   "pl": "urlop",
+   "uk": "відпустка",
+   "note": "ч.р.; {{na urlopie}}; [у́рлоп]"
+  },
+  {
+   "pl": "wakacje",
+   "uk": "канікули, літня відпустка",
+   "note": "лише множина; [вака́ц’є]"
+  },
+  {
+   "pl": "biuro",
+   "uk": "офіс, бюро",
+   "note": "с.р.; {{w biurze}}; [бю́ро]"
+  },
+  {
+   "pl": "sposób",
+   "uk": "спосіб",
+   "note": "[спо́суп]"
+  },
+  {
+   "pl": "osoba",
+   "uk": "особа, людина",
+   "note": "{{stolik dla dwóch osób}}; [осо́ба]"
+  },
+  {
+   "pl": "słowo",
+   "uk": "слово",
+   "note": "[сўо́во]"
+  },
+  {
+   "pl": "znajomy",
+   "uk": "знайомий",
+   "note": "мн. {{znajomi}}; [знайо́ми]"
+  },
+  {
+   "pl": "długo",
+   "uk": "довго",
+   "note": "[дўу́ґо]"
+  },
+  {
+   "pl": "daleko",
+   "uk": "далеко",
+   "note": "{{daleko stąd}}; [дале́ко]"
+  },
+  {
+   "pl": "Kim jesteś z zawodu?",
+   "uk": "Хто ти за фахом?",
+   "note": "на «Ви»: {{Kim pan jest z zawodu?}}; [кім є́стешь з заво́ду]"
+  },
+  {
+   "pl": "Jestem kierowcą.",
+   "uk": "Я водій.",
+   "note": "професія — в орудному; [є́стем кєро́фцоў]"
+  },
+  {
+   "pl": "Ile płacę?",
+   "uk": "Скільки з мене?",
+   "note": "[і́ле пўа́це]"
+  },
+  {
+   "pl": "Słucham pana.",
+   "uk": "Слухаю Вас.",
+   "note": "до жінки: {{Słucham panią.}}; [сўу́хам па́на]"
+  },
+  {
+   "pl": "Nie mogę.",
+   "uk": "Не можу.",
+   "note": "[нє мо́ґе]"
+  },
+  {
+   "pl": "Czy mogę zapłacić kartą?",
+   "uk": "Чи можна заплатити карткою?",
+   "note": "[чи мо́ґе запўа́чічь ка́ртоў]"
+  },
+  {
+   "pl": "Muszę iść.",
+   "uk": "Мушу йти.",
+   "note": "[му́ше ішьчь]"
+  },
+  {
+   "pl": "Będę w domu.",
+   "uk": "Я буду вдома.",
+   "note": "{{będę, będziesz}}; {{będą}}; [бе́нде в до́му]"
+  },
+  {
+   "pl": "bilet normalny",
+   "uk": "повний квиток",
+   "note": "[бі́лет норма́лни]"
+  },
+  {
+   "pl": "bilet ulgowy",
+   "uk": "пільговий квиток",
+   "note": "для учнів, студентів, пенсіонерів; [бі́лет улґо́ви]"
+  },
+  {
+   "pl": "robić zakupy",
+   "uk": "робити покупки, скуповуватися",
+   "note": "{{zakupy}} — лише множина; [ро́бічь заку́пи]"
+  },
+  {
+   "pl": "za tydzień",
+   "uk": "через тиждень",
+   "note": "[за ти́джєнь]"
+  },
+  {
+   "pl": "w przyszłym tygodniu",
+   "uk": "наступного тижня",
+   "note": "[ф пши́шўим тиґо́дню]"
+  },
+  {
+   "pl": "Naprawdę?",
+   "uk": "Справді?",
+   "note": "[напра́вде]"
+  }
+ ]
+}

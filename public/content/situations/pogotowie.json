@@ -1,0 +1,906 @@
+{
+ "id": "pogotowie",
+ "title": "Невідкладна допомога",
+ "pl": "Nagłe wypadki",
+ "emoji": "🚑",
+ "intro": "Коли є загроза життю чи здоров’ю, телефонуйте на {{112}} — це загальноєвропейський номер екстреної допомоги, дзвінок безкоштовний; швидку можна викликати й за номером {{999}}. Диспетчер спитає, що сталося, де ви (адреса або орієнтир), чи людина притомна і чи дихає; не кладіть слухавку, доки він сам не закінчить розмову. У важкому стані їдуть до лікарні на {{SOR}} ({{szpitalny oddział ratunkowy}}): там оцінюють терміновість, тож із нетяжким випадком доведеться довго чекати. Із болем у грудях не їдьте самі — телефонуйте на 112. Якщо поліклініка вже зачинена, а справа не настільки нагальна, є {{nocna i świąteczna opieka zdrowotna}} — у будні з 18:00 до 8:00 та цілодобово у вихідні й свята, без направлення. Про крадіжку заявляють у відділку поліції ({{komisariat}}); про загублену посвідку на проживання ({{karta pobytu}}) повідомляють в {{urząd wojewódzki}}, про загублений паспорт — у консульство; викрадену банківську картку відразу заблокуйте в банку ({{zastrzec kartę}}). Якщо мови не вистачає, просіть перекладача — {{tłumacz}}.",
+ "sections": [
+  {
+   "title": "Покликати на допомогу",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Pomocy!",
+     "uk": "Допоможіть! Рятуйте!",
+     "tatoeba": 787823,
+     "audio": "t/747818.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję pomocy.",
+     "uk": "Мені потрібна допомога.",
+     "note": "після {{potrzebuję}} — родовий: {{pomoc}} → {{pomocy}}",
+     "tatoeba": 1591778,
+     "audio": "t/952926.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może pan pomóc?",
+     "uk": "Можете допомогти?",
+     "note": "до жінки: {{Może pani pomóc?}}",
+     "tatoeba": 10614890,
+     "audio": "t/986910.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę zadzwonić po karetkę!",
+     "uk": "Викличте, будь ласка, швидку!",
+     "note": "{{karetka}} — карета швидкої допомоги"
+    },
+    {
+     "who": "me",
+     "pl": "Niech pan wezwie lekarza.",
+     "uk": "Покличте лікаря.",
+     "note": "{{niech pan…}} — ввічливий наказ; до жінки: {{Niech pani wezwie lekarza}}",
+     "tatoeba": 8732688,
+     "audio": "t/986845.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Słabo mi.",
+     "uk": "Мені зле.",
+     "note": "коли паморочиться в голові й людина ось-ось знепритомніє",
+     "tatoeba": 10696227,
+     "audio": "t/1005719.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Wszystko w porządku?",
+     "uk": "Усе гаразд?",
+     "tatoeba": 889252,
+     "audio": "t/959662.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy mogę panu pomóc?",
+     "uk": "Чи можу я вам допомогти?",
+     "tatoeba": 10605653,
+     "audio": "t/974179.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Co się stało?",
+     "uk": "Що сталося?",
+     "tatoeba": 674863,
+     "audio": "t/945697.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Wezwałem pomoc.",
+     "uk": "Я викликав допомогу.",
+     "note": "жінка скаже {{wezwałam}}",
+     "tatoeba": 10624155,
+     "audio": "t/992403.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Дзвінок на 112",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Numer alarmowy sto dwanaście, słucham.",
+     "uk": "Номер екстреної допомоги сто дванадцять, слухаю."
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję karetki.",
+     "uk": "Мені потрібна швидка.",
+     "note": "родовий: {{karetka}} → {{karetki}}; так само {{Potrzebuję policji}}"
+    },
+    {
+     "who": "me",
+     "pl": "Człowiek leży na ulicy.",
+     "uk": "Людина лежить на вулиці."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę przyjechać szybko!",
+     "uk": "Приїжджайте швидко, будь ласка!"
+    },
+    {
+     "who": "them",
+     "pl": "Gdzie pan jest? Proszę podać adres.",
+     "uk": "Де ви перебуваєте? Назвіть адресу."
+    },
+    {
+     "who": "me",
+     "pl": "Jestem w Krakowie, ulica Długa pięć.",
+     "uk": "Я в Кракові, вулиця Длуга, п’ять.",
+     "note": "спершу місто, потім вулиця й номер будинку"
+    },
+    {
+     "who": "me",
+     "pl": "Nie znam adresu. Jestem koło dworca.",
+     "uk": "Я не знаю адреси. Я біля вокзалу.",
+     "note": "{{koło}} + родовий — «біля»: {{koło sklepu}}, {{koło szkoły}}"
+    },
+    {
+     "who": "me",
+     "pl": "Mój numer telefonu to…",
+     "uk": "Мій номер телефону…",
+     "note": "диспетчер може попросити номер, щоб передзвонити; диктуйте по одній цифрі"
+    },
+    {
+     "who": "them",
+     "pl": "Czy poszkodowany jest przytomny? Czy oddycha?",
+     "uk": "Потерпілий притомний? Він дихає?",
+     "note": "{{poszkodowany}} — потерпілий; {{przytomny}} — при тямі"
+    },
+    {
+     "who": "me",
+     "pl": "On jest nieprzytomny.",
+     "uk": "Він непритомний.",
+     "note": "про жінку: {{Ona jest nieprzytomna}}",
+     "tatoeba": 8725851,
+     "audio": "t/986831.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Słabo mówię po polsku. Proszę mówić powoli.",
+     "uk": "Я слабко розмовляю польською. Говоріть, будь ласка, повільно."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę się nie rozłączać.",
+     "uk": "Не кладіть слухавку.",
+     "note": "{{rozłączyć się}} — завершити дзвінок"
+    },
+    {
+     "who": "them",
+     "pl": "Pomoc jest już w drodze.",
+     "uk": "Допомога вже в дорозі.",
+     "tatoeba": 4952888,
+     "audio": "t/959903.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Гострі симптоми",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Nie mogę oddychać.",
+     "uk": "Я не можу дихати.",
+     "tatoeba": 8763171,
+     "audio": "t/1005597.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie klatka piersiowa.",
+     "uk": "У мене болить у грудях.",
+     "tatoeba": 8735303,
+     "audio": "t/1005595.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Lewa ręka mi zdrętwiała.",
+     "uk": "У мене заніміла ліва рука.",
+     "tatoeba": 356544,
+     "audio": "t/944787.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mocno krwawię.",
+     "uk": "У мене сильна кровотеча.",
+     "note": "{{krwawić}} — кровити; про іншого: {{On mocno krwawi}}",
+     "tatoeba": 8502290,
+     "audio": "t/973964.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Zemdlałem.",
+     "uk": "Я знепритомнів.",
+     "note": "жінка скаже {{zemdlałam}}",
+     "tatoeba": 4791067,
+     "audio": "t/959873.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę się ruszyć.",
+     "uk": "Я не можу поворухнутися.",
+     "tatoeba": 357820,
+     "audio": "t/944806.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Bardzo mnie tu boli.",
+     "uk": "Мені тут дуже болить.",
+     "tatoeba": 10055503,
+     "audio": "t/970297.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam cukrzycę.",
+     "uk": "У мене діабет.",
+     "note": "так само: {{Mam astmę}}, {{Mam padaczkę}} (епілепсія), {{Miałem zawał serca}} (у мене був інфаркт)",
+     "tatoeba": 968929,
+     "audio": "t/1005579.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem uczulony na penicylinę.",
+     "uk": "У мене алергія на пеніцилін.",
+     "note": "жінка скаже {{uczulona}}"
+    },
+    {
+     "who": "me",
+     "pl": "Moje dziecko potrzebuje lekarza.",
+     "uk": "Моїй дитині потрібен лікар.",
+     "tatoeba": 10696228,
+     "audio": "t/1005720.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "On nie oddycha.",
+     "uk": "Він не дихає."
+    }
+   ]
+  },
+  {
+   "title": "Нещасний випадок",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Był wypadek.",
+     "uk": "Сталася аварія.",
+     "note": "хибний друг: {{wypadek}} — аварія, нещасний випадок; «випадок» узагалі — {{przypadek}}"
+    },
+    {
+     "who": "me",
+     "pl": "Potrącił mnie samochód.",
+     "uk": "Мене збила машина."
+    },
+    {
+     "who": "me",
+     "pl": "Upadłem.",
+     "uk": "Я впав.",
+     "note": "жінка скаже {{upadłam}}",
+     "tatoeba": 10599766,
+     "audio": "t/1005600.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Spadłem z roweru.",
+     "uk": "Я впав із велосипеда.",
+     "note": "{{spaść z}} + родовий — впасти з чогось: {{ze schodów}} — зі сходів",
+     "tatoeba": 8446446,
+     "audio": "t/970117.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Miałem wypadek w pracy.",
+     "uk": "У мене стався нещасний випадок на роботі.",
+     "note": "жінка скаже {{miałam}}",
+     "tatoeba": 600398,
+     "audio": "t/945554.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy ktoś jest ranny?",
+     "uk": "Чи є поранені?",
+     "tatoeba": 8446541,
+     "audio": "t/970123.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem ranny.",
+     "uk": "Я поранений.",
+     "note": "жінка скаже {{ranna}}",
+     "tatoeba": 5662053,
+     "audio": "t/747926.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Nie jestem ranny.",
+     "uk": "Я не поранений.",
+     "tatoeba": 8511078,
+     "audio": "t/974006.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Chyba złamałem nogę.",
+     "uk": "Здається, я зламав ногу.",
+     "note": "{{chyba}} — «мабуть, здається»; руку — {{rękę}}; жінка: {{złamałam}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę się nie ruszać.",
+     "uk": "Не рухайтеся."
+    }
+   ]
+  },
+  {
+   "title": "У лікарні: SOR і нічна допомога",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie jest najbliższy szpital?",
+     "uk": "Де найближча лікарня?",
+     "note": "{{szpital}} — будь-яка лікарня, не лише військова"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest SOR?",
+     "uk": "Де відділення невідкладної допомоги?",
+     "note": "читається «сор»; у деяких лікарнях замість нього — {{izba przyjęć}} (приймальне відділення)"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest nocna pomoc lekarska?",
+     "uk": "Де нічна лікарська допомога?",
+     "note": "офіційна назва — {{nocna i świąteczna opieka zdrowotna}}"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę dokument i PESEL.",
+     "uk": "Прошу документ і PESEL."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę czekać.",
+     "uk": "Чекайте, будь ласка.",
+     "tatoeba": 5659932,
+     "audio": "t/960411.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jak długo będę czekać?",
+     "uk": "Як довго я чекатиму?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy ktoś tu mówi po ukraińsku albo po angielsku?",
+     "uk": "Тут хтось розмовляє українською або англійською?"
+    },
+    {
+     "who": "me",
+     "pl": "Czuję się coraz gorzej.",
+     "uk": "Мені стає дедалі гірше.",
+     "note": "{{coraz}} + вищий ступінь — «дедалі»: {{coraz lepiej}} — дедалі краще"
+    },
+    {
+     "who": "them",
+     "pl": "Musi pan zostać w szpitalu.",
+     "uk": "Ви мусите залишитися в лікарні."
+    },
+    {
+     "who": "them",
+     "pl": "Może pan iść do domu.",
+     "uk": "Можете йти додому."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę zadzwonić do mojej żony.",
+     "uk": "Зателефонуйте, будь ласка, моїй дружині.",
+     "note": "{{dzwonić do}} + родовий: {{do mojego brata}}, {{do mojej mamy}}"
+    }
+   ]
+  },
+  {
+   "title": "Поліція: крадіжка, загублені документи",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zgłosić kradzież.",
+     "uk": "Я хотів би заявити про крадіжку.",
+     "note": "жінка скаже {{chciałabym}}; {{zgłosić}} — заявити, повідомити"
+    },
+    {
+     "who": "me",
+     "pl": "Skradziono mój portfel.",
+     "uk": "У мене вкрали гаманець.",
+     "note": "хибний друг: {{portfel}} — гаманець; у розмові частіше {{Ukradziono mi portfel}}, {{telefon}}",
+     "tatoeba": 8798718,
+     "audio": "t/749040.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Zgubiłem portfel.",
+     "uk": "Я загубив гаманець.",
+     "note": "жінка скаже {{zgubiłam}}; так само: {{Zgubiłem paszport}}, {{kartę pobytu}} (посвідку на проживання)",
+     "tatoeba": 351549,
+     "audio": "t/1005220.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Co ukradziono?",
+     "uk": "Що вкрали?",
+     "tatoeba": 356412,
+     "audio": "t/944777.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Kiedy to się stało?",
+     "uk": "Коли це сталося?",
+     "tatoeba": 1637713,
+     "audio": "t/945937.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dzisiaj rano, w tramwaju.",
+     "uk": "Сьогодні вранці, у трамваї."
+    },
+    {
+     "who": "me",
+     "pl": "W portfelu były dokumenty i karta.",
+     "uk": "У гаманці були документи і картка."
+    },
+    {
+     "who": "them",
+     "pl": "Czy ma pan jakiś dokument?",
+     "uk": "Чи маєте ви якийсь документ?"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję potwierdzenia zgłoszenia.",
+     "uk": "Мені потрібне підтвердження заяви.",
+     "note": "{{zgłoszenie}} — заява, повідомлення до поліції"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję tłumacza.",
+     "uk": "Мені потрібен перекладач."
+    }
+   ]
+  },
+  {
+   "title": "Пожежа і небезпека",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Pali się!",
+     "uk": "Горить! Пожежа!",
+     "tatoeba": 6308709,
+     "audio": "t/747939.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę wezwać straż pożarną!",
+     "uk": "Викличте пожежників!",
+     "note": "{{straż pożarna}} — пожежна служба"
+    },
+    {
+     "who": "me",
+     "pl": "Pali się mieszkanie na trzecim piętrze.",
+     "uk": "Горить квартира на четвертому поверсі.",
+     "note": "пастка: {{trzecie piętro}} — четвертий поверх за українським рахунком"
+    },
+    {
+     "who": "me",
+     "pl": "Czuję gaz.",
+     "uk": "Я чую запах газу.",
+     "tatoeba": 8721204,
+     "audio": "t/991864.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy ktoś jest w środku?",
+     "uk": "Чи є хтось усередині?"
+    },
+    {
+     "who": "me",
+     "pl": "W środku są ludzie.",
+     "uk": "Усередині є люди."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wyjść z budynku.",
+     "uk": "Вийдіть із будівлі."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę zachować spokój.",
+     "uk": "Зберігайте спокій.",
+     "tatoeba": 10695926,
+     "audio": "t/1005681.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Zadzwoń na policję!",
+     "uk": "Подзвони в поліцію!",
+     "note": "форма на «ти»; ввічливо: {{Proszę zadzwonić na policję}}",
+     "tatoeba": 569981,
+     "audio": "t/945491.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Zostaw mnie w spokoju!",
+     "uk": "Дай мені спокій!",
+     "note": "різко, на «ти» — коли хтось чіпляється",
+     "tatoeba": 691979,
+     "audio": "t/959655.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Дзвінок на 112",
+   "lines": [
+    {
+     "who": "Operator",
+     "pl": "Numer alarmowy sto dwanaście, słucham.",
+     "uk": "Номер екстреної допомоги сто дванадцять, слухаю."
+    },
+    {
+     "who": "Dzwoniący",
+     "pl": "Dzień dobry. Potrzebuję karetki. Był wypadek.",
+     "uk": "Добрий день. Мені потрібна швидка. Сталася аварія."
+    },
+    {
+     "who": "Operator",
+     "pl": "Co się stało?",
+     "uk": "Що сталося?"
+    },
+    {
+     "who": "Dzwoniący",
+     "pl": "Samochód potrącił człowieka.",
+     "uk": "Машина збила людину."
+    },
+    {
+     "who": "Operator",
+     "pl": "Gdzie pan jest? Proszę podać adres.",
+     "uk": "Де ви перебуваєте? Назвіть адресу."
+    },
+    {
+     "who": "Dzwoniący",
+     "pl": "Jestem w Krakowie, na ulicy Długiej. Nie znam numeru. Jestem koło dworca.",
+     "uk": "Я в Кракові, на вулиці Длугій. Номера не знаю. Я біля вокзалу."
+    },
+    {
+     "who": "Operator",
+     "pl": "Czy poszkodowany jest przytomny? Czy oddycha?",
+     "uk": "Потерпілий притомний? Він дихає?"
+    },
+    {
+     "who": "Dzwoniący",
+     "pl": "Oddycha, ale jest nieprzytomny. Mocno krwawi.",
+     "uk": "Дихає, але непритомний. Сильна кровотеча."
+    },
+    {
+     "who": "Operator",
+     "pl": "Jak się pan nazywa?",
+     "uk": "Як вас звати?"
+    },
+    {
+     "who": "Dzwoniący",
+     "pl": "Andrij Kowalenko. Słabo mówię po polsku. Proszę mówić powoli.",
+     "uk": "Андрій Коваленко. Я слабко розмовляю польською. Говоріть, будь ласка, повільно."
+    },
+    {
+     "who": "Operator",
+     "pl": "Dobrze. Pomoc jest już w drodze. Proszę się nie rozłączać.",
+     "uk": "Добре. Допомога вже в дорозі. Не кладіть слухавку."
+    },
+    {
+     "who": "Dzwoniący",
+     "pl": "Dobrze, czekam.",
+     "uk": "Добре, чекаю."
+    }
+   ]
+  },
+  {
+   "title": "На SOR",
+   "lines": [
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry, źle się czuję. Boli mnie klatka piersiowa.",
+     "uk": "Добрий день, я погано почуваюся. У мене болить у грудях."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Od kiedy pana boli?",
+     "uk": "Відколи у вас болить?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Od godziny. Lewa ręka mi zdrętwiała.",
+     "uk": "Уже годину. У мене заніміла ліва рука."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Poproszę dokument i PESEL. Czy choruje pan na coś?",
+     "uk": "Прошу документ і PESEL. Ви на щось хворієте?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Mam cukrzycę. Proszę, to mój paszport.",
+     "uk": "У мене діабет. Прошу, ось мій паспорт."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Proszę usiąść. Zaraz przyjdzie pielęgniarka.",
+     "uk": "Сідайте. Зараз прийде медсестра."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Jak długo będę czekać? Czuję się coraz gorzej.",
+     "uk": "Як довго я чекатиму? Мені стає дедалі гірше."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Lekarz już idzie.",
+     "uk": "Лікар уже йде."
+    },
+    {
+     "who": "Lekarz",
+     "pl": "Musi pan zostać w szpitalu. Zrobimy badania.",
+     "uk": "Ви мусите залишитися в лікарні. Зробимо обстеження."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Rozumiem. Proszę zadzwonić do mojej żony.",
+     "uk": "Розумію. Зателефонуйте, будь ласка, моїй дружині."
+    }
+   ]
+  },
+  {
+   "title": "У поліції: крадіжка",
+   "lines": [
+    {
+     "who": "Poszkodowany",
+     "pl": "Dzień dobry, chciałbym zgłosić kradzież.",
+     "uk": "Добрий день, я хотів би заявити про крадіжку."
+    },
+    {
+     "who": "Policjant",
+     "pl": "Dzień dobry. Co ukradziono?",
+     "uk": "Добрий день. Що вкрали?"
+    },
+    {
+     "who": "Poszkodowany",
+     "pl": "Ukradziono mi portfel. W portfelu były dokumenty i karta.",
+     "uk": "У мене вкрали гаманець. У гаманці були документи і картка."
+    },
+    {
+     "who": "Policjant",
+     "pl": "Kiedy to się stało?",
+     "uk": "Коли це сталося?"
+    },
+    {
+     "who": "Poszkodowany",
+     "pl": "Dzisiaj rano, w tramwaju.",
+     "uk": "Сьогодні вранці, у трамваї."
+    },
+    {
+     "who": "Policjant",
+     "pl": "Jakie dokumenty były w portfelu?",
+     "uk": "Які документи були в гаманці?"
+    },
+    {
+     "who": "Poszkodowany",
+     "pl": "Karta pobytu i prawo jazdy.",
+     "uk": "Посвідка на проживання (karta pobytu) і водійське посвідчення."
+    },
+    {
+     "who": "Policjant",
+     "pl": "Czy ma pan jakiś inny dokument?",
+     "uk": "Чи маєте ви якийсь інший документ?"
+    },
+    {
+     "who": "Poszkodowany",
+     "pl": "Tak, mam paszport. Przepraszam, nie rozumiem wszystkiego. Potrzebuję tłumacza.",
+     "uk": "Так, у мене є паспорт. Вибачте, я не все розумію. Мені потрібен перекладач."
+    },
+    {
+     "who": "Policjant",
+     "pl": "Dobrze, proszę chwilę poczekać. Kartę proszę zastrzec w banku.",
+     "uk": "Добре, зачекайте хвилину. Картку заблокуйте в банку."
+    },
+    {
+     "who": "Poszkodowany",
+     "pl": "Dziękuję. Potrzebuję też potwierdzenia zgłoszenia.",
+     "uk": "Дякую. Мені ще потрібне підтвердження заяви."
+    },
+    {
+     "who": "Policjant",
+     "pl": "Oczywiście, dostanie pan potwierdzenie.",
+     "uk": "Звичайно, ви отримаєте підтвердження."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "pogotowie",
+   "uk": "швидка допомога (служба)",
+   "note": "с.р.; повна назва — {{pogotowie ratunkowe}}"
+  },
+  {
+   "pl": "karetka",
+   "uk": "карета швидкої допомоги"
+  },
+  {
+   "pl": "numer alarmowy",
+   "uk": "номер екстреної допомоги"
+  },
+  {
+   "pl": "ratownik",
+   "uk": "рятувальник, парамедик"
+  },
+  {
+   "pl": "szpital",
+   "uk": "лікарня",
+   "note": "ч.р.; {{w szpitalu}} — у лікарні"
+  },
+  {
+   "pl": "SOR",
+   "uk": "відділення невідкладної допомоги в лікарні",
+   "note": "{{szpitalny oddział ratunkowy}}"
+  },
+  {
+   "pl": "izba przyjęć",
+   "uk": "приймальне відділення"
+  },
+  {
+   "pl": "wypadek",
+   "uk": "аварія, нещасний випадок",
+   "note": "хибний друг: «випадок» узагалі — {{przypadek}}"
+  },
+  {
+   "pl": "poszkodowany",
+   "uk": "потерпілий"
+  },
+  {
+   "pl": "ranny",
+   "uk": "поранений",
+   "note": "ж.р. {{ranna}}"
+  },
+  {
+   "pl": "przytomny",
+   "uk": "притомний",
+   "note": "{{nieprzytomny}} — непритомний"
+  },
+  {
+   "pl": "oddychać",
+   "uk": "дихати",
+   "note": "{{on oddycha}}, {{nie oddycha}}"
+  },
+  {
+   "pl": "krwawić",
+   "uk": "кровити",
+   "note": "{{krew}} — кров"
+  },
+  {
+   "pl": "zemdleć",
+   "uk": "знепритомніти",
+   "note": "{{zemdlałem}} / {{zemdlałam}}"
+  },
+  {
+   "pl": "zawał",
+   "uk": "інфаркт",
+   "note": "ч.р.; {{zawał serca}}"
+  },
+  {
+   "pl": "udar",
+   "uk": "інсульт",
+   "note": "ч.р."
+  },
+  {
+   "pl": "złamanie",
+   "uk": "перелом",
+   "note": "{{złamać nogę}} — зламати ногу"
+  },
+  {
+   "pl": "oparzenie",
+   "uk": "опік",
+   "note": "с.р."
+  },
+  {
+   "pl": "pomoc",
+   "uk": "допомога",
+   "note": "ж.р.; {{pierwsza pomoc}} — перша допомога"
+  },
+  {
+   "pl": "policja",
+   "uk": "поліція"
+  },
+  {
+   "pl": "komisariat",
+   "uk": "відділок поліції",
+   "note": "ч.р."
+  },
+  {
+   "pl": "kradzież",
+   "uk": "крадіжка",
+   "note": "ж.р.: {{ta kradzież}}"
+  },
+  {
+   "pl": "złodziej",
+   "uk": "злодій"
+  },
+  {
+   "pl": "ukraść",
+   "uk": "украсти",
+   "note": "{{ukradziono mi…}} — у мене вкрали…"
+  },
+  {
+   "pl": "zgubić",
+   "uk": "загубити",
+   "note": "{{zgubiłem}} / {{zgubiłam}}"
+  },
+  {
+   "pl": "portfel",
+   "uk": "гаманець",
+   "note": "хибний друг: не «портфель»"
+  },
+  {
+   "pl": "zgłosić",
+   "uk": "заявити, повідомити",
+   "note": "{{zgłoszenie}} — заява до поліції"
+  },
+  {
+   "pl": "zastrzec kartę",
+   "uk": "заблокувати банківську картку"
+  },
+  {
+   "pl": "tłumacz",
+   "uk": "перекладач"
+  },
+  {
+   "pl": "świadek",
+   "uk": "свідок"
+  },
+  {
+   "pl": "straż pożarna",
+   "uk": "пожежна служба"
+  },
+  {
+   "pl": "pożar",
+   "uk": "пожежа",
+   "note": "ч.р.; {{Pali się!}} — горить!"
+  },
+  {
+   "pl": "niebezpieczeństwo",
+   "uk": "небезпека",
+   "note": "{{niebezpieczny}} — небезпечний"
+  }
+ ]
+}

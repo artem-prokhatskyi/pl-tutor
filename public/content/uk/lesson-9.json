@@ -1,0 +1,712 @@
+{
+ "title": "Вихідні, повні розваг",
+ "intro": "У цьому уроці родина планує вихідні у Вроцлаві та в горах. Ти навчишся говорити про плани в майбутньому часі ({{będę zwiedzać}}), казати, куди й навіщо йдеш ({{do kina na film}}), питати дорогу і розуміти вказівки, а також називати числа до 1000. Це потрібно щоразу, коли домовляєшся про зустріч, шукаєш зупинку чи вокзал, замовляєш їжу або пишеш листівку.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Плани на вихідні",
+   "sum": [
+    "Я можу розповісти про плани на вихідні: {{będę pracować}} = {{będę pracował}} / {{będę pracowała}}.",
+    "Я можу визначити час за словами-підказками: {{wczoraj}}, {{tydzień temu}} → минулий; {{teraz}}, {{codziennie}} → теперішній; {{jutro}}, {{za miesiąc}} → майбутній.",
+    "Я знаю особові закінчення минулого часу ({{byłem}} / {{byłam}}, {{byłeś}} / {{byłaś}}) і дві форми множини: {{-li}}, якщо в групі є чоловік ({{rodzice byli}}), {{-ły}} для решти ({{Emilka i Julka zwiedzały}}).",
+    "Я знаю, що {{zwiedzać}} — оглядати місця ({{zwiedzać muzeum}}), а після {{po}} стоїть місцевий: {{chodzić po górach}}, {{spacerować po mieście}}."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Оглядаємо Вроцлав",
+   "sum": [
+    "Я можу сказати, куди й навіщо йду: {{do kina}}, {{do teatru}}, {{do restauracji}}; {{na stadion}}; {{na film}}, {{na kawę}}, {{na zakupy}}.",
+    "Я можу сказати, на що маю охоту: {{mam ochotę na pierogi}} — {{z mięsem}}, {{ze szpinakiem}}.",
+    "Я знаю, що після {{lubić}}, {{jeść}}, {{zamawiać}} стоїть знахідний ({{lubię pizzę}}), а після заперечення — обов’язково родовий ({{nie lubię pizzy}}).",
+    "Я знаю хибних друзів: {{wystawa}} — виставка, {{wykład}} — лекція, {{rosół}} — бульйон, {{włoski}} — італійський, {{drużyna}} — команда."
+   ]
+  },
+  "3": {
+   "title": "Ідемо до зоопарку",
+   "sum": [
+    "Я можу спитати дорогу: {{Przepraszam, jak dojść do…?}} (пішки), {{Jak dojechać do…?}} (транспортом).",
+    "Я можу зрозуміти вказівки: {{proszę iść prosto}}, {{skręcić w lewo}} / {{w prawo}}, {{zawrócić}}, {{po prawej stronie}}, {{obok}}.",
+    "Я можу порівняти людину з твариною: {{głodny jak wilk}}, {{zdrowy jak ryba}}, {{mądry jak sowa}}, {{pracowity jak pszczoła}}.",
+    "Я знаю, що транспорт стоїть в орудному без прийменника: {{jechać autobusem}}, {{tramwajem}}."
+   ]
+  },
+  "4": {
+   "title": "Ідемо на морозиво",
+   "sum": [
+    "Я можу назвати смак морозива, соку чи супу: {{lody czekoladowe}}, {{sok jabłkowy}}, {{zupa pomidorowa}}.",
+    "Я знаю, як утворити прикметник від назви продукту (основа + {{-owy}} / {{-owa}} / {{-owe}}) і що він стоїть після іменника — навпаки, ніж в українській.",
+    "Я знаю, що такий прикметник відмінюється разом з іменником: {{lubię zupę ogórkową}}, {{nie lubię soku pomarańczowego}}."
+   ]
+  },
+  "5": {
+   "title": "Станція 3 — На гірській стежці",
+   "sum": [
+    "Я можу назвати одяг і провіант у дорогу: {{kurtka}}, {{spodnie}}, {{buty}}, {{plecak}}; {{butelka wody}}, {{kanapka z serem}}.",
+    "Я можу попросити потрібну кількість: {{butelka wody}}, {{tabliczka czekolady}}, {{pół kilo jabłek}} — після міри стоїть родовий.",
+    "Я знаю, що «чим їдемо» — орудний без прийменника: {{pociągiem}}, {{autobusem}}, {{taksówką}}."
+   ]
+  },
+  "6": {
+   "title": "Оце краєвид!",
+   "sum": [
+    "Я можу назвати сотні: {{sto}}, {{dwieście}}, {{trzysta}}, {{czterysta}}, {{pięćset}}… {{tysiąc}}.",
+    "Я можу прочитати складене число зліва направо: 665 — {{sześćset sześćdziesiąt pięć}}.",
+    "Я знаю, що після чисел від 5 (а також 21, 31, 271) іменник стоїть у родовому множини: {{665 schodów}}."
+   ]
+  },
+  "7": {
+   "title": "Пишемо листівку",
+   "sum": [
+    "Я можу написати листівку: місце й дата, звертання ({{Kochana Babciu!}}), текст, прощання ({{Uściski i ucałowania}}), підпис.",
+    "Я знаю стандартні формули: {{Serdecznie pozdrawiam}} / {{pozdrawiamy}}; {{Sz. P.}} в адресі — {{Szanowni Państwo}}."
+   ]
+  },
+  "8": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про плани, спитати дорогу, замовити їжу й написати листівку.",
+    "Я знаю польські назви відмінків: {{Mianownik}} — називний, {{Dopełniacz}} — родовий, {{Biernik}} — знахідний, {{Narzędnik}} — орудний."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Кейт, Людвік, Антек, Юлія та Емілька планують вихідні у Вроцлаві. Послухай їхню розмову і познач правильну відповідь.",
+   "help": "Спершу прочитай твердження, потім слухай і вирішуй: {{prawda}} (правда) чи {{fałsz}} (неправда).\n• {{zwiedzać}} — оглядати, відвідувати **місця** ({{zwiedzać muzea}}, {{zwiedzać Wrocław}}); людей відвідують дієсловом {{odwiedzać}}.\n• {{zabytki}} — історичні пам’ятки; {{przewodnik}} — і путівник, і екскурсовод; {{sztuka}} — мистецтво (а ще «п’єса» і «штука»).\n• {{interesować się}} + орудний, як в українській: {{interesuje się sztuką}}.\n• Вимова: {{Wrocław}} — [вроцўаф] ({{ł}} = [ў], кінцеве {{w}} оглушується до [ф]); {{muzea}} — три склади, наголос [музе́а]."
+  },
+  "1/c-1-2": {
+   "title": "2. Послухай ще раз і виріши, що вони робитимуть.",
+   "help": "Перетягни заняття до тих, хто це робитиме. Усі дієслова тут недоконані — саме від них утворюється складений майбутній час: {{będą zwiedzać}}, {{będą spacerować}}.\n• {{po}} + місцевий — рух у межах місця: {{po mieście}}, {{po górach}}, {{po lesie}}.\n• {{lody}} — морозиво (тільки множина; {{lód}} — лід). {{Rynek}} з великої літери — головна площа старого міста, а не базар.\n• {{schronisko}} — гірський притулок для туристів; {{robić zdjęcia}} — фотографувати ({{zdjęcie}} — фото).\n• Вимова: у {{zdjęcia}} літера {{ę}} перед {{ć}} звучить як [ень]; у {{zwierzęta}} перед {{t}} — як [ен], а {{rz}} = [ж]."
+  },
+  "1/c-1-3": {
+   "title": "3. Розподіли дієслова.",
+   "help": "Розклади форми у три колонки: {{wczoraj}} (минулий час), {{dzisiaj}} (теперішній), {{jutro}} (майбутній).\n• Минулий: -ł- + рід + **особове закінчення**: {{oglądałem}} (я, чол.), {{byłam}} (я, жін.), {{rozmawiałeś}} (ти, чол.), {{chodziliśmy}} (ми), {{jechaliście}} (ви). У 3-й особі закінчення немає: {{jadła}}, {{poszli}}, {{odwiedziły}}.\n• Майбутній: {{będę}} / {{będziesz}} / {{będzie}} / {{będziemy}} / {{będziecie}} / {{będą}} + інфінітив ({{będziesz pracować}}) або + форма минулого часу 3-ї особи ({{będę pływała}}, {{będą mogły}}). Обидва варіанти правильні; з {{móc}}, {{musieć}}, {{chcieć}} зазвичай уживають другий.\n• Української форми на зразок «плаватиму» в польській немає — лише {{będę pływać}} або {{będę pływał}} / {{będę pływała}}.\n• {{jadła}} — від {{jeść}} (їсти), не від {{jechać}}: {{jadł}}, {{jadła}}, {{jedli}}."
+  },
+  "1/c-1-4": {
+   "title": "4. Вибери відповідну форму.",
+   "help": "Шукай у реченні слово-підказку часу: {{wczoraj}}, {{tydzień temu}} → минулий; {{teraz}} або інша дія в теперішньому ({{Antek czeka}}) → теперішній; {{jutro}}, {{za miesiąc}} → майбутній.\n• {{tydzień temu}} — тиждень тому; {{za miesiąc}} — через місяць ({{za}} + знахідний).\n• Складений майбутній час можливий лише з недоконаними дієсловами: {{będziemy zwiedzać}}. Доконані, як і в українській, мають простий майбутній: {{zjemy}} (з’їмо), {{pójdziemy}} (підемо).\n• {{pyszny}} — смачний (не «пишний»)."
+  },
+  "1/c-1-5": {
+   "title": "5. Впиши відповідну форму (теперішній, минулий або майбутній час).",
+   "help": "Спочатку визнач час за підказкою ({{wczoraj}}, {{codziennie}}, {{jutro}}, {{w zeszły weekend}}, {{w przyszłym miesiącu}}, {{teraz}}), потім — особу й рід підмета.\n• Минулий час, множина: {{-li}}, якщо серед осіб є чоловік ({{mama i tata byli}}); {{-ły}}, якщо самі жінки ({{Emilka i Julka zwiedzały}}). {{rodzice}} (батьки) — це чоловічо-особова форма.\n• Теперішній: дієслова на {{-ować}} мають {{-uję}}, {{-ujesz}}, {{-uje}} ({{podróżować}} → {{podróżuje}}); {{jeździć}} → {{jeżdżę}}, {{jeździsz}}; {{iść}} → {{idę}}, {{idziesz}}, вони — {{idą}}.\n• Майбутній: {{będzie}} + інфінітив або + форма на -ł / -ła — приймаються обидва варіанти.\n• {{zeszły}} — минулий, {{przyszły}} — наступний, майбутній."
+  },
+  "1/c-1-6": {
+   "title": "6. Послухай і повтори.",
+   "help": "Повторюй уголос, наслідуючи ритм диктора. Наголос у польській — на передостанньому складі: {{będziemy}} [бенджє́ми], {{będziecie}} [бенджє́чє]. Виняток — 1-ша і 2-га особа множини минулого часу, де наголос на третьому складі від кінця: {{chodziliśmy}} [ходжі́лішьми], {{jechaliście}} [єха́лішьчє].\n{{ę}} перед {{d}} і {{dz}} звучить як [ен]: {{będę}} — [бенде]; кінцеве {{ę}} вимовляють майже як звичайне [е]."
+  },
+  "2/c-2-1": {
+   "title": "1. Добери підписи до фотографій.",
+   "help": "• Хибні друзі: {{bajka}} — казка (не «байка»), {{pierogi}} — вареники (не «пироги»), {{kanapa}} — диван, {{lody}} — морозиво.\n• {{jeździć na rowerze}}, {{na motocyklu}}, {{grać na gitarze}} — {{na}} + місцевий, як в українській; {{jeździć konno}} — їздити верхи (прислівник, без прийменника).\n• {{rozmawiać przez telefon}} — розмовляти по телефону: {{przez}} + знахідний.\n• {{kąpać się}}: {{ą}} перед {{p}} звучить як [ом]. {{się}} пишеться окремо і може стояти перед дієсловом: {{on się kąpie}}."
+  },
+  "2/c-2-2": {
+   "title": "2. Емілія та Юлія оглядають Вроцлав. Послухай і розклади фотографії у правильному порядку.",
+   "help": "Слухай, у якій послідовності називають місця; розуміти кожне слово не обов’язково. Порядок подій у польській зазвичай позначають словами {{najpierw}} (спочатку), {{potem}} (потім), {{na końcu}} (наприкінці).\n{{Wrocław}} читається [вроцўаф], у місцевому відмінку — {{we Wrocławiu}}."
+  },
+  "2/c-2-3": {
+   "title": "3. Послухай ще раз і виріши, яке речення правдиве, а яке хибне.",
+   "help": "• Хибні друзі зі словничка: {{wystawa}} — **виставка** (а «вистава» — це {{spektakl}}); {{wykład}} — лекція в університеті ({{lekcja}} — шкільний урок); {{kamienica}} — старий міський будинок на кілька поверхів.\n• {{podobać się}} + давальний, як в українській: {{Julce podobają się krasnale}} ({{Julka}} → {{Julce}}).\n• {{szukać}} вимагає **родового**: {{szukać krasnali}}, {{szukać pracy}}, {{szukać przystanku}} — а не знахідного, як в українській.\n• Чим ідемо — орудний без прийменника: {{spacerować mostem}}, {{zabytkowymi ulicami}}.\n• {{Ostrów Tumski}} — найстаріша частина Вроцлава; {{ostrów}} — давнє слово для острова (сучасне — {{wyspa}})."
+  },
+  "2/c-2-4": {
+   "title": "4. Куди ми йдемо і навіщо? Добери пари.",
+   "help": "**Куди?** — {{do}} + родовий: {{do kina}}, {{do teatru}}, {{do sklepu}}, {{do szkoły}}. Там, де українською «в кіно, в театр», польською **не** {{w}}, а {{do}}.\n**Виняток** — відкриті простори та деякі установи: {{na}} + знахідний: {{na stadion}}, {{na uniwersytet}}, {{na dworzec}}, {{na pocztę}}.\n**Навіщо?** — {{na}} + знахідний: {{na film}}, {{na kawę}}, {{na zakupy}}, {{na wykład}}.\n• Родовий: ч.р. неістот здебільшого {{-u}} ({{teatru}}, {{parku}}, {{sklepu}}), але {{kościół}} → {{kościoła}}; ж.р. {{-y}} / {{-i}} ({{szkoły}}, {{restauracji}}, {{kawiarni}}); с.р. {{-a}} ({{kina}}); {{muzeum}} в однині не змінюється.\n• Знахідний ж.р.: {{-a}} → {{-ę}} ({{kawa}} → {{kawę}}, {{msza}} → {{mszę}}).\n• Наголос: {{uniwersytet}} — традиційно на третьому складі від кінця [уніве́рситет]."
+  },
+  "2/c-2-5": {
+   "title": "5. Впиши пропущені слова.",
+   "help": "У першій частині бракує місця ({{do}} + родовий або {{na}} + знахідний), у другій — мети ({{na}} + знахідний). Слова бери з попередньої вправи.\n• Прикметник перед пропуском підказує рід і відмінок: {{do popularnej wrocławskiej}} … — іменник ж.р. в родовому; {{do którego}} … — чол. або с.р. у родовому; {{na nowy}} … — ч.р. у знахідному.\n• {{iść}} — іти зараз або один раз ({{idziemy}}, {{poszła}}); {{chodzić}} — ходити регулярно ({{zawsze chodzimy}}, {{często chodzi}}).\n• {{drużyna}} — команда (не «дружина» — це {{żona}}); {{w niedzielę}} — у неділю, {{za tydzień}} — через тиждень."
+  },
+  "2/c-2-6": {
+   "title": "6. Вибери відповідну форму, а потім послухай діалог і перевір свої відповіді.",
+   "help": "Форму визначає слово перед пропуском:\n• {{lubić}}, {{jeść}}, {{zamawiać}}, {{mieć ochotę na}} → **знахідний**: {{lubię kawę}}, {{zjem kanapkę}}, {{mam ochotę na herbatę}}. У ч.р. неістот і в множині він збігається з називним: {{zamawiam sok}}, {{jem ziemniaki}}.\n• Заперечення → **родовий**, і це обов’язково: {{nie lubię kawy}}, {{nie jem sera}}. В українській можна сказати «не люблю каву», а в польській {{nie lubię kawę}} — помилка.\n• {{z}} / {{ze}} → **орудний**: {{z serem}}, {{ze śmietaną}}.\n• Хибні друзі: {{rosół}} — бульйон (не «розсіл»), {{włoski}} — італійський ({{Włochy}} — Італія), {{naleśniki}} — тонкі млинці. {{bar mleczny}} — недорога їдальня з домашньою польською кухнею.\n• {{pizza}} вимовляють [піцца]; слово відмінюється: {{pizzę}}, {{pizzy}}."
+  },
+  "3/c-2-8": {
+   "title": "7. Послухай і встав пропущені слова.",
+   "help": "Фрази, якими питають і показують дорогу:\n• {{Przepraszam, jak dojść do…?}} + родовий ({{do ZOO}}, {{do dworca}}); {{dojść}} — дійти пішки, {{dojechać}} — доїхати.\n• Ввічлива вказівка: {{proszę}} + інфінітив: {{proszę iść prosto}}, {{proszę skręcić w lewo}} / {{w prawo}}, {{proszę zawrócić}} (розвернутися).\n• {{po prawej stronie}} — з правого боку, {{obok}} — поруч, {{potem}} — потім, {{jeszcze raz}} — ще раз.\n• {{zaraz}} — «одразу, ось-ось», а не «тепер» (тепер — {{teraz}}).\n• {{może Pani pojechać}} — до незнайомої жінки звертаються {{pani}} + дієслово в 3-й особі. {{jechać tramwajem}}, {{autobusem}} — орудний без прийменника.\n• {{przystanek}} — зупинка, **чоловічого** роду: {{przystanek tramwajowy}}; {{dworzec}} — вокзал, родовий {{dworca}}. «Пішки» частіше кажуть {{pieszo}} або {{na piechotę}}, ніж {{na nogach}}."
+  },
+  "3/c-2-9": {
+   "title": "8. У польській мові є багато ідіом, наприклад stary jak świat (старий як світ) або szybki jak wiatr (швидкий як вітер). У багатьох ідіомах вживаються назви тварин. Спробуй дібрати прикметники до тварин.",
+   "help": "Тварини на малюнках: {{lew}} — лев, {{pszczoła}} — бджола, {{ryba}} — риба, {{słoń}} — слон, {{sowa}} — сова, {{wilk}} — вовк, {{żółw}} — черепаха.\nБільшість порівнянь такі самі, як в українській. Не збігається здоров’я: поляки кажуть {{zdrowy jak ryba}} — дослівно «здоровий як риба».\n• {{gruby}} — **товстий**, а не «грубий» (нечемний — {{niegrzeczny}}); {{groźny}} — грізний, небезпечний.\n• Вимова: {{żółw}} — [жуўф], {{pszczoła}} — [пшчоўа], {{mądry}} — [мондри] ({{ą}} перед {{d}} = [он])."
+  },
+  "3/c-2-10": {
+   "title": "9. Вибери правильну відповідь.",
+   "help": "Вибирай за змістом речення. Прикметник у порівнянні узгоджується з тим, про кого мова: {{jest zdrowy}} (він), {{jestem głodna}} (я, жінка), {{jesteś powolny}} (ти, чоловік).\n• Після {{być}} сам прикметник стоїть у **називному**: {{jestem głodna}}, {{będę gruba}}. Орудний потрібен лише іменникові: {{jestem studentką}}.\n• {{nie jadłam śniadania}} — родовий після заперечення; {{uczyć się do egzaminu}} — готуватися до іспиту; {{zaraz się spóźnimy}} — ось-ось запізнимося."
+  },
+  "4/c-2-10a": {
+   "title": "Граматика",
+   "help": "Від назви продукту чи смаку прикметник утворюється суфіксом {{-ow-}}: {{truskawka}} → {{truskawkowy}}, {{czekolada}} → {{czekoladowy}}, {{banan}} → {{bananowy}}. Закінчення залежить від роду іменника: {{-owy}} (ч.р.), {{-owa}} (ж.р.), {{-owe}} (с.р. і множина неособових іменників).\n• В українській суфікси різні (шоколадний, полуничний, банановий), у польській для смаків майже завжди {{-owy}}.\n• Порядок слів: прикметник, що називає **різновид**, стоїть **після** іменника: {{lody bananowe}}, {{zupa pomidorowa}}, {{sok jabłkowy}}.\n• {{lody}} — множина, тому {{lody bananowe}}. {{budyń}} — молочний десерт на зразок заварного крему; {{polewa}} — полива, топінг; {{truskawka}} — полуниця."
+  },
+  "4/c-2-11": {
+   "title": "10. Вибери правильну відповідь.",
+   "help": "Визнач рід іменника перед пропуском: {{zupa}}, {{polewa}} — ж.р. → {{-owa}}; {{sok}}, {{sos}} — ч.р. → {{-owy}}; {{ciastko}} — с.р. → {{-owe}}; {{lody}} — множина → {{-owe}}.\n• {{śmietankowy}} — вершковий: {{śmietanka}} — вершки, {{śmietana}} — сметана.\n• {{zupa ogórkowa}} — суп із квашених огірків; {{ciastko}} — тістечко, {{ciasto}} — пиріг або тісто."
+  },
+  "4/c-2-12": {
+   "title": "11. Впиши правильну форму.",
+   "help": "Утвори прикметник на {{-owy}} від слова в дужках і постав його в тому самому роді, числі та **відмінку**, що й іменник:\n• знахідний ж.р.: іменник на {{-ę}}, прикметник на {{-ą}}: {{piję herbatę cytrynową}};\n• знахідний ч.р. неістот = називний: {{piję sok jabłkowy}};\n• родовий після заперечення, чол. і с.р.: {{-ego}}: {{nie lubię soku jabłkowego}}.\nКінцева голосна основи зникає: {{cytryna}} → {{cytrynowy}}; у слові {{ogórek}} випадає {{e}}: {{ogórkowy}}.\n• {{owoce}} — **фрукти** (овочі — {{warzywa}}), тож {{herbata owocowa}} — фруктовий чай. {{pomarańcza}} — апельсин; {{pomarańczowy}} — і «апельсиновий», і колір «помаранчевий»."
+  },
+  "5/c-3-1": {
+   "title": "1. Добери підписи до ілюстрацій.",
+   "help": "• Хибні друзі: {{spodnie}} — **штани** (не «спіднє»), {{czapka}} — шапка, {{czapka z daszkiem}} — кепка; {{buty}} — будь-яке взуття, не лише чоботи.\n• {{plecak}} — рюкзак, від {{plecy}} — **спина** (плечі — {{ramiona}}).\n• {{podkoszulek}} — футболка або майка, чоловічого роду; {{spodnie}} і {{skarpetki}} — множина.\n• Вимова: {{sweter}} — [сфе́тер] ({{w}} після глухого звучить як [ф]); {{skarpetki}} — [скарпе́ткі]."
+  },
+  "5/c-3-2": {
+   "title": "2. Добери підписи до ілюстрацій.",
+   "help": "Після слова, що означає міру чи упаковку, іменник стоїть у родовому — як в українській: {{butelka wody}}, {{tabliczka czekolady}}, {{karton soku}}.\n• Після {{pół kilo}} — родовий множини: ч.р. {{-ów}} ({{bananów}}), жін. і с.р. — без закінчення, часто зі вставним {{e}}: {{jabłko}} → {{jabłek}}, {{bułka}} → {{bułek}}.\n• «З чимось» — {{z}} + орудний: {{bułka z szynką}}, {{kanapka z serem}}.\n• {{kanapka}} — бутерброд, {{bułka}} — булочка, {{tabliczka czekolady}} — плитка шоколаду, {{kiełbasa}} — ковбаса. {{kilo}} не відмінюється."
+  },
+  "5/c-3-3": {
+   "title": "3. Впиши правильну відповідь.",
+   "help": "Засіб пересування — в **орудному без прийменника**, як в українській («їхати потягом»): {{jechać pociągiem}}, {{jechać metrem}}.\n• Чол. і с.р.: {{-em}} ({{rower}} → {{rowerem}}); після {{k}}, {{g}} — {{-iem}} ({{pociąg}} → {{pociągiem}}). Жін. рід: {{-ą}} ({{hulajnoga}} → {{hulajnogą}}).\n• У словах на {{-ek}} випадає {{e}}: {{wózek}} → {{wózkiem}}.\n• Прикметник в орудному: {{-ym}} / {{-im}} (чол. і с.р.), {{-ą}} (ж.р.): {{nowym rowerem}}.\n• {{statek}} — корабель (не «статок»); {{dorożka}} — кінний екіпаж для туристів; {{lotnisko}} — аеропорт. {{jechać w góry}} — рідкісний випадок {{w}} + знахідний для напрямку.\n• Вимова: у {{pociągiem}} літера {{ą}} перед {{g}} звучить як [он]; кінцеве {{-ą}} — носове [оў], а не «ом»."
+  },
+  "6/c-3-4": {
+   "title": "4. Добери пари.",
+   "help": "Сотні схожі на українські, але мають свої закінчення:\n• 100 {{sto}}, 200 {{dwieście}} (пор. «двісті»), 300 {{trzysta}}, 400 {{czterysta}} — на {{-sta}};\n• 500–900 — на {{-set}}: {{pięćset}}, {{sześćset}}, {{siedemset}}, {{osiemset}}, {{dziewięćset}};\n• 1000 {{tysiąc}} — чоловічого роду: {{dwa tysiące}}, {{pięć tysięcy}}.\nВимова: у швидкому мовленні {{pięćset}} звучить як [пєньцет], {{sześćset}} — [шейсет], {{dziewięćset}} — [джєвєньцет]. Наголос у {{czterysta}}, {{siedemset}}, {{osiemset}}, {{dziewięćset}} падає на **перший** склад — це виняток із правила передостаннього складу."
+  },
+  "6/c-3-6": {
+   "title": "5. Послухай і добери.",
+   "help": "Слухай числа блоками: сотні + десятки + одиниці, наприклад 345 — {{trzysta czterdzieści pięć}}. Не сплутай {{-set}} (сотні) з {{-dziesiąt}} (десятки) та {{-naście}} (11–19).\n• Після чисел від 5 іменник стоїть у родовому множини, а дієслово — в однині: {{jest pięć schodów}}. На відміну від української, так само після 21, 31, 101: {{dwadzieścia jeden schodów}} (не «двадцять одна сходинка»).\n• {{schody}} — сходи (тільки множина), {{winda}} — ліфт, {{latarnia morska}} — маяк.\n• {{nie dadzą rady}} — не впораються ({{dać radę}} — впоратися); {{udało się}} — вдалося; {{aż}} — аж, {{tylko}} — лише."
+  },
+  "7/c-3-7": {
+   "title": "6. Заповни листівку до бабусі.",
+   "help": "Будова польської листівки: місце й дата (після року пишуть {{r.}} = {{roku}}), звертання, текст, прощання, підпис; праворуч — адреса.\n• Звертання — у кличному відмінку, як в українській: {{babcia}} → {{Babciu!}}, {{dziadek}} → {{Dziadku!}}; {{kochany}} / {{kochana}} — любий / люба.\n• З ввічливості в листах пишуть із великої літери {{Was}}, {{Wam}}, {{Ciebie}}, {{Ci}}.\n• Корисні формули: {{Serdecznie pozdrawiam}} (щиро вітаю), {{Uściski i ucałowania}} (обіймаю і цілую), {{Serdeczne pozdrowienia od…}} + родовий (вітання від…).\n• В адресі {{Sz. P.}} = {{Szanowni Państwo}} (шановне панство), {{ul.}} = {{ulica}}. Прізвище подружжя — у множині: {{Miłowscy}}.\n• {{ze Szczelinca}} — {{z}} + родовий («звідки»); перед збігом приголосних на {{s}}, {{z}}, {{sz}} пишуть {{ze}}."
+  },
+  "8/umiem": {
+   "title": "Це я вмію!",
+   "help": "Самооцінка: познач {{tak}} або {{nie}} біля кожного пункту.\n• Три польські дієслова на українські «вміти» і «знати»: {{umiem}} + інфінітив — вмію ({{umiem pytać o drogę}}); {{znam}} + знахідний — знаю когось або щось ({{znam Wrocław}}, {{znam liczebniki}}); {{wiem}} + підрядне речення — знаю факт ({{wiem, gdzie jest dworzec}}).\n• {{pytać o}} + знахідний: {{pytać o drogę}} — питати дорогу.\n• Назви відмінків: {{Mianownik}} — називний, {{Dopełniacz}} — родовий, {{Biernik}} — знахідний, {{Narzędnik}} — орудний."
+  }
+ },
+ "tr": {
+  "Ale tu ładnie…": "Як тут гарно…",
+  "Tak i jest piękna pogoda.": "Так, і погода чудова.",
+  "To co będziemy robić?": "То що будемо робити?",
+  "Jeszcze nie wiem, ale myślę, że to będzie interesujący weekend.": "Ще не знаю, але думаю, що це будуть цікаві вихідні.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "przewodnik, podzielić się, widoki, las, palić ognisko, zabytki": "путівник, розділитися, краєвиди, ліс, палити багаття, пам’ятки",
+  "0. Julka czyta interesujące informacje w przewodniku.": "0. Юлька читає цікаву інформацію в путівнику.",
+  "1. Antek chce w weekend zwiedzać muzea, bo interesuje się sztuką.": "1. Антек хоче на вихідних ходити по музеях, бо цікавиться мистецтвом.",
+  "2. Emilka chce iść z mamą do ZOO.": "2. Емілька хоче піти з мамою до зоопарку.",
+  "3. Wszyscy mają takie same plany na weekend.": "3. Усі мають однакові плани на вихідні.",
+  "4. Tata nie chce chodzić po górach z Antkiem.": "4. Тато не хоче ходити горами з Антеком.",
+  "5. Mama, Julka i Emilka będą zwiedzać muzea i spacerować w ZOO.": "5. Мама, Юлька та Емілька оглядатимуть музеї і гулятимуть у зоопарку.",
+  "Antek i Tata": "Антек і тато",
+  "Emilka, Julka i Mama": "Емілька, Юлька і мама",
+  "robić zdjęcia": "фотографувати",
+  "spacerować po mieście": "гуляти містом",
+  "oglądać zabytki": "оглядати пам’ятки",
+  "oglądać widoki": "милуватися краєвидами",
+  "oglądać zwierzęta w ZOO": "дивитися на тварин у зоопарку",
+  "jeść lody na Rynku": "їсти морозиво на Ринковій площі",
+  "pić herbatę w schronisku": "пити чай у гірському притулку",
+  "spacerować po górach": "гуляти горами",
+  "zwiedzać muzea": "оглядати музеї",
+  "jeździć na rowerze po lesie": "їздити на велосипеді лісом",
+  "palić ognisko": "палити багаття",
+  "ubieracie się": "ви одягаєтеся",
+  "będę pływała": "я плаватиму (каже жінка)",
+  "będzie odpoczywać": "він / вона відпочиватиме",
+  "będziesz pracować": "ти працюватимеш",
+  "będziemy gotować": "ми готуватимемо",
+  "będą musiały": "вони (жінки) муситимуть",
+  "będziemy słuchać": "ми слухатимемо",
+  "będziecie podróżować": "ви подорожуватимете",
+  "będą mogły": "вони (жінки) зможуть",
+  "będziemy jedli": "будемо їсти",
+  "pyszny obiad w restauracji. 1. Jutro": "смачний обід у ресторані. 1. Завтра",
+  "będziemy chodzić": "будемо ходити",
+  "po górach przez cały dzień. 2. Julka": "горами цілий день. 2. Юлька",
+  "będzie zwiedzać": "оглядатиме",
+  "muzeum, a Antek czeka na nią w kawiarni. 3. Ludwik i Kate": "музей, а Антек чекає на неї в кав’ярні. 3. Людвік і Кейт",
+  "będą oglądać": "дивитимуться",
+  "wczoraj interesujący film. 4. Co": "учора цікавий фільм. 4. Що",
+  "będziesz robić": "ти робитимеш",
+  "? Odpoczywam. 5. Tydzień temu": "? Відпочиваю. 5. Тиждень тому",
+  "w Gdańsku. 6. Za miesiąc": "у Гданську. 6. Через місяць",
+  "będziemy zwiedzać": "оглядатимемо",
+  "Kraków. 7. Teraz": "Краків. 7. Зараз",
+  "będziemy szły": "ми йтимемо (кажуть жінки)",
+  "na spacer po parku.": "на прогулянку парком.",
+  "0. Wczoraj Emilka i Julka": "0. Учора Емілька і Юлька",
+  "(zwiedzać) muzeum. 1. Antek codziennie": "(оглядати) музей. 1. Антек щодня",
+  "(jeździć) na rowerze. 2. Jutro Kate": "(їздити) на велосипеді. 2. Завтра Кейт",
+  "(gotować) pyszny obiad. 3. W zeszły weekend rodzice": "(готувати) смачний обід. 3. Минулих вихідних батьки",
+  "(odpoczywać). 4. Ludwik cały dzień dzisiaj": "(відпочивати). 4. Людвік сьогодні цілий день",
+  "(pracować). 5. Dwa tygodnie temu Emilka, Julka i Antek": "(працювати). 5. Два тижні тому Емілька, Юлька й Антек",
+  "(pływać) w morzu. 6. W przyszłym miesiącu Kate i Ludwik": "(плавати) в морі. 6. Наступного місяця Кейт і Людвік",
+  "(chodzić) po górach. 7. Kate i Emilka": "(ходити) горами. 7. Кейт та Емілька",
+  "(iść) teraz do ZOO.": "(іти) зараз до зоопарку.",
+  "O, jaki piękny krasnal.": "О, який гарний гном.",
+  "Naprawdę fajny, a w przewodniku piszą, że jest ich tu dużo więcej.": "Справді класний, а в путівнику пишуть, що їх тут набагато більше.",
+  "To prawda, każdy ma swoje imię i robi coś charakterystycznego.": "Це правда, кожен має своє ім’я і робить щось особливе.",
+  "Chcę zobaczyć więcej krasnoludków.": "Хочу побачити більше гномиків.",
+  "No to idziemy.": "Ну то ходімо.",
+  "sprzedawać gazety": "продавати газети",
+  "jeść pierogi": "їсти вареники",
+  "siedzieć na kanapie": "сидіти на дивані",
+  "czytać książkę/bajkę": "читати книжку/казку",
+  "chodzić po górach": "ходити горами",
+  "rozmawiać przez telefon": "розмовляти по телефону",
+  "kąpać się": "купатися",
+  "jeździć konno": "їздити верхи",
+  "grać na gitarze": "грати на гітарі",
+  "jeździć na motocyklu": "їздити на мотоциклі",
+  "jeść lody": "їсти морозиво",
+  "jeździć na rowerze": "їздити на велосипеді",
+  "wspaniałe, podobać się, śliczne, kamienica, zabytkowa, wyspa warto, spektakl, wystawa, wykład, msza": "чудові, подобатися, гарненькі, кам’яниця (старий міський будинок), старовинна, острів, варто, вистава, виставка, лекція, меса",
+  "0. Emilka nie chce już szukać krasnali.": "0. Емілька вже не хоче шукати гномів.",
+  "1. Julce podobają się krasnale, ale nie ma czasu ich szukać.": "1. Юльці подобаються гноми, але вона не має часу їх шукати.",
+  "2. Julka chce zwiedzać zabytkową część Wrocławia.": "2. Юлька хоче оглянути історичну частину Вроцлава.",
+  "3. Ostrów Tumski jest wyspą.": "3. Тумський острів — це справді острів.",
+  "4. Na Ostrowie Tumskim znajdują się kościoły, muzeum i ZOO.": "4. На Тумському острові є костели, музей і зоопарк.",
+  "5. Kate chce spacerować mostem tumskim i zabytkowymi ulicami.": "5. Кейт хоче прогулятися Тумським мостом і старовинними вулицями.",
+  "6. Emilka na Ostrowie Tumskim będzie szukać krasnali.": "6. Емілька на Тумському острові шукатиме гномів.",
+  "7. Przed obiadem Kate, Julka i Emilka będą zwiedzać ZOO.": "7. Перед обідом Кейт, Юлька та Емілька оглядатимуть зоопарк.",
+  "Dokąd? do + dopełniacz/Genetiv": "Куди? do + родовий відмінок",
+  "Po co? na + biernik/Accusativ": "Навіщо? na + знахідний відмінок",
+  "1. na wystawę": "1. на виставку",
+  "2. do teatru": "2. до театру",
+  "3. do kina": "3. до кінотеатру",
+  "4. do parku": "4. до парку",
+  "5. na mszę": "5. на месу",
+  "6. na zakupy": "6. на закупи",
+  "7. do restauracji": "7. до ресторану",
+  "8. na kawę": "8. на каву",
+  "9. na piwo": "9. на пиво",
+  "10. do szkoły": "10. до школи",
+  "11. do filharmonii": "11. до філармонії",
+  "11. na koncert": "11. на концерт",
+  "12. na wykład": "12. на лекцію",
+  "13. na mecz": "13. на матч",
+  "na film": "на фільм",
+  "do kawiarni": "до кав’ярні",
+  "na stadion": "на стадіон",
+  "na spacer": "на прогулянку",
+  "na kolację": "на вечерю",
+  "do muzeum": "до музею",
+  "na lekcje": "на уроки",
+  "do klubu": "до клубу",
+  "do sklepu": "до магазину",
+  "na uniwersytet": "до університету",
+  "do kościoła": "до костелу",
+  "na spektakl": "на виставу",
+  "Wczoraj Anna poszła na kolację do popularnej wrocławskiej": "Учора Анна пішла на вечерю до популярного вроцлавського",
+  "Za tydzień idziemy na nowy": "Через тиждень ми йдемо на новий",
+  ", na mecz naszej ulubionej drużyny.": ", на матч нашої улюбленої команди.",
+  "Rodzice idą na koncert muzyki klasycznej do": "Батьки йдуть на концерт класичної музики до",
+  "W niedzielę zawsze chodzimy do": "У неділю ми завжди ходимо до",
+  "na mszę.": "на месу.",
+  "Do którego": "До якого",
+  "chcesz iść na ten film?": "ти хочеш піти на цей фільм?",
+  "PO CO?": "НАВІЩО?",
+  "Adam często chodzi na": "Адам часто ходить на",
+  "do tej kawiarni.": "до цієї кав’ярні.",
+  "Oni pierwszy raz poszli na": "Вони вперше пішли на",
+  "do Teatru Polskiego we Wrocławiu.": "до Польського театру у Вроцлаві.",
+  "Lubię chodzić do tego parku na": "Я люблю ходити до цього парку на",
+  "Idziemy na": "Ми йдемо на",
+  "do tego małego sklepu czy do supermarketu?": "до цього маленького магазину чи до супермаркету?",
+  "Chcę iść na": "Я хочу піти на",
+  "do Muzeum Narodowego we Wrocławiu.": "до Національного музею у Вроцлаві.",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "Mamo, jestem głodna - idziemy na obiad?": "Мамо, я голодна — йдемо на обід?",
+  "Oczywiście, tutaj jest restauracja. Na co macie ochotę?": "Звісно, ось тут ресторан. Чого вам хочеться?",
+  "Ja nie chcę do restauracji. Mam ochotę na": "Я не хочу до ресторану. Мені хочеться",
+  "z mięsem albo": "з м’ясом або",
+  "ze szpinakiem, a to jest najlepsze w barze mlecznym.": "зі шпинатом, а це найсмачніше в молочному барі.",
+  "Nie lubię": "Я не люблю",
+  "też nie lubię. Lubię": "теж не люблю. Я люблю",
+  ". Możemy iść do pizzerii?": ". Можемо піти до піцерії?",
+  "Bardzo często jesz pizzę, może dzisiaj zjesz": "Ти дуже часто їси піцу, може, сьогодні з’їси",
+  "z ziemniakami?": "з картоплею?",
+  "A ja nie lubię codziennie jeść pizzy.": "А я не люблю щодня їсти піцу.",
+  "Mam propozycję – idziemy do restauracji, zamawiamy": "Маю пропозицію: йдемо до ресторану, замовляємо",
+  ", żeby było po polsku i": ", щоб було по-польськи, і",
+  "z sosem, żeby było po włosku. Co wy na to?": "із соусом, щоб було по-італійськи. Що ви на це скажете?",
+  "Dobrze, polsko-włoski obiad,": "Добре, польсько-італійський обід,",
+  "Ja i Emilka lubimy rosół i makaron…a potem zjemy": "Ми з Емількою любимо бульйон і макарони… а потім з’їмо",
+  "DIALOG A": "ДІАЛОГ А",
+  "Przepraszam, jak": "Перепрошую, як",
+  "do ZOO?": "до зоопарку?",
+  "Na nogach, to": "Пішки — це",
+  ". Najlepiej jechać z": ". Найкраще їхати від",
+  "PKP, autobusem 145 lub 146.": "PKP (залізничного), автобусом 145 або 146.",
+  "A gdzie jest dworzec?": "А де вокзал?",
+  "prosto, potem": "прямо, потім",
+  "w lewo i jeszcze raz iść prosto, po prawej": "ліворуч і знову йти прямо, з правого",
+  "jest dworzec i zaraz": "буде вокзал і одразу",
+  "przystanek autobusowy.": "автобусна зупинка.",
+  "Dziękuję bardzo.": "Дуже дякую.",
+  "DIALOG B": "ДІАЛОГ Б",
+  "A czy jedzie do ZOO jakiś tramwaj?": "А чи їде до зоопарку якийсь трамвай?",
+  "Tak, może Pani": "Так, Ви можете",
+  "tramwajem 4 i 10.": "трамваєм 4 і 10.",
+  "A gdzie jest przystanek": "А де зупинка",
+  "i zaraz skręcić w prawo.": "і одразу повернути праворуч.",
+  "proszę iść prosto. Skręcić w lewoi": "ідіть, будь ласка, прямо. Повернути ліворуч і",
+  "w lewo. Po prawej stronie jest": "ліворуч. З правого боку буде",
+  "jeszcze raz": "ще раз",
+  "Było wspaniale mamo, dziękuję.": "Було чудово, мамо, дякую.",
+  "To prawda, dużo fajnych zwierząt tutaj jest.": "Це правда, тут багато класних тварин.",
+  "Cieszę się, że wam się podobało. Mnie też… a od zwierząt można się wiele nauczyć… w wielu rzeczach są też do nas podobne.": "Я рада, що вам сподобалося. Мені теж… а від тварин можна багато чого навчитися… багато в чому вони ще й схожі на нас.",
+  "pracowity, powolny, groźny": "працьовитий, повільний, грізний",
+  "powolny jak ...": "повільний як ...",
+  "groźny jak ...": "грізний як ...",
+  "zdrowy jak ...": "здоровий як ...",
+  "głodny jak ...": "голодний як ...",
+  "gruby jak ...": "товстий як ...",
+  "mądry jak ...": "мудрий як ...",
+  "pracowity jak ...": "працьовитий як ...",
+  "0. Nie mogę jeść tyle czekolady, bo będę": "0. Я не можу їсти стільки шоколаду, бо буду",
+  "zdrowa jak ryba": "здорова як риба (цілком здорова)",
+  "głodna jak wilk": "голодна як вовк",
+  "gruba jak słoń": "товста як слон",
+  ". 1. Nasza babcia wie bardzo dużo interesujących rzeczy, ona jest": ". 1. Наша бабуся знає дуже багато цікавого, вона",
+  "mądra jak sowa": "мудра як сова",
+  ". 2. Piotrek był dzisiaj u lekarza i jest": ". 2. Пьотрек був сьогодні в лікаря, і він",
+  "zdrowy jak ryba": "здоровий як риба (цілком здоровий)",
+  "mądry jak sowa": "мудрий як сова",
+  "powolny jak żółw": "повільний як черепаха",
+  ". 3. Ewa uczyła się cały dzień do egzaminu, jest": ". 3. Ева цілий день готувалася до іспиту, вона",
+  "pracowita jak pszczoła": "працьовита як бджола",
+  ". 4. Nie jadłam śniadania, teraz jestem": ". 4. Я не снідала, тепер я",
+  "powolna jak żółw": "повільна як черепаха",
+  ". 5. Zaraz się spóźnimy, jesteś": ". 5. Ми ось-ось запізнимося, ти",
+  "głodny jak wilk": "голодний як вовк",
+  "Jestem głodna jak wilk!": "Я голодна як вовк!",
+  "Chcesz kanapkę albo jabłko?": "Хочеш бутерброд або яблуко?",
+  "Nieee… Chcę lody czekoladowe.": "Ні-і-і… Хочу шоколадне морозиво.",
+  "Ja też chcę lody, ale śmietankowe.": "Я теж хочу морозиво, але вершкове.",
+  "To idziemy na lody.": "То йдемо на морозиво.",
+  "Tylko żebyśmy nie były grube jak słonie.": "Тільки щоб ми не стали товсті як слони.",
+  "Liczba pojedyncza/singular": "Однина",
+  "Liczba mnoga/plural": "Множина",
+  "Rodzaj żeński [ f ]": "Жіночий рід [ f ]",
+  "Rodzaj męski [ m ]": "Чоловічий рід [ m ]",
+  "Rodzaj nijaki [ n ]": "Середній рід [ n ]",
+  "polewa truskawkowa": "полунична полива",
+  "budyń czekoladowy": "шоколадний пудинг",
+  "piwo imbirowe": "імбирне пиво",
+  "lody bananowe": "бананове морозиво",
+  "0. Dzisiaj na obiad jest zupa": "0. Сьогодні на обід суп",
+  ". 1. Julka lubi lody": ". 1. Юлька любить морозиво",
+  ". 2. Ten sok jest zrobiony z jabłek, to jest sok": ". 2. Цей сік зроблено з яблук, це сік",
+  ". 3. Emilka je ciastko": ". 3. Емілька їсть тістечко",
+  ". 4. Do makaronu najlepiej pasuje sos": ". 4. До макаронів найкраще пасує соус",
+  ". 5. Na tych lodach jest polewa": ". 5. На цьому морозиві полива",
+  "0. Lubię zupę": "0. Я люблю суп",
+  "(ogórek). 1. Codziennie wieczorem piję herbatę": "(огірок). 1. Щодня ввечері я п’ю чай",
+  "(owoce). 2. Mama zrobiła budyń": "(фрукти). 2. Мама зробила пудинг",
+  "(czekolada). 3. Julka nie lubi soku": "(шоколад). 3. Юлька не любить соку",
+  "(pomarańcza). 4. Emilka je lody": "(апельсин). 4. Емілька їсть морозиво",
+  "(malina). 5. Antek gotuje sos": "(малина). 5. Антек готує соус",
+  "Pamiętaj, żeby zabrać tylko potrzebne rzeczy, bo będziemy to wszystko nieść na plecach.": "Пам’ятай: бери тільки потрібні речі, бо все це ми нестимемо на спині.",
+  "Dobrze, pakuję tylko to, co naprawdę ważne.": "Добре, пакую лише те, що справді важливе.",
+  "Kończymy i idziemy na dworzec autobusowy.": "Закінчуємо і йдемо на автовокзал.",
+  "czapka z daszkiem": "кепка (шапка з козирком)",
+  "butelka wody": "пляшка води",
+  "bułka z szynką": "булочка з шинкою",
+  "pół kilo bananów": "пів кіло бананів",
+  "tabliczka czekolady": "плитка шоколаду",
+  "pół kilo jabłek": "пів кіло яблук",
+  "karton soku pomarańczowego": "пакет апельсинового соку",
+  "kanapka z serem": "бутерброд із сиром",
+  "0. Ludwik i Antek jadą w góry": "0. Людвік і Антек їдуть у гори",
+  ". (pociąg) 1. Kate codziennie jeździ do pracy": ". (потяг) 1. Кейт щодня їздить на роботу",
+  ". (tramwaj) 2. Rodzina Rossinich przyleciała do Polski": ". (трамвай) 2. Родина Россіні прилетіла до Польщі",
+  ". (samolot) 3. Emilka zawsze chciała popłynąć dużym": ". (літак) 3. Емілька завжди хотіла попливти великим",
+  ". (statek) 4. Ludwik jedzie na lotnisko": ". (корабель) 4. Людвік їде в аеропорт",
+  ". (taksówka) 5. Julka jeździ do szkoły specjalnym": ". (таксі) 5. Юлька їздить до школи спеціальним",
+  ". (autobus) 6. Antek chce nauczyć się jeździć": ". (автобус) 6. Антек хоче навчитися їздити",
+  ". (motocykl) 7. W Krakowie rodzina Rossinich będzie jeździć po Rynku": ". (мотоцикл) 7. У Кракові родина Россіні їздитиме по Ринковій площі",
+  "663, 664, 665...uff jesteśmy na szczycie.": "663, 664, 665... ух, ми на вершині.",
+  "Ale tu pięknie...": "Як же тут гарно...",
+  "A teraz czas na odpoczynek. Tu na górze jest fajne schronisko, zostaniemy na noc?": "А тепер час відпочити. Тут нагорі є класний гірський притулок, залишимося на ніч?",
+  "Możemy tu nocować, jeśli chcesz. Pewnie wieczorem będzie ognisko i śpiewy przy gitarze.": "Можемо тут заночувати, якщо хочеш. Мабуть, увечері буде багаття і співи під гітару.",
+  "Ooo.. wspaniale. Idziemy zapytać, czy mają miejsce.": "О-о-о.. чудово. Ходімо спитаємо, чи є в них місця.",
+  "pokonać, wejdą": "подолати, піднімуться (зайдуть)",
+  "Na Szczeliniec jest": "На Щелінець веде",
+  "schodów, ale żeby zwiedzić Kopalnię Soli w Wieliczce,": "сходинок, але щоб оглянути Соляну шахту у Величці,",
+  "trzeba pokonać aż": "треба подолати аж",
+  "W Pałacu Kultury i Nauki w Warszawie jest „tylko”": "У Палаці культури і науки у Варшаві їх «лише»",
+  "Tylko?! Ha, ha..dobrze, że jechaliśmy windą.": "Лише?! Ха-ха.. добре, що ми їхали ліфтом.",
+  "A pamiętasz schody na latarnię morską na Helu?": "А пам’ятаєш сходи на маяк на Гелі?",
+  "schodów, myślałem, że Emilka i Julia nie dadzą rady.": "сходинок, я думав, що Емілька і Юлія не подужають.",
+  "Ale udało się.": "Але вдалося.",
+  "Ciekawe, czy wejdą na Wieżę Mariacką? Tam jest aż": "Цікаво, чи піднімуться вони на Маріацьку вежу? Там аж",
+  "Babciu! Kochany Dziadku!": "Бабусю! Любий Дідусю!",
+  "Was pozdrawiamy ze Szczelinca. Jest tu naprawdę wspaniale.": "вітаємо Вас зі Щелінця. Тут справді чудово.",
+  "i fantastyczna atmosfera w schronisku. Mama, Julka": "і фантастична атмосфера в притулку. Мама, Юлька",
+  "i Emilka": "та Емілька",
+  "Wrocław i szukają krasnoludków ☺": "Вроцлав і шукають гномиків ☺",
+  "z tatą iść na Śnieżkę, a potem wszyscy": "з татом піти на Снєжку, а потім усі разом",
+  "zwiedzać twierdzę w Kłodzku. Mam nadzieję, że czujecie się dobrze.": "оглядати фортецю в Клодзьку. Сподіваюся, що Ви добре почуваєтеся.",
+  "Uściski i ucałowania,": "Обіймаю і цілую,",
+  "PS Serdeczne pozdrowienia od taty.": "P.S. Сердечні вітання від тата.",
+  "Sz. P.": "Шановне панство (скорочення від Szanowni Państwo)",
+  "Aniela i Henryk Miłowscy": "Анеля і Генрик Міловські",
+  "ul. Sadowa 10": "вул. Садова, 10",
+  "Zielona Góra": "Зелена Гура",
+  "umiem mówić o teraźniejszości, przeszłości i przyszłości": "вмію говорити про теперішнє, минуле і майбутнє",
+  "rozumiem, kiedy ktoś mówi o teraźniejszości, przeszłości i przyszłości": "розумію, коли хтось говорить про теперішнє, минуле і майбутнє",
+  "znam nazwy produktów, potraw i posiłków": "знаю назви продуктів, страв і прийомів їжі",
+  "umiem pytać o drogę i rozumiem wskazówki związane z instrukcjami": "вмію питати дорогу і розумію вказівки, як пройти",
+  "umiem mówić, co lubię i czego nie lubię – jeść/robić": "вмію сказати, що я люблю і чого не люблю їсти/робити",
+  "znam zasady tworzenia i używania czasu teraźniejszego, przeszłego i przyszłego": "знаю правила творення і вживання теперішнього, минулого і майбутнього часу",
+  "znam zasady używania Mianownika, Narzędnika, Biernika i Dopełniacza": "знаю правила вживання називного, орудного, знахідного і родового відмінків",
+  "znam liczebniki od 1 - 1000": "знаю числівники від 1 до 1000",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam następujące miejsca i obiekty:": "Я знаю такі місця та об’єкти:",
+  "Ostrów Tumski": "Тумський острів (Острув-Тумський)",
+  "Wrocławskie krasnale": "Вроцлавські гноми",
+  "Wrocławskie ZOO": "Вроцлавський зоопарк",
+  "Hala Stulecia": "Зала Століття",
+  "Szczeliniec Wielki": "Щелінець-Великий",
+  "Twierdza w Kłodzku": "Клодзька фортеця"
+ },
+ "vocab": [
+  {
+   "pl": "dwieście",
+   "uk": "двісті",
+   "note": "[двє́шьчє]"
+  },
+  {
+   "pl": "trzysta",
+   "uk": "триста",
+   "note": "[тши́ста]"
+  },
+  {
+   "pl": "czterysta",
+   "uk": "чотириста",
+   "note": "наголос на першому складі; [чте́риста]"
+  },
+  {
+   "pl": "pięćset",
+   "uk": "п’ятсот",
+   "note": "[пє́ньчьсет]"
+  },
+  {
+   "pl": "sześćset",
+   "uk": "шістсот",
+   "note": "[ше́шьчьсет]"
+  },
+  {
+   "pl": "siedemset",
+   "uk": "сімсот",
+   "note": "наголос на першому складі; [шє́демсет]"
+  },
+  {
+   "pl": "osiemset",
+   "uk": "вісімсот",
+   "note": "наголос на першому складі; [о́шємсет]"
+  },
+  {
+   "pl": "dziewięćset",
+   "uk": "дев’ятсот",
+   "note": "наголос на першому складі; [джє́вєньчьсет]"
+  },
+  {
+   "pl": "tysiąc",
+   "uk": "тисяча",
+   "note": "ч.р.; {{2 tysiące}}, {{5 tysięcy}}; [ти́шьонц]"
+  },
+  {
+   "pl": "zabytek",
+   "uk": "пам’ятка (архітектури, історії)",
+   "note": "ч.р.; мн. {{zabytki}}; [заби́тек]"
+  },
+  {
+   "pl": "przewodnik",
+   "uk": "екскурсовод; путівник",
+   "note": "[пшево́днік]"
+  },
+  {
+   "pl": "widok",
+   "uk": "краєвид, вид",
+   "note": "{{pokój z widokiem na morze}}; [ві́док]"
+  },
+  {
+   "pl": "wystawa",
+   "uk": "виставка",
+   "note": "хибний друг: «вистава» — {{spektakl}}; [виста́ва]"
+  },
+  {
+   "pl": "góra",
+   "uk": "гора",
+   "note": "{{w górach}} — у горах; [ґу́ра]"
+  },
+  {
+   "pl": "schody",
+   "uk": "сходи",
+   "note": "лише множина; [схо́ди]"
+  },
+  {
+   "pl": "winda",
+   "uk": "ліфт",
+   "note": "ж.р.; [ві́нда]"
+  },
+  {
+   "pl": "plecak",
+   "uk": "рюкзак",
+   "note": "ч.р.; [пле́цак]"
+  },
+  {
+   "pl": "czapka",
+   "uk": "шапка",
+   "note": "[ча́пка]"
+  },
+  {
+   "pl": "lody",
+   "uk": "морозиво",
+   "note": "лише множина; [ло́ди]"
+  },
+  {
+   "pl": "czekolada",
+   "uk": "шоколад",
+   "note": "ж.р.; [чекола́да]"
+  },
+  {
+   "pl": "spacer",
+   "uk": "прогулянка",
+   "note": "ч.р.; [спа́цер]"
+  },
+  {
+   "pl": "informacja",
+   "uk": "інформація; довідкова",
+   "note": "[інформа́ц’я]"
+  },
+  {
+   "pl": "muzeum",
+   "uk": "музей",
+   "note": "с.р., в однині не відмінюється: {{w muzeum}}; [музе́ум]"
+  },
+  {
+   "pl": "kino",
+   "uk": "кіно, кінотеатр",
+   "note": "{{iść do kina}}; [кі́но]"
+  },
+  {
+   "pl": "zaraz",
+   "uk": "зараз, за мить",
+   "note": "«тепер» — {{teraz}}; [за́рас]"
+  },
+  {
+   "pl": "warto",
+   "uk": "варто",
+   "note": "+ інфінітив"
+  },
+  {
+   "pl": "zeszły",
+   "uk": "минулий",
+   "note": "{{w zeszłym tygodniu}}; [зе́шўи]"
+  },
+  {
+   "pl": "piękny",
+   "uk": "гарний, прекрасний",
+   "note": "[пє́нкни]"
+  },
+  {
+   "pl": "mądry",
+   "uk": "мудрий, розумний",
+   "note": "[мо́ндри]"
+  },
+  {
+   "pl": "najlepszy",
+   "uk": "найкращий",
+   "note": "від {{dobry}}; вищ. ст. {{lepszy}}; [найле́пши]"
+  },
+  {
+   "pl": "sprzedawać",
+   "uk": "продавати",
+   "note": "{{sprzedaję, sprzedajesz}}; док. {{sprzedać}}; [спшеда́вачь]"
+  },
+  {
+   "pl": "siedzieć",
+   "uk": "сидіти",
+   "note": "{{siedzę, siedzisz}}; [шє́джєчь]"
+  },
+  {
+   "pl": "pamiętać",
+   "uk": "пам’ятати",
+   "note": "{{pamiętam, pamiętasz}}; [памє́нтачь]"
+  },
+  {
+   "pl": "zabrać",
+   "uk": "забрати, взяти із собою",
+   "note": "{{zabiorę, zabierzesz}}; недок. {{zabierać}}; [за́брачь]"
+  },
+  {
+   "pl": "nieść",
+   "uk": "нести",
+   "note": "{{niosę, niesiesz}}; {{niosą}}; [нєшьчь]"
+  },
+  {
+   "pl": "nauczyć się",
+   "uk": "навчитися, вивчити",
+   "note": "+ родовий; недок. {{uczyć się}}; [нау́чичь шє]"
+  },
+  {
+   "pl": "Po co?",
+   "uk": "Навіщо?",
+   "note": "[по цо]"
+  },
+  {
+   "pl": "iść na spacer",
+   "uk": "іти на прогулянку",
+   "note": "[ішьчь на спа́цер]"
+  },
+  {
+   "pl": "Mam nadzieję.",
+   "uk": "Сподіваюся.",
+   "note": "{{nadzieja}} — надія; [мам наджє́є]"
+  },
+  {
+   "pl": "Udało się.",
+   "uk": "Вдалося.",
+   "note": "[уда́ўо шє]"
+  },
+  {
+   "pl": "No to idziemy.",
+   "uk": "Ну то йдемо.",
+   "note": "[но то іджє́ми]"
+  },
+  {
+   "pl": "Serdecznie pozdrawiam!",
+   "uk": "Щиро вітаю! (наприкінці листа)",
+   "note": "[серде́чнє поздра́вям]"
+  },
+  {
+   "pl": "Było wspaniale.",
+   "uk": "Було чудово.",
+   "note": "[би́ўо фспаня́ле]"
+  },
+  {
+   "pl": "w zeszły weekend",
+   "uk": "минулих вихідних",
+   "note": "[в зе́шўи ўі́кент]"
+  },
+  {
+   "pl": "za miesiąc",
+   "uk": "через місяць",
+   "note": "[за мє́шьонц]"
+  },
+  {
+   "pl": "głodny jak wilk",
+   "uk": "голодний як вовк",
+   "note": "[ґўо́дни як вілк]"
+  },
+  {
+   "pl": "bar mleczny",
+   "uk": "недорога їдальня («молочний бар»)",
+   "note": "[бар мле́чни]"
+  },
+  {
+   "pl": "Poproszę kilo jabłek.",
+   "uk": "Кілограм яблук, будь ласка.",
+   "note": "{{kilo}} не відмінюється; + родовий мн.; [попро́ше кі́ло я́бўек]"
+  },
+  {
+   "pl": "Warto zobaczyć.",
+   "uk": "Варто побачити.",
+   "note": "[ва́рто зоба́чичь]"
+  },
+  {
+   "pl": "sok pomarańczowy",
+   "uk": "апельсиновий сік",
+   "note": "[сок помараньчо́ви]"
+  }
+ ]
+}

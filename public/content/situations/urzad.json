@@ -1,0 +1,843 @@
+{
+ "id": "urzad",
+ "title": "У державній установі",
+ "pl": "W urzędzie",
+ "emoji": "🏛️",
+ "intro": "У більшості установ усе починається з автомата {{biletomat}}: обираєте справу, берете {{numerek}} і чекаєте, поки ваш номер з’явиться на табло біля {{okienko}} чи {{stanowisko}}. У багатьох місцях без попереднього запису не приймають — треба {{umówić wizytę}} телефоном або через {{rezerwacja online}}. Беріть паспорт, {{karta pobytu}} (якщо є), номер {{PESEL}}, оригінали й копії ({{ksero}}) документів; про іноземні документи спитайте, чи потрібне {{tłumaczenie przysięgłe}}. Справу подають як {{wniosek}} із додатками ({{załączniki}}), іноді треба сплатити {{opłata skarbowa}}; завжди просіть {{potwierdzenie}}. Якщо чогось бракує, установа надсилає {{wezwanie}} — на листи з установ треба реагувати, не відкладаючи. Вимоги й терміни змінюються, тому перед візитом перевірте сторінку саме вашої установи; чимало справ можна почати онлайн через {{profil zaufany}} або {{mObywatel}}.",
+ "sections": [
+  {
+   "title": "Вхід: талончик, черга, віконце",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie mogę pobrać numerek?",
+     "uk": "Де можна взяти талончик?"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę pobrać numerek z biletomatu.",
+     "uk": "Візьміть, будь ласка, талончик в автоматі.",
+     "note": "{{biletomat}} — автомат, що видає талончики"
+    },
+    {
+     "who": "them",
+     "pl": "W jakiej sprawie?",
+     "uk": "У якій справі?"
+    },
+    {
+     "who": "me",
+     "pl": "Przyszedłem w sprawie numeru PESEL.",
+     "uk": "Я прийшов у справі номера PESEL.",
+     "note": "жінка скаже {{przyszłam}}; {{w sprawie}} + родовий відмінок"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę czekać.",
+     "uk": "Чекайте, будь ласка.",
+     "note": "повніше: {{proszę czekać na swój numer}} — чекайте на свій номер",
+     "tatoeba": 5659932,
+     "audio": "t/960411.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Numer A sto dwadzieścia trzy, stanowisko piąte.",
+     "uk": "Номер A сто двадцять три, стійка п’ята.",
+     "note": "так оголошують чергу; той самий номер видно на табло"
+    },
+    {
+     "who": "me",
+     "pl": "Do którego okienka mam iść?",
+     "uk": "До якого віконця мені йти?",
+     "note": "{{okienko}} — віконце, с.р."
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest pokój numer 105?",
+     "uk": "Де кімната номер 105?",
+     "note": "хибний друг: {{pokój}} — кімната; читаємо {{sto pięć}}",
+     "tatoeba": 367649,
+     "audio": "t/945071.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, mój numer już był wywołany.",
+     "uk": "Перепрошую, мій номер уже викликали."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wejść.",
+     "uk": "Заходьте, будь ласка.",
+     "tatoeba": 355735,
+     "audio": "t/747792.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Kto jest ostatni?",
+     "uk": "Хто останній?",
+     "note": "там, де немає талончиків і є жива черга"
+    }
+   ]
+  },
+  {
+   "title": "Запис на візит",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym umówić wizytę.",
+     "uk": "Я хотів би записатися на прийом.",
+     "note": "жінка скаже {{chciałabym}}; повніше: {{umówić się na wizytę}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy trzeba się wcześniej umówić?",
+     "uk": "Чи треба записуватися заздалегідь?"
+    },
+    {
+     "who": "them",
+     "pl": "Termin trzeba zarezerwować przez internet.",
+     "uk": "Час візиту треба забронювати через інтернет.",
+     "note": "хибний друг: {{termin}} — це й дата візиту, і строк"
+    },
+    {
+     "who": "them",
+     "pl": "Najbliższy wolny termin jest za dwa tygodnie.",
+     "uk": "Найближча вільна дата — через два тижні."
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest wcześniejszy termin?",
+     "uk": "Чи є ближча дата?"
+    },
+    {
+     "who": "them",
+     "pl": "Nie ma już wolnych terminów na dziś.",
+     "uk": "На сьогодні вільних місць уже немає."
+    },
+    {
+     "who": "me",
+     "pl": "Mam wizytę na godzinę dziesiątą.",
+     "uk": "У мене візит на десяту годину."
+    },
+    {
+     "who": "them",
+     "pl": "Na jakie nazwisko?",
+     "uk": "На яке прізвище?",
+     "note": "хибний друг: {{nazwisko}} — прізвище, {{imię}} — ім’я"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę przyjść. Chciałbym zmienić termin.",
+     "uk": "Я не можу прийти. Хотів би змінити час візиту."
+    }
+   ]
+  },
+  {
+   "title": "Яка у вас справа",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym złożyć wniosek o numer PESEL.",
+     "uk": "Я хотів би подати заяву на номер PESEL.",
+     "note": "{{złożyć wniosek o}} + знахідний відмінок — подати заяву на щось; офіційно: {{wniosek o nadanie numeru PESEL}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym się zameldować.",
+     "uk": "Я хотів би зареєструвати місце проживання.",
+     "note": "{{zameldowanie}} оформлюють в установі міста чи гміни"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję zaświadczenia o zameldowaniu.",
+     "uk": "Мені потрібна довідка про реєстрацію місця проживання.",
+     "note": "після {{potrzebuję}} — родовий відмінок"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym złożyć wniosek o kartę pobytu.",
+     "uk": "Я хотів би подати заяву на посвідку на проживання.",
+     "note": "це {{legalizacja pobytu}}; нею займається {{urząd wojewódzki}}; порядок подання (особисто чи онлайн через портал MOS) перевірте на сайті свого {{urząd wojewódzki}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym potwierdzić profil zaufany.",
+     "uk": "Я хотів би підтвердити довірений профіль.",
+     "note": "{{profil zaufany}} — електронний підпис для державних онлайн-послуг"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wymienić ukraińskie prawo jazdy na polskie.",
+     "uk": "Я хотів би обміняти українське водійське посвідчення на польське.",
+     "note": "{{prawo jazdy}} — с.р."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym złożyć PIT.",
+     "uk": "Я хотів би подати податкову декларацію.",
+     "note": "{{PIT}} читається «піт»; податками займається {{urząd skarbowy}}"
+    },
+    {
+     "who": "me",
+     "pl": "Dostałem pismo z ZUS-u. Nie wiem, co to znaczy.",
+     "uk": "Я отримав лист із ZUS. Не знаю, що це означає.",
+     "note": "жінка скаже {{dostałam}}; {{pismo}} — офіційний лист; {{ZUS}} — установа соціального страхування"
+    },
+    {
+     "who": "me",
+     "pl": "Jakie dokumenty są potrzebne?",
+     "uk": "Які документи потрібні?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę to załatwić przez internet?",
+     "uk": "Чи можу я зробити це через інтернет?",
+     "note": "{{załatwić}} — залагодити справу"
+    },
+    {
+     "who": "them",
+     "pl": "To nie u nas. Musi pan iść do urzędu wojewódzkiego.",
+     "uk": "Це не до нас. Вам треба йти до воєводського управління."
+    }
+   ]
+  },
+  {
+   "title": "Заява, додатки, оплата",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Poproszę paszport albo kartę pobytu.",
+     "uk": "Прошу паспорт або посвідку на проживання."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wypełnić ten wniosek drukowanymi literami.",
+     "uk": "Заповніть, будь ласка, цю заяву друкованими літерами.",
+     "note": "{{wniosek}} — заява, ч.р."
+    },
+    {
+     "who": "me",
+     "pl": "Który formularz mam wypełnić?",
+     "uk": "Який бланк мені заповнити?"
+    },
+    {
+     "who": "me",
+     "pl": "Nie wiem, co tu wpisać.",
+     "uk": "Я не знаю, що тут написати."
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie mam podpisać?",
+     "uk": "Де мені підписати?"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę podpisać tutaj. Data i czytelny podpis.",
+     "uk": "Підпишіть, будь ласка, тут. Дата і розбірливий підпис.",
+     "note": "{{czytelny podpis}} — ім’я та прізвище повністю, не розчерк"
+    },
+    {
+     "who": "them",
+     "pl": "Czy to aktualne zdjęcie?",
+     "uk": "Це актуальне фото?",
+     "note": "{{zdjęcie}} — фотографія, с.р.",
+     "tatoeba": 10544192,
+     "audio": "t/992025.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Trzeba wnieść opłatę skarbową.",
+     "uk": "Треба сплатити гербовий збір.",
+     "note": "{{opłata skarbowa}} — державний збір за дію установи"
+    },
+    {
+     "who": "me",
+     "pl": "Ile wynosi opłata?",
+     "uk": "Скільки становить збір?"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie mogę zapłacić? Czy można kartą?",
+     "uk": "Де я можу заплатити? Чи можна карткою?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to wystarczy?",
+     "uk": "Цього достатньо?",
+     "tatoeba": 3759961,
+     "audio": "t/946334.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę potwierdzenie złożenia wniosku.",
+     "uk": "Прошу підтвердження подання заяви."
+    }
+   ]
+  },
+  {
+   "title": "Бракує документа, переклад",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Brakuje jednego dokumentu.",
+     "uk": "Бракує одного документа.",
+     "note": "{{brakuje}} + родовий відмінок"
+    },
+    {
+     "who": "them",
+     "pl": "Wniosek jest niekompletny. Proszę uzupełnić dokumenty.",
+     "uk": "Заява неповна. Доповніть, будь ласка, документи."
+    },
+    {
+     "who": "me",
+     "pl": "Czego dokładnie brakuje?",
+     "uk": "Чого саме бракує?"
+    },
+    {
+     "who": "them",
+     "pl": "To nie wystarczy.",
+     "uk": "Цього не досить.",
+     "note": "наприклад, коли ви принесли лише копію ({{kopia}}, розмовно {{ksero}})",
+     "tatoeba": 6360086,
+     "audio": "t/960557.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przyjść z oryginałem.",
+     "uk": "Прийдіть, будь ласка, з оригіналом.",
+     "note": "так само: {{proszę przyjść z umową najmu}} — з договором оренди"
+    },
+    {
+     "who": "them",
+     "pl": "Ten dokument jest już nieważny.",
+     "uk": "Цей документ уже недійсний.",
+     "note": "хибний друг: {{ważny}} про документ — чинний, дійсний"
+    },
+    {
+     "who": "me",
+     "pl": "Czy potrzebne jest tłumaczenie przysięgłe?",
+     "uk": "Чи потрібен присяжний переклад?",
+     "note": "{{tłumaczenie przysięgłe}} робить {{tłumacz przysięgły}} — перекладач із печаткою"
+    },
+    {
+     "who": "them",
+     "pl": "Ten dokument musi być przetłumaczony na polski.",
+     "uk": "Цей документ має бути перекладений польською."
+    },
+    {
+     "who": "me",
+     "pl": "Do kiedy mam to przynieść?",
+     "uk": "До якого числа я маю це принести?"
+    },
+    {
+     "who": "them",
+     "pl": "Dostanie pan wezwanie pocztą.",
+     "uk": "Ви отримаєте письмову вимогу поштою.",
+     "note": "{{wezwanie}} — офіційний лист: що донести і до якого числа"
+    }
+   ]
+  },
+  {
+   "title": "Коли буде готово, отримання",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Jak długo to trwa?",
+     "uk": "Скільки це триває?",
+     "tatoeba": 6313128,
+     "audio": "t/960541.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "To nie potrwa długo.",
+     "uk": "Це не триватиме довго.",
+     "tatoeba": 612305,
+     "audio": "t/945671.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy dostanę decyzję?",
+     "uk": "Коли я отримаю рішення?",
+     "note": "{{decyzja}} — офіційне рішення установи"
+    },
+    {
+     "who": "them",
+     "pl": "Dostanie pan SMS, kiedy dokument będzie gotowy.",
+     "uk": "Ви отримаєте SMS, коли документ буде готовий."
+    },
+    {
+     "who": "me",
+     "pl": "Jak mogę sprawdzić status sprawy?",
+     "uk": "Як я можу перевірити стан справи?"
+    },
+    {
+     "who": "me",
+     "pl": "Przyszedłem odebrać dokument.",
+     "uk": "Я прийшов забрати документ.",
+     "note": "жінка скаже {{przyszłam}}; {{odbiór}} — отримання"
+    },
+    {
+     "who": "me",
+     "pl": "Przyszedłem odebrać kartę pobytu.",
+     "uk": "Я прийшов забрати посвідку на проживання.",
+     "note": "жінка скаже {{przyszłam}}"
+    },
+    {
+     "who": "them",
+     "pl": "Dokument trzeba odebrać osobiście.",
+     "uk": "Документ треба забрати особисто."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę sprawdzić, czy dane są poprawne.",
+     "uk": "Перевірте, будь ласка, чи дані правильні.",
+     "note": "{{dane}} — дані, лише множина"
+    },
+    {
+     "who": "me",
+     "pl": "Tu jest błąd w nazwisku.",
+     "uk": "Тут помилка в прізвищі."
+    },
+    {
+     "who": "them",
+     "pl": "Gotowe.",
+     "uk": "Готово.",
+     "tatoeba": 8766050,
+     "audio": "t/970241.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Не розумію: прошу простіше",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Jestem z Ukrainy. Słabo mówię po polsku.",
+     "uk": "Я з України. Погано розмовляю польською."
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, nie rozumiem. Proszę powiedzieć to prościej.",
+     "uk": "Перепрошую, я не розумію. Скажіть це, будь ласка, простіше."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mówić wolniej.",
+     "uk": "Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "me",
+     "pl": "Mógłby to Pan powtórzyć?",
+     "uk": "Чи не могли б ви це повторити?",
+     "note": "до жінки: {{Mogłaby to pani powtórzyć?}}",
+     "tatoeba": 3148186,
+     "audio": "t/946146.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jest wiele słów, których nie rozumiem.",
+     "uk": "Є багато слів, яких я не розумію.",
+     "tatoeba": 590802,
+     "audio": "t/1005299.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mi to zapisać na kartce.",
+     "uk": "Запишіть мені це, будь ласка, на папірці."
+    },
+    {
+     "who": "me",
+     "pl": "Co mam zrobić?",
+     "uk": "Що мені зробити?",
+     "tatoeba": 1290580,
+     "audio": "t/945878.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy dobrze rozumiem: mam przyjść jutro z paszportem?",
+     "uk": "Чи правильно я розумію: мені прийти завтра з паспортом?",
+     "note": "найкращий спосіб перевірити себе — повторити почуте своїми словами"
+    },
+    {
+     "who": "me",
+     "pl": "Można to powiedzieć inaczej?",
+     "uk": "Чи можна сказати це інакше?",
+     "tatoeba": 351396,
+     "audio": "t/1005189.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Подання заяви у віконці",
+   "lines": [
+    {
+     "who": "Petent",
+     "pl": "Dzień dobry. Przyszedłem w sprawie numeru PESEL.",
+     "uk": "Добрий день. Я прийшов у справі номера PESEL."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Dzień dobry. Poproszę paszport.",
+     "uk": "Добрий день. Прошу паспорт."
+    },
+    {
+     "who": "Petent",
+     "pl": "Proszę.",
+     "uk": "Прошу."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Proszę wypełnić ten wniosek drukowanymi literami.",
+     "uk": "Заповніть, будь ласка, цю заяву друкованими літерами."
+    },
+    {
+     "who": "Petent",
+     "pl": "Przepraszam, nie wiem, co tu wpisać.",
+     "uk": "Перепрошую, я не знаю, що тут написати."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Tutaj imię i nazwisko, tutaj datę urodzenia, a tutaj adres.",
+     "uk": "Тут ім’я та прізвище, тут дату народження, а тут адресу."
+    },
+    {
+     "who": "Petent",
+     "pl": "Dziękuję. Czy to wystarczy?",
+     "uk": "Дякую. Цього достатньо?"
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Tak. Proszę podpisać tutaj. Data i czytelny podpis.",
+     "uk": "Так. Підпишіть, будь ласка, тут. Дата і розбірливий підпис."
+    },
+    {
+     "who": "Petent",
+     "pl": "Proszę. Poproszę potwierdzenie złożenia wniosku.",
+     "uk": "Прошу. Прошу підтвердження подання заяви."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Proszę, to jest potwierdzenie. Proszę sprawdzić, czy dane są poprawne.",
+     "uk": "Прошу, це підтвердження. Перевірте, будь ласка, чи дані правильні."
+    },
+    {
+     "who": "Petent",
+     "pl": "Wszystko się zgadza. Dziękuję, do widzenia.",
+     "uk": "Усе правильно. Дякую, до побачення."
+    }
+   ]
+  },
+  {
+   "title": "Бракує документа",
+   "lines": [
+    {
+     "who": "Urzędnik",
+     "pl": "Wniosek jest niekompletny. Brakuje jednego dokumentu.",
+     "uk": "Заява неповна. Бракує одного документа."
+    },
+    {
+     "who": "Petent",
+     "pl": "Czego dokładnie brakuje?",
+     "uk": "Чого саме бракує?"
+    },
+    {
+     "who": "Urzędnik",
+     "pl": "Brakuje umowy najmu. A ten dokument musi być przetłumaczony na polski.",
+     "uk": "Бракує договору оренди. А цей документ має бути перекладений польською."
+    },
+    {
+     "who": "Petent",
+     "pl": "Czy potrzebne jest tłumaczenie przysięgłe?",
+     "uk": "Чи потрібен присяжний переклад?"
+    },
+    {
+     "who": "Urzędnik",
+     "pl": "Tak, musi to zrobić tłumacz przysięgły.",
+     "uk": "Так, це має зробити присяжний перекладач."
+    },
+    {
+     "who": "Petent",
+     "pl": "Przepraszam, nie rozumiem. Proszę powiedzieć to prościej.",
+     "uk": "Перепрошую, я не розумію. Скажіть це, будь ласка, простіше."
+    },
+    {
+     "who": "Urzędnik",
+     "pl": "Tłumacz przysięgły to tłumacz z pieczątką. Zwykłe tłumaczenie nie wystarczy.",
+     "uk": "Присяжний перекладач — це перекладач із печаткою. Звичайного перекладу не досить."
+    },
+    {
+     "who": "Petent",
+     "pl": "Już rozumiem. Do kiedy mam to przynieść?",
+     "uk": "Тепер розумію. До якого числа я маю це принести?"
+    },
+    {
+     "who": "Urzędnik",
+     "pl": "Termin będzie w wezwaniu. Dostanie pan wezwanie pocztą.",
+     "uk": "Строк буде у вимозі. Ви отримаєте письмову вимогу поштою."
+    },
+    {
+     "who": "Petent",
+     "pl": "Czy dobrze rozumiem: mam przynieść umowę najmu i tłumaczenie?",
+     "uk": "Чи правильно я розумію: мені принести договір оренди і переклад?"
+    },
+    {
+     "who": "Urzędnik",
+     "pl": "Tak, dokładnie.",
+     "uk": "Так, саме так."
+    },
+    {
+     "who": "Petent",
+     "pl": "Dziękuję. Proszę mi to zapisać na kartce.",
+     "uk": "Дякую. Запишіть мені це, будь ласка, на папірці."
+    }
+   ]
+  },
+  {
+   "title": "Запис на візит телефоном",
+   "lines": [
+    {
+     "who": "Urzędniczka",
+     "pl": "Urząd miasta, słucham.",
+     "uk": "Міська управа, слухаю."
+    },
+    {
+     "who": "Petent",
+     "pl": "Dzień dobry. Chciałbym umówić wizytę.",
+     "uk": "Добрий день. Я хотів би записатися на візит."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "W jakiej sprawie?",
+     "uk": "У якій справі?"
+    },
+    {
+     "who": "Petent",
+     "pl": "Chciałbym się zameldować.",
+     "uk": "Я хотів би зареєструвати місце проживання."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Najbliższy wolny termin jest w czwartek o dziesiątej. Pasuje panu?",
+     "uk": "Найближча вільна дата — у четвер о десятій. Вам підходить?"
+    },
+    {
+     "who": "Petent",
+     "pl": "Czy jest wcześniejszy termin?",
+     "uk": "Чи є ближча дата?"
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Niestety nie.",
+     "uk": "На жаль, ні."
+    },
+    {
+     "who": "Petent",
+     "pl": "Dobrze, czwartek o dziesiątej. Jakie dokumenty są potrzebne?",
+     "uk": "Добре, четвер о десятій. Які документи потрібні?"
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Lista dokumentów jest na naszej stronie internetowej. Na jakie nazwisko?",
+     "uk": "Перелік документів є на нашому сайті. На яке прізвище?"
+    },
+    {
+     "who": "Petent",
+     "pl": "Melnyk. Mogę przeliterować: M, E, L, N, Y, K.",
+     "uk": "Мельник. Можу продиктувати по літерах: M, E, L, N, Y, K."
+    },
+    {
+     "who": "Urzędniczka",
+     "pl": "Dziękuję. Zapraszamy w czwartek.",
+     "uk": "Дякую. Запрошуємо в четвер."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "urząd",
+   "uk": "установа, управління",
+   "note": "ч.р.; в установі — {{w urzędzie}}"
+  },
+  {
+   "pl": "urzędnik",
+   "uk": "службовець",
+   "note": "жінка — {{urzędniczka}}"
+  },
+  {
+   "pl": "sprawa",
+   "uk": "справа"
+  },
+  {
+   "pl": "biletomat",
+   "uk": "автомат із талончиками"
+  },
+  {
+   "pl": "numerek",
+   "uk": "талончик (номер у черзі)",
+   "note": "ч.р."
+  },
+  {
+   "pl": "kolejka",
+   "uk": "черга"
+  },
+  {
+   "pl": "okienko",
+   "uk": "віконце",
+   "note": "с.р."
+  },
+  {
+   "pl": "stanowisko",
+   "uk": "стійка, робоче місце",
+   "note": "с.р."
+  },
+  {
+   "pl": "wizyta",
+   "uk": "візит",
+   "note": "записатися — {{umówić wizytę}}"
+  },
+  {
+   "pl": "termin",
+   "uk": "дата візиту; строк",
+   "note": "в установі майже завжди означає дату візиту або строк, а не «слово-термін»"
+  },
+  {
+   "pl": "wniosek",
+   "uk": "заява",
+   "note": "ч.р.; множина {{wnioski}}"
+  },
+  {
+   "pl": "formularz",
+   "uk": "бланк, формуляр",
+   "note": "ч.р."
+  },
+  {
+   "pl": "załącznik",
+   "uk": "додаток (до заяви)",
+   "note": "ч.р."
+  },
+  {
+   "pl": "podpis",
+   "uk": "підпис"
+  },
+  {
+   "pl": "pieczątka",
+   "uk": "печатка, штамп"
+  },
+  {
+   "pl": "opłata skarbowa",
+   "uk": "гербовий збір"
+  },
+  {
+   "pl": "potwierdzenie",
+   "uk": "підтвердження",
+   "note": "с.р."
+  },
+  {
+   "pl": "decyzja",
+   "uk": "рішення (установи)"
+  },
+  {
+   "pl": "wezwanie",
+   "uk": "письмова вимога (донести документи, з’явитися)",
+   "note": "с.р."
+  },
+  {
+   "pl": "pismo",
+   "uk": "офіційний лист",
+   "note": "с.р."
+  },
+  {
+   "pl": "zaświadczenie",
+   "uk": "довідка",
+   "note": "с.р."
+  },
+  {
+   "pl": "odbiór",
+   "uk": "отримання",
+   "note": "забрати — {{odebrać}}"
+  },
+  {
+   "pl": "oryginał",
+   "uk": "оригінал"
+  },
+  {
+   "pl": "kopia",
+   "uk": "копія",
+   "note": "розмовно {{ksero}}"
+  },
+  {
+   "pl": "tłumaczenie przysięgłe",
+   "uk": "присяжний переклад",
+   "note": "{{tłumacz}} — перекладач"
+  },
+  {
+   "pl": "ważny",
+   "uk": "чинний, дійсний (про документ)",
+   "note": "хибний друг: також «важливий»"
+  },
+  {
+   "pl": "zameldowanie",
+   "uk": "реєстрація місця проживання",
+   "note": "с.р."
+  },
+  {
+   "pl": "karta pobytu",
+   "uk": "посвідка на проживання"
+  },
+  {
+   "pl": "urząd wojewódzki",
+   "uk": "воєводське управління",
+   "note": "тут {{legalizacja pobytu}}"
+  },
+  {
+   "pl": "urząd skarbowy",
+   "uk": "податкова інспекція",
+   "note": "тут {{PIT}}"
+  },
+  {
+   "pl": "profil zaufany",
+   "uk": "довірений профіль (електронний підпис)"
+  },
+  {
+   "pl": "mObywatel",
+   "uk": "державний застосунок із документами та послугами"
+  },
+  {
+   "pl": "prawo jazdy",
+   "uk": "водійське посвідчення",
+   "note": "с.р."
+  },
+  {
+   "pl": "nazwisko",
+   "uk": "прізвище",
+   "note": "хибний друг: ім’я — {{imię}}"
+  },
+  {
+   "pl": "data urodzenia",
+   "uk": "дата народження"
+  }
+ ]
+}

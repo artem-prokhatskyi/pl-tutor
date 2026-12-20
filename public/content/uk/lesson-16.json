@@ -1,0 +1,708 @@
+{
+ "title": "Нарешті в Кракові!",
+ "intro": "Останній урок курсу — це день у Кракові: оглядаєш Старе місто, купуєш сувеніри, замовляєш обід у ресторані, береш фрукти на ринку, квитки на трамвай і записуєшся на мовний курс. Тут повторюються відмінки після прийменників і дієслів, порівняння, минулий час і вид дієслова, а новим є складений майбутній час. Усе це щоденні ситуації в Польщі: запитати ціну, замовити страву, попросити рахунок, прочитати розклад, заповнити анкету.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Оглядаємо Старе місто",
+   "sum": [
+    "Я можу зрозуміти опис міста: {{znajduje się}} — розташований, {{można zobaczyć}} — можна побачити, {{warto zobaczyć}} — варто побачити.",
+    "Я можу порівняти: {{stary}} — {{starszy}} — {{najstarszy}}; {{duży}} — {{większy}} — {{największy}}; {{jeden z najpiękniejszych}} + родовий множини.",
+    "Я знаю, що прикметник узгоджується з іменником: {{zamek królewski}}, {{zabytkowa brama}}, {{zabytkowe kamienice}}.",
+    "Я знаю різницю: {{zabytek}} — пам’ятка архітектури, {{pamiątka}} — сувенір, {{pomnik}} — пам’ятник, {{rynek}} — головна площа міста."
+   ]
+  },
+  "2": {
+   "title": "Купуємо сувеніри",
+   "sum": [
+    "Я можу спитати ціну: {{Ile kosztuje ten pierścionek?}} {{Ile kosztują te kolczyki?}} {{Jaka jest cena?}}",
+    "Я можу купити й заплатити: {{Poproszę ten pierścionek.}} {{Weźmiemy te duże.}} {{Ile płacę?}} {{Czy mogę zapłacić kartą?}} {{Poproszę paragon.}}",
+    "Я можу розповісти історію в минулому часі: {{on był}}, {{ona była}}, {{oni byli}} (чоловіки), {{one były}} (жінки, речі).",
+    "Я знаю, як назвати суму: 1 {{złoty}}; 2, 3, 4 {{złote}}; 5 і більше {{złotych}}.",
+    "Я знаю різницю: {{słyszeć}} + знахідний, але {{słuchać}} + родовий: {{słucham muzyki}}."
+   ]
+  },
+  "3": {
+   "title": "Сьогодні обідаємо «У Вежинка»",
+   "sum": [
+    "Я можу попросити столик, меню й пораду: {{Poproszę stolik dla dwóch osób.}} {{Czy mogę prosić menu?}} {{Co pan poleca?}} / {{Co pani poleca?}}",
+    "Я можу замовити: {{Poproszę rosół z makaronem i pierogi z mięsem.}} {{Do picia poproszę wodę.}}",
+    "Я можу заплатити: {{Poproszę rachunek.}} {{Czy mogę zapłacić kartą?}} {{Reszty nie trzeba.}} — решти не треба.",
+    "Я знаю, що після {{poproszę}} стоїть знахідний, а після заперечення — родовий: {{Nie jem mięsa.}} {{Nie lubię wołowiny.}}",
+    "Я знаю, що «з чим?» — це {{z}} + орудний: {{z ryżem}}, {{z kiełbasą}}, {{z ziemniakami}}, {{z sosem grzybowym}}."
+   ]
+  },
+  "5": {
+   "title": "Станція 2 — I ♥ Нова Гута",
+   "sum": [
+    "Я можу купити на ринку: {{Poproszę kilogram truskawek}}, {{pół kilograma winogron}}, {{cztery jabłka}}; {{Czy są banany?}} — {{Nie ma bananów.}}",
+    "Я можу прочитати тариф і розклад: {{bilet normalny}}, {{bilet ulgowy}}, {{jednoprzejazdowy}}, {{przystanek}}, {{dzień powszedni}}; час — {{o piętnastej trzydzieści cztery}}.",
+    "Я можу розповісти про своє життя, вибираючи вид: {{studiowałam}}, {{pracowałam}} (тривало) — {{poznałam}}, {{przeprowadziłam się}}, {{zdecydowałam}} (сталося).",
+    "Я знаю, що після кількості й заперечення стоїть родовий множини: {{jabłek}}, {{gruszek}}, {{truskawek}}, {{bananów}}, {{pomidorów}}.",
+    "Я знаю слова: {{owoce}} — фрукти, {{warzywa}} — овочі, {{deko}} — 10 грамів."
+   ]
+  },
+  "6": {
+   "title": "Станція 3 — Антек навчатиметься в Ягеллонському університеті!",
+   "sum": [
+    "Я можу розповісти про плани: {{będę mieszkać}} = {{będę mieszkał}} / {{będę mieszkała}}.",
+    "Я можу заповнити анкету: {{nazwisko}}, {{imię}}, {{płeć}}, {{data i miejsce urodzenia}}, {{obywatelstwo}}, {{adres}}, {{podpis}}.",
+    "Я можу зрозуміти слова про навчання: {{studia}}, {{zajęcia}}, {{wykład}}, {{zdać egzamin}}, {{akademik}}, {{zapisać się na kurs}}.",
+    "Я знаю, що доконані дієслова виражають майбутнє без {{będę}}: {{pojadę}}, {{napiszę}}, {{zobaczymy}}.",
+    "Я знаю, що з {{musieć}}, {{móc}}, {{chcieć}} зазвичай уживають форму на -ł: {{będę musiał}}, {{będę mogła}}."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Юлія й Антек читають уривок путівника по Кракову. Доповни текст.",
+   "help": "Майже всі слова в рамці — прикметники; вибирай за родом, числом і відмінком сусіднього іменника:\n• ч.р. -y / -i, ж.р. -a, множина -e: {{stary dom}}, {{stara ulica}}, {{stare domy}};\n• після {{jest}} — орудний: {{Gdańsk jest pięknym miastem}};\n• після {{wiele}} і {{jeden z}} — родовий множини на -ych / -ich: {{wiele ciekawych muzeów}}, {{jeden z największych parków}};\n• після {{zobaczyć}} — знахідний: {{zobaczyć starą bramę}}.\nСтупені порівняння прикметників: {{stary}} → {{starszy}} → {{najstarszy}}; {{piękny}} → {{piękniejszy}} → {{najpiękniejszy}}; неправильні: {{duży}} → {{większy}}, {{mały}} → {{mniejszy}}, {{dobry}} → {{lepszy}}.\nХибні друзі: {{zabytek}} — пам’ятка архітектури, {{pamiątka}} — сувенір, {{pomnik}} — пам’ятник, {{rynek}} — головна площа міста, {{kamienica}} — старий міський будинок на кілька поверхів, {{dworzec}} — вокзал (палац — {{pałac}})."
+  },
+  "1/c-1-2": {
+   "title": "2. Послухай текст і добери підписи до об’єктів.",
+   "help": "Слухай слова, що описують розташування, — вони ті самі, що в путівнику з вправи 1: {{w centrum}} — у центрі, {{przy wschodnim rogu}} — біля східного кута, {{pomiędzy kościołem a Sukiennicami}} — між костелом і Сукенницями, {{po drugiej stronie}} — з іншого боку, {{obok}} — поруч, {{dookoła}} — довкола, {{niedaleko}} — неподалік.\n{{kościół}} — костел, католицька церква; {{smok}} — дракон; {{wieża}} — вежа; {{brama}} — брама.\nУ назві {{pomnik Mickiewicza}} польська вживає родовий («пам’ятник кого?»), а українська — давальний («кому?»).\nВимова: {{kościół}} — {{ó}} = [у], {{ś}} і {{ci}} м’які, {{ł}} = [ў]: [кошьчюў]; {{wieża}} [вєжа]; {{Sukiennice}} [сукєнніце]."
+  },
+  "2/c-1-3": {
+   "title": "3. Юлія й Емілія купують сувеніри та подарунки для знайомих із Нью-Йорка. Послухай діалог і напиши, скільки коштують ці речі.",
+   "help": "Вписати треба лише суму, яку платять за все разом: число, пробіл і {{zł}}.\nЯк запитати ціну:\n• {{Ile kosztuje ten pierścionek?}} — про одну річ; {{Ile kosztują te kolczyki?}} — про кілька;\n• {{Jaka jest cena?}} — яка ціна? {{Ile płacę?}} — скільки з мене?\nЗлотий після числа: 1 {{złoty}}; 2, 3, 4 (і 22, 23, 24…) {{złote}}; 5–21 (і 25–31…) {{złotych}}: {{trzy złote}}, {{trzydzieści pięć złotych}}, {{sto dwadzieścia siedem złotych}}. Так само {{grosz}} — {{grosze}} — {{groszy}}.\nСлова: {{pamiątka}} — сувенір, {{prezent}} — подарунок, {{kolczyki}} — сережки, {{pierścionek}} — каблучка, {{bursztyn}} — бурштин, {{drewniany}} — дерев’яний, {{srebrny}} — срібний, {{kieliszek}} — чарка або келих на ніжці, {{szt.}} = {{sztuka}} — штука.\nВимова числівників: {{pięćdziesiąt}} (50) [пєньджєшьонт], {{sześćdziesiąt}} (60) [шежьджєшьонт] — {{ć}} перед {{dz}} не вимовляється окремо."
+  },
+  "2/c-1-4": {
+   "title": "4. Послухай ще раз і впиши пропущені слова.",
+   "help": "Це готовий сценарій покупки. Репліки покупця, які варто знати напам’ять:\n• {{Ile kosztuje…?}} / {{Ile kosztują…?}} — скільки коштує / коштують?\n• {{Poproszę ten pierścionek.}} — дайте, будь ласка, цю каблучку ({{poproszę}} + знахідний — найввічливіший спосіб щось узяти);\n• {{Weźmiemy te duże.}} — візьмемо ці великі; {{To wszystko.}} — це все; {{Ile płacę?}} — скільки з мене?\n• {{Czy mogę zapłacić kartą?}} — можна карткою? {{Gotówką.}} — готівкою.\nВказівні слова: {{ten}} (ч.р.), {{ta}} (ж.р.), {{to}} (с.р.), {{te}} (множина речей): {{ten pierścionek}}, {{te korale}}; перепитати — {{Który?}} / {{Które?}}\nГраматика пропусків: знахідний істоти = родовий: {{tego kota}}; {{dla}} + родовий: {{dla mamy}}, {{dla mnie}}; ціна — {{za}} + знахідний: {{za 13 złotych}}.\nХибні друзі: {{szklanka}} — склянка, а {{kieliszek}} — чарка чи келих; {{ciekawy}} — і «цікавий», і «допитливий» ({{Nie bądź taka ciekawa}} — не будь такою допитливою)."
+  },
+  "2/c-1-5": {
+   "title": "5. Прочитай текст розмови Людвіка й Касі та впиши форми минулого часу.",
+   "help": "Минулий час утворюється, як в українській, від основи інфінітива + {{ł}}, але форма залежить від роду й числа підмета:\n• він: -ł ({{czytał}}), вона: -ła ({{czytała}}), воно: -ło ({{dziecko czytało}});\n• вони-чоловіки (чоловічо-особова форма): -li ({{żołnierze czekali}}); жінки, речі, тварини: -ły ({{kobiety czekały}}, {{domy stały}}).\nСпершу знайди підмет — він може стояти після дієслова.\nНеправильна форма: {{zacząć}} → {{zaczął}} [зачоў], але {{zaczęła}}, {{zaczęli}} — {{ą}} буває лише в чоловічому роді однини.\n{{się zabił}} — наклав на себе руки: {{się}} пишеться окремо й тут стоїть перед дієсловом.\nСлова: {{wiek}} — століття (і вік), {{zazdrość}} — заздрість, {{walka}} — бій, {{trębacz}} — сурмач, {{hejnał}} — мелодія-сигнал, яку щогодини грають із вежі Маріацького костелу."
+  },
+  "2/c-1-6": {
+   "title": "6. Послухай і перевір.",
+   "help": "Слухай і звіряй свої форми з попередньої вправи.\nКорисна дрібниця з цього тексту: {{słyszeć}} (чути) вимагає знахідного — {{słyszeć hejnał}}, а {{słuchać}} (слухати) — родового: {{słuchać hejnału}}, {{słuchać muzyki}}, {{słuchać radia}}. В українській обидва дієслова мають знахідний, тому тут легко помилитися.\nВимова: {{ę}}, {{ą}} перед b, p звучать як [ем], [ом]: {{trębacz}} [трембач], {{trąbce}} [тромпце]; {{hejnał}} [хейнаў]; {{wieży}} [вєжи]."
+  },
+  "3/c-1-7": {
+   "title": "7. Прочитай діалоги й познач правильні форми.",
+   "help": "Форму визначає слово перед пропуском:\n• {{do}} + родовий: {{do kawiarni}}; {{w}} + місцевий: {{w Warszawie}};\n• {{mam ochotę na}}, {{zamówię}}, {{wezmę}}, {{poproszę}} + знахідний: {{herbatę}}, {{sok}}; істота — як родовий: {{indyka}};\n• заперечення → родовий, обов’язково: {{lubię ser}} — {{nie lubię sera}};\n• {{z}} («із чим?») + орудний: {{z cukrem}}, {{ze śmietaną}};\n• {{być}} + орудний: {{jestem wegetarianinem}};\n• посуд і кількість + родовий: {{szklanka wody}}, {{filiżanka czarnej kawy}}; 2–4 + називний множини, від 5 — родовий.\nСтрави: {{pierogi ruskie}} — вареники з картоплею й сиром, {{gołąbki}} — голубці, {{żurek}} — кислий суп на заквасці, {{surówka}} — салат із сирих овочів, {{kluski śląskie}} — картопляні галушки, {{wołowina}} — яловичина.\n{{krakowskim targiem}} — «зійдемося посередині»."
+  },
+  "5/c-2-1": {
+   "title": "1. Послухай діалог і доповни пропущену інформацію.",
+   "help": "Вписуй слово в тій формі, якої вимагає речення:\n• {{studiować}} + знахідний: {{studiować medycynę}};\n• {{być}} + орудний: {{była dobrą lekarką}};\n• {{to}} + називний: {{Wawel to zamek}};\n• {{bilet na}} + знахідний: {{bilet na autobus}}.\nХибні друзі: {{owoce}} — фрукти (овочі — {{warzywa}}); {{dzielnica}} — район міста; {{sztuka}} — мистецтво; {{koleżanka}} — подруга, приятелька. Номер трамвая впиши цифрами."
+  },
+  "5/c-2-2": {
+   "title": "2. Напиши, які це фрукти.",
+   "help": "Пиши назви у множині, як на цінниках на ринку. Як утворити множину:\n• ж.р. на {{-ka}} → {{-ki}} ({{śliwka}} → {{śliwki}}), на {{-a}} → {{-y}} ({{malina}} → {{maliny}}), після м’яких і {{cz}}, {{sz}} → {{-e}} ({{wiśnia}} → {{wiśnie}});\n• ч.р. → {{-y}} ({{arbuz}} → {{arbuzy}}), після {{k}} → {{-i}} ({{burak}} → {{buraki}}); слова на {{-ek}} гублять {{e}}: {{-ki}};\n• с.р. → {{-a}} ({{jajko}} → {{jajka}}).\nСеред малюнків є не лише фрукти ({{owoce}}), а й овочі ({{warzywa}}). «Виноград» польською — слово в множині на {{-a}}.\nХибний друг: {{owoce}} — фрукти, а не овочі.\nВимова: {{jabłko}} [япко] — b оглушується, а {{ł}} між приголосними не чути; {{ó}} = [у]."
+  },
+  "5/c-2-3": {
+   "title": "3. Мама з Емількою купують фрукти на критому ринку «Гала Тарґова». Доповни діалог. Пам’ятай про граматику!",
+   "help": "Одне слово стоїть тут у різних відмінках — дивись, що перед пропуском:\n• {{poproszę}}, {{chcę}}, {{czy są…?}} → називний або знахідний множини: {{Poproszę dwie cytryny.}} {{Czy są pomidory?}}\n• кількість ({{kilogram}}, {{pół kilograma}}, {{dwadzieścia deko}}) → родовий множини: {{kilogram pomidorów}}, {{pół kilograma cytryn}};\n• {{nie ma}} і заперечення → родовий: {{nie ma pomidorów}}, {{nie lubię cytryn}}.\nРодовий множини: чоловічий рід — -ów; жіночий і середній — без закінчення, часто зі вставним e ({{bułka}} → {{bułek}}).\n{{deko}} = 10 грамів: {{dwadzieścia deko}} — 200 г; {{Co jeszcze?}} — що ще? {{To wszystko, dziękuję.}}; {{Nie mam drobnych.}} — не маю дрібних."
+  },
+  "5/c-2-4": {
+   "title": "4. Прочитай інформацію й познач правильні відповіді.",
+   "help": "Тут два документи: тариф ({{ceny biletów}}) і розклад на зупинці.\nТариф: {{bilet jednoprzejazdowy}} — на одну поїздку; {{czasowy}} — на певний час ({{20-minutowy}}, {{60-minutowy}}, {{24-godzinny}}, {{48-godzinny}} — на дві доби, {{7-dniowy}}); {{normalny}} — повний, {{ulgowy}} — пільговий (учні, студенти). Квиток треба {{skasować}} — прокомпостувати в трамваї.\nРозклад: угорі назва зупинки ({{przystanek}}) і номер лінії, {{trasa}} — маршрут від однієї кінцевої до другої. {{Dzień powszedni}} — будній день, {{soboty}} — суботи, {{święta}} — неділі та свята. Ліворуч година, праворуч хвилини: знайди рядок 15 і першу хвилину після 20.\nОфіційний час — порядковий числівник жіночого роду: {{o piętnastej trzydzieści cztery}} — о 15:34. Не сплутай {{piąta}} (5-та) і {{piętnasta}} (15-та), {{trzydzieści cztery}} (34) і {{czterdzieści trzy}} (43)."
+  },
+  "5/c-2-5": {
+   "title": "5. Анка розповідає про студентські часи й про те, що робила після закінчення навчання. Доповни дієслова.",
+   "help": "Знову вид дієслова, тепер у жіночих формах: -łam (я), -łyśmy (ми, жінки).\n• Одна подія в певний момент → доконаний. Сигнали: {{pierwszy raz}}, {{tego dnia}}, {{od razu}}, {{wtedy}}: {{Wtedy kupiłam bilet.}}\n• Тривалий період або звичка → недоконаний. Сигнали: {{zawsze}}, {{często}}, {{przez pięć lat}}: {{Często kupowałam tam chleb.}}\nПеревір українською — вид збігається: «зустрілися» чи «зустрічалися»?\nПари, які треба запам’ятати: {{iść}} → {{pójść}} ({{poszłam}}, {{poszłyśmy}}); {{ubierać}} → {{ubrać}}; {{mijać}} → {{minąć}}; {{przeprowadzać się}} → {{przeprowadzić się}} — переїжджати / переїхати.\nДата — у родовому: {{pierwszego października 1987 roku}}. {{granatowy}} — темно-синій (не гранатовий), {{sukienka}} — сукня, {{mąż}} — чоловік у шлюбі, {{studia}} — навчання у виші (множина), {{wiersz}} — вірш."
+  },
+  "5/c-2-6": {
+   "title": "6. Анка показує дітям альбом про Нову Гуту. Добери фотографії до описів.",
+   "help": "У кожному описі є слово-підказка для фото: {{wejście do huty}} — вхід на комбінат, {{pomnik}} — пам’ятник, {{zalew}} — водосховище, {{dworek}} — садиба, {{plac}} — площа.\nБезособові звороти, типові для описів та оголошень: {{produkuje się stal}} — виробляють сталь; {{można pospacerować}} — можна погуляти; {{można tu było kąpać się}} — тут можна було купатися; {{nie ma pomnika}} — пам’ятника немає ({{nie ma}} + родовий).\nХибні друзі: {{obraz}} — картина; {{obecnie}} — нині, тепер; {{sławny}} — славетний; {{huta}} — металургійний завод; {{plac zabaw}} — дитячий майданчик ({{zabawa}} — гра, розвага). {{PRL}} — Польська Народна Республіка (до 1989 року).\n{{60 lat temu}} — 60 років тому: {{temu}} стоїть після числа, як українське «тому»."
+  },
+  "6/c-3-1": {
+   "title": "1. Послухай діалог і виріши, які речення правдиві, а які хибні.",
+   "help": "Спочатку прочитай твердження, потім слухай. Слова, на які варто звернути увагу:\n• {{studiować}} — навчатися у виші або вивчати щось як фах ({{studiować medycynę}}); {{uczyć się}} + родовий — вчити: {{uczyć się polskiego}}, {{uczyć się języka}};\n• {{studia}} — навчання в університеті (завжди множина; не «студія»);\n• {{zapisać się na kurs}} — записатися на курс ({{na}} + знахідний);\n• {{zadowolony z}} + родовий — задоволений чимось: {{zadowolona z decyzji}};\n• {{nie musi}} — не мусить, не зобов’язаний.\nХибний друг: {{włoski}} — італійський ({{Włochy}} — Італія)."
+  },
+  "6/c-3-2": {
+   "title": "2. Послухай розмову про курси польської мови й заповни анкету.",
+   "help": "Таку анкету ({{formularz}}) заповнюють у банку, поліклініці, в установі ({{urząd}}). Поля:\n• {{nazwisko}} — прізвище (хибний друг: це не «назва» і не «прізвисько»); {{imię}} — ім’я; у польських бланках прізвище зазвичай стоїть першим;\n• {{płeć}} — стать: {{mężczyzna}} — чоловік, {{kobieta}} — жінка (у бланках часто {{M}} / {{K}});\n• {{data i miejsce urodzenia}} — дата й місце народження; дату читають у родовому: {{3 maja 2001}} = {{trzeciego maja}};\n• {{obywatelstwo}} — громадянство; пишуть прикметник середнього роду: {{ukraińskie}}, {{polskie}};\n• {{adres do korespondencji}} — адреса для листування; {{adres zamieszkania}} — адреса проживання; {{podpis}} — підпис.\nЗнадобиться ще: {{numer PESEL}} — особистий ідентифікаційний номер, {{numer telefonu}}, {{kod pocztowy}} — поштовий індекс. Символ @ польською — {{małpa}} (дослівно «мавпа»), крапка — {{kropka}}."
+  },
+  "6/c-3-3": {
+   "title": "3. Послухай ще раз і виріши, яка відповідь правильна.",
+   "help": "Слова про навчання й житло, які знадобляться й поза курсом:\n• {{zajęcia}} — заняття (лише множина), {{wykład}} — лекція (хибний друг: не «виклад»), {{lekcja}} — урок;\n• {{zdać egzamin}} — скласти іспит (доконаний вид = успішно), {{zdawać egzamin}} — складати іспит (результат ще невідомий);\n• {{wynająć mieszkanie}} — винайняти квартиру; {{akademik}} — студентський гуртожиток (хибний друг: не академік-науковець);\n• {{kurs roczny}} — річний, {{semestralny}} — семестровий, {{wakacyjny}} — літній.\nПрийменники: {{z}} + родовий — «звідки»: {{z Polski}}, {{z całego świata}}; {{u}} + родовий — «у когось»: {{u koleżanki mamy}}; {{w}} + місцевий — «де»: {{w akademiku}}, {{w Centrum}}; {{podczas}} + родовий — «під час»: {{podczas studiów}}."
+  },
+  "6/c-3-4": {
+   "title": "4. Прочитай текст розмови й впиши форми майбутнього часу.",
+   "help": "Майбутній час недоконаних дієслів — складений: {{będę}}, {{będziesz}}, {{będzie}}, {{będziemy}}, {{będziecie}}, {{będą}} + друге дієслово, яке має дві рівноправні форми:\n• інфінітив, як українське «буду писати»: {{będę mieszkać}}, {{będziemy rozmawiać}};\n• форма минулого часу 3-ї особи (в українській такого немає): {{będę pisał}} (чоловік), {{będę pisała}} (жінка), {{będziemy pisali}} / {{będziemy pisały}}.\nЗ {{musieć}}, {{móc}}, {{chcieć}} зазвичай уживають другу: {{będę musiał}}, {{będziesz mógł}}.\nДоконані дієслова {{będę}} не потребують — їхня проста форма вже означає майбутнє: {{pojadę}} — поїду, {{zobaczymy}} — побачимо, {{napiszę}} — напишу. Поєднати {{będę}} з доконаним інфінітивом — помилка.\nКерування: {{tęsknić za}} + орудний: {{będę tęsknić za tobą}} — сумуватиму за тобою. {{impreza}} — вечірка, {{pokój}} — кімната (і «мир»), {{dziadkowie}} — дідусь і бабуся разом."
+  },
+  "6/c-3-5": {
+   "title": "5. Емілька згадує канікули в Польщі. Послухай запис і натисни на карті місця, про які чуєш.",
+   "help": "Натискай місця в тому порядку, у якому Емілька їх називає. У розповіді назви можуть стояти у відмінках і звучати інакше, ніж написано на карті:\n• {{w}} + місцевий: {{w Warszawie}}, {{w Krakowie}}, {{w Gdańsku}}, {{w Poznaniu}}, {{w Toruniu}}, {{we Wrocławiu}}, {{w Łodzi}}, {{w Opolu}}, {{w Sanoku}}, {{w Białymstoku}}, {{w Zielonej Górze}};\n• назви-множини: {{w Kielcach}}, {{w Katowicach}}, {{w Międzyzdrojach}}; регіон озер — {{na Mazurach}}.\nВимова: {{Łódź}} [ўучь], {{Wrocław}} [вроцўаф], {{Gdańsk}} [ґданьск], {{Toruń}} [торунь], {{Białystok}} [бяўисток], {{Międzyzdroje}} [мєндзиздроє], {{Zielona Góra}} [жєльона ґура]."
+  },
+  "6/c-3-6": {
+   "title": "6. Послухай ще раз і познач, яка була погода.",
+   "help": "Повторення погоди з уроку 15, тепер у минулому часі. Слухай, що було в кожному місці, і перетягни відповідне слово:\n• {{padał deszcz}} — ішов дощ; {{świeciło słońce}}, {{było słonecznie}} — було сонячно; {{wiał wiatr}}, {{było wietrznie}} — було вітряно;\n• {{było pochmurno}} — було хмарно; {{była mgła}} — був туман; {{była burza}} — була гроза.\nРід дієслова залежить від іменника: {{deszcz padał}} (ч.р.), {{mgła była}} (ж.р.), {{słońce świeciło}} (с.р.); із прислівником — завжди середній рід: {{było zimno}}, {{było pochmurno}}."
+  }
+ },
+ "tr": {
+  "To chyba jest Brama Floriańska.": "Це, мабуть, Флоріанська брама.",
+  "Tak. A to Barbakan. Zobacz – to jest wszystko opisane.": "Так. А це Барбакан. Дивись — тут усе описано.",
+  "Kraków jest bardzo": "Краків — дуже",
+  "i bardzo pięknym miastem. Jest tutaj wiele atrakcji": "і дуже гарне місто. Тут багато атракцій",
+  "i zabytków.": "і пам’яток.",
+  "Kiedyś mieszkał tu król, który miał na imię Krak – to dlatego miasto nazywa się Kraków. Zamek": "Колись тут жив король на ім’я Крак — саме тому місто називається Краків. Замок",
+  "znajduje się na wzgórzu nad Wisłą. Turyści mogą tu zobaczyć komnaty": "розташований на пагорбі над Віслою. Туристи можуть тут побачити покої",
+  "oraz katedrę, w której znajdują się": "а також собор, у якому містяться",
+  "groby królów": "гробниці королів",
+  "oraz ważnych dla historii Polski postaci. Jan Paweł II napisał o Wawelu „Tam bije": "та важливих для історії Польщі постатей. Іван Павло II написав про Вавель: «Там б’ється",
+  "serce Polski i moje serce tam bije”. Z zamkiem na Wawelu związana jest także bardzo": "серце Польщі, і моє серце там б’ється». Із замком на Вавелі пов’язана також дуже",
+  "o smoku wawelskim. Każdy turysta na pewno będzie chciał zobaczyć krakowski rynek. To jeden z najstarszych,": "про вавельського дракона. Кожен турист напевно захоче побачити краківську площу Ринок. Це одна з найстаріших,",
+  "największych i": "найбільших і",
+  "placów w Europie. W centrum znajduje się długi prostokątny budynek – Sukiennice.": "площ у Європі. У центрі стоїть довга прямокутна будівля — Сукенниці.",
+  "Można tu kupić pamiątki oraz": "Тут можна купити сувеніри, а також",
+  "i regionalne produkty polskie. Przy wschodnim rogu rynku znajduje się": "й регіональні польські вироби. Біля східного кута площі стоїть",
+  "Kościół Mariacki z dwiema wieżami. Pomiędzy kościołem a Sukiennicami stoi pomnik Adama Mickiewicza.": "Маріацький костел із двома вежами. Між костелом і Сукенницями стоїть пам’ятник Адамові Міцкевичу.",
+  "Po drugiej stronie rynku, obok Wieży Ratuszowej, można zobaczyć ogromną": "З іншого боку площі, поруч із Ратушною вежею, можна побачити величезну",
+  "nazywaną od nazwiska jej": "яку називають за прізвищем її",
+  "autora „głową Mitoraja”. Warto także zobaczyć": "автора «головою Міторая». Варто також побачити",
+  "Kościół św. Wojciecha położony w południowej": "костел Святого Войцеха, розташований у південній",
+  "części rynku, a dookoła placu znajdują się": "частині площі, а довкола площі стоять",
+  "kamienice. Niedaleko dworca PKP znajduje się": "кам’яниці. Неподалік від залізничного вокзалу розташована",
+  "okrągły budynek Barbakanu oraz": "кругла будівля Барбакану та",
+  "Brama Floriańska, która prowadzi do centrum miasta.": "Флоріанська брама, яка веде до центру міста.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "pochodzić, wzgórze, komnata, grób, postać, prostokątny, rzeźba, dookoła, okrągły, bić (serce bije), wieża, pamiątka": "походити, пагорб, покій (зала в замку), могила, постать, прямокутний, скульптура, довкола, круглий, битися (серце б’ється), вежа, сувенір",
+  "Mama uczy": "Мама вчить",
+  "stary - starszy - najstarszy": "старий — старіший — найстаріший",
+  "duży - większy - największy": "великий — більший — найбільший",
+  "piękny - piękniejszy - najpiękniejszy": "гарний — гарніший — найгарніший",
+  "kościół Mariacki": "Маріацький костел",
+  "pomnik Mickiewicza": "пам’ятник Міцкевичу",
+  "wieża ratuszowa": "ратушна вежа",
+  "kościół św. Wojciecha": "костел Святого Войцеха",
+  "smok wawelski": "вавельський дракон",
+  "głowa Mitoraja": "«голова Міторая» (скульптура)",
+  "Brama Floriańska": "Флоріанська брама",
+  "drewniane szachy-małe 35 zł": "дерев’яні шахи — малі, 35 зл",
+  "drewniane szachy-duże 60 zł": "дерев’яні шахи — великі, 60 зл",
+  "figurka smoka wawelskiego 13 zł": "фігурка вавельського дракона, 13 зл",
+  "kolczyki z bursztynem 127 zł": "сережки з бурштином, 127 зл",
+  "kryształowe kieliszki 1 szt. 10 zł": "кришталеві келишки, 1 шт. — 10 зл",
+  "kryształowe kieliszki 6 szt. 50 zł": "кришталеві келишки, 6 шт. — 50 зл",
+  "srebrny pierścionek 37 zł": "срібна каблучка, 37 зл",
+  "Julia i Emilia płacą za zakupy:": "Юлія й Емілія платять за покупки:",
+  ": To nie są szklanki. To kieliszki. Bardzo piękne – kryształowe.": ": Це не склянки. Це келишки. Дуже гарні — кришталеві.",
+  ": To prawda. A jaka jest": ": Це правда. А яка в них",
+  ": 10 złotych za jeden albo 50 zł za 6 sztuk.": ": 10 злотих за один або 50 зл за 6 штук.",
+  ": A to – jak to się nazywa po polsku?": ": А це — як це називається польською?",
+  ": To są szachy. Lubisz grać w szachy?": ": Це шахи. Любиш грати в шахи?",
+  ": Nie gram dobrze, ale mój": ": Я граю не дуже добре, але мій",
+  "jest mistrzem szachów.": "— шаховий майстер.",
+  ": To na pewno chciałby taki prezent. Te małe sprzedam za 35 złotych, te duże 60 złotych.": ": Тоді він напевно хотів би такий подарунок. Ці малі продам за 35 злотих, ці великі — за 60 злотих.",
+  ": To weźmiemy te duże. Dziadek będzie zadowolony. A ile kosztują te": ": Тоді візьмемо ці великі. Дідусь буде задоволений. А скільки коштують ці",
+  ": Te z bursztynem.": ": Оці, з бурштином.",
+  ": 127 zł. To": ": 127 зл. Це",
+  "i bursztyn.": "і бурштин.",
+  ": Bardzo ładne. Poproszę.": ": Дуже гарні. Дайте, будь ласка.",
+  ": A dla kogo te kolczyki?": ": А для кого ці сережки?",
+  ": Nie bądź taka ciekawa. To moja": ": Не будь такою допитливою. Це моя",
+  ": To jeszcze jakiś pierścionek dla mnie. Mały, ale też z bursztynem.": ": Тоді ще якусь каблучку для мене. Маленьку, але теж із бурштином.",
+  ": Może ten?": ": Може, цю?",
+  ": Ten jest bardzo ładny. Ile kosztuje?": ": Ця дуже гарна. Скільки коштує?",
+  ": Julia, a może kupisz jakiś prezent dla swojej młodszej": ": Юліє, а може, купиш якийсь подарунок для своєї молодшої",
+  ": No dobrze – to poproszę jeszcze ten pierścionek,": ": Ну гаразд — тоді дайте ще, будь ласка, цю каблучку,",
+  ": I tego": ": І цього",
+  "wawelskiego za 13 zł.": "вавельського за 13 зл.",
+  ": Ile płacę?": ": Скільки з мене?",
+  "kryształowe, mistrz": "кришталеві, майстер",
+  "Słyszysz? Ktoś gra na trąbce.": "Чуєш? Хтось грає на трубі.",
+  "To hejnał. Zobacz, tam na wieży kościoła Mariackiego jest mężczyzna, który gra na trąbce.": "Це гейнал. Дивись, там, на вежі Маріацького костелу, є чоловік, який грає на трубі.",
+  "Czy to jakaś krakowska tradycja?": "Це якась краківська традиція?",
+  "Tak. To tradycja związana z pewną legendą.": "Так. Це традиція, пов’язана з однією легендою.",
+  "O smoku wawelskim?": "Про вавельського дракона?",
+  "Nie, nie. Posłuchaj! Ta melodia ma bardzo długą historię. Kiedyś": "Ні, ні. Послухай! Ця мелодія має дуже довгу історію. Колись",
+  "(być) to znak, żeby otworzyć lub zamknąć bramy miasta.": "(бути) це знак, щоб відчинити або зачинити міські брами.",
+  "Mówisz o Bramie Floriańskiej?": "Ти про Флоріанську браму?",
+  "Tak. Ale słuchaj dalej. W trzynastym wieku polskie miasta i wsie często": "Так. Але слухай далі. У тринадцятому столітті на польські міста й села часто",
+  "(atakować) Tatarzy. Pewnego dnia, bardzo wcześnie rano, kiedy całe miasto spokojnie": "(нападати) татари. Одного дня, дуже рано-вранці, коли все місто спокійно",
+  "(spać) Tatarzy zbliżali się do Krakowa. Trębacz to": "(спати), татари наближалися до Кракова. Сурмач це",
+  "(zobaczyć) i": "(побачити) і",
+  "(zacząć) grać na trąbce, żeby obudzić mieszkańców Krakowa i kiedy Tatarzy weszli do miasta, mieszkańcy Krakowa": "(почати) грати на трубі, щоб розбудити мешканців Кракова, і коли татари увійшли до міста, мешканці Кракова",
+  "(być) już gotowi do walki. W czasie walki trębacz cały czas": "(бути) вже готові до бою. Під час бою сурмач увесь час",
+  "(grać). W pewnym momencie jeden z Tatarów": "(грати). У якусь мить один із татар",
+  "(zabić) trębacza. Teraz możemy słyszeć hejnał co godzinę, ale nigdy melodia nie jest skończona.": "(вбити) сурмача. Тепер ми можемо чути гейнал щогодини, але мелодія ніколи не буває закінчена.",
+  "To ciekawe. Podoba mi się ta tradycja. Czy ta wieża jest najwyższa w Krakowie?": "Цікаво. Мені подобається ця традиція. А ця вежа найвища в Кракові?",
+  "Chyba tak, ale to już inna legenda. Te dwie wieże": "Мабуть, так, але це вже інша легенда. Ці дві вежі",
+  "(budować) dwaj bracia. Młodszy brat": "(будувати) двоє братів. Молодший брат",
+  "(budować) północną wieżę, a starszy południową. Starszy brat": "(будувати) північну вежу, а старший — південну. Старший брат",
+  "(pracować) bardzo szybko i młodszy z zazdrości go": "(працювати) дуже швидко, і молодший із заздрощів його",
+  "(zabić). Zobacz, w Sukiennicach jest nóż, którym to": "(вбити). Дивись, у Сукенницях є ніж, яким він це",
+  "(zrobić). O tutaj!": "(зробити). Ось тут!",
+  "Oczywiście. A potem młodszy brat zbudował swoją wieżę – to właśnie ta wyższa. Ale nie": "Авжеж. А потім молодший брат збудував свою вежу — це якраз ота вища. Але він не",
+  "(być) już nigdy spokojny i w końcu": "(бути) вже ніколи спокійний і врешті",
+  "(skoczyć) z tej wieży i się": "(стрибнути) з цієї вежі й",
+  "Historia tragiczna, ale wieża piękna.": "Історія трагічна, але вежа гарна.",
+  "zabić, zabić się, zazdrość, skoczyć, zbliżać się, budować, wiek, walka": "вбити, накласти на себе руки, заздрість, стрибнути, наближатися, будувати, століття, бій",
+  "(zabić) trębacza. Teraz możemy słuchać hejnału co godzinę, ale nigdy melodia nie jest skończona.": "(вбити) сурмача. Тепер ми можемо слухати гейнал щогодини, але мелодія ніколи не буває закінчена.",
+  "Zapraszam Was na obiad do": "Запрошую вас на обід до",
+  "„U Wierzynka”. To bardzo stara i bardzo dobra restauracja.": "«У Вежинка». Це дуже старий і дуже добрий ресторан.",
+  "Czytałam, że to jest najstarsza restauracja w": "Я читала, що це найстаріший ресторан у",
+  ", a może nawet w": ", а може, навіть у",
+  "Co to znaczy najstarsza?": "Що означає «найстаріший»?",
+  "Super stara, stara numer 1.": "Суперстарий, старий номер один.",
+  "Najstarsza i najlepsza czyli super dobra – bardzo, bardzo dobra :)": "Найстаріший і найкращий, тобто супердобрий — дуже-дуже добрий :)",
+  "I bardzo droga.": "І дуже дорогий.",
+  "Wiem, wiem… ale to specjalna okazja. Po pierwsze: to nasz ostatni tydzień w": "Знаю, знаю… але це особлива нагода. По-перше, це наш останній тиждень у",
+  "a po drugie: Antek zostaje i zobaczymy się dopiero w": ", а по-друге, Антек залишається, і побачимося ми аж у",
+  "Masz rację. Idziemy!": "Маєш рацію. Ходімо!",
+  "Co zamawiamy? Może barszcz?": "Що замовляємо? Може, борщ?",
+  "Wiesz, że nie lubię": "Ти ж знаєш, що я не люблю",
+  ". Mam ochotę na": ". Мені хочеться",
+  "albo na": "або",
+  "zupy pomidorowej": "томатний суп",
+  "zupa pomidorowa": "томатний суп",
+  "zupę pomidorową": "томатний суп",
+  "To może": "Тоді, може,",
+  "Ja jednak zamówię": "А я все-таки замовлю",
+  "barszcz czerwony": "червоний борщ",
+  "barszczu czerwonego": "червоний борщ",
+  "barszczu czerwonym": "червоний борщ",
+  ". Możemy też zapytać": ". Можемо також запитати",
+  ", co proponuje.": ", що він радить.",
+  "Dobrze. A co na drugie danie?": "Добре. А що на друге?",
+  "Ja dzisiaj jem": "Я сьогодні їм",
+  "lekką sałatką": "легкий салат",
+  "lekkiej sałatki": "легкий салат",
+  "lekka sałatka": "легкий салат",
+  "Ja dzisiaj będę": "Я сьогодні буду",
+  "tradycyjnym Polakiem": "традиційний поляк",
+  "tradycyjny Polak": "традиційний поляк",
+  "tradycyjnym Polaku": "традиційний поляк",
+  ", więc dla mnie żurek z": ", тому мені журек із",
+  "i mięso, najlepiej wołowina z": "і м’ясо, найкраще яловичина з",
+  ". Antek – dla ciebie to samo?": ". Антеку, тобі те саме?",
+  "Nie. Wiesz, że nie lubię": "Ні. Ти ж знаєш, що я не люблю",
+  ". Tak naprawdę to chciałbym zjeść": ". Насправді я хотів би з’їсти",
+  "lub z": "або з",
+  "Ale tu chyba nie sprzedają": "Але тут, мабуть, не продають",
+  ". „U Wierzynka” to ekskluzywna restauracja.": ". «У Вежинка» — це ексклюзивний ресторан.",
+  "Nieprawda. W menu są pierogi ruskie i pierogi z": "Неправда. У меню є «руські» вареники (з картоплею й сиром) і вареники з",
+  ". To coś dla mnie.": ". Це якраз для мене.",
+  "A co dla was dziewczyny?": "А що вам, дівчата?",
+  "sosu grzybowego": "грибний соус",
+  "sosem grzybowym": "грибний соус",
+  "sosami grzybowymi": "грибний соус",
+  "To ja chcę": "Тоді я хочу",
+  ", kluski śląskie, bigos, pierogi ruskie i": ", сілезькі клюски, бігос, «руські» вареники і",
+  ", a do tego wszystkiego": ", а до всього цього",
+  "Dobrze. Ale będziesz musiała to wszystko zjeść.": "Добре. Але тобі доведеться все це з’їсти.",
+  "Żartowałam. Poproszę tylko gołąbki z": "Я пожартувала. Мені, будь ласка, тільки голубці з",
+  "sos pomidorowy": "томатний соус",
+  "sosem pomidorowym": "томатний соус",
+  "sosu pomidorowego": "томатний соус",
+  "I dwa": "І два",
+  "dobre wino": "добре вино",
+  "dobrych win": "добре вино",
+  "dobrego wina": "добре вино",
+  ". A na deser pójdziemy na Kazimierz – to stara dzielnica żydowska. Bardzo ciekawe miejsce.": ". А на десерт підемо на Казімеж — це старий єврейський район. Дуже цікаве місце.",
+  "Może trzy! Albo nie – kufel": "Може, три! Або ні — кухоль",
+  "zimne piwo": "холодне пиво",
+  "zimnym piwem": "холодне пиво",
+  "zimnego piwa": "холодне пиво",
+  "dla mnie. Mam już 19 lat.": "для мене. Мені вже 19 років.",
+  "Ale mieszkasz w Ameryce i musisz mieć 21.": "Але ти живеш в Америці, і тобі має бути 21.",
+  "A krakowskim targiem – minimum 20.": "А зійдемося посередині, по-краківськи, — мінімум 20.",
+  "0. Koleżanka mamy ma na imię": "0. Мамину подругу звати",
+  ". 1. Mama studiowała": ". 1. Мама вивчала",
+  ". 2. Anka była świetną": ". 2. Анка була чудовою",
+  ". 3. Nowa Huta to": ". 3. Нова Гута — це",
+  "Krakowa. 4. Ludwik kupi bilety na": "Кракова. 4. Людвік купить квитки на",
+  ". 5. Kate i Emilka kupią": ". 5. Кейт і Емілька куплять",
+  ". 6. Do Nowej Huty jedzie tramwaj nr": ". 6. До Нової Гути їде трамвай №",
+  "Dzień dobry! Poproszę cztery": "Добрий день! Дайте, будь ласка, чотири",
+  "Proszę bardzo. Co jeszcze?": "Прошу. Що ще?",
+  "Może kilogram": "Може, кілограм",
+  "Może być dwadzieścia deko więcej?": "Можна на двадцять дека (200 г) більше?",
+  "Tak. Oczywiście. Czy są": "Так. Звісно. А є",
+  "Niestety, nie ma już": "На жаль, уже немає",
+  ". Skończyły się.": ". Закінчилися.",
+  "To poproszę jeszcze te": "Тоді дайте ще, будь ласка, оці",
+  "Mamo. Wiesz, ze nie lubię": "Мамо, ти ж знаєш, що я не люблю",
+  "Ale tata lubi. Ja też.": "Але тато любить. Я теж.",
+  "Dobrze. To jeszcze pół kilograma": "Добре. Тоді ще пів кілограма",
+  ". Ile płacę?": ". Скільки з мене?",
+  "21 złotych i 15 groszy.": "21 злотий і 15 грошів.",
+  "To może 20 złotych. Niestety nie mam drobnych.": "То, може, 20 злотих? На жаль, не маю дрібних.",
+  "Dobrze. Krakowskim targiem płaci pani 21 złotych.": "Добре. Зійдемося посередині — з вас 21 злотий.",
+  "Kiedy robimy zakupy na targu, to możemy negocjować cenę czyli możemy się targować. W Krakowie jest to dość popularne.": "Коли ми робимо покупки на ринку, можна домовлятися про ціну, тобто торгуватися. У Кракові це досить поширено.",
+  "Ludwik kupuje bilety na tramwaj dla całej rodziny. Jest czwartek, godzina 15.20.": "Людвік купує квитки на трамвай для всієї родини. Четвер, 15:20.",
+  "0. Ludwik kupuje": "0. Людвік купує",
+  "trzy bilety normalne i 2 ulgowe": "три повні квитки і 2 пільгові",
+  "dwa bilety normalne i 3 ulgowe": "два повні квитки і 3 пільгові",
+  "5 biletów normalnych": "5 повних квитків",
+  "1. Bilet normalny na jeden przejazd kosztuje": "1. Повний квиток на одну поїздку коштує",
+  "3 złote 80 groszy": "3 злоті 80 грошів",
+  "1 złoty 90 groszy": "1 злотий 90 грошів",
+  "7 złotych 20 groszy": "7 злотих 20 грошів",
+  "2. Bilet ulgowy na dwa dni kosztuje": "2. Пільговий квиток на два дні коштує",
+  "3. Przystanek tramwajowy nazywa się": "3. Трамвайна зупинка називається",
+  "Borek Fałęcki": "Борек-Фаленцький",
+  "Hala Targowa": "Гала Тарґова («Критий ринок»)",
+  "4. Następny tramwaj jest o godzinie": "4. Наступний трамвай о",
+  "piątej trzydzieści cztery": "п’ятій тридцять чотири",
+  "piętnastej czterdzieści trzy": "п’ятнадцятій сорок три",
+  "piętnastej trzydzieści cztery": "п’ятнадцятій тридцять чотири",
+  "Z waszą mamą pierwszy raz": "З вашою мамою ми вперше",
+  "spotykałyśmy się": "зустрічалися",
+  "spotkałyśmy się": "зустрілися",
+  "już dawno temu. To było dokładnie 1 października 1987 roku przed muzeum Uniwersytetu Jagiellońskiego – Collegium Maius. Tego dnia": "уже дуже давно. Це було точно 1 жовтня 1987 року перед музеєм Ягеллонського університету — Колегіум Маюс. Того дня я",
+  "swoją ulubioną sukienkę – granatową w białe paski. Wasza mama miała dokładnie taką samą, więc od razu się": "свою улюблену сукню — темно-синю в білу смужку. Ваша мама мала точнісінько таку саму, тож ми одразу одна одну",
+  ". Pamiętam, że": ". Пам’ятаю, що ми",
+  "wtedy na kawę do \"Vis-à-Vis\" na Rynku. Potem wszystko": "тоді на каву до «Vis-à-Vis» на Ринку. Потім усе",
+  "już razem. Razem": "вже разом. Разом",
+  "uczyłyśmy się": "вчилися",
+  "nauczyłyśmy się": "навчилися",
+  "do egzaminów,": "до іспитів,",
+  "obrazy i": "картини й",
+  "wiersze Wisławy Szymborskiej. Ale pięć lat szybko": "вірші Віслави Шимборської. Але п’ять років швидко",
+  ". Potem wasza mama": ". Потім ваша мама",
+  ", a ja": ", а я",
+  ", że zacznę studia doktoranckie. Wtedy też": ", що піду в аспірантуру. Тоді ж я",
+  "przeprowadzałam się": "переїжджала",
+  "przeprowadziłam się": "переїхала",
+  "tutaj - do Nowej Huty, bo": "сюди — до Нової Гути, бо",
+  "doktorat o architekturze socrealistycznej. Od razu": "дисертацію про соцреалістичну архітектуру. Я одразу",
+  "kochałam się": "була закохана",
+  "zakochałam się": "закохалася",
+  "w tym miejscu. Tutaj też": "в це місце. Тут я також",
+  "mojego męża. I nie tylko architektura jest tu interesująca. Nowa Huta ma także bardzo ciekawą historię. Potem pokażę wam album. Podoba wam się tutaj?": "свого чоловіка. І цікава тут не лише архітектура. Нова Гута має також дуже цікаву історію. Потім покажу вам альбом. Вам тут подобається?",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "1. Te duże budynki to wejście do huty – kiedyś była to Huta imienia Lenina, potem Huta imienia Sędzimira. Huta to miejsce, gdzie produkuje się stal. To największa fabryka zbudowana w czasach PRL-u. W 1970 roku pracowało tu prawie 40 tysięcy osób. Obecnie jest to druga największa huta w Polsce.": "1. Ці великі будівлі — вхід до металургійного комбінату: колись це був комбінат імені Леніна, потім — імені Сендзімира. «Гута» — це місце, де виробляють сталь. Це найбільша фабрика, збудована за часів ПНР. У 1970 році тут працювало майже 40 тисяч осіб. Нині це другий за величиною металургійний комбінат у Польщі.",
+  "2. A to pomnik Włodzimierza Lenina. Kiedyś stał w centrum Nowej Huty, ale zawsze były na niego ataki. Raz nawet wybuchła tu bomba. Teraz oczywiście już tego pomnika nie ma – jest puste miejsce i rosną tu kwiaty.": "2. А це пам’ятник Володимирові Леніну. Колись він стояв у центрі Нової Гути, але на нього постійно були напади. Одного разу тут навіть вибухнула бомба. Тепер, звісно, цього пам’ятника вже немає — там порожнє місце, і ростуть квіти.",
+  "3. W Nowej Hucie jest też miejsce, gdzie można pospacerować nad wodą. To Zalew Nowohucki. Kiedyś można tu było kąpać się, pływać kajakiem albo rowerem wodnym. Teraz są tam jeszcze boiska do siatkówki, koszykówki, place zabaw dla dzieci i park.": "3. У Новій Гуті є також місце, де можна погуляти біля води. Це Новогутське водосховище. Колись тут можна було купатися, плавати на байдарці або водному велосипеді. Тепер там ще є майданчики для волейболу й баскетболу, дитячі майданчики та парк.",
+  "4. Niedaleko od Zalewu Nowohuckiego jest piękny dworek. To dom Jana Matejki – sławnego polskiego malarza. Jan Matejko mieszkał tu od 1876 roku, aż do śmierci. To w tym dworku namalował wiele obrazów. Teraz jest tu muzeum.": "4. Неподалік від Новогутського водосховища є гарна садиба. Це будинок Яна Матейка — славетного польського художника. Ян Матейко жив тут від 1876 року аж до смерті. Саме в цій садибі він намалював багато картин. Тепер тут музей.",
+  "5. To zdjęcie Placu Centralnego. To serce Nowej Huty. Są tu charakterystyczne budynki z arkadami zbudowane ok. 60 lat temu (budynki te mają elementy stylu renesansowego i barokowego), piękne lampy uliczne, aleje spacerowe i dużo kwiatów.": "5. Це фото Центральної площі. Це серце Нової Гути. Тут є характерні будівлі з аркадами, зведені приблизно 60 років тому (ці будівлі мають елементи ренесансного й барокового стилів), гарні вуличні ліхтарі, алеї для прогулянок і багато квітів.",
+  "stal, wybuchnąć, bomba, obraz, arkady, obecnie, rosnąć, zalew": "сталь, вибухнути, бомба, картина, аркади, нині, рости, водосховище",
+  "Muszę Wam coś powiedzieć ...": "Я мушу вам дещо сказати…",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "UJ (czytamy: U JOT) – Uniwersytet Jagielloński": "UJ (читаємо: «у йот») — Ягеллонський університет",
+  "0. Antek chce już wrócić do USA, żeby zacząć studia.": "0. Антек хоче вже повернутися до США, щоб почати навчання.",
+  "1. Antek chce studiować w Krakowie.": "1. Антек хоче навчатися в Кракові.",
+  "2. Kate jest zadowolona z decyzji syna.": "2. Кейт задоволена рішенням сина.",
+  "3. Ludwik proponuje studia medyczne.": "3. Людвік пропонує медичне навчання.",
+  "4. Antek nie musi uczyć się polskiego.": "4. Антекові не треба вчити польську.",
+  "5. Antek chce zapisać się na kurs języka włoskiego.": "5. Антек хоче записатися на курс італійської мови.",
+  "6. Antek chce uczyć się w prywatnej szkole językowej.": "6. Антек хоче вчитися в приватній мовній школі.",
+  "7. Emilka będzie studiować język polski w Krakowie.": "7. Емілька вивчатиме польську мову в Кракові.",
+  "Antek i Kasia są w Centrum Języka i Kultury Polskiej w Świecie Uniwersytetu Jagiellońskiego. Posłuchaj.": "Антек і Кася — у Центрі польської мови та культури у світі Ягеллонського університету. Послухай.",
+  "FORMULARZ ZGŁOSZENIOWY": "ЗАЯВКА (РЕЄСТРАЦІЙНА АНКЕТА)",
+  "Centrum Języka i Kultury Polskiej w Świecie UJ": "Центр польської мови та культури у світі Ягеллонського університету",
+  "3. Data i miejsce urodzenia": "3. Дата й місце народження",
+  "5. Adres do korespondencji": "5. Адреса для листування",
+  "fax ................................... e-mail": "факс ................................... ел. пошта",
+  "A.Rossini": "А. Россіні (підпис)",
+  "[email protected]": "(адреса електронної пошти)",
+  "Stany Zjednoczone": "Сполучені Штати",
+  "0. Antek i Kasia są:": "0. Антек і Кася перебувають:",
+  "a) w Szkole Języka Polskiego": "a) у Школі польської мови",
+  "b) w Centrum Języka i Kultury Polskiej w Świecie UJ": "b) у Центрі польської мови та культури у світі Ягеллонського університету",
+  "c) w Colegium Novum": "c) у Колегіум Новум",
+  "1. Centrum organizuje kursy:": "1. Центр організовує курси:",
+  "a) roczne, semestralne i wakacyjne": "a) річні, семестрові й літні",
+  "b) tylko wakacyjne": "b) тільки літні",
+  "c) tylko roczne i semestralne": "c) тільки річні й семестрові",
+  "2. Antek wybiera kurs:": "2. Антек вибирає курс:",
+  "a) wakacyjny": "a) літній",
+  "b) roczny intensywny": "b) річний інтенсивний",
+  "c) semestralny intensywny": "c) семестровий інтенсивний",
+  "3. W Centrum organizowane są:": "3. У Центрі проводять:",
+  "a) tylko zajęcia z języka polskiego": "a) тільки заняття з польської мови",
+  "b) wykłady z gramatyki": "b) лекції з граматики",
+  "c) lekcje języka polskiego oraz zajęcia z kultury polskiej": "c) уроки польської мови, а також заняття з польської культури",
+  "4. W Centrum uczą się studenci:": "4. У Центрі навчаються студенти:",
+  "a) z Polski": "a) з Польщі",
+  "b) z Europy": "b) з Європи",
+  "c) z całego świata": "c) з усього світу",
+  "5. Podczas studiów w Polsce Antek planuje:": "5. Під час навчання в Польщі Антек планує:",
+  "a) wynająć mieszkanie": "a) винайняти квартиру",
+  "b) mieszkać u koleżanki mamy": "b) жити в маминої подруги",
+  "c) mieszkać w akademiku": "c) жити в гуртожитку",
+  "6. Antek musi:": "6. Антек мусить:",
+  "a) napisać test online": "a) написати онлайн-тест",
+  "b) zdać egzamin z języka polskiego": "b) скласти іспит із польської мови",
+  "c) kupić książki i słownik": "c) купити книжки й словник",
+  "(tęsknić) za tobą.": "(сумувати) за тобою.",
+  "Ja za wami też, ale chyba": "Я за вами теж, але, мабуть,",
+  "(musieć) dużo się uczyć…": "(мусити) багато вчитися…",
+  "Oczywiście. I nie": "Звісно. І не",
+  "(móc) chodzić na imprezy.": "(могти) ходити на вечірки.",
+  "I musisz obiecać, że nie": "І мусиш пообіцяти, що не",
+  "(pić) dużo piwa.": "(пити) багато пива.",
+  "Obiecuję tato.": "Обіцяю, тату.",
+  "(pić) maksymalnie dwa piwa dziennie.": "(пити) щонайбільше два пива на день.",
+  "Oczywiście. Co planujesz, co": "Авжеж. Що плануєш, що",
+  "(robić) w weekendy?": "(робити) на вихідних?",
+  "(zwiedzać) Kraków, pojadę do Zakopanego i": "(оглядати) Краків, поїду до Закопаного й",
+  "(spacerować) po górach,": "(гуляти) горами,",
+  "(odwiedzać) dziadków i": "(відвідувати) дідуся з бабусею і",
+  "(spotykać się) z nowymi kolegami.": "(зустрічатися) з новими друзями.",
+  "I z koleżankami.": "І з подругами.",
+  "I oczywiście": "І, звісно,",
+  "(podróżować) po Europie.": "(подорожувати) Європою.",
+  "A ja": "А я",
+  "(mieszkać) w twoim pokoju. Mogę?": "(жити) у твоїй кімнаті. Можна?",
+  "Nie możesz! Nie zgadzam się! Masz swój pokój!": "Не можна! Я не згоден! У тебе є своя кімната!",
+  "Ty możesz podróżować po Europie, to ja mogę mieszkać w twoim pokoju!": "Ти можеш подорожувати Європою, то я можу жити у твоїй кімнаті!",
+  "Spokojnie. Zobaczymy.": "Спокійно. Побачимо.",
+  "(pisać) do nas maile?": "(писати) нам електронні листи?",
+  "Oczywiście. I": "Звісно. І",
+  "(rozmawiać) przez Internet.": "(розмовляти) через інтернет.",
+  "To dobrze. A": "Це добре. А",
+  "(kupować) mi prezenty w każdym kraju?": "(купувати) мені подарунки в кожній країні?",
+  "Obiecuję. Zawsze": "Обіцяю. Завжди",
+  "(kupować) coś dla ciebie i dla Julii też.": "(купувати) щось для тебе й для Юлії теж.",
+  "No dobrze. To może ja nie": "Ну гаразд. Тоді, може, я не",
+  "(przeprowadzać się) do twojego pokoju.": "(переселятися) до твоєї кімнати.",
+  "Dobrze. Tylko pamiętaj, że musisz napisać test online!": "Добре. Тільки пам’ятай, що мусиш написати онлайн-тест!",
+  "tęsknić, obiecać": "сумувати (за кимось), пообіцяти",
+  "Zielona Góra": "Зелена Гура",
+  "Zielona Góra -": "Зелена Гура —"
+ },
+ "vocab": [
+  {
+   "pl": "formularz",
+   "uk": "бланк, анкета, формуляр",
+   "note": "ч.р.; [форму́лаш]"
+  },
+  {
+   "pl": "data urodzenia",
+   "uk": "дата народження",
+   "note": "[да́та уродзе́ня]"
+  },
+  {
+   "pl": "miejsce urodzenia",
+   "uk": "місце народження",
+   "note": "[мє́йсце уродзе́ня]"
+  },
+  {
+   "pl": "podpis",
+   "uk": "підпис",
+   "note": "[по́тпіс]"
+  },
+  {
+   "pl": "płeć",
+   "uk": "стать",
+   "note": "ж.р.; [пўечь]"
+  },
+  {
+   "pl": "kod pocztowy",
+   "uk": "поштовий індекс",
+   "note": "[кот почто́ви]"
+  },
+  {
+   "pl": "numer PESEL",
+   "uk": "номер PESEL",
+   "note": "особистий ідентифікаційний номер у Польщі; [ну́мер пе́сел]"
+  },
+  {
+   "pl": "adres zamieszkania",
+   "uk": "адреса проживання",
+   "note": "[а́дрес замєшка́ня]"
+  },
+  {
+   "pl": "dane osobowe",
+   "uk": "особисті дані",
+   "note": "лише множина; [да́не особо́ве]"
+  },
+  {
+   "pl": "dowód osobisty",
+   "uk": "посвідчення особи (ID-картка)",
+   "note": "[до́вут особі́сти]"
+  },
+  {
+   "pl": "prawo jazdy",
+   "uk": "водійські права",
+   "note": "с.р., однина; [пра́во я́зди]"
+  },
+  {
+   "pl": "karta pobytu",
+   "uk": "посвідка на проживання",
+   "note": "[ка́рта поби́ту]"
+  },
+  {
+   "pl": "stan cywilny",
+   "uk": "сімейний стан",
+   "note": "у формулярах: {{żonaty}} / {{zamężna}} — одружений / заміжня; [стан циві́лни]"
+  },
+  {
+   "pl": "wypełnić",
+   "uk": "заповнити",
+   "note": "{{wypełnić formularz}}; недок. {{wypełniać}}; [випе́ўнічь]"
+  },
+  {
+   "pl": "podpisać",
+   "uk": "підписати",
+   "note": "{{podpiszę, podpiszesz}}; недок. {{podpisywać}}; [потпі́сачь]"
+  },
+  {
+   "pl": "zapisać się",
+   "uk": "записатися",
+   "note": "{{zapisać się na kurs}}, {{do lekarza}}; [запі́сачь шє]"
+  },
+  {
+   "pl": "tęsknić",
+   "uk": "сумувати (за кимось)",
+   "note": "{{za}} + орудний: {{tęsknię za rodziną}}; [те́нскнічь]"
+  },
+  {
+   "pl": "obiecać",
+   "uk": "пообіцяти",
+   "note": "{{obiecam}}; недок. {{obiecywać}}; [обє́цачь]"
+  },
+  {
+   "pl": "zamknąć",
+   "uk": "зачинити, закрити",
+   "note": "{{zamknę, zamkniesz}}; недок. {{zamykać}}; [за́мкноньчь]"
+  },
+  {
+   "pl": "zacząć",
+   "uk": "почати",
+   "note": "{{zacznę, zaczniesz}}; недок. {{zaczynać}}; [за́чоньчь]"
+  },
+  {
+   "pl": "największy",
+   "uk": "найбільший",
+   "note": "від {{duży}}; [найвє́нкши]"
+  },
+  {
+   "pl": "droższy",
+   "uk": "дорожчий",
+   "note": "від {{drogi}}; [дро́шши]"
+  },
+  {
+   "pl": "gorszy",
+   "uk": "гірший",
+   "note": "від {{zły}}; [ґо́рши]"
+  },
+  {
+   "pl": "najstarszy",
+   "uk": "найстарший, найстаріший",
+   "note": "від {{stary}}; [найста́рши]"
+  },
+  {
+   "pl": "restauracja",
+   "uk": "ресторан",
+   "note": "ж.р.; [рестаўра́ц’я]"
+  },
+  {
+   "pl": "danie",
+   "uk": "страва",
+   "note": "с.р.; {{drugie danie}} — друга страва; [да́нє]"
+  },
+  {
+   "pl": "napiwek",
+   "uk": "чайові",
+   "note": "ч.р., однина; [напі́век]"
+  },
+  {
+   "pl": "kieliszek",
+   "uk": "келих, чарка",
+   "note": "ч.р.; [кєлі́шек]"
+  },
+  {
+   "pl": "szklanka",
+   "uk": "склянка",
+   "note": "[шкла́нка]"
+  },
+  {
+   "pl": "piwo",
+   "uk": "пиво",
+   "note": "[пі́во]"
+  },
+  {
+   "pl": "ryba",
+   "uk": "риба"
+  },
+  {
+   "pl": "pomidor",
+   "uk": "помідор",
+   "note": "[помі́дор]"
+  },
+  {
+   "pl": "ogórek",
+   "uk": "огірок",
+   "note": "[оґу́рек]"
+  },
+  {
+   "pl": "jabłko",
+   "uk": "яблуко",
+   "note": "мн. {{jabłka}}; [я́пко]"
+  },
+  {
+   "pl": "targ",
+   "uk": "базар, ринок",
+   "note": "ч.р.; {{na targu}}; [тарк]"
+  },
+  {
+   "pl": "drobne",
+   "uk": "дрібні гроші, монети",
+   "note": "лише множина; [дро́бне]"
+  },
+  {
+   "pl": "deko",
+   "uk": "10 грамів",
+   "note": "не відмінюється: {{20 deko szynki}} = 200 г; [де́ко]"
+  },
+  {
+   "pl": "dzielnica",
+   "uk": "район (міста)",
+   "note": "[джєлні́ца]"
+  },
+  {
+   "pl": "pamiątka",
+   "uk": "сувенір, пам’ятна річ",
+   "note": "[памьо́нтка]"
+  },
+  {
+   "pl": "kurs",
+   "uk": "курс, курси",
+   "note": "{{kurs języka polskiego}}"
+  },
+  {
+   "pl": "prezent",
+   "uk": "подарунок",
+   "note": "ч.р.; [пре́зент]"
+  },
+  {
+   "pl": "wiek",
+   "uk": "вік; століття",
+   "note": "ч.р.; [вєк]"
+  },
+  {
+   "pl": "Chciałbym zarezerwować stolik.",
+   "uk": "Я хотів би забронювати столик.",
+   "note": "жінка: {{chciałabym}}; [хчя́ўбим зарезерво́вачь сто́лік]"
+  },
+  {
+   "pl": "Poproszę menu.",
+   "uk": "Меню, будь ласка.",
+   "note": "{{menu}} не відмінюється; [попро́ше мені́]"
+  },
+  {
+   "pl": "Co jeszcze?",
+   "uk": "Що ще?",
+   "note": "[цо є́шче]"
+  },
+  {
+   "pl": "na miejscu",
+   "uk": "на місці; тут (їсти в закладі)",
+   "note": "із собою — {{na wynos}}; [на мє́йсцу]"
+  },
+  {
+   "pl": "Zobaczymy.",
+   "uk": "Побачимо.",
+   "note": "[зобачи́ми]"
+  },
+  {
+   "pl": "To coś dla mnie.",
+   "uk": "Це якраз для мене.",
+   "note": "[то цошь дла мнє]"
+  },
+  {
+   "pl": "Czy mogę prosić o rachunek?",
+   "uk": "Можна попросити рахунок?",
+   "note": "[чи мо́ґе про́шічь о раху́нек]"
+  },
+  {
+   "pl": "Proszę tu podpisać.",
+   "uk": "Підпишіть тут, будь ласка.",
+   "note": "[про́ше ту потпі́сачь]"
+  }
+ ]
+}

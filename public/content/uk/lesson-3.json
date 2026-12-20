@@ -1,0 +1,744 @@
+{
+ "title": "Смачне Помор’я!",
+ "intro": "Урок про їжу: назви продуктів, сніданок, обід і вечеря, замовлення в ресторані, рахунок, ціни в злотих і покупки в продуктовому магазині. Граматика — знахідний відмінок однини (що я їм, п’ю, замовляю), орудний після прийменника z і називний відмінок множини. Усе це потрібне щодня: у магазині, на ринку, в кав’ярні та біля каси.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Ранок: час снідати в Сопоті",
+   "sum": [
+    "Я можу назвати основні продукти й сказати, що їм і п’ю: {{Na śniadanie jem kanapkę z serem i piję herbatę z cytryną}}.",
+    "Я знаю, що після {{jem}}, {{piję}}, {{lubię}}, {{poproszę}} стоїть знахідний: ж.р. {{-ę}}, прикметник {{-ą}} ({{zieloną herbatę}}); ч.р. неістот і с.р. — без змін ({{żółty ser}}, {{ciepłe mleko}}).",
+    "Я знаю, що після {{z}} («з чим?») стоїть орудний: {{z masłem}}, {{z szynką}}, {{z ziemniakami}}.",
+    "Я знаю хибних друзів ({{owoce}} — фрукти, {{warzywa}} — овочі, {{pierogi}} — вареники) і можу побажати смачного: {{Smacznego!}}"
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Після полудня: йдемо на обід у Гданську",
+   "sum": [
+    "Я можу замовити в ресторані: {{Poproszę zupę pomidorową}}, {{Dla mnie kotlet z frytkami}}, {{Mam ochotę na pierogi}}, і запитати {{Co pan poleca?}} / {{Co pani poleca?}}",
+    "Я можу попросити рахунок і заплатити: {{Poproszę rachunek}}, {{Płacę kartą}} / {{Płacę gotówką}}. Чайові — {{napiwek}}, зазвичай близько 10%.",
+    "Я можу звернутися до офіціанта через {{pan}} / {{pani}} / {{państwo}}: {{Czy mają państwo wolny stolik?}}",
+    "Я можу назвати десятки до ста: {{dwadzieścia}}, {{trzydzieści}}, {{czterdzieści}}, {{pięćdziesiąt}}… {{sto}}.",
+    "Я знаю, як назвати суму: 1 {{złoty}}; 2–4, 22–24… {{złote}}; 5–21, 25–31… {{złotych}}; так само {{grosz}}, {{grosze}}, {{groszy}}."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Увечері: вечеря в Картузах",
+   "sum": [
+    "Я можу зробити прості покупки ({{Poproszę jabłka, pomidory i ogórki}}) і розповісти, що їм на сніданок, обід і вечерю.",
+    "Я знаю називний множини (усе, крім чоловіків): {{-y}} ({{zupy}}), {{-i}} після {{k}}, {{g}} ({{bułki}}), {{-e}} після м’яких і шиплячих ({{talerze}}), {{-a}} у середньому роді ({{jajka}}); прикметник — на {{-e}}: {{smaczne zupy}}.",
+    "Я знаю, що знахідний множини для речей дорівнює називному: {{kupuję bułki}}, {{jem pierogi}}.",
+    "Я знаю слова {{arbuz}} — кавун, {{melon}} — диня, {{jagody}} — чорниці."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти, що їм, замовити страву, попросити рахунок, зробити покупки й назвати ціну в злотих.",
+    "Я знаю знахідний відмінок однини ({{kawę}}, {{brata}}, {{chleb}}), орудний після {{z}} ({{z mlekiem}}) і називний множини ({{bułki}}, {{jajka}})."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Послухай, повтори й запам’ятай.",
+   "help": "Хибні друзі в цьому списку: {{owoce}} — **фрукти**, а овочі — {{warzywa}}; {{arbuz}} — кавун (гарбуз — {{dynia}}); {{śmietana}} — і сметана, і вершки; {{ciasto}} — і тісто, і пиріг чи тістечко.\n{{ser biały}} — кисломолочний сир, {{ser żółty}} — твердий; {{wędliny}} — м’ясна нарізка (шинка, ковбаси); {{nabiał}} — молочні продукти та яйця; {{drożdżówka}} — солодка здобна булочка, {{pączek}} — пончик.\nРід інший, ніж в українській: {{herbata}}, {{sałata}}, {{pomarańcza}}, {{brzoskwinia}} — жіночий (тому {{piję herbatę}}); {{winogrona}} — множина.\nВимова: {{chleb}} [хлеп], {{bułka}} [бу́ўка], {{pączek}} [по́нчек], {{jabłko}} [я́пко], {{ogórek}} [оґу́рек], {{miód}} [мют], {{brzoskwinia}} [бжоскфі́ня]. {{ł}} = [ў], {{ó}} = [у], {{ch}} = [х], {{g}} = [ґ]; наголос — на передостанньому складі."
+  },
+  "1/c-1-4": {
+   "title": "2. Пікнік на сопотському пірсі.",
+   "help": "Перед тим як вставити слово, глянь на «сусіда» пропуску. Після {{z}} («з чим?») — **орудний** відмінок, як в українській: {{z masłem}}, {{z ogórkiem}}, {{z cytryną}}, {{z mlekiem}}. Після дієслова ({{robię}}, {{chcę}}, {{je}}, {{pijemy}}) — **знахідний**: {{bułkę}}, {{kanapkę}}, {{sałatę}}, {{herbatę}}.\nЗакінчення орудного: ч. і с.р. {{-em}} ({{ser}} → {{serem}}), після {{k}}, {{g}} — {{-iem}} ({{mleko}} → {{mlekiem}}, {{ogórek}} → {{ogórkiem}}); ж.р. {{-ą}} ({{szynka}} → {{szynką}}).\nВимова: кінцеве {{-ą}} — носове [оў] ({{z cytryną}}), кінцеве {{-ę}} — майже звичайне [е] ({{bułkę}}).\n{{Smacznego!}} — «Смачного!»; {{Poproszę cukier}} — ввічливе «цукор, будь ласка»; {{kanapka}} — бутерброд; {{molo}} — пірс."
+  },
+  "1/c-1-4a": {
+   "title": "ГРАМАТИКА",
+   "help": "**Знахідний відмінок однини** ({{biernik}}, питання {{kogo? co?}}) будується майже як в українській:\n• ж.р.: {{-a}} → {{-ę}}, прикметник {{-ą}}: {{ciekawa książka}} → {{czytam ciekawą książkę}} (як укр. «цікаву книжку»: той самий відмінок, інші голосні);\n• ч.р., істоти: як родовий — іменник {{-a}}, прикметник {{-ego}}: {{mam starszego brata}}, {{małego kota}};\n• ч.р., неістоти, і с.р.: як називний — {{jem ciemny chleb}}, {{piję ciepłe mleko}};\n• ж.р. на приголосний не змінюється: {{sól}} → {{kupuję sól}}.\nПастка: у прикметника {{-ą}}, в іменника {{-ę}} — не навпаки: {{smaczną kanapkę}}. Назви тварин як їжа лишаються істотами: {{poproszę kurczaka}}, {{łososia}}; у розмові так само кажуть {{gofra}}, {{banana}}, {{pomidora}}.\nПісля {{z}} — орудний: {{bułka z masłem}}, {{herbata z cytryną}}. У таблиці {{auto}} стоїть серед чоловічого роду помилково: це середній рід ({{nowe auto}})."
+  },
+  "1/c-1-5": {
+   "title": "3. Познач слова, які чуєш. Які це граматичні форми?",
+   "help": "Три варіанти — це три відмінки одного слова; розрізняй їх за кінцівкою на слух: {{kanapka}} [а] — називний, {{kanapkę}} [е] — знахідний, {{kanapką}} [оў] — орудний.\nДля останнього питання подумай, на яке питання відповідає слово після {{oglądam}}, {{piją}}, {{jem}}, {{lubię}}, {{czyta}}, {{zamawiamy}}, {{ma}} — {{kogo? co?}}\nУ реченні 7 {{mąż}} (чоловік) — істота, тому прикметник на {{-ego}}, а в іменнику {{ą}} змінюється на {{ę}}: {{męża}} [ме́нжа]."
+  },
+  "1/c-1-6": {
+   "title": "4. Яка форма правильна?",
+   "help": "Перед пропуском стоїть дієслово ({{je}}, {{piją}}, {{zamawia}}, {{pije}}, {{lubię}}, {{poproszę}}), тому потрібен знахідний відмінок: ж.р. {{-a}} → {{-ę}} ({{pizza}} → {{pizzę}}), середній рід не змінюється ({{piwo}}, {{jajko}}).\nНе плутай із формою після {{z}}: у {{pizzę z szynką}} — що? {{pizzę}} (знахідний), з чим? {{z szynką}} (орудний).\n{{ziemniaki}} — картопля (польською в множині: {{z ziemniakami}}); {{makaron}} — макарони або локшина (польською в однині: {{z makaronem}}); {{mięso}} [м’є́нсо] — м’ясо."
+  },
+  "1/c-1-7": {
+   "title": "5. Яка форма правильна? Які це граматичні форми?",
+   "help": "Тут кожен пропуск стоїть після {{z}} («з чим?») — потрібен орудний відмінок ({{narzędnik}}): ч. і с.р. {{-em}} ({{makaron}} → {{makaronem}}, {{chleb}} → {{chlebem}}), після {{k}}, {{g}} — {{-iem}} ({{jajko}} → {{jajkiem}}); ж.р. {{-ą}} ({{kawa}} → {{kawą}}, {{bułka}} → {{bułką}}).\nМожна спиратися на українську («з хлібом», «з кавою») — відмінок той самий, тільки в жіночому роді {{-ą}} замість «-ою».\nЧергування {{ó}} → {{o}}: {{miód}} [мют] (мед) → {{z miodem}}."
+  },
+  "1/c-1-8": {
+   "title": "6. Тренуємо знахідний відмінок. Напиши правильну форму.",
+   "help": "У дужках слово подано в називному відмінку — постав його у форму, якої вимагає речення. У цій вправі є і знахідний, і орудний:\n• після дієслова ({{jem}}, {{pije}}, {{mam}}, {{proszę}}, {{lubi}}) — знахідний: ж.р. {{-ę}} ({{zupa}} → {{zupę}}), середній рід і прикметник при ньому не змінюються ({{ciepłe mleko}});\n• після {{z}} — орудний: {{sos}} → {{z sosem}}, у множині {{-ami}}: {{ziemniaki}} → {{z ziemniakami}}.\nПиши з польськими літерами {{ę}}, {{ą}}, {{ż}}. {{pierogi}} — це вареники, а не пироги; {{papryka}} — солодкий перець."
+  },
+  "1/c-1-9": {
+   "title": "7. Що це? З’єднай малюнок і назву.",
+   "help": "Рід не такий, як в українській: {{widelec}} (виделка) і {{talerz}} (тарілка), {{talerzyk}} (тарілочка) — чоловічий; {{nóż}} — ніж, {{łyżka}} — ложка, {{kubek}} — горнятко, {{szklanka}} — склянка.\nВимова: {{nóż}} [нуш], {{łyżka}} [ўи́шка], {{talerz}} [та́леш] — дзвінкі {{ż}}, {{rz}} у кінці слова і перед глухим оглушуються.\nУ ресторані знадобиться: {{Poproszę widelec}}, {{Poproszę jeszcze jeden talerzyk}}."
+  },
+  "1/c-1-10": {
+   "title": "8. Що потрібно, коли:",
+   "help": "До кожної ситуації вибери один предмет. {{kubek}} — горнятко, {{szklanka}} — склянка, {{kieliszek}} — келих або чарка, {{talerzyk}} — тарілочка, {{łyżka}} — ложка, {{widelec}} — виделка.\nПісля {{pijemy}}, {{jemy}} стоїть знахідний: {{herbatę}}, {{wodę}}, {{kanapkę}}, {{zupę}}, {{wino}}.\nРозрізняй: {{sałata}} — листовий салат (рослина), {{sałatka}} — салат як страва."
+  },
+  "2/c-2-1": {
+   "title": "1. Хочу бігосу! Послухай і познач, що вони хочуть їсти.",
+   "help": "{{Mam ochotę na}} + знахідний = «мені хочеться, я б з’їв»: {{Mam ochotę na bigos}}, {{na zupę pomidorową}}, {{na lody}}. Так само замовляють через {{Dla mnie…}} («мені…») і {{Ja poproszę…}}\nСтрави: {{bigos}} — тушкована капуста з м’ясом; {{żurek}} — кислий суп на житній заквасці; {{pierogi ruskie}} — вареники з картоплею та сиром («руські» — від Червоної Русі, не «російські»); {{barszcz z uszkami}} — прозорий буряковий борщ із маленькими варениками-«вушками»; {{kotlet schabowy}} — свиняча відбивна в паніруванні; {{naleśniki}} — млинці; {{szarlotka}} — яблучний пиріг; {{sernik}} — сирний пиріг, а не сирник зі сковорідки; {{surówka}} — салат із сирих овочів; {{lody}} — морозиво (тільки в множині)."
+  },
+  "2/c-2-2": {
+   "title": "2. Що їмо? Вибери меню, яке підійде всім.",
+   "help": "Згадай, хто що хотів (діалог на початку станції), і вибери картинку з меню, де є страви для всіх п’ятьох.\nСлова з підказки: {{uszka}} — «вушка», маленькі вареники до борщу; {{surówka}} — салат із сирих овочів; {{kotlet}} у Польщі — зазвичай відбивна ({{kotlet schabowy}}), а січена котлета — {{kotlet mielony}}; {{lody}} — морозиво."
+  },
+  "2/c-2-3": {
+   "title": "3. Доповни діалог у ресторані.",
+   "help": "Це готовий сценарій для ресторану чи кав’ярні:\n• {{Czy mają państwo wolny stolik dla pięciu osób?}} — столик на п’ятьох; на двох — {{dla dwóch osób}};\n• {{Poproszę wodę}} (я) / {{Poprosimy coś do picia}} (ми) — замовлення, після нього знахідний відмінок;\n• {{Co pan poleca?}} / {{Co pani poleca?}} — «Що порадите?»;\n• {{Poprosimy rachunek}} — «Рахунок, будь ласка»; {{Płacę kartą}} / {{gotówką}} — орудний без прийменника, як «карткою, готівкою»;\n• {{Reszta dla pana}} — «решти не треба».\nЗвертання {{pan}}, {{pani}}, {{państwo}} вимагає дієслова в 3-й особі: {{Co pan poleca?}}, {{Płacą państwo kartą?}} — а не форми на «ви».\n{{karta}} — і меню, і банківська картка; {{proszę}} — і «будь ласка», і «прошу, ось»; {{danie}} — страва."
+  },
+  "2/c-2-4": {
+   "title": "4. Де знахідний відмінок? Натисни на форми знахідного відмінка.",
+   "help": "Шукай слова, що відповідають на питання {{kogo? co?}} після дієслів {{mają}}, {{poprosimy}}, {{poproszę}}, {{polecam}}, {{mamy}}.\nУ жіночому роді знахідний видно одразу: {{wodę gazowaną}}, {{zupę pomidorową}}. У чоловічому роді неістот і в множині він збігається з називним: {{rachunek}}, {{żurek}}, {{barszcz czerwony}}, {{dwa barszcze}}, {{smaczne zupy}} — упізнати його можна лише за дієсловом перед ним.\nНе знахідний: після {{Dla mnie…}} назва страви стоїть у називному ({{Dla mnie woda niegazowana}}), а саме слово після {{dla}} — у родовому ({{dla pana}}, {{dla Emilki}})."
+  },
+  "2/c-2-5": {
+   "title": "5. Де орудний відмінок? Натисни на форми орудного відмінка.",
+   "help": "Орудний відмінок ({{narzędnik}}) у діалозі має дві ролі:\n• після {{z}} — «з чим?»: {{z lodem i cytryną}}, {{z frytkami i marchewką}}, {{z serem}}, {{z surówką}};\n• без прийменника — «чим?» платимо: {{kartą}}, {{gotówką}}.\nЗакінчення: однина ч. і с.р. {{-em}}, ж.р. {{-ą}}; множина всіх родів {{-ami}} ({{frytki}} → {{z frytkami}}). Прикметник при такому іменнику теж в орудному: ч. і с.р. {{-ym}} / {{-im}}, ж.р. {{-ą}} — {{z sosem pomidorowym}}."
+  },
+  "2/c-2-6": {
+   "title": "6. Скільки це коштує? Послухай і впиши пропущені ціни.",
+   "help": "Про ціну питають {{Ile to kosztuje?}} або {{Ile płacę?}}, відповідь — число + {{złotych}} / {{złote}}.\nНа слух легко сплутати: {{dziewięć}} (9) і {{dziesięć}} (10); {{-naście}} (11–19) і десятки на {{-dzieścia}}, {{-dzieści}}, {{-dziesiąt}} — наприклад {{piętnaście}} (15) і {{pięćdziesiąt}} (50), {{dwanaście}} (12) і {{dwadzieścia}} (20).\nВідповідь пиши цифрами, одразу з {{zł}}, без пробілу — так, як у першому рядку чека."
+  },
+  "2/c-2-7": {
+   "title": "7. Яке це число? Добери назви до чисел.",
+   "help": "У перших трьох десятків різні закінчення: {{dwadzieścia}} (20), {{trzydzieści}} (30), {{czterdzieści}} (40). Від 50 до 90 — однаково, {{-dziesiąt}}: {{pięćdziesiąt}}, {{sześćdziesiąt}}, {{siedemdziesiąt}}, {{osiemdziesiąt}}, {{dziewięćdziesiąt}}; 100 — {{sto}}.\nТам, де в українській «сорок» і «дев’яносто», польська будує число регулярно: {{czterdzieści}}, {{dziewięćdziesiąt}}.\nВимова: {{pięćdziesiąt}} [пєньджє́шьонт], {{sześćdziesiąt}} [шежьджє́шьонт] — приголосні перед {{dz}} зливаються.\nСкладені числа — як в українській: {{dwadzieścia pięć}} (25), {{czterdzieści dwa}} (42)."
+  },
+  "2/c-2-8": {
+   "title": "8. Антек і Юлія рахують гроші. Натисни на суму, яку чуєш.",
+   "help": "Форма слова залежить від останньої цифри: 2, 3, 4 → {{złote}} ({{czterdzieści dwa złote}}, {{dwadzieścia cztery złote}}); решта → {{złotych}} ({{pięćdziesiąt pięć złotych}}).\nНа слух розрізняй {{czternaście}} (14) і {{czterdzieści}} (40), {{sześć}} (6) і {{sześćdziesiąt}} (60). Числа 12–14 завжди з {{złotych}}: {{czternaście złotych}}."
+  },
+  "2/c-2-9": {
+   "title": "9. Яка форма правильна?",
+   "help": "Правило майже таке саме, як в українській:\n• 1 → {{złoty}}, {{grosz}};\n• 2, 3, 4 і все, що закінчується на 2–4 (22, 33, 54…), крім 12–14 → {{złote}}, {{grosze}};\n• 5–21 і решта (25–31, 35–41…) → {{złotych}}, {{groszy}} (родовий множини).\nЄдина відмінність: **21, 31, 41…** теж ідуть із {{złotych}}, {{groszy}} — {{dwadzieścia jeden złotych}}, хоча українською «двадцять один злотий».\n{{grosz}} — сота частина злотого; «гроші» польською — {{pieniądze}}. На касі суму часто називають коротко, без слів {{złotych}} і {{groszy}}: {{pięć dziewięćdziesiąt dziewięć}} — 5,99 зл."
+  },
+  "2/c-2-10": {
+   "title": "10. А що на десерт? Розташуй частини тексту в правильному порядку.",
+   "help": "Текст розрізано на сім шматків посеред речень. Початок — шматок, що починається з {{Oni bardzo lubią słodycze}}. Далі шукай стики: кінець одного шматка й початок наступного мають утворити словосполучення, наприклад {{ciasto}} + {{czekoladowe}}, {{wszystkie}} + {{słodkie potrawy}}.\nСлова: {{słodycze}} — солодощі; {{lody}} — морозиво (лише множина: {{lody czekoladowe}}); {{gofry}} — вафлі, одна — {{gofr}} ({{chce gofra}}); {{bita śmietana}} — збиті вершки; {{We Włoszech}} — в Італії ({{Włochy}} — Італія); {{woli}} (від {{woleć}}) — «більше любить, воліє»; {{Wszystkim smakuje deser}} — «десерт усім смакує» (кому? — давальний)."
+  },
+  "2/c-2-11": {
+   "title": "11. Визнач, які речення правдиві, а які хибні.",
+   "help": "Перечитай текст із попереднього завдання й перевіряй деталі: хто саме що їсть і де.\nСлова, від яких залежить відповідь: {{zawsze}} — завжди, {{od czasu do czasu}} — час від часу, {{chętnie}} — охоче, {{też}} — теж, {{woli}} — більше любить.\n{{wszyscy}} — «усі» (про людей); {{Prawda}} — правда, {{Fałsz}} — неправда."
+  },
+  "3/c-3-1": {
+   "title": "1. Grzyb, grzyby чи grzybami? Познач слово, яке чуєш.",
+   "help": "Три форми: {{grzyb}} — однина, {{grzyby}} — множина (називний і знахідний для неістот однакові), {{grzybami}} — орудний множини, після {{z}}.\nПісля {{jemy}}, {{kupuję}}, {{robi}}, {{lubię jeść}} — знахідний: в однині {{kanapkę}}, {{sałatkę}}, у множині {{kanapki}}, {{sałatki}}. Число підкаже прикметник: {{pyszne}}, {{smaczne}} — це множина або середній рід однини ({{pyszne jabłko}}).\n{{pyszny}} — дуже смачний (не «пишний»); {{jagody}} — чорниці, лісові ягоди; {{ciastko}} — тістечко, печиво. Вимова: {{grzyb}} [ґжип]."
+  },
+  "3/c-1-4a": {
+   "title": "ГРАМАТИКА",
+   "help": "**Називний відмінок множини** для всього, крім чоловіків-осіб:\n• {{-y}} після твердих приголосних: {{zupa}} → {{zupy}}, {{sklep}} → {{sklepy}}, {{ser}} → {{sery}};\n• {{-i}} після {{k}}, {{g}} (після {{k}}, {{g}} польська пише {{i}}, а не {{y}}): {{bułka}} → {{bułki}}, {{pieróg}} → {{pierogi}};\n• {{-e}} після м’яких і шиплячих ({{c}}, {{cz}}, {{sz}}, {{rz}}, {{ż}}, {{l}}, {{j}}, {{ń}}…): {{talerz}} → {{talerze}}, {{nóż}} → {{noże}}, {{kawiarnia}} → {{kawiarnie}}, {{restauracja}} → {{restauracje}}. Тут українська підводить: у нас «ножі», «кав’ярні» — на «-і»;\n• середній рід — {{-a}}, як в українській («вікно — вікна»): {{jajko}} → {{jajka}}, {{śniadanie}} → {{śniadania}}.\nБіглий голосний випадає: {{ogórek}} → {{ogórki}}, {{widelec}} → {{widelce}}; {{ó}} чергується з {{o}}: {{pieróg}} → {{pierogi}}, {{nóż}} → {{noże}}.\nПрикметник у такій множині має {{-e}}: {{smaczne zupy}}, {{polskie pierogi}}, {{wysokie kobiety}} (питання {{jakie?}})."
+  },
+  "3/c-3-2": {
+   "title": "2. Впиши правильне закінчення.",
+   "help": "Впиши одну літеру. Дивись на останній приголосний основи: після {{k}}, {{g}} — {{-i}} ({{śliwka}} → {{śliwki}}, {{ziemniak}} → {{ziemniaki}}); після інших твердих — {{-y}} ({{zupa}} → {{zupy}}, {{chleb}} → {{chleby}}); у середньому роді (слова на {{-o}}) — {{-a}} ({{jajko}} → {{jajka}}).\n{{mąka}} [мо́нка] — борошно; {{masło}} — вершкове масло, а олія — {{olej}}."
+  },
+  "3/c-3-3": {
+   "title": "3. Робимо покупки — вибери правильну форму.",
+   "help": "Після {{kupić}}, {{kupują}}, {{lubi}} потрібен знахідний відмінок. У множині для речей він **збігається з називним**: {{kupują sery}}, {{bułki}}, {{jajka}}. Варіанти на {{-ami}} — це орудний («чим? з чим?»), а на {{-ów}} чи без закінчення ({{bananów}}, {{jabłek}}) — родовий; тут вони не підходять.\nХибні друзі: {{owoce}} — **фрукти**, {{warzywa}} — овочі; {{arbuz}} — кавун, {{melon}} — диня, а гарбуз — {{dynia}}; {{sklep}} — магазин.\n{{winogrona}} — виноград (у польській множина); {{muszą}} (від {{musieć}}) — «мусять, їм треба»; {{na cały tydzień}} — на цілий тиждень."
+  },
+  "3/c-3-4": {
+   "title": "4. Що я їм на вечерю? Послухай і добери до людей їхні улюблені страви.",
+   "help": "До кожної людини треба дібрати три картинки зі стравами; та сама страва може підходити кільком людям.\n{{kolacja}} — вечеря, {{na kolację}} — на вечерю; {{potrawa}} — страва; {{ulubiony}} — улюблений. Після {{jem}}, {{lubię}} назви страв звучать у знахідному відмінку: не {{sałatka}}, а {{sałatkę}}."
+  },
+  "3/c-3-5": {
+   "title": "5. Кулінарна вікторина.",
+   "help": "Впиши одне слово в називному відмінку однини, з польськими літерами ({{ł}}, {{ó}}, {{ś}}, {{ż}}, {{ę}}).\nСлова з підказок: {{posiłek}} — прийом їжі; {{drugie danie}} — друга страва; {{zdrowy}} — корисний, здоровий; {{jajko na miękko}} / {{na twardo}} — яйце некруто / круто; {{jajecznica}} — яєчня-бовтанка; {{proszek}} — порошок; {{pszczoły}} — бджоли; {{łosoś}} — лосось.\nГраматична підказка: рід слова-відповіді видно з прикметників і займенників — {{jest smaczny i zdrowy}}, {{robią go}} — чоловічий; {{jemy nią}} («їмо нею») — жіночий."
+  },
+  "3/c-3-6": {
+   "title": "6. Сніданок, обід і вечеря — доповни текст відповідними словами.",
+   "help": "Форма слова підказує, куди воно пасує:\n• після {{z}} — орудний: {{-em}}, {{-ą}}, у множині {{-ami}} ({{z dżemem}}, {{z szynką}}, {{z ziemniakami}});\n• після {{je}}, {{pije}}, {{lubi}}, {{woli}}, {{jedzą}}, {{robi}} — знахідний ({{bułkę}}, {{wodę}}, {{pizzę}}, {{łososia}});\n• прикметник узгоджується з іменником у роді: {{sok}} (ч.р.) + {{-owy}}, {{zupa}} (ж.р.) + {{-owa}}, {{ser}} (ч.р.) + {{biały}} / {{żółty}}.\n{{Po południu}} — «після полудня»; {{obiad}} у Польщі — головний прийом їжі: суп і {{drugie danie}}; {{zupa ogórkowa}} — суп із квашених огірків; {{włoski}} — італійський; {{jajecznica}} — яєчня-бовтанка."
+  },
+  "4/umiem": {
+   "title": "ЦЕ Я ВМІЮ!",
+   "help": "Чесно познач {{tak}} або {{nie}}, а перед тим перевір себе вголос: замов обід ({{Poproszę zupę pomidorową i kotlet z ziemniakami}}), попроси рахунок ({{Poproszę rachunek}}), скажи, чим платиш ({{kartą}} / {{gotówką}}), назви ціну ({{dwadzieścia cztery złote}}). Якщо десь виходить «ні» — повернися до відповідної станції.\nКраєзнавство: {{Monciak}} — головна пішохідна вулиця Сопота; {{molo}} — сопотський дерев’яний пірс; {{Stocznia Gdańska}} — судноверф, де 1980 року виникла «Солідарність»; {{Kaszuby}} — озерний край біля Гданська зі своєю кашубською мовою."
+  }
+ },
+ "tr": {
+  "Ale tu ładnie.": "Як тут гарно!",
+  "Tak! O jaki dziwny dom.": "Так! О, який дивний будинок.",
+  "To Krzywy Domek.": "Це Кривий будиночок.",
+  "Jak nazywa się ta ulica?": "Як називається ця вулиця?",
+  "To ulica Bohaterów Monte Cassino – inaczej Monciak. To bardzo popularne miejsce w Sopocie. A tam jest Opera Leśna. W lecie są festiwale muzyczne i koncerty.": "Це вулиця Героїв Монте-Кассіно — інакше Моньчак. Це дуже популярне місце в Сопоті. А там — Лісова опера. Улітку тут відбуваються музичні фестивалі та концерти.",
+  "Mamo jestem głodna.": "Мамо, я голодна.",
+  "Tak, chce mi się jeść.": "Так, мені хочеться їсти.",
+  "Ja też jestem głodna.": "Я теж голодна.",
+  "Czas na śniadanie.": "Час снідати.",
+  "Może śniadanie na plaży?": "Може, поснідаємо на пляжі?",
+  "Świetny plan. Idziemy do sklepu kupić coś na śniadanie.": "Чудовий план. Ходімо до магазину купити щось на сніданок.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "krzywy, w lecie, głodny, plaża, kupować, coś, lista, zakupy": "кривий, улітку, голодний, пляж, купувати, щось, список, покупки",
+  "Rano jemy śniadanie": "Уранці ми снідаємо",
+  "Po południu jemy obiad": "Після полудня ми обідаємо",
+  "Wieczorem jemy kolację": "Увечері ми вечеряємо",
+  "pieczywo i ciasta": "хліб і випічка",
+  "ser biały": "кисломолочний сир («білий»)",
+  "ser żółty": "твердий сир («жовтий»)",
+  "woda niegazowana/gazowana": "вода негазована/газована",
+  "sok pomarańczowy, jabłkowy, pomidorowy": "сік апельсиновий, яблучний, томатний",
+  "dżem truskawkowy, malinowy, brzoskwiniowy": "джем полуничний, малиновий, персиковий",
+  "Mama uczy": "Мама вчить",
+  "W Polsce zawsze mówimy": "У Польщі ми завжди кажемо",
+  "przed jedzeniem.": "перед їжею.",
+  "To co jemy?": "То що їмо?",
+  "Ja robię": "Я роблю",
+  "z masłem, serem żółtym, pomidorem i": "з маслом, твердим сиром, помідором і",
+  "Ja chcę kanapkę z": "Я хочу канапку з",
+  ", szynką i pomidorem.": ", шинкою та помідором.",
+  "Ja wolę słodkie śniadanie – bułkę z dżemem truskawkowym i": "А мені більше до смаку солодкий сніданок — булочка з полуничним джемом і",
+  "Mama je": "Мама їсть",
+  "z pomidorem, ogórkiem i jajkiem i kanapkę z żółtym serem, a ja bułkę z masłem,": "з помідором, огірком і яйцем та канапку з твердим сиром, а я — булочку з маслом,",
+  "szynką, serem i pomidorem.": "шинкою, сиром і помідором.",
+  "Pijemy herbatę z": "П’ємо чай з",
+  "i kawę z": "і каву з",
+  "Poproszę cukier.": "Цукор, будь ласка.",
+  "Smacznego! Bardzo fajny ten": "Смачного! Дуже класний цей",
+  "bułka z masłem": "булочка з маслом",
+  "herbata z cytryną": "чай з лимоном",
+  "kanapka z szynką": "канапка з шинкою",
+  "Biernik liczby pojedynczej": "Знахідний відмінок однини",
+  "starszego brata": "старшого брата",
+  "nowy komputer": "новий комп’ютер",
+  "interesującą książkę": "цікаву книжку",
+  "smaczną kanapkę": "смачну канапку",
+  "ciepłe mleko": "тепле молоко",
+  "Po czasownikach takich jak: mieć, lubić, jeść, pić, kupować, czytać, znać, oglądać, prosić, zamawiać, zwiedzać… zawsze używamy form Biernika. W Bierniku w rodzaju męskim są inne końcówki dla rzeczowników ożywionych (np. ludzi, zwierząt) i nieożywionych (rzeczy, zjawisk).": "Після таких дієслів, як мати, любити, їсти, пити, купувати, читати, знати, дивитися, просити, замовляти, оглядати (місто, музей)… завжди вживаємо форми знахідного відмінка. У знахідному відмінку чоловічого роду закінчення різні для назв істот (наприклад, людей, тварин) і неістот (речей, явищ).",
+  "BIERNIK L. POJ. / ACCUSATIVE SINGULAR": "ЗНАХІДНИЙ ВІДМІНОК ОДНИНИ",
+  "jakiego? jaki? jaką? jakie?": "якого? який? яку? яке?",
+  "kogo? co?": "кого? що?",
+  "[m] żywotne": "[ч.р.] істоти",
+  "człowiek, mały kot": "людина, малий кіт",
+  "[m] nieżywotne": "[ч.р.] неістоти",
+  "auto, chleb": "авто, хліб",
+  "Biernik odpowiada na pytania: Kogo? Co?": "Знахідний відмінок відповідає на питання: кого? що?",
+  "Kto? Co?": "Хто? Що?",
+  "Kogo? Co?": "Кого? Що?",
+  "Kto to jest?": "Хто це?",
+  "To jest starszy brat.": "Це старший брат.",
+  "To jest moja mama.": "Це моя мама.",
+  "Co to jest?": "Що це?",
+  "To jest mały kot.": "Це малий кіт.",
+  "To jest ciemny chleb.": "Це темний хліб.",
+  "To jest żółty ser.": "Це твердий сир.",
+  "To jest ciekawa książka.": "Це цікава книжка.",
+  "To jest zielona herbata i duże piwo.": "Це зелений чай і велике пиво.",
+  "To jest sól.": "Це сіль.",
+  "Kogo masz?": "Кого ти маєш?",
+  "Mam starszego brata.": "Я маю старшого брата.",
+  "Mam małą siostrę.": "Я маю малу сестру.",
+  "Co masz?": "Що ти маєш?",
+  "Mam małego kota.": "Я маю малого кота.",
+  "Co jesz?": "Що ти їси?",
+  "Jem ciemny chleb i żółty ser.": "Я їм темний хліб і твердий сир.",
+  "Co lubisz?": "Що ти любиш?",
+  "Lubię żółty ser.": "Я люблю твердий сир.",
+  "Co czytasz?": "Що ти читаєш?",
+  "Czytam ciekawą książkę.": "Я читаю цікаву книжку.",
+  "Co pijesz?": "Що ти п’єш?",
+  "Piję zieloną herbatę i duże piwo.": "Я п’ю зелений чай і велике пиво.",
+  "Co kupujesz?": "Що ти купуєш?",
+  "Kupuję sól.": "Я купую сіль.",
+  "0. Oglądam interesujący": "0. Я дивлюся цікавий",
+  "1. Oni piją": "1. Вони п’ють",
+  "2. Na śniadanie jem": "2. На сніданок я їм",
+  "4. On czyta": "4. Він читає",
+  "5. Zamawiamy dużą": "5. Ми замовляємо велику",
+  "7. Ewa ma": "7. Ева має",
+  "To są formy": "Це форми",
+  "0. Adam lubi jeść": "0. Адам любить їсти",
+  "z serem.": "із сиром.",
+  "1. Anna je": "1. Анна їсть",
+  "z ziemniakami.": "з картоплею.",
+  "2. Oni często piją zimne": "2. Вони часто п’ють холодне",
+  "3. Agnieszka zamawia": "3. Агнешка замовляє",
+  "z makaronem.": "з локшиною.",
+  "4. Piotr pije": "4. Пйотр п’є",
+  "z cytryną.": "з лимоном.",
+  "z czekoladą.": "із шоколадом.",
+  "z mlekiem.": "з молоком.",
+  "7. Zawsze piję": "7. Я завжди п’ю",
+  "0. Moja mama na śniadanie je makaron z": "0. Моя мама на сніданок їсть макарони з",
+  "1. Codziennie piję herbatę z": "1. Щодня я п’ю чай з",
+  "2. Proszę kawę z": "2. Мені, будь ласка, каву з",
+  "3. Jem kanapkę z": "3. Я їм канапку з",
+  "4. Mam pizzę z": "4. У мене піца з",
+  "5. Pijemy colę z": "5. Ми п’ємо колу з",
+  "0. Na śniadanie często jem": "0. На сніданок я часто їм",
+  "(kanapka) z serem i ogórkiem.": "(канапка) із сиром та огірком.",
+  "1. Ona pije": "1. Вона п’є",
+  "(kawa) z mlekiem.": "(кава) з молоком.",
+  "2. Poproszę kurczaka z": "2. Мені, будь ласка, курку з",
+  "3. Gotuję zupę z": "3. Я варю суп з",
+  "4. Jemy pierogi z": "4. Ми їмо вареники з",
+  "(mięso) z ziemniakami.": "(м’ясо) з картоплею.",
+  "(białe) wino.": "(біле) вино.",
+  "7. Ewa lubi czerwoną": "7. Ева любить червону",
+  "Pijemy herbatę -": "П’ємо чай —",
+  "Pijemy wodę albo sok -": "П’ємо воду або сік —",
+  "Jemy kanapkę -": "Їмо канапку —",
+  "Jemy sałatkę -": "Їмо салат —",
+  "Pijemy wino -": "П’ємо вино —",
+  "Jemy zupę -": "Їмо суп —",
+  "Mam ochotę na tradycyjne polskie jedzenie – bigos, żurek, pierogi ruskie, a na deser szarlotkę.": "Мені хочеться традиційної польської їжі — бігос, журек, вареники з картоплею та сиром, а на десерт — яблучний пиріг.",
+  "Ja chcę jeść makaron z sosem, lekką sałatkę z pomidorem, ogórkiem i oliwkami.": "Я хочу макарони з соусом і легкий салат з помідором, огірком та оливками.",
+  "Dla mnie coś dobrego – naleśniki z serem. A na deser ciasto czekoladowe.": "Мені щось смачненьке — млинці з сиром. А на десерт — шоколадний пиріг.",
+  "Ja mam ochotę na zupę pomidorową z makaronem i kurczaka z frytkami, a na deser lody owocowe.": "А мені хочеться томатного супу з локшиною та курки з картоплею фрі, а на десерт — фруктового морозива.",
+  "Ja poproszę barszcz z uszkami i kotlet z ziemniakami i surówką, sernik.": "Мені, будь ласка, борщ із вушками, відбивну з картоплею та салатом зі свіжих овочів і сирний пиріг.",
+  "pierogi ruskie": "вареники з картоплею та сиром («руські»)",
+  "barszcz z uszkami": "борщ із вушками",
+  "ciasto czekoladowe": "шоколадний пиріг",
+  "kotlet schabowy": "свиняча відбивна",
+  "naleśniki z serem": "млинці з сиром",
+  "makaron z sosem": "макарони з соусом",
+  "kurczak z frytkami": "курка з картоплею фрі",
+  "zupa pomidorowa": "томатний суп",
+  "lody owocowe": "фруктове морозиво",
+  "bigos, żurek, pierogi, ruskie, szarlotka, naleśniki lody, barszcz, uszka, kotlet, surówka": "бігос (тушкована капуста з м’ясом), журек (кислий суп на житній заквасці), вареники, «руські» (з картоплею та сиром), яблучний пиріг, млинці, морозиво, борщ, вушка (маленькі вареники до борщу), відбивна, салат зі свіжих овочів",
+  "Dzień dobry. Czy mają Państwo wolny stolik dla pięciu osób?": "Добрий день. У вас є вільний столик на п’ятьох?",
+  "Tak. Zapraszam.": "Так. Прошу, проходьте.",
+  "Dziękuję bardzo.": "Дуже дякую.",
+  "Proszę, karta dla państwa.": "Прошу, ось меню.",
+  "Wolny stolik, karta, do picia, oczywiście, co podać, poleca, smaczne, drugie danie, rachunek, płacić, gotówka, karta, reszta": "вільний столик, меню, з напоїв (щось випити), звісно, що подати, радить, смачні, друга страва, рахунок, платити, готівка, картка, решта",
+  "W Polsce zazwyczaj zostawiamy napiwek wysokości 10% rachunku, można zostawić go w gotówce lub doliczyć do płatności kartą.": "У Польщі зазвичай залишають чайові — 10% від рахунку; їх можна залишити готівкою або додати до оплати карткою.",
+  "Oczywiście. Co podać?": "Звісно. Що вам подати?",
+  "Dla mnie woda niegazowana z lodem i cytryną. Dla żony sok pomarańczowy.": "Мені — негазовану воду з льодом і лимоном. Дружині — апельсиновий сік.",
+  "A ja proszę sok jabłkowy z lodem.": "А мені, будь ласка, яблучний сік із льодом.",
+  "Dla mnie sok pomarańczowy.": "Мені — апельсиновий сік.",
+  "Proszę bardzo.": "Будь ласка.",
+  "A co pan poleca?": "А що Ви порадите?",
+  ", polecam żurek i barszcz czerwony. Bardzo dobre są też": ", раджу журек і червоний борщ. Дуже смачні також",
+  "Dobrze. Poprosimy dwa barszcze, jeden żurek i jedną zupę pomidorową.": "Добре. Нам, будь ласка, два борщі, один журек і один томатний суп.",
+  "Dla mnie kurczak z frytkami i marchewką.": "Мені — курку з картоплею фрі та морквою.",
+  "Dla mnie makaron z sosem pomidorowym i kurczakiem, dla Emilki naleśniki z serem.": "Мені — макарони з томатним соусом і куркою, Емільці — млинці з сиром.",
+  "Ja poproszę": "Мені, будь ласка,",
+  "z frytkami i surówką.": "з картоплею фрі та салатом зі свіжих овочів.",
+  "A dla mnie bigos i pierogi ruskie.": "А мені — бігос і вареники з картоплею та сиром.",
+  "Tak, dziękujemy, wszystko jest bardzo dobre.": "Так, дякуємо, усе дуже смачне.",
+  "Płacą państwo kartą czy gotówką?": "Ви платите карткою чи готівкою?",
+  "Dobrze. Razem 248 złotych.": "Добре. Разом 248 злотих.",
+  "Dziękuję bardzo. Do widzenia.": "Дуже дякую. До побачення.",
+  "Czy obiad jest smaczny?": "Обід смачний?",
+  "Poprosimy coś do picia.": "Нам, будь ласка, щось випити.",
+  "Proszę. Reszta dla pana.": "Прошу. Решти не треба.",
+  "Do widzenia.": "До побачення.",
+  "Poprosimy rachunek.": "Рахунок, будь ласка.",
+  "pierogi i naleśniki": "вареники та млинці",
+  "bardzo smaczne zupy": "дуже смачні супи",
+  "Co na obiad?": "Що на обід?",
+  "Ja poproszę wodę gazowaną.": "Мені, будь ласка, газовану воду.",
+  "A na drugie danie?": "А на друге?",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "Stolik nr 2": "Столик № 2",
+  "woda niegazowana z lodem i cytryną -5zł woda gazowana –": "негазована вода з льодом і лимоном — 5 зл; газована вода —",
+  "sok jabłkowy z lodem – 5zł 2 x barszcz – 30 zł Żurek – 15 zł zupa pomidorowa –": "яблучний сік із льодом — 5 зл; 2 × борщ — 30 зл; журек — 15 зл; томатний суп —",
+  "kurczak z frytkami i marchewką – 42 zł makaron z sosem pomidorowym i kurczakiem – 25 zł naleśniki z serem –": "курка з картоплею фрі та морквою — 42 зл; макарони з томатним соусом і куркою — 25 зл; млинці з сиром —",
+  "kotlet schabowy z frytkami i surówką – 37 zł bigos – 28 zł pierogi ruskie -": "свиняча відбивна з картоплею фрі та салатом — 37 зл; бігос — 28 зл; вареники з картоплею та сиром —",
+  "1 – złoty / grosz": "1 — злотий / грош",
+  "2,3,4 – złote / grosze": "2, 3, 4 — злоті / гроші",
+  "5, 6, 7,8 … 21 – złotych / groszy": "5, 6, 7, 8 … 21 — злотих / грошів",
+  "22, 23, 24, 32, 33, 34, 42, 53, 74, 123, 172… - złote / grosze": "22, 23, 24, 32, 33, 34, 42, 53, 74, 123, 172… — злоті / гроші",
+  "1. Szynka kosztuje 32": "1. Шинка коштує 32",
+  "2. To jest rachunek na 138": "2. Це рахунок на 138",
+  "3. Ona płaci 77": "3. Вона платить 77",
+  "4. On ma tylko 1": "4. Він має лише 1",
+  "6. Pizza kosztuje 54": "6. Піца коштує 54",
+  "czekoladowe i sernik. Antek woli lody owocowe albo tort orzechowy. Ludwik chętnie je wszystkie": "шоколадний і сирний. Антек більше любить фруктове морозиво або горіховий торт. Людвік охоче їсть усі",
+  "gofry z bitą śmietaną i truskawkami. Wszystkim bardzo smakuje deser. Siadają na plaży,": "вафлі зі збитими вершками та полуницею. Десерт усім дуже смакує. Вони сідають на пляжі,",
+  "Oni bardzo lubią słodycze. We Włoszech zawsze po obiedzie jedzą ciasto albo lody. Julia i Emilka lubią ciasto": "Вони дуже люблять солодощі. В Італії після обіду вони завжди їдять пиріг або морозиво. Юлія та Емілька люблять пиріг",
+  "słodkie potrawy, a Kate woli sałatkę owocową. Dzisiaj oni idą na spacer koło plaży. Tu popularne są lody": "солодкі страви, а Кейт більше любить фруктовий салат. Сьогодні вони йдуть на прогулянку біля пляжу. Тут популярні морозиво",
+  "a Ludwik cytrynowe, jabłkowe i malinowe. Julia chce gofra z owocami, a Emilka i Kate jedzą": "а Людвік — лимонне, яблучне та малинове. Юлія хоче вафлю з фруктами, а Емілька й Кейт їдять",
+  "jedzą lody i gofry, piją soki i robią zdjęcia. To naprawdę świetne popołudnie.": "їдять морозиво й вафлі, п’ють соки та фотографують. Це справді чудове пообіддя.",
+  "i gofry. Antek i Ludwik kupują lody. Antek je lody czekoladowe, malinowe, waniliowe i orzechowe,": "та вафлі. Антек і Людвік купують морозиво. Антек їсть шоколадне, малинове, ванільне та горіхове морозиво,",
+  "0. Wszyscy bardzo lubią słodkie desery.": "0. Усі дуже люблять солодкі десерти.",
+  "1. Od czasu do czasu oni jedzą deser po obiedzie.": "1. Час від часу вони їдять десерт після обіду.",
+  "2. Antek woli jeść lody owocowe i sałatkę owocową.": "2. Антек більше любить їсти фруктове морозиво та фруктовий салат.",
+  "3. Tata i syn kupują lody na plaży.": "3. Тато й син купують морозиво на пляжі.",
+  "4. Julia je gofra z bitą śmietaną i owocami.": "4. Юлія їсть вафлю зі збитими вершками та фруктами.",
+  "5. Emilka i mama też jedzą gofry.": "5. Емілька й мама теж їдять вафлі.",
+  "6. Wszyscy chętnie jedzą deser.": "6. Усі охоче їдять десерт.",
+  "7. Oni jedzą deser w parku.": "7. Вони їдять десерт у парку.",
+  "Kaszuby są naprawdę piękne! Bardzo lubię spacerować nad jeziorem.": "Кашуби справді прекрасні! Я дуже люблю гуляти біля озера.",
+  "Ja też. Lubię chodzić po lesie.": "Я теж. Люблю ходити лісом.",
+  "Tak! I zbierać grzyby, a potem je jeść.": "Так! І збирати гриби, а потім їх їсти.",
+  "Na Kaszubach popularne są grzyby, ryby i owoce leśne.": "На Кашубах популярні гриби, риба та лісові ягоди.",
+  "O tak, słyszałem, że tutaj jest pyszne jedzenie. Hmmm… chyba znowu jestem głodny.": "О так, я чув, що тут дуже смачна їжа. Гм… здається, я знову голодний.",
+  "1. Lubię zbierać i jeść": "1. Я люблю збирати та їсти",
+  "2. Na Kaszubach często jemy": "2. На Кашубах ми часто їмо",
+  "3. W lesie są pyszne": "3. У лісі є дуже смачні",
+  "4. Na śniadanie zwykle jemy": "4. На сніданок ми зазвичай їмо",
+  "5. Codziennie rano kupuję": "5. Щоранку я купую",
+  "6. Mama robi bardzo smaczne": "6. Мама готує дуже смачні",
+  "7. Lubię jeść": "7. Я люблю їсти",
+  "z grzybami.": "з грибами.",
+  "8. Oni jedzą pyszne": "8. Вони їдять дуже смачні",
+  "MIANOWNIK LICZBY MNOGIEJ": "НАЗИВНИЙ ВІДМІНОК МНОЖИНИ",
+  "MIANOWNIK LICZBA POJEDYNCZA": "НАЗИВНИЙ ВІДМІНОК, ОДНИНА",
+  "LICZBA MNOGA": "МНОЖИНА",
+  "zup-y": "супи",
+  "herbat-y": "чаї",
+  "cytryn-y": "лимони",
+  "chleb-y": "хліби",
+  "sklep-y": "магазини",
+  "ser-y": "сири",
+  "Rzeczowniki męskie nieosobowe i żeńskie zakończone w temacie na:": "Іменники чоловічого роду (не назви осіб) і жіночого роду з основою на:",
+  "-b, -p, -d, -t, -f, -w, -ch, -ł, -m, -n, -r,-s, -z;": "тверді приголосні: -b, -p, -d, -t, -f, -w, -ch, -ł, -m, -n, -r, -s, -z;",
+  "śliwk-i": "сливи",
+  "bułk-i": "булочки",
+  "ziemniak-i": "картоплини",
+  "pierog-i": "вареники",
+  "-k, g": "приголосні -k, -g",
+  "talerz - e": "тарілки",
+  "widelc -e": "виделки",
+  "kawiarni-e": "кав’ярні",
+  "restauracj-e": "ресторани",
+  "-dzi/-dź, -ci/-ć, , -j, -l, -ni/-ń, -si/-ś, -zi/-ź, -dz , - dż , -c, -cz, -rz, -ż, -sz;": "м’які та шиплячі приголосні: -dzi/-dź, -ci/-ć, -j, -l, -ni/-ń, -si/-ś, -zi/-ź, -dz, -dż, -c, -cz, -rz, -ż, -sz;",
+  "mlek-a": "молока (різні види молока)",
+  "jajk-a": "яйця",
+  "śniadani-a": "сніданки",
+  "Rzeczowniki rodzaju nijakiego": "Іменники середнього роду",
+  "[m,f,n]": "[ч., ж., с.р.]",
+  "-e (-ie)": "закінчення -e (-ie)",
+  "np. czarne (koty), polskie (pierogi),dobre (studentki), wysokie (kobiety), nowe auta": "напр.: чорні (коти), польські (вареники), добрі (студентки), високі (жінки), нові авто",
+  "Przymiotniki w rodzajuniemęskoosobowymprzyjmują końcówkę": "Прикметники в нечоловічо-особовому роді (множина для жінок, тварин і речей) мають закінчення",
+  "(po spółgłoskach – k i –g) np.: dobrestudentki, czarnekoty, polskiepierogi, wysokiekobiety. Przymiotniki odpowiadają na pytanie:": "(після приголосних k і g), напр.: добрі студентки, чорні коти, польські вареники, високі жінки. Прикметники відповідають на питання:",
+  "Jakie są te koty? Te koty są czarne.": "Які ці коти? Ці коти чорні.",
+  "Jakie są te kobiety? Te kobiety są wysokie.": "Які ці жінки? Ці жінки високі.",
+  "sos – sos": "соус — соуси",
+  "szynka – szynk": "шинка — шинки",
+  "ser – ser": "сир — сири",
+  "mleko – mlek": "молоко — молока",
+  "woda – wod": "вода — води",
+  "dżem – dżem": "джем — джеми",
+  "bułka – bułk": "булочка — булочки",
+  "mąka – mąk": "борошно — види борошна",
+  "kawa – kaw": "кава — кави",
+  "sok – sok": "сік — соки",
+  "masło – masł": "масло — масла",
+  "ryba – ryb": "риба — риби",
+  "Kate i Ludwik idą do sklepu. Muszą kupić": "Кейт і Людвік ідуть до магазину. Їм треба купити",
+  "na cały tydzień. Najpierw kupują": "на цілий тиждень. Спочатку вони купують",
+  ". Potem jeszcze": ". Потім ще",
+  "i melony. Emilka bardzo lubi": "і дині. Емілька дуже любить",
+  ", a Antek i Julia": ", а Антек і Юлія —",
+  ", więc kupują też to. Potem muszą kupić": ", тож вони купують і це. Потім треба купити",
+  ". Na zupę kupią:": ". На суп вони куплять:",
+  ", a na kolację:": ", а на вечерю:",
+  ", sałatę i": ", листовий салат і",
+  ". Na koniec kupują szynkę, ser żółty, masło i": ". Наостанок вони купують шинку, твердий сир, масло та",
+  "0. Czerwone warzywo, dobre do kanapki, zupy lub makaronu -": "0. Червоний овоч, пасує до канапки, супу чи макаронів —",
+  "1. Fioletowy owoc, można zrobić z niego dżem -": "1. Фіолетовий фрукт, з нього можна зробити джем —",
+  "2. Alkohol, który robi się z winogron -": "2. Алкоголь, який роблять із винограду —",
+  "3. Do picia - np. z mlekiem i cukrem -": "3. Напій — наприклад, з молоком і цукром —",
+  "4. Zupa i drugie danie to -": "4. Суп і друга страва — це",
+  "5. Można jeść na miękko, na twardo albo zrobić jajecznicę -": "5. Можна їсти звареним некруто чи круто або зробити з нього яєчню —",
+  "6. Używamy do jedzenia - nóż i -": "6. Ними ми їмо: ніж і —",
+  "7. Może być biały albo żółty -": "7. Буває білий або жовтий —",
+  "8. Zielone warzywo, dobre na kanapkę i do sałatki": "8. Зелений овоч, пасує до канапки й салату",
+  "9. Np. łosoś -": "9. Наприклад, лосось —",
+  "10. Jemy nią zupę -": "10. Нею ми їмо суп —",
+  "11. Kurczak, kotlet to -": "11. Курка, відбивна — це",
+  "12. Np. barszcz albo żurek -": "12. Наприклад, борщ або журек —",
+  "13. Można dodać do kawy albo pić samo -": "13. Можна додати до кави або пити просто так —",
+  "14. Pierwszy posiłek w ciągu dnia -": "14. Перший прийом їжі за день —",
+  "15. Ostatni posiłek w ciągu dnia": "15. Останній прийом їжі за день",
+  "16. Może być jabłkowy, pomarańczowy albo bananowy -": "16. Буває яблучний, апельсиновий або банановий —",
+  "17. Słodkie jedzenie po obiedzie -": "17. Солодке після обіду —",
+  "18. Wygląda jak mała cebula, jest smaczny i zdrowy -": "18. Схожий на маленьку цибулину, смачний і корисний —",
+  "19. Robią go pszczoły, jest słodki, żółty i zdrowy -": "19. Його роблять бджоли; він солодкий, жовтий і корисний —",
+  "20. Biały proszek, który dodajemy, kiedy chcemy, żeby jedzenie lub picie było słodkie -": "20. Білий порошок, який додаємо, коли хочемо, щоб їжа чи напій були солодкими —",
+  "Codziennie rano Kate robi": "Щоранку Кейт готує",
+  "dla całej rodziny.": "для всієї родини.",
+  "Julia i Antek jedzą": "Юлія та Антек їдять",
+  "z serem i z szynką i sałatę z": "із сиром і з шинкою та листовий салат із",
+  "i ogórkami.": "та огірками.",
+  "Julia pije": "Юлія п’є",
+  "z cytryną, a Antek": "з лимоном, а Антек —",
+  "Emilka je bułkę z": "Емілька їсть булочку з",
+  "i z dżemem i pije ciepłe": "і з джемом та п’є тепле",
+  "Paolo lubi": "Паоло любить",
+  ", kanapkę z szynką. Pije": ", канапку з шинкою. Він п’є",
+  "z mlekiem i wodę.": "з молоком і воду.",
+  "Kate je ser": "Кейт їсть сир",
+  "z pomidorem i": "з помідором і",
+  "pije sok": "п’є сік",
+  "i kawę z mlekiem.": "і каву з молоком.",
+  "oni jedzą obiad. Często jest zupa": "вони обідають. Часто це суп",
+  "z makaronem": "з локшиною",
+  "albo zupa": "або суп",
+  "z ryżem. Na drugie danie Paolo przygotowuje włoski": "з рисом. На друге Паоло готує італійські",
+  "albo pizzę,": "або піцу,",
+  "czasem jedzą": "іноді вони їдять",
+  "z ziemniakami albo łososia z ryżem i": "з картоплею або лосося з рисом та",
+  "Na deser są": "На десерт є",
+  ", ciasta albo": ", пироги або",
+  ". Wieczorem jedzą": ". Увечері вони їдять",
+  "Antek chętnie je tosty z dżemem albo": "Антек охоче їсть тости з джемом або",
+  "Julia woli sałatkę owocową i": "Юлія більше любить фруктовий салат і",
+  ". Emilka je kanapki z serem albo jajecznicę.": ". Емілька їсть канапки із сиром або яєчню.",
+  "Paolo je makaron z": "Паоло їсть макарони з",
+  "albo pizzę, a Kate": "або піцу, а Кейт —",
+  "z pomidorami i mozzarellą.": "з помідорами та моцарелою.",
+  "opowiadać o tym, co jem na śniadanie, obiad i kolację": "розповідати про те, що я їм на сніданок, обід і вечерю",
+  "zamówić danie w restauracji": "замовити страву в ресторані",
+  "poprosić o rachunek": "попросити рахунок",
+  "zrobić proste zakupy w sklepie spożywczym": "зробити прості покупки в продуктовому магазині",
+  "znam polskie pieniądze": "знаю польські гроші",
+  "umiem tworzyć i używać biernika liczby pojedynczej": "вмію утворювати й уживати знахідний відмінок однини",
+  "wiem, kiedy używać narzędnika": "знаю, коли вживати орудний відмінок",
+  "umiem tworzyć i używać mianownika liczby mnogiej": "вмію утворювати й уживати називний відмінок множини",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Wiem, co to jest:": "Я знаю, що це таке:",
+  "Sopockie molo": "Сопотський пірс (мол)",
+  "Krzywy domek": "Кривий будиночок",
+  "Port w Gdańsku": "Порт у Гданську",
+  "Stocznia gdańska": "Гданська судноверф"
+ },
+ "vocab": [
+  {
+   "pl": "śniadanie",
+   "uk": "сніданок",
+   "note": "с.р.; [шьняда́нє]"
+  },
+  {
+   "pl": "obiad",
+   "uk": "обід",
+   "note": "[о́бят]"
+  },
+  {
+   "pl": "kolacja",
+   "uk": "вечеря",
+   "note": "[кола́ц’я]"
+  },
+  {
+   "pl": "jeść",
+   "uk": "їсти",
+   "note": "{{jem, jesz}}; {{jedzą}}; док. {{zjeść}}; [єшьчь]"
+  },
+  {
+   "pl": "pić",
+   "uk": "пити",
+   "note": "{{piję, pijesz}}; док. {{wypić}}; [пічь]"
+  },
+  {
+   "pl": "gotować",
+   "uk": "готувати, варити",
+   "note": "{{gotuję, gotujesz}}; [ґото́вачь]"
+  },
+  {
+   "pl": "potrzebować",
+   "uk": "потребувати",
+   "note": "+ родовий: {{potrzebuję pomocy}}; [потшебо́вачь]"
+  },
+  {
+   "pl": "zamówić",
+   "uk": "замовити",
+   "note": "{{zamówię, zamówisz}}; недок. {{zamawiać}}; [заму́вічь]"
+  },
+  {
+   "pl": "płacić",
+   "uk": "платити",
+   "note": "{{płacę, płacisz}}; док. {{zapłacić}}; [пўа́чічь]"
+  },
+  {
+   "pl": "chleb",
+   "uk": "хліб",
+   "note": "[хлеп]"
+  },
+  {
+   "pl": "bułka",
+   "uk": "булочка",
+   "note": "[бу́ўка]"
+  },
+  {
+   "pl": "masło",
+   "uk": "масло (вершкове)",
+   "note": "олія — {{olej}}; [ма́сўо]"
+  },
+  {
+   "pl": "ser",
+   "uk": "сир (твердий)",
+   "note": "кисломолочний сир — {{twaróg}}"
+  },
+  {
+   "pl": "jajko",
+   "uk": "яйце",
+   "note": "мн. {{jajka}}; [я́йко]"
+  },
+  {
+   "pl": "mleko",
+   "uk": "молоко",
+   "note": "[мле́ко]"
+  },
+  {
+   "pl": "mięso",
+   "uk": "м’ясо",
+   "note": "[мє́нсо]"
+  },
+  {
+   "pl": "kurczak",
+   "uk": "курка, курятина",
+   "note": "ч.р.; [ку́рчак]"
+  },
+  {
+   "pl": "owoce",
+   "uk": "фрукти",
+   "note": "одн. {{owoc}} (ч.р.); хибний друг: не «овочі»; [ово́це]"
+  },
+  {
+   "pl": "warzywa",
+   "uk": "овочі",
+   "note": "одн. {{warzywo}} (с.р.); [важи́ва]"
+  },
+  {
+   "pl": "ziemniaki",
+   "uk": "картопля",
+   "note": "множина; одн. {{ziemniak}}; [жємня́кі]"
+  },
+  {
+   "pl": "woda",
+   "uk": "вода",
+   "note": "{{woda gazowana}} — газована, {{niegazowana}} — негазована; [во́да]"
+  },
+  {
+   "pl": "sok",
+   "uk": "сік"
+  },
+  {
+   "pl": "herbata",
+   "uk": "чай",
+   "note": "ж.р.; [херба́та]"
+  },
+  {
+   "pl": "kawa",
+   "uk": "кава",
+   "note": "{{kawa z mlekiem}} — з молоком; [ка́ва]"
+  },
+  {
+   "pl": "zupa",
+   "uk": "суп, юшка",
+   "note": "ж.р.; [зу́па]"
+  },
+  {
+   "pl": "cukier",
+   "uk": "цукор",
+   "note": "{{z cukrem}}, {{bez cukru}}; [цу́кєр]"
+  },
+  {
+   "pl": "sól",
+   "uk": "сіль",
+   "note": "[сул]"
+  },
+  {
+   "pl": "dwadzieścia",
+   "uk": "двадцять",
+   "note": "[дваджє́шьчя]"
+  },
+  {
+   "pl": "trzydzieści",
+   "uk": "тридцять",
+   "note": "[тшиджє́шьчі]"
+  },
+  {
+   "pl": "czterdzieści",
+   "uk": "сорок",
+   "note": "[чтерджє́шьчі]"
+  },
+  {
+   "pl": "pięćdziesiąt",
+   "uk": "п’ятдесят",
+   "note": "[пєньджє́шьонт]"
+  },
+  {
+   "pl": "sto",
+   "uk": "сто"
+  },
+  {
+   "pl": "złoty",
+   "uk": "злотий",
+   "note": "{{2 złote}}, {{5 złotych}}; скорочено {{zł}}; [зўо́ти]"
+  },
+  {
+   "pl": "grosz",
+   "uk": "грош",
+   "note": "{{1 złoty = 100 groszy}}; [ґрош]"
+  },
+  {
+   "pl": "sklep",
+   "uk": "магазин, крамниця",
+   "note": "хибний друг: не «склеп»; [склеп]"
+  },
+  {
+   "pl": "rachunek",
+   "uk": "рахунок (у ресторані, за послуги)",
+   "note": "ч.р.; [раху́нек]"
+  },
+  {
+   "pl": "reszta",
+   "uk": "решта (здача)",
+   "note": "{{Proszę, reszta.}}; [ре́шта]"
+  },
+  {
+   "pl": "gotówka",
+   "uk": "готівка",
+   "note": "{{płacić gotówką}}; [ґоту́фка]"
+  },
+  {
+   "pl": "pieniądze",
+   "uk": "гроші",
+   "note": "лише множина; {{nie mam pieniędzy}}; [пєньо́ндзе]"
+  },
+  {
+   "pl": "Smacznego!",
+   "uk": "Смачного!",
+   "note": "[смачне́ґо]"
+  },
+  {
+   "pl": "Poproszę rachunek.",
+   "uk": "Рахунок, будь ласка.",
+   "note": "{{poproszę}} + знахідний: {{poproszę kawę}}; [попро́ше раху́нек]"
+  },
+  {
+   "pl": "Ile to kosztuje?",
+   "uk": "Скільки це коштує?",
+   "note": "[і́ле то кошту́є]"
+  },
+  {
+   "pl": "Płacę kartą.",
+   "uk": "Плачу карткою.",
+   "note": "готівкою — {{gotówką}}; [пўа́це ка́ртоў]"
+  },
+  {
+   "pl": "Jestem głodny.",
+   "uk": "Я голодний.",
+   "note": "жінка: {{Jestem głodna.}}; [є́стем ґўо́дни]"
+  },
+  {
+   "pl": "Co pan poleca?",
+   "uk": "Що Ви порадите?",
+   "note": "до жінки: {{Co pani poleca?}}; [цо пан поле́ца]"
+  },
+  {
+   "pl": "Reszty nie trzeba.",
+   "uk": "Решти не треба.",
+   "note": "[ре́шти нє тше́ба]"
+  },
+  {
+   "pl": "To wszystko.",
+   "uk": "Це все.",
+   "note": "[то фши́стко]"
+  },
+  {
+   "pl": "Proszę bardzo.",
+   "uk": "Будь ласка (ось, прошу).",
+   "note": "[про́ше ба́рдзо]"
+  },
+  {
+   "pl": "Dziękuję bardzo.",
+   "uk": "Дуже дякую.",
+   "note": "[джєнку́є ба́рдзо]"
+  },
+  {
+   "pl": "na wynos",
+   "uk": "із собою, навинос",
+   "note": "у закладі — {{na miejscu}}; [на ви́нос]"
+  }
+ ]
+}

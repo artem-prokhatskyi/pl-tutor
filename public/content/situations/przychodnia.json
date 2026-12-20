@@ -1,0 +1,731 @@
+{
+ "id": "przychodnia",
+ "title": "У поліклініці: запис і реєстрація",
+ "pl": "W przychodni",
+ "emoji": "🏥",
+ "intro": "У Польщі спершу обирають сімейного лікаря — {{lekarz rodzinny}} — у поліклініці ({{przychodnia}}, офіційно {{POZ}}): у реєстратурі ({{rejestracja}}) або онлайн через {{Internetowe Konto Pacjenta}} заповнюють {{deklaracja wyboru}}. Майже скрізь питають {{PESEL}} — за ним перевіряють страхування: візит {{na NFZ}} для застрахованих безкоштовний, {{prywatnie}} — платний, зате зазвичай швидше. На прийом записуються особисто, телефоном або онлайн; зранку додзвонитися буває важко. До більшості спеціалістів потрібне направлення — {{skierowanie}} — від сімейного лікаря (без нього приймають, зокрема, гінеколог, психіатр, онколог і стоматолог). Якщо не можете прийти — обов’язково скасуйте візит ({{odwołać wizytę}}). Візьміть із собою документ із фото та номер PESEL.",
+ "sections": [
+  {
+   "title": "Записатися до сімейного лікаря",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zapisać się do lekarza rodzinnego.",
+     "uk": "Я хотів би записатися до сімейного лікаря.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "them",
+     "pl": "Czy jest pan u nas zapisany?",
+     "uk": "Ви в нас уже записані?",
+     "note": "до жінки: {{Czy jest pani u nas zapisana?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie, jestem tu pierwszy raz.",
+     "uk": "Ні, я тут уперше."
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę dokument tożsamości i PESEL.",
+     "uk": "Прошу документ, що посвідчує особу, і PESEL."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę, to mój paszport i PESEL.",
+     "uk": "Прошу, ось мій паспорт і PESEL."
+    },
+    {
+     "who": "me",
+     "pl": "Nie mam jeszcze numeru PESEL.",
+     "uk": "У мене ще немає номера PESEL."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wypełnić deklarację.",
+     "uk": "Заповніть, будь ласка, декларацію.",
+     "note": "{{deklaracja wyboru}} — заява про вибір лікаря та медсестри"
+    },
+    {
+     "who": "them",
+     "pl": "Do którego lekarza chce się pan zapisać?",
+     "uk": "До якого лікаря ви хочете записатися?"
+    },
+    {
+     "who": "me",
+     "pl": "Nie znam lekarzy. Kogo pani poleca?",
+     "uk": "Я не знаю лікарів. Кого ви порадите?",
+     "note": "до чоловіка: {{Kogo pan poleca?}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę tu podpisać.",
+     "uk": "Підпишіть тут, будь ласка."
+    }
+   ]
+  },
+  {
+   "title": "Запис на прийом у реєстратурі",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym umówić się na wizytę.",
+     "uk": "Я хотів би записатися на прийом.",
+     "note": "{{umówić się na wizytę}} — дослівно «домовитися про візит»; жінка: {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Źle się czuję.",
+     "uk": "Я погано почуваюся.",
+     "tatoeba": 6326424,
+     "audio": "t/960546.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy lekarz może mnie dziś przyjąć?",
+     "uk": "Чи може лікар прийняти мене сьогодні?"
+    },
+    {
+     "who": "me",
+     "pl": "To pilne. Mam wysoką gorączkę.",
+     "uk": "Це терміново. У мене висока температура."
+    },
+    {
+     "who": "them",
+     "pl": "Do którego lekarza?",
+     "uk": "До якого лікаря?"
+    },
+    {
+     "who": "me",
+     "pl": "Do doktora Nowaka.",
+     "uk": "До лікаря Новака.",
+     "note": "після {{do}} — родовий відмінок; до жінки-лікаря: {{do pani doktor Nowak}} (прізвище не змінюється)"
+    },
+    {
+     "who": "them",
+     "pl": "Na dzisiaj nie ma już miejsc.",
+     "uk": "На сьогодні місць уже немає."
+    },
+    {
+     "who": "me",
+     "pl": "Na kiedy jest najbliższy termin?",
+     "uk": "На коли найближчий запис?",
+     "note": "{{termin}} тут — дата й година запису, а не «строк»"
+    },
+    {
+     "who": "them",
+     "pl": "Jest termin na czwartek, na godzinę dziesiątą.",
+     "uk": "Є запис на четвер, на десяту годину."
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest coś wcześniej?",
+     "uk": "А є щось раніше?"
+    },
+    {
+     "who": "them",
+     "pl": "Gabinet numer pięć, pierwsze piętro.",
+     "uk": "Кабінет номер п’ять, другий поверх.",
+     "note": "пастка: {{pierwsze piętro}} — це другий поверх за українським рахунком; перший поверх — {{parter}}"
+    },
+    {
+     "who": "me",
+     "pl": "Skończyły mi się leki. Potrzebuję recepty.",
+     "uk": "У мене закінчилися ліки. Мені потрібен рецепт.",
+     "note": "після {{potrzebuję}} — родовий: {{recepta}} → {{recepty}}"
+    }
+   ]
+  },
+  {
+   "title": "У день візиту",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Gdzie jest rejestracja?",
+     "uk": "Де реєстратура?"
+    },
+    {
+     "who": "me",
+     "pl": "Mam wizytę u lekarza.",
+     "uk": "У мене запис до лікаря.",
+     "tatoeba": 6173320,
+     "audio": "t/960519.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem umówiony na dziesiątą.",
+     "uk": "Я записаний на десяту.",
+     "note": "жінка скаже {{umówiona}}"
+    },
+    {
+     "who": "them",
+     "pl": "Na jakie nazwisko?",
+     "uk": "На яке прізвище?",
+     "note": "хибний друг: {{nazwisko}} — прізвище, {{imię}} — ім’я"
+    },
+    {
+     "who": "me",
+     "pl": "Nazywam się Andrij Kowalenko.",
+     "uk": "Мене звати Андрій Коваленко."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę czekać pod gabinetem.",
+     "uk": "Чекайте, будь ласка, біля кабінету.",
+     "note": "{{pod gabinetem}} — дослівно «під кабінетом», тобто біля дверей"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to miejsce jest wolne?",
+     "uk": "Це місце вільне?",
+     "tatoeba": 3452296,
+     "audio": "t/946202.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Kto z państwa jest ostatni?",
+     "uk": "Хто з вас останній?",
+     "note": "{{państwo}} — ввічливе звертання до кількох людей"
+    },
+    {
+     "who": "them",
+     "pl": "Jest opóźnienie, około dwudziestu minut.",
+     "uk": "Є затримка, приблизно двадцять хвилин."
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam za spóźnienie.",
+     "uk": "Вибачте за запізнення.",
+     "tatoeba": 361638,
+     "audio": "t/944897.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wejść.",
+     "uk": "Заходьте, будь ласка.",
+     "tatoeba": 355735,
+     "audio": "t/747792.mp3",
+     "by": "farmersa"
+    }
+   ]
+  },
+  {
+   "title": "Телефоном: запис, скасування, телепорада",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Przychodnia, słucham.",
+     "uk": "Поліклініка, слухаю."
+    },
+    {
+     "who": "me",
+     "pl": "Dzień dobry, dzwonię w sprawie wizyty.",
+     "uk": "Добрий день, я телефоную щодо візиту.",
+     "note": "{{dzwonić}} — телефонувати; {{w sprawie}} + родовий — «у справі, щодо»"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę podać PESEL.",
+     "uk": "Назвіть, будь ласка, PESEL."
+    },
+    {
+     "who": "me",
+     "pl": "Mój PESEL to dziewięć, zero, jeden, dwa…",
+     "uk": "Мій PESEL — дев’ять, нуль, один, два…",
+     "note": "диктуйте повільно, по одній цифрі; у номері 11 цифр"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym odwołać wizytę.",
+     "uk": "Я хотів би скасувати візит.",
+     "note": "{{odwołać}} — скасувати; жінка: {{chciałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę przyjść w czwartek. Chciałbym przełożyć wizytę.",
+     "uk": "Я не можу прийти в четвер. Хотів би перенести візит.",
+     "note": "{{przełożyć}} — перенести на інший час"
+    },
+    {
+     "who": "them",
+     "pl": "Może być teleporada?",
+     "uk": "Телепорада підійде?",
+     "note": "{{teleporada}} — консультація лікаря телефоном"
+    },
+    {
+     "who": "them",
+     "pl": "Lekarz zadzwoni do pana między dziesiątą a dwunastą.",
+     "uk": "Лікар зателефонує вам між десятою і дванадцятою."
+    },
+    {
+     "who": "me",
+     "pl": "Wolałbym przyjść osobiście.",
+     "uk": "Я волів би прийти особисто.",
+     "note": "жінка скаже {{wolałabym}}"
+    },
+    {
+     "who": "me",
+     "pl": "O której mam przyjść?",
+     "uk": "О котрій мені прийти?",
+     "tatoeba": 935352,
+     "audio": "t/945781.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "NFZ чи приватно, направлення",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Na NFZ czy prywatnie?",
+     "uk": "За NFZ чи приватно?",
+     "note": "NFZ читається «ен-еф-зет»; {{na NFZ}} — безкоштовно, за страхуванням"
+    },
+    {
+     "who": "me",
+     "pl": "Na NFZ. Jestem ubezpieczony.",
+     "uk": "За NFZ. Я застрахований.",
+     "note": "жінка скаже {{ubezpieczona}}"
+    },
+    {
+     "who": "them",
+     "pl": "System pokazuje, że nie jest pan ubezpieczony.",
+     "uk": "Система показує, що ви не застраховані.",
+     "note": "страхування перевіряють за PESEL в електронній системі (eWUŚ); якщо це помилка, скажіть: {{Jestem ubezpieczony, mogę podpisać oświadczenie}} — вам дадуть підписати заяву про право на допомогу"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem nieubezpieczony.",
+     "uk": "Я не застрахований.",
+     "note": "частіше кажуть {{Nie mam ubezpieczenia}}; жінка: {{nieubezpieczona}}",
+     "tatoeba": 2395859,
+     "audio": "t/946028.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje wizyta prywatna?",
+     "uk": "Скільки коштує приватний візит?"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję skierowania do specjalisty.",
+     "uk": "Мені потрібне направлення до спеціаліста.",
+     "note": "після {{potrzebuję}} — родовий: {{skierowanie}} → {{skierowania}}"
+    },
+    {
+     "who": "them",
+     "pl": "Czy ma pan skierowanie?",
+     "uk": "У вас є направлення?"
+    },
+    {
+     "who": "me",
+     "pl": "Tak, mam skierowanie do kardiologa.",
+     "uk": "Так, у мене є направлення до кардіолога."
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę kod skierowania i PESEL.",
+     "uk": "Прошу код направлення і PESEL.",
+     "note": "електронне направлення ({{e-skierowanie}}) має 4-значний код"
+    },
+    {
+     "who": "them",
+     "pl": "Najbliższy termin na NFZ jest za trzy miesiące.",
+     "uk": "Найближчий запис за NFZ — через три місяці.",
+     "note": "{{za}} + знахідний — «через»: {{za tydzień}}, {{za miesiąc}}"
+    }
+   ]
+  },
+  {
+   "title": "Якщо не розумієте",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Mógłby to Pan powtórzyć?",
+     "uk": "Чи не могли б ви це повторити?",
+     "note": "до жінки: {{Mogłaby to pani powtórzyć?}}",
+     "tatoeba": 3148186,
+     "audio": "t/946146.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mówić wolniej.",
+     "uk": "Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "me",
+     "pl": "Nie rozumiem.",
+     "uk": "Я не розумію.",
+     "tatoeba": 348672,
+     "audio": "t/959627.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Słabo mówię po polsku.",
+     "uk": "Я слабко розмовляю польською."
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może mi pani to zapisać?",
+     "uk": "Чи можете ви мені це записати?",
+     "note": "до чоловіка: {{Może mi pan to zapisać?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę napisać dzień i godzinę.",
+     "uk": "Напишіть, будь ласка, день і годину."
+    },
+    {
+     "who": "me",
+     "pl": "Czyli w czwartek o dziesiątej, tak?",
+     "uk": "Тобто в четвер о десятій, так?",
+     "note": "{{czyli}} — «тобто»; повторіть дату й час уголос, щоб перевірити себе"
+    },
+    {
+     "who": "me",
+     "pl": "Chwileczkę.",
+     "uk": "Хвилиночку.",
+     "tatoeba": 8617200,
+     "audio": "t/747976.mp3",
+     "by": "farmersa"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Перший раз: запис до сімейного лікаря",
+   "lines": [
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry, chciałbym zapisać się do lekarza rodzinnego.",
+     "uk": "Добрий день, я хотів би записатися до сімейного лікаря."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Dzień dobry. Czy jest pan u nas zapisany?",
+     "uk": "Добрий день. Ви в нас уже записані?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Nie, jestem tu pierwszy raz.",
+     "uk": "Ні, я тут уперше."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Poproszę dokument tożsamości i PESEL.",
+     "uk": "Прошу документ, що посвідчує особу, і PESEL."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Proszę, to mój paszport i PESEL.",
+     "uk": "Прошу, ось мій паспорт і PESEL."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Proszę wypełnić deklarację i tu podpisać.",
+     "uk": "Заповніть, будь ласка, декларацію і підпишіть тут."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Przepraszam, słabo mówię po polsku. Co to znaczy „deklaracja”?",
+     "uk": "Вибачте, я слабко розмовляю польською. Що означає «deklaracja»?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "To formularz. Wybiera pan lekarza i pielęgniarkę.",
+     "uk": "Це бланк. Ви обираєте лікаря і медсестру."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Już rozumiem. Nie znam lekarzy. Kogo pani poleca?",
+     "uk": "Тепер розумію. Я не знаю лікарів. Кого ви порадите?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Doktora Nowaka. Gotowe, jest pan zapisany.",
+     "uk": "Лікаря Новака. Готово, ви записані."
+    }
+   ]
+  },
+  {
+   "title": "Запис на прийом",
+   "lines": [
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry, chciałbym umówić się na wizytę. Źle się czuję.",
+     "uk": "Добрий день, я хотів би записатися на прийом. Я погано почуваюся."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Do którego lekarza?",
+     "uk": "До якого лікаря?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Do doktora Nowaka.",
+     "uk": "До лікаря Новака."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Na dzisiaj nie ma już miejsc. Jest termin na czwartek, na godzinę dziesiątą.",
+     "uk": "На сьогодні місць уже немає. Є запис на четвер, на десяту годину."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Czy jest coś wcześniej?",
+     "uk": "А є щось раніше?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Jutro może być teleporada. Lekarz zadzwoni do pana między dziesiątą a dwunastą.",
+     "uk": "Завтра можлива телепорада. Лікар зателефонує вам між десятою і дванадцятою."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Wolałbym przyjść osobiście. Poproszę czwartek.",
+     "uk": "Я волів би прийти особисто. Прошу на четвер."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Dobrze. Proszę podać PESEL.",
+     "uk": "Добре. Назвіть, будь ласка, PESEL."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Chwileczkę… Proszę, tu jest mój PESEL.",
+     "uk": "Хвилиночку… Прошу, ось мій PESEL."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Dziękuję. Czwartek, godzina dziesiąta, gabinet numer pięć, pierwsze piętro.",
+     "uk": "Дякую. Четвер, десята година, кабінет номер п’ять, другий поверх."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Czyli w czwartek o dziesiątej, tak? Dziękuję, do widzenia.",
+     "uk": "Тобто в четвер о десятій, так? Дякую, до побачення."
+    }
+   ]
+  },
+  {
+   "title": "Телефоном: перенести візит",
+   "lines": [
+    {
+     "who": "Rejestratorka",
+     "pl": "Przychodnia, słucham.",
+     "uk": "Поліклініка, слухаю."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry, dzwonię w sprawie wizyty. Nie mogę przyjść w czwartek. Chciałbym przełożyć wizytę.",
+     "uk": "Добрий день, я телефоную щодо візиту. Я не можу прийти в четвер. Хотів би перенести візит."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Na jakie nazwisko?",
+     "uk": "На яке прізвище?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Kowalenko. Andrij Kowalenko.",
+     "uk": "Коваленко. Андрій Коваленко."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Może pan przyjść w piątek o dziewiątej?",
+     "uk": "Можете прийти в п’ятницю о дев’ятій?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Tak, pasuje mi. Mam jeszcze pytanie. Potrzebuję skierowania do specjalisty.",
+     "uk": "Так, мені підходить. У мене ще запитання. Мені потрібне направлення до спеціаліста."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Skierowanie wystawia lekarz rodzinny. Proszę powiedzieć o tym na wizycie.",
+     "uk": "Направлення виписує сімейний лікар. Скажіть про це на прийомі."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Rozumiem. Proszę mówić wolniej: piątek, o której godzinie?",
+     "uk": "Розумію. Говоріть, будь ласка, повільніше: п’ятниця, о котрій годині?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Piątek, godzina dziewiąta.",
+     "uk": "П’ятниця, дев’ята година."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dziękuję bardzo. Do widzenia.",
+     "uk": "Дуже дякую. До побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "przychodnia",
+   "uk": "поліклініка",
+   "note": "ж.р."
+  },
+  {
+   "pl": "rejestracja",
+   "uk": "реєстратура; запис"
+  },
+  {
+   "pl": "lekarz rodzinny",
+   "uk": "сімейний лікар"
+  },
+  {
+   "pl": "lekarz",
+   "uk": "лікар",
+   "note": "жінка — {{lekarka}}; звертання: {{panie doktorze}}, {{pani doktor}}"
+  },
+  {
+   "pl": "pielęgniarka",
+   "uk": "медсестра"
+  },
+  {
+   "pl": "pacjent",
+   "uk": "пацієнт",
+   "note": "ж.р. {{pacjentka}}"
+  },
+  {
+   "pl": "wizyta",
+   "uk": "візит, прийом у лікаря"
+  },
+  {
+   "pl": "termin",
+   "uk": "дата й час запису",
+   "note": "хибний друг: не «строк», а призначений час"
+  },
+  {
+   "pl": "gabinet",
+   "uk": "кабінет лікаря"
+  },
+  {
+   "pl": "poczekalnia",
+   "uk": "зал очікування",
+   "note": "ж.р."
+  },
+  {
+   "pl": "kolejka",
+   "uk": "черга"
+  },
+  {
+   "pl": "deklaracja",
+   "uk": "декларація, заява про вибір лікаря"
+  },
+  {
+   "pl": "skierowanie",
+   "uk": "направлення",
+   "note": "с.р.; {{skierowanie do specjalisty}}, {{na badania}}"
+  },
+  {
+   "pl": "specjalista",
+   "uk": "лікар-спеціаліст",
+   "note": "ч.р., хоч і на -a"
+  },
+  {
+   "pl": "ubezpieczenie",
+   "uk": "страхування",
+   "note": "с.р."
+  },
+  {
+   "pl": "ubezpieczony",
+   "uk": "застрахований",
+   "note": "ж.р. {{ubezpieczona}}"
+  },
+  {
+   "pl": "dokument tożsamości",
+   "uk": "документ, що посвідчує особу"
+  },
+  {
+   "pl": "nazwisko",
+   "uk": "прізвище",
+   "note": "хибний друг: не «назва»; ім’я — {{imię}}"
+  },
+  {
+   "pl": "data urodzenia",
+   "uk": "дата народження"
+  },
+  {
+   "pl": "teleporada",
+   "uk": "телепорада, консультація телефоном"
+  },
+  {
+   "pl": "prywatnie",
+   "uk": "приватно, за власні гроші"
+  },
+  {
+   "pl": "bezpłatnie",
+   "uk": "безкоштовно"
+  },
+  {
+   "pl": "umówić się",
+   "uk": "домовитися, записатися",
+   "note": "{{umówić się na wizytę}} — записатися на прийом"
+  },
+  {
+   "pl": "zapisać się",
+   "uk": "записатися",
+   "note": "{{zapisać się do lekarza}}"
+  },
+  {
+   "pl": "odwołać",
+   "uk": "скасувати",
+   "note": "{{odwołać wizytę}}"
+  },
+  {
+   "pl": "przełożyć",
+   "uk": "перенести (на інший час)"
+  },
+  {
+   "pl": "wypełnić",
+   "uk": "заповнити",
+   "note": "{{wypełnić deklarację}}, {{formularz}}"
+  },
+  {
+   "pl": "podpisać",
+   "uk": "підписати"
+  },
+  {
+   "pl": "parter",
+   "uk": "перший поверх",
+   "note": "ч.р."
+  },
+  {
+   "pl": "piętro",
+   "uk": "поверх (вище першого)",
+   "note": "{{pierwsze piętro}} = другий поверх"
+  },
+  {
+   "pl": "opóźnienie",
+   "uk": "затримка",
+   "note": "запізнення людини — {{spóźnienie}}"
+  },
+  {
+   "pl": "dzwonić",
+   "uk": "телефонувати",
+   "note": "{{zadzwonić do lekarza}} — зателефонувати лікареві"
+  }
+ ]
+}

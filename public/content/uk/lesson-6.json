@@ -1,0 +1,722 @@
+{
+ "title": "Я люблю школу, але не люблю математики!",
+ "intro": "У цьому уроці — школа й освіта в Польщі, порядкові числівники, заперечення з родовим відмінком і дієслова руху з прийменниками «do» та «na». Це стане в пригоді, коли треба записати дитину до школи чи розповісти про власну освіту, назвати поверх, номер кабінету або годину, сказати, чого ти не маєш чи не хочеш, і пояснити, куди та чим ти їдеш.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Освіта в Польщі",
+   "sum": [
+    "Я можу пояснити, як влаштована освіта в Польщі: {{przedszkole}} → {{szkoła podstawowa}} → {{liceum}} або {{technikum}} → {{matura}} → {{studia}}.",
+    "Я знаю різницю: у школі — {{uczeń}}, {{uczennica}}, {{uczyć się}}; у виші — {{student}}, {{studentka}}, {{studiować}}. Урок описує систему до реформи 2017 року: тепер {{szkoła podstawowa}} має 8 класів, гімназій немає.",
+    "Я можу назвати порядок і поверх: {{piąty dzień}}, {{piąta klasa}}, {{piąte piętro}}; {{dwudziesty pierwszy}}, {{dwudziesta druga}}.",
+    "Я знаю, що {{ile?}} потребує кількісного числівника ({{pięć}}), {{który?}} — порядкового, а про дітей кажуть {{dwoje}}, {{troje}}, {{pięcioro dzieci}}."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Я не люблю математики…",
+   "sum": [
+    "Я можу назвати шкільні речі та предмети: {{zeszyt}}, {{długopis}}, {{ołówek}}, {{plecak}}, {{tablica}}; {{matematyka}}, {{język polski}}, {{plastyka}}, {{wychowanie fizyczne}}.",
+    "Я можу сказати, що люблю і чого не люблю: {{Lubię matematykę}} — {{Nie lubię matematyki}}.",
+    "Я знаю, що після заперечення завжди стоїть родовий ({{Nie mam czasu}}): ч.р. {{-a}} або {{-u}} ({{brata}}, {{soku}}), с.р. {{-a}} ({{mleka}}), ж.р. {{-y}} або {{-i}} ({{herbaty}}, {{książki}}); прикметники — {{-ego}}, {{-ej}}.",
+    "Я знаю хибних друзів: {{krzesło}} — стілець, {{tablica}} — дошка, {{kredki}} — кольорові олівці."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Я завжди ходжу до школи, але сьогодні не йду",
+   "sum": [
+    "Я можу сказати, куди й чим їду: {{Zawsze chodzę do pracy pieszo, ale dzisiaj jadę autobusem}}; {{jeżdżę tramwajem}}, {{pociągiem}}, але {{na rowerze}}.",
+    "Я знаю різницю: {{iść}}, {{jechać}} — зараз, один раз; {{chodzić}}, {{jeździć}} — регулярно і після {{lubię}}.",
+    "Я знаю, що «куди?» — це {{do}} + родовий ({{do Krakowa}}, {{do sklepu}}, {{do lekarza}}) або {{na}} + знахідний ({{na rynek}}, {{na basen}}, {{na koncert}}, {{na pocztę}}, {{na dworzec}}); «іду в магазин» — {{idę do sklepu}}."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про школу, сказати, що люблю і чого не люблю, і пояснити, куди та чим їду.",
+    "Я знаю порядкові числівники, родовий після заперечення і пари {{iść}} — {{chodzić}}, {{jechać}} — {{jeździć}}."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Це польська школа. Послухай, прочитай і познач правильні відповіді.",
+   "help": "Познач {{Prawda}} або {{Fałsz}}. Ключові слова: {{chodzić do szkoły}} — ходити до школи; {{skończyć szkołę}} — закінчити школу; {{przeprowadzić się}} — переїхати на нове місце; {{studiować}} — навчатися саме у виші (про школу кажуть {{uczyć się}}); {{studia}} — навчання у виші, слово лише у множині: {{iść na studia}}.\n{{klasa}} — жіночого роду, тому {{klasa szósta}}, {{do klasy pierwszej}} (укр. «клас» — чоловічого). {{sala}} — приміщення, класна кімната.\nТут уже трапляється майбутній час: {{skończę}}, {{skończysz}}, {{pójdziesz}} — «закінчу», «закінчиш», «підеш».\nСхема під текстом описує систему до реформи 2017 року. Тепер {{szkoła podstawowa}} триває 8 років, {{gimnazjum}} скасовано, {{liceum}} — 4 роки, {{technikum}} — 5 років.\nЯкщо у твердженні 2 програма не зарахує {{Prawda}} — це неточність ключа курсу: за текстом мама ходила сюди три роки."
+  },
+  "1/c-1-2": {
+   "title": "2. Учень чи студент? Добери підписи до ілюстрацій.",
+   "help": "Як і в українській, {{uczeń}}, {{uczennica}} — це школа, а {{student}}, {{studentka}} — лише виш. Множина про людей-чоловіків особлива: {{uczniowie}}, {{studenci}}.\n{{przedszkole}} — дитячий садок (дослівно «передшкілля»); {{bawić się}} — гратися, як укр. «бавитися»; {{świadectwo}} — шкільне свідоцтво з оцінками наприкінці року; {{dyplom}} — диплом вишу; {{matura}} — випускні іспити після середньої школи, без яких не вступиш до вишу.\nПастка: {{zdać egzamin}} — це «скласти іспит» успішно, а {{zdawać egzamin}} — «складати», ще без результату.\nВимова: {{uczeń}} [у́чень], {{świadectwo}} [шьфяде́цтфо], {{przedszkole}} [пшетшко́ле]."
+  },
+  "1/c-1-3": {
+   "title": "3. Система освіти в Польщі. Послухай і розстав ілюстрації у правильному порядку.",
+   "help": "Слухай, у якій послідовності називають етапи: {{przedszkole}} — садок, {{szkoła podstawowa}} — основна школа (тепер 8 класів), {{gimnazjum}}, {{szkoła średnia}} ({{liceum}} або {{technikum}}), {{matura}}, {{studia}}, {{dyplom}}. Орієнтуйся на слова з попередньої вправи. Якщо на слух важко — спершу прочитай текст наступної вправи, а потім послухай ще раз."
+  },
+  "1/c-1-4": {
+   "title": "4. Прочитай текст і заповни пропуски.",
+   "help": "Підказки в граматиці довкола пропуску. Після {{to}} — називний: {{każda dziewczynka to uczennica}}. Число видно з форми іменника: {{sześć klas}} (після 5 і більше — родовий множини), {{trzy lata}} (після 2–4 — називний множини). {{iść do}} + родовий ({{do liceum}}, {{do technikum}} — слова на {{-um}} в однині не змінюються), але {{iść na studia}}.\n{{uczyć się}} — вчитися (у школі), {{studiować}} — навчатися у виші; {{zdawać egzamin}} — складати іспит, {{zdać}} — скласти: {{Jeśli uczeń zda maturę…}}\n{{licencjat}} — бакалаврат; {{świadectwo}} — шкільне свідоцтво, {{dyplom}} — диплом вишу; {{przedszkolak}} — дитина, що ходить у садок.\nТекст описує стару систему: з 2017 року гімназій немає, {{szkoła podstawowa}} має 8 класів, а наприкінці пишуть {{egzamin ósmoklasisty}}."
+  },
+  "1/c-1-5": {
+   "title": "5. Розподіли за категоріями. Увага: деякі елементи підходять до кількох категорій.",
+   "help": "П’ять категорій — етапи освіти: {{przedszkole}}, {{szkoła podstawowa}}, {{gimnazjum}}, {{szkoła średnia}}, {{studia}}. Слова {{uczeń}}, {{uczennica}}, {{uczyć się}}, {{dostać świadectwo}} є в кількох примірниках, бо підходять до всіх шкільних етапів.\nЛише виш: {{studiować}}, {{student}}, {{studentka}}, {{dostać dyplom}}, {{uniwersytet}}, {{akademia}}, {{szkoła wyższa}}. Лише садок: {{bawić się}}, {{przedszkolak}}. Середня школа: {{liceum}}, {{technikum}}, {{zdać maturę}}.\n{{dostać}} — отримати: {{dostać świadectwo}}, {{dostać dyplom}}."
+  },
+  "1/c-1-6": {
+   "title": "6. Перший, другий, третій… Заповни таблиці.",
+   "help": "Порядкові числівники змінюються як прикметники: ч.р. {{-y}} або {{-i}}, ж.р. {{-a}}, с.р. {{-e}} — {{pierwszy}}, {{pierwsza}}, {{pierwsze}}; {{drugi}}, {{trzeci}}.\n• 1–4 треба запам’ятати: {{pierwszy}}, {{drugi}}, {{trzeci}}, {{czwarty}}; далі {{piąty}}, {{szósty}}, {{siódmy}}, {{ósmy}}, {{dziewiąty}}, {{dziesiąty}}.\n• 11–19: {{-naście}} → {{-nasty}}: {{jedenasty}}, {{piętnasty}}; увага — {{dwanaście}}, але {{dwunasty}}.\n• Десятки: {{dwudziesty}}, {{trzydziesty}}, {{czterdziesty}}, {{pięćdziesiąty}}; сотий — {{setny}}.\n• На відміну від української, у складених числівниках змінюються і десятки, і одиниці: {{dwudziesty pierwszy}}, {{dwudziesta druga}} («двадцять перший», «двадцять друга»). Сотні не змінюються: {{sto pierwszy}}.\nРід польського слова може не збігатися з українським: {{klasa}} — ж.р. ({{pierwsza klasa}}), {{piętro}} — с.р. ({{drugie piętro}}).\nУ третій таблиці курсу є друкарські помилки: правильно {{dwudziesty pierwszy}} і {{sześćdziesiąt}}, а рядок 80 мав би бути {{osiemdziesiąt}}, {{osiemdziesiąta}}, {{osiemdziesiąty}}, {{osiemdziesiąte}}."
+  },
+  "1/c-1-6a": {
+   "title": "Граматика. Скільки? Котрий?",
+   "help": "{{ile?}} — «скільки?» → кількісний числівник: {{Ile masz lat? — Jedenaście}}. Після {{ile}} і після чисел від 5 — родовий множини: {{pięć domów}}, {{ile lekcji?}}\n{{który?}}, {{która?}}, {{które?}} — «котрий?» → порядковий числівник у тому самому роді, що й іменник: {{Która klasa? — Szósta}}; {{Który dzień? — Pierwszy}}; {{Które piętro? — Drugie}}.\nГодину називають порядковим числівником жіночого роду, бо {{godzina}} — ж.р.: {{Która godzina? — Jest czwarta}}.\nКорисно в житті: наземний поверх у Польщі — {{parter}}, тому {{pierwsze piętro}} — це вже український «другий поверх», а {{drugie piętro}} — «третій»."
+  },
+  "1/c-1-7": {
+   "title": "7. Яка форма правильна?",
+   "help": "Знайди іменник, до якого належить числівник, і визнач його **польський** рід — він не завжди збігається з українським:\n• {{piętro}}, {{ćwiczenie}}, {{dziecko}}, {{jajko}} — середній рід → {{-e}}, хоча «поверх» — чоловічого, а «вправа» й «дитина» — жіночого;\n• {{dzień}}, {{dom}} — чоловічий → {{-y}} або {{-i}};\n• {{podróż}}, {{godzina}} — жіночий → {{-a}}.\nЯкщо іменника поруч немає, числівник узгоджується з особою: {{Antek jest pierwszy}}, {{Julia jest pierwsza}}."
+  },
+  "1/c-1-8": {
+   "title": "8. Кількісний числівник чи порядковий?",
+   "help": "Постав питання: «скільки?» → кількісний ({{dwadzieścia dwa samochody}}); «котрий за порядком?» → порядковий ({{Antek wstał drugi}}). Питання {{Które ćwiczenie?}} саме підказує порядковий числівник середнього роду.\n{{jeden}}, {{jedna}}, {{jedno}} узгоджується в роді: {{jeden chleb}}, {{jedno mieszkanie}}.\nЗбірні числівники для дітей — як в українській «двоє, троє, п’ятеро»: {{dwoje}}, {{troje}}, {{czworo}}, {{pięcioro dzieci}}.\nСлова: {{mieszkanie}} — квартира; {{samochód}} — автомобіль; {{ser biały}} — кисломолочний сир ({{ser żółty}} — твердий); {{trudny}} — важкий, складний; {{chyba}} — мабуть."
+  },
+  "2/c-2-1": {
+   "title": "1. Що це?",
+   "help": "Тут багато хибних друзів:\n• {{krzesło}} — стілець, а крісло — {{fotel}};\n• {{tablica}} — дошка, а таблиця — {{tabela}};\n• {{kredki}} — кольорові олівці, а крейда — {{kreda}};\n• {{biurko}} — письмовий стіл; {{ławka}} — парта (і лавка);\n• {{drukarka}} — принтер; {{dziennik}} — класний журнал.\nІнші слова: {{zeszyt}} — зошит, {{długopis}} — ручка, {{ołówek}} — олівець, {{plecak}} — рюкзак, {{piórnik}} — пенал, {{segregator}} — папка-реєстратор, {{gumka do mazania}} — гумка.\nВимова: {{krzesło}} [кше́сўо] — {{rz}} після {{k}} звучить як [ш]; {{książka}} [кшьо́ншка]; {{ołówek}} [оўу́век]; {{długopis}} [дўуґо́піс]."
+  },
+  "2/c-2-2": {
+   "title": "2. Послухай, прочитай і дай відповідь: P (правда) або F (неправда).",
+   "help": "Частина відповідей — у діалозі, частина — в розкладі ({{plan lekcji}}): рядок — котрий урок ({{pierwsza}}, {{druga}}…), стовпець — день тижня.\n{{lekcja}} — жіночого роду, тому {{pierwsza lekcja}}, {{szósta lekcja}} (укр. «перший урок»). Після чисел від 5 — родовий множини: {{pięć lekcji}}, {{ile lekcji?}}\nДні тижня: {{w poniedziałek}}, {{we wtorek}}, {{w środę}}, {{w czwartek}}, {{w piątek}}; {{we}} ставлять перед збігом приголосних.\nУ діалозі видно головне правило станції: {{lubię plastykę}} (знахідний), але {{nie lubię matematyki}} (родовий).\nХибні друзі: {{plastyka}} — образотворче мистецтво; {{chyba}} — мабуть; {{dziennie}} — на день. {{wychowanie fizyczne}} — фізкультура, у розкладах скорочено {{WF}}."
+  },
+  "2/c-2-2a": {
+   "title": "Граматика. Родовий відмінок",
+   "help": "Родовий однини ({{kogo? czego?}}):\n• ч.р., істоти: {{-a}} — {{brata}}, {{kota}};\n• ч.р., неістоти: {{-u}} або {{-a}} — {{soku}}, {{filmu}}, {{czasu}}, але {{chleba}}, {{sera}}, {{komputera}}. Закінчення треба запам’ятовувати разом зі словом, і воно не завжди збігається з українським: {{sera}} — «сиру»;\n• с.р.: {{-a}} — {{piwa}}, {{mleka}}, {{auta}};\n• ж.р.: {{-y}}, а після {{k}}, {{g}} і м’яких — {{-i}}: {{herbaty}}, {{siostry}}, {{książki}}, {{chemii}};\n• прикметники: ч.р. і с.р. {{-ego}} ({{zimnego}}, {{polskiego}}), ж.р. {{-ej}} ({{zielonej}}, {{polskiej}}).\nГоловне: після заперечення знахідний **завжди** стає родовим: {{Piję herbatę}} → {{Nie piję herbaty}}. В українській так теж можна («не п’ю чаю»), але не обов’язково («не п’ю чай»); у польській знахідний після {{nie}} — помилка.\nДля істот чоловічого роду знахідний і родовий однакові: {{Mam brata}} — {{Nie mam brata}}."
+  },
+  "2/c-2-3": {
+   "title": "3. Напиши, чого не люблять Юлія, Емілька й Антек.",
+   "help": "Число в дужках — номер стовпця таблиці. Назву предмета впиши в родовому, з малої літери: слова на {{-ka}} мають {{-ki}} — {{technika}} → {{techniki}}, {{gramatyka}} → {{gramatyki}}.\nУ назвах із двох слів змінюються обидва: {{język niemiecki}} → {{języka niemieckiego}}, {{zadanie domowe}} → {{zadania domowego}}.\nУ ключі курсу до першого пропуску помилково додано кому: якщо перша відповідь не зараховується, впиши її з комою в кінці."
+  },
+  "2/c-2-3a": {
+   "title": "Граматика. Lubię + знахідний, nie lubię + родовий",
+   "help": "Ствердження: дієслово + знахідний — {{Lubię kawę}}, {{Mam czas}}, {{Czytam książkę}}. Заперечення: {{nie}} + дієслово + родовий — {{Nie lubię kawy}}, {{Nie mam czasu}}, {{Nie czytam książki}}.\nНайпотрібніші фрази: {{Nie mam czasu}} — не маю часу; {{Nie mam pieniędzy}} — не маю грошей; {{Nie ma problemu}} — нема проблем; {{Nie rozumiem tego słowa}} — не розумію цього слова.\nПравило діє лише для прямого додатка у знахідному. Орудний і додатки з прийменником не змінюються: {{Nie interesuję się sportem}}, {{Nie czekam na autobus}}."
+  },
+  "2/c-2-4": {
+   "title": "4. Яка форма правильна?",
+   "help": "У кожній парі дивись, чи є перед дієсловом {{nie}}. Без заперечення — знахідний (у ж.р. закінчення {{-ę}}: {{książkę}}, {{chemię}}), із запереченням — родовий ({{książki}}, {{chemii}}, {{filmu}}). Форма називного ({{pizza}}, {{fotografia}}, {{zupa pomidorowa}}) після цих дієслів завжди помилкова.\n{{nigdy nie}} — подвійне заперечення, як в українській «ніколи не», і теж вимагає родового: {{Nigdy nie piję mleka}}. Після заперечення {{nic}} стає {{niczego}}: {{Nie lubię niczego}}; {{wszystko}} у ствердженні не змінюється.\n{{list}} — лист (пошта), а «список» — {{lista}}. У варіанті відповіді є друкарська помилка: має бути {{zimny sok}} — холодний сік."
+  },
+  "3/c-3-1": {
+   "title": "1. Що це?",
+   "help": "Транспорт: {{autobus}}, {{tramwaj}}, {{pociąg}} — потяг, {{rower}} — велосипед, {{samochód}} — автомобіль (розмовно {{auto}}), {{taksówka}} — таксі, {{dorożka}} — кінний екіпаж для туристів.\nВимова: {{samochód}} [само́хут] — {{ó}} = [у], кінцеве {{d}} оглушується; {{pociąg}} [по́чьонк] — {{ą}} перед {{g}} звучить як [он]; {{taksówka}} [таксу́фка]. Наголос на передостанньому складі: {{autobus}} — [аўто́бус], не як в українській."
+  },
+  "3/c-3-1a": {
+   "title": "Граматика. Iść — chodzić, jechać — jeździć",
+   "help": "Тут можна покластися на українську: {{iść}} — «іти», {{chodzić}} — «ходити», {{jechać}} — «їхати», {{jeździć}} — «їздити».\n• {{iść}}, {{jechać}} — зараз або один раз, до певної мети: {{Dzisiaj idę do lekarza}}, {{Jutro jadę do Krakowa}};\n• {{chodzić}}, {{jeździć}} — регулярно, взагалі або після {{lubię}}: {{Często chodzę do kina}}, {{Lubię jeździć na rowerze}}.\nПоляки чітко розрізняють «пішки» й «транспортом»: українське «завтра йду до Кракова» польською — тільки {{Jutro jadę do Krakowa}}.\nФорми з чергуваннями треба вивчити: {{idę}}, {{idziesz}}, {{idą}}; {{jadę}}, {{jedziesz}}, {{jadą}}; {{chodzę}}, {{chodzisz}}; {{jeżdżę}}, {{jeździsz}}, {{jeżdżą}}.\nВимова: {{jeżdżę}} [є́ждже] — тверде [ждж]; {{jeździsz}} [є́жьджіш] — м’яке; кінцеве {{ę}} вимовляють майже як [е]."
+  },
+  "3/c-3-3": {
+   "title": "2. Iść чи chodzić? Яка форма правильна? Познач.",
+   "help": "Шукай слово-сигнал: {{zawsze}}, {{często}}, {{czasami}}, {{nigdy}} → {{chodzić}}; {{dzisiaj}}, {{jutro}} → {{iść}}. Після {{lubię}}, {{lubi}} — завжди {{chodzić}}. Рух без напрямку, туди-сюди ({{po dachu}} — по даху) — теж {{chodzić}}.\n{{jutro nie idzie}} — про найближче майбутнє поляки, як і українці, кажуть теперішнім часом: «завтра не йде».\nВимова: {{idzie}} [і́джє], {{idziemy}} [іджє́ми], {{chodzę}} [хо́дзе], {{chodzi}} [хо́джі]."
+  },
+  "3/c-3-4": {
+   "title": "3. Jechać чи jeździć? Яка форма правильна? Познач.",
+   "help": "Та сама логіка, що й у парі {{iść}} — {{chodzić}}: {{nigdy}}, {{zawsze}}, {{często}}, {{jak często?}}, {{lubię}} → {{jeździć}}; {{dzisiaj}} → {{jechać}}.\nТранспорт стоїть в орудному без прийменника, як в українській: {{jeździć autobusem}}, {{samochodem}}, {{rowerem}}. Про велосипед можна й {{na rowerze}}.\nСлова: {{galeria handlowa}} — торговий центр; {{sklep}} — магазин (не «склеп»); {{ubrania}} — одяг; {{zakupy}} — покупки. {{centrum}} в однині не змінюється: {{do centrum}}, {{w centrum}}."
+  },
+  "3/c-3-5": {
+   "title": "4. Які тут є засоби транспорту? Познач.",
+   "help": "У кожному рядку серед зайвих літер сховано одну назву транспорту — познач усі її літери. Це слова з вправи 1 і ще {{metro}} ({{jeździć metrem}}).\nПравильна назва — {{środki transportu}}, «засоби транспорту»: в умові вправи друкарська помилка."
+  },
+  "3/c-3-5a": {
+   "title": "Граматика. Чим ми їздимо?",
+   "help": "{{Czym jeździsz do pracy?}} — «Чим ти їздиш на роботу?» Відповідь в орудному: ч.р. і с.р. {{-em}} ({{autobusem}}, {{tramwajem}}, {{metrem}}, після {{g}}, {{k}} — {{-iem}}: {{pociągiem}}), ж.р. {{-ą}} ({{taksówką}}). Це збігається з українською: «автобусом», «трамваєм».\nТе, на чому сидять верхи або стоять, — {{na}} + місцевий: {{na rowerze}}, {{na rolkach}}, {{na nartach}}, {{na koniu}}; {{konno}} — «верхи».\nПішки — {{pieszo}} або {{na piechotę}}: {{Chodzę do pracy pieszo}}."
+  },
+  "3/c-3-6": {
+   "title": "5. Добери до ілюстрацій.",
+   "help": "{{rolki}} — ролики, {{narty}} — лижі; обидва слова лише у множині: {{jeździć na rolkach}}, {{jeździć na nartach}}. {{koń}} → {{na koniu}}; {{konno}} — прислівник «верхи».\nУкраїнське «кататися» польською теж {{jeździć}}: {{Zimą jeżdżę na nartach}} — «Узимку я катаюся на лижах»."
+  },
+  "3/c-3-7": {
+   "title": "6. Прочитай і познач, які речення правдиві, а які хибні.",
+   "help": "Стеж за дієсловами руху: {{chodziłam pieszo}} (ходила пішки) і {{jeździłam autobusem}} (їздила автобусом) — на цій різниці побудовано кілька тверджень. {{w południe}} — опівдні, тобто о 12:00.\nХибні друзі та корисні слова: {{zabytek}} — історична пам’ятка; {{dworzec}} — вокзал ({{na dworzec}}, {{z dworca}}), а не «дворець»; {{przystanek}} — зупинка; {{wysiadać}} — виходити з транспорту ({{wsiadać}} — сідати); {{nowoczesny}} — сучасний; {{rynek}} — ринкова площа в центрі старого міста, а базар — {{targ}}.\nПрийменники: {{do Krakowa}}, {{do Parku Cytadela}}, але {{na dworzec}}, {{na uniwersytet}}, {{nad jezioro}} (до озера, на берег).\n{{koziołki}} — механічні козлики на вежі познанської ратуші, які буцаються щодня опівдні; символ міста.\nВимова: {{dworzec}} [дво́жец], {{przystanek}} [пшиста́нек], {{Łódź}} [ўучь]."
+  },
+  "3/c-3-7a": {
+   "title": "Граматика. Do чи na?",
+   "help": "Куди? ({{dokąd?}})\n• {{do}} + **родовий** — у місто, країну, будівлю, парк, до людини: {{do Krakowa}}, {{do Polski}}, {{do sklepu}}, {{do banku}}, {{do lekarza}}, {{do domu}};\n• {{na}} + **знахідний** — на відкритий простір і спортивні об’єкти: {{na plac}}, {{na parking}}, {{na rynek}}, {{na stadion}}, {{na basen}}, {{na plażę}};\n• винятки з {{na}}, які треба запам’ятати: {{na uniwersytet}}, {{na dworzec}}, {{na pocztę}}, {{na lotnisko}}, {{na policję}}; а також події: {{na koncert}}, {{na mecz}}, {{na zakupy}}, {{na spacer}}.\nГоловна пастка для українців: там, де ми кажемо «в» + знахідний («іду в магазин», «їду в Польщу»), поляки кажуть {{do}} + родовий: {{idę do sklepu}}, {{jadę do Polski}}. Польське {{w}} зазвичай відповідає на питання «де?»: {{jestem w sklepie}}."
+  },
+  "3/c-3-8": {
+   "title": "7. Do чи na?",
+   "help": "Найпростіша підказка — закінчення слова після пропуску:\n• родовий ({{Polski}}, {{Warszawy}}, {{hotelu}}, {{lasu}}, {{restauracji}}, {{Krakowa}}) → {{do}};\n• знахідний, який збігається з називним ({{rynek}}, {{uniwersytet}}, {{basen}}) або має {{-ę}} ({{plażę}}) → {{na}}.\n{{liceum}} і {{centrum}} в однині не змінюються — тут дивись на значення: це будівлі, тож {{do}}.\n{{nad}} + знахідний означає «до води, на берег»: {{pojechali nad Bałtyk}}, {{nad morze}}, {{nad jezioro}}; а {{nad morzem}}, {{nad Jeziorem Maltańskim}} (орудний) — «на морі», «на озері», тобто «де?».\n{{poszli}}, {{pojechali}} — «пішли», «поїхали»: доконаний вид від {{iść}}, {{jechać}}."
+  },
+  "3/c-3-9": {
+   "title": "8. Родовий чи знахідний? Яка форма правильна?",
+   "help": "Після {{do}} — родовий, після {{na}} («куди?») — знахідний. Називний після {{do}} неможливий.\nРодовий назв міст чоловічого роду — здебільшого {{-a}}: {{do Gdańska}}, {{do Poznania}}, {{do Kijowa}}, {{do Lwowa}}; частина іноземних має {{-u}}: {{do Londynu}}, {{do Rzymu}}. Жіночий рід: {{do Warszawy}}, {{do Francji}}, {{do szkoły}}; середній: {{do biura}}.\nУ назвах із двох слів змінюється і прикметник: {{Nowy Targ}} → {{do Nowego Targu}}, {{szkoła podstawowa}} → {{do szkoły podstawowej}}; у назві {{Park Cytadela}} змінюється лише перше слово.\nЗнахідний неістот чоловічого роду дорівнює називному: {{na koncert}}, {{na stadion}}, {{na mecz}}."
+  },
+  "4/umiem": {
+   "title": "Це я вмію!",
+   "help": "Перевір себе вголос — запитай і відповідай: {{Co lubisz i czego nie lubisz?}} — {{Lubię kawę, nie lubię mleka}}; {{Czym jeździsz do pracy?}} — {{Jeżdżę autobusem}}; {{Dokąd idziesz?}} — {{Idę do sklepu}}, {{Idę na pocztę}}.\n{{dokąd?}} — «куди?» (розмовно також {{gdzie?}}); {{czym?}} — «чим?», орудний від {{co}}; {{czego?}} — «чого?», родовий від {{co}}.\nЯкщо десь відповідь {{nie}} — повернися до відповідної станції."
+  }
+ },
+ "tr": {
+  "Mamo, to jest polska szkoła?": "Мамо, це польська школа?",
+  "Tak, to jest polska szkoła. To jest sala klasy szóstej A.": "Так, це польська школа. Це кабінет шостого класу «А».",
+  "Chodziłaś do tej szkoły?": "Ти ходила до цієї школи?",
+  "Chodziłam do tej szkoły do klasy pierwszej, drugiej i trzeciej. A potem przeprowadziliśmy się do Krakowa. W Krakowie skończyłam szkołę podstawową i liceum, a potem uniwersytet.": "Я ходила до цієї школи в перший, другий і третій клас. А потім ми переїхали до Кракова. У Кракові я закінчила початкову школу й ліцей, а потім університет.",
+  "Emilia: Mamo, to jest polska szkoła? Mama: Tak, to jest polska szkoła. To jest sala klasy szóstej A. Antek: Chodziłaś do tej szkoły? Mama: Chodziłam do tej szkoły do klasy pierwszej, drugiej i trzeciej. A potem przeprowadziliśmy się do Krakowa. W Krakowie skończyłam szkołę podstawową i liceum, a potem uniwersytet. Julia: Jak długo chodziłaś do szkoły? Mama: 12 lat. I potem jeszcze pięć lat studiowałam na uniwersytecie. Emilia: To bardzo długo! Dlaczego tak długo? Ja chodzę do szkoły już sześć lat i za dwa lata skończę. Mama: Skończysz szkołę podstawową, ale nie skończysz się uczyć. Pójdziesz potem do szkoły średniej, jak twoja siostra, a potem na studia, jak twój brat. Antek: Mamo, jak wygląda edukacja w Polsce, możesz mi wytłumaczyć? Mama: Oczywiście. Proszę bardzo.": "Емілія: Мамо, це польська школа? Мама: Так, це польська школа. Це кабінет шостого класу «А». Антек: Ти ходила до цієї школи? Мама: Я ходила до цієї школи в перший, другий і третій клас. А потім ми переїхали до Кракова. У Кракові я закінчила початкову школу й ліцей, а потім університет. Юлія: Як довго ти ходила до школи? Мама: 12 років. І потім ще п’ять років навчалася в університеті. Емілія: Це дуже довго! Чому так довго? Я ходжу до школи вже шість років і за два роки закінчу. Мама: Ти закінчиш початкову школу, але не закінчиш навчатися. Потім підеш до середньої школи, як твоя сестра, а потім до вишу, як твій брат. Антек: Мамо, а як влаштована освіта в Польщі, можеш мені пояснити? Мама: Звичайно. Будь ласка.",
+  "0. Mama i dzieci są w polskiej szkole.": "0. Мама й діти — у польській школі.",
+  "1. To jest sala klasy szóstej A.": "1. Це кабінет шостого класу «А».",
+  "2. Mama chodziła do tej szkoły 3 lata.": "2. Мама ходила до цієї школи 3 роки.",
+  "3. Mama 12 lat chodziła do szkoły w Krakowie.": "3. Мама 12 років ходила до школи в Кракові.",
+  "4. Mama nigdy nie studiowała.": "4. Мама ніколи не навчалася у виші.",
+  "5. Emilia za dwa lata skończy się uczyć.": "5. Емілія за два роки закінчить навчатися.",
+  "6. Julia i Antek chodzą do szkoły średniej.": "6. Юлія й Антек ходять до середньої школи.",
+  "uniwersytet, akademia, szkoła wyższa - studia magisterskie (2 lata), studia licencjackie (3 lata)": "університет, академія, вища школа — магістратура (2 роки), бакалаврат (3 роки)",
+  "liceum - 3 lata, albo technikum - 4 lata": "ліцей — 3 роки або технікум — 4 роки",
+  "3 lata: klasa pierwsza, druga i trzecia": "3 роки: перший, другий і третій клас",
+  "6 lat: klasa pierwsza, druga, trzecia, czwarta, piąta, szósta": "6 років: перший, другий, третій, четвертий, п’ятий, шостий клас",
+  "zdać maturę": "скласти матуру (випускні іспити)",
+  "iść/chodzić do przedszkola": "іти/ходити до дитячого садка",
+  "student, studentka (studenci)": "студент, студентка (студенти)",
+  "bawić się": "гратися",
+  "uczeń, uczennica (uczniowie)": "учень, учениця (учні)",
+  "chodzić do klasy szóstej": "ходити до шостого класу",
+  "pisać egzamin": "писати іспит",
+  "W Polsce, kiedy": "У Польщі, коли",
+  "ma 3 lata, idzie do przedszkola. Mówimy wtedy, że jest przedszkolakiem.": "має 3 роки, вона йде до дитячого садка. Тоді ми кажемо, що це дошкільник.",
+  "w przedszkolu bawi się. Trochę się uczy. Na przykład rysuje.": "у садку грається. Трохи вчиться. Наприклад, малює.",
+  "Czasami też tańczy i śpiewa. Kiedy ma sześć lat, nie może już chodzić do przedszkola - idzie do szkoły.": "Іноді також танцює і співає. Коли він має шість років, то вже не може ходити до садка — іде до школи.",
+  "W szkole są uczniowie: każda dziewczynka to": "У школі є учні: кожна дівчинка — це",
+  ", a każdy chłopiec to": ", а кожен хлопчик — це",
+  "W szkole podstawowej jest": "У початковій школі",
+  "klas. Klasa szósta jest ostatnia. Potem jest gimnazjum.": "класів. Шостий клас — останній. Потім — гімназія.",
+  "Gimnazjum trwa": "Гімназія триває",
+  "lata. W trzeciej klasie uczniowie piszą ważny egzamin - egzamin gimnazjalny.": "роки. У третьому класі учні пишуть важливий іспит — гімназійний.",
+  "Po gimnazjum uczniowie idą do szkoły średniej: mogą też iść do": "Після гімназії учні йдуть до середньої школи: вони можуть піти до",
+  "albo do": "або до",
+  "Liceum trwa trzy lata, a technikum cztery. Na koniec szkoły średniej jest drugi bardzo ważny": "Ліцей триває три роки, а технікум — чотири. Наприкінці середньої школи є другий дуже важливий",
+  ". Jeśli uczeń zda maturę, może iść na": ". Якщо учень складе матуру, він може йти на",
+  "W szkole podstawowej, w gimnazjum i w liceum uczniowie uczą się.": "У початковій школі, гімназії та ліцеї учні вчаться.",
+  "Na koniec każdej klasy, przed wakacjami, dostają": "Наприкінці кожного класу, перед канікулами, вони отримують",
+  "szkolne. Na studiach studiują.": "шкільне. А у виші — навчаються.",
+  "Kiedy studiujesz, jesteś studentem albo studentką. Pierwsze trzy lata to": "Коли ти навчаєшся у виші, ти студент або студентка. Перші три роки — це",
+  "Następne dwa lata to studia magisterskie. Studenci dużo czytają, piszą, zdają egzaminy.": "Наступні два роки — магістратура. Студенти багато читають, пишуть, складають іспити.",
+  "Kiedy skończą studia (uniwersytet, akademię albo szkołę wyższą) dostają": "Коли вони закінчать навчання (університет, академію або вищу школу), то отримують",
+  "szkoła podstawowa": "початкова школа",
+  "szkoła średnia": "середня школа",
+  "dostać świadectwo": "отримати свідоцтво",
+  "pisać egzamin gimnazjalny": "писати гімназійний іспит",
+  "uczyć się": "вчитися",
+  "szkoła wyższa": "вища школа, виш",
+  "dostać dyplom": "отримати диплом",
+  "liczebnik główny": "кількісний числівник",
+  "rodzaj żeński, np. klasa, godzina": "жіночий рід, напр. klasa (клас), godzina (година)",
+  "rodzaj męski, np. dzień, rok": "чоловічий рід, напр. dzień (день), rok (рік)",
+  "rodzaj nijaki, np. piętro, ćwiczenie": "середній рід, напр. piętro (поверх), ćwiczenie (вправа)",
+  "dwudziesta pierwsza": "двадцять перший",
+  "dwudzieste pierwsze": "двадцять перший",
+  "dwudziesta druga": "двадцять друга",
+  "dwudziesty drugi": "двадцять другий",
+  "sto jeden": "сто один",
+  "sto pierwszy": "сто перший",
+  "dwadzieścia jeden": "двадцять один",
+  "sto pierwsza": "сто перша",
+  "dwadzieścia dwa": "двадцять два",
+  "dzwudziesty pierwszy": "двадцять перший",
+  "sto pierwsze": "сто перше",
+  "dwudzieste drugie": "двадцять друге",
+  "Na pytanie \"ile\" odpowiadamy liczebnikiem głównym. Np.": "На питання «скільки?» відповідаємо кількісним числівником. Напр.",
+  "masz lat? Mam": "тобі років? Мені",
+  "tu jest domów? Tu jest": "тут будинків? Тут",
+  "Na pytanie \"który?\" \"która?\" \"które?\" odpowiadamy liczebnikiem porządkowym. Np.": "На питання «котрий?», «котра?», «котре?» відповідаємо порядковим числівником. Напр.",
+  "to jest klasa? To jest klasa": "це клас? Це клас",
+  "jest godzina? Jest": "година? Зараз",
+  "to jest dzień? To jest": "це день? Це",
+  "raz jesteś w Polsce? -": "раз ти в Польщі? —",
+  "to jest piętro? To jest": "це поверх? Це",
+  "ćwiczenie robisz?": "вправу ти робиш?",
+  "Liczebnik porządkowy ma taki sam rodzaj, jak obiekt, którego dotyczy (szóst": "Порядковий числівник має той самий рід, що й слово, якого він стосується: szósta klasa, pierwszy dzień, drugie piętro (шостий клас, перший день, другий поверх).",
+  "0. To jest nasza": "0. Це наша",
+  "podróż do Polski. 1. Antek biega bardzo szybko i zawsze jest": "подорож до Польщі. 1. Антек бігає дуже швидко й завжди",
+  ". 2. Które to jest piętro?": ". 2. Котрий це поверх?",
+  "jest bardzo trudne. 4. Emilka to jest": "дуже важка. 4. Емілька — це",
+  "dziecko Kasi i Ludwika. 5. To jest nasz": "дитина Касі й Людвіка. 5. Це наш",
+  "dzień w Polsce. 6. Teraz jest godzina": "день у Польщі. 6. Зараз година",
+  ". 7. Jesz bardzo dużo! To jest już": ". 7. Ти дуже багато їси! Це вже",
+  "jajko! 8. Na tej ulicy są dwadzieścia dwa domy, a nasz dom jest": "яйце! 8. На цій вулиці двадцять два будинки, а наш будинок —",
+  "dwudziesty pierwszy": "двадцять перший",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "szybko, trudne": "швидко, важке",
+  "0. Na parkingu stoją": "0. На парковці стоять",
+  "samochody. 1. Julia wstała dzisiaj pierwsza, a Antek": "автомобілі. 1. Юлія сьогодні встала першою, а Антек —",
+  ". 2. Mama kupiła rano": ". 2. Мама купила вранці",
+  "chleb, mleko i ser biały. 3. Babcia Alina miała siedmioro dzieci, Stanisław był ostatni, a więc": "хліб, молоко й кисломолочний сир. 3. Бабуся Аліна мала семеро дітей, Станіслав був останній, тобто",
+  ". 4. Nasz wujek ma w Poznaniu trzy mieszkania:": ". 4. Наш дядько має в Познані три квартири:",
+  "kupił sam, a": "купив сам, а",
+  "dostał od babci. 5. Miałem kilka samochodów, ten jest chyba": "отримав від бабусі. 5. Я мав кілька автомобілів, цей, мабуть,",
+  ". 6. Szybko, szybko! Jest już": ". 6. Швидко, швидко! Уже",
+  "godzina! 7. Które ćwiczenie jest bardzo trudne?": "година! 7. Котра вправа дуже важка?",
+  "banany czy": "банани чи",
+  "Posłuchaj i powtórz": "Послухай і повтори",
+  "Kiedy mówimy o dzieciach, używamy specjalnych form liczebnika:": "Коли говоримо про дітей, вживаємо особливі форми числівника:",
+  "jedno dziecko": "одна дитина",
+  "dwoje, troje dzieci": "двоє, троє дітей",
+  "czworo, pięcioro, sześcioro, siedmioro, ośmioro, dziewięcioro, dziesięcioro dzieci": "четверо, п’ятеро, шестеро, семеро, восьмеро, дев’ятеро, десятеро дітей",
+  "Mamo, co to jest?": "Мамо, що це?",
+  "gumka do mazania": "гумка (стирачка)",
+  "kosz na śmieci": "кошик для сміття",
+  "nauczyciel/nauczycielka": "учитель/учителька",
+  "tablica interaktywna": "інтерактивна дошка",
+  "plan lekcji": "розклад уроків",
+  "Ile jest lekcji w klasie szóstej? Emilka, liczymy?": "Скільки уроків у шостому класі? Емілько, порахуємо?",
+  "Tak, ja policzę! Pięć w poniedziałek, sześć we wtorek. Brrr... Pierwsza lekcja to matematyka. Antek, nie lubisz matematyki, prawda? W środę też jest sześć lekcji. I pierwsza lekcja to plastyka. Antek, ty lubisz plastykę, prawda? W czwartek jest siedem lekcji, a w piątek tylko pięć!": "Так, я порахую! П’ять у понеділок, шість у вівторок. Бррр… Перший урок — математика. Антеку, ти не любиш математики, правда? У середу теж шість уроків. І перший урок — образотворче мистецтво. Антеку, ти ж любиш образотворче мистецтво, правда? У четвер сім уроків, а в п’ятницю лише п’ять!",
+  "Emilia, ile lekcji jest w tygodniu?": "Еміліє, скільки уроків на тиждень?",
+  "Pięć plus sześć to jedenaście, jedenaście plus sześć to siedemnaście, siedemnaście plus siedem to dwadzieścia cztery i dwadzieścia cztery plus pięć to dwadzieścia dziewięć. Tak?": "П’ять плюс шість — одинадцять, одинадцять плюс шість — сімнадцять, сімнадцять плюс сім — двадцять чотири, і двадцять чотири плюс п’ять — двадцять дев’ять. Так?",
+  "Tak, to prawda. Mamo, ile miałaś lekcji w szkole podstawowej?": "Так, правильно. Мамо, а скільки уроків було в тебе в початковій школі?",
+  "Nie pamiętam, chyba sześć dziennie.": "Не пам’ятаю, мабуть, шість на день.",
+  "A lubiłaś matematykę?": "А ти любила математику?",
+  "Nie, nie lubiłam matematyki, ale lubiłam plastykę, tak jak Antek. Lubiłam też język polski i historię. Interesowałam się geografią i lubiłam oglądać mapę. Ale nie lubiłam biologii i fizyki. Nie lubiłam też chemii.": "Ні, я не любила математики, але любила образотворче мистецтво, як і Антек. Ще любила польську мову та історію. Цікавилася географією і любила розглядати карту. Але не любила біології та фізики. Хімії теж не любила.",
+  "Ja też nie lubię biologii, fizyki i chemii. Chyba tata lubił te przedmioty, prawda?": "Я теж не люблю біології, фізики й хімії. Мабуть, тато любив ці предмети, правда?",
+  "Tak, tata interesował się zawsze naukami przyrodniczymi. Ja interesowałam się sztuką i literaturą.": "Так, тато завжди цікавився природничими науками. А я цікавилася мистецтвом і літературою.",
+  "A ja interesuję się sztuką i sportem.": "А я цікавлюся мистецтвом і спортом.",
+  "Ja psychologią i fotografią. Nie lubię sportu i szkoły.": "А я — психологією та фотографією. Не люблю спорту і школи.",
+  "A ja nie wiem, czego nie lubię. Ja chyba lubię wszystko.": "А я не знаю, чого не люблю. Я, мабуть, люблю все.",
+  "chyba, dziennie, nauki przyrodnicze, sztuka, wszystko": "мабуть, на день, природничі науки, мистецтво, все",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "wychowanie fizyczne = wuef, sport": "фізичне виховання = wuef, sport (розмовне, як «фізра»)",
+  "matematyka = matma, majca": "математика = matma, majca (розмовне)",
+  "język polski = polak, polski": "польська мова = polak, polski (розмовне)",
+  "geografia = gegra": "географія = gegra (розмовне)",
+  "język angielski = angielski, anglik": "англійська мова = angielski, anglik (розмовне)",
+  "PLAN LEKCJI": "РОЗКЛАД УРОКІВ",
+  "która lekcja?": "котрий урок?",
+  "język niemiecki": "німецька мова",
+  "wychowanie fizyczne": "фізичне виховання (фізкультура)",
+  "język angielski": "англійська мова",
+  "język polski": "польська мова",
+  "0. W poniedziałek jest pięć lekcji.": "0. У понеділок п’ять уроків.",
+  "1. Pierwsza lekcja w środę to matematyka.": "1. Перший урок у середу — математика.",
+  "2. We wtorek i w środę jest sześć lekcji.": "2. У вівторок і в середу по шість уроків.",
+  "3. We wtorek i w piątek jest sport.": "3. У вівторок і в п’ятницю є фізкультура.",
+  "4. Julia lubi sport.": "4. Юлія любить спорт.",
+  "5. Antek lubi matematykę.": "5. Антек любить математику.",
+  "6. W klasie szóstej jest dwadzieścia dziewięć lekcji w tygodniu.": "6. У шостому класі двадцять дев’ять уроків на тиждень.",
+  "7. Szósta lekcja w czwartek to religia.": "7. Шостий урок у четвер — релігія.",
+  "8. Czwarta lekcja we wtorek i w piątek to język polski.": "8. Четвертий урок у вівторок і в п’ятницю — польська мова.",
+  "LICZBA POJEDYNCZA": "ОДНИНА",
+  "jakiego? jakiej? jakiego?": "якого? якої? якого?",
+  "kogo? czego?": "кого? чого?",
+  "[m] żywotny": "[ч.р.] істота",
+  "Nie lubię": "Я не люблю",
+  "Nie chcę": "Я не хочу",
+  "[m] nieżywotny": "[ч.р.] неістота",
+  "Dopełniacz odpowiada na pytania:": "Родовий відмінок відповідає на питання:",
+  "Podstawową funkcją dopełniacza jest negacja biernika.": "Основна функція родового відмінка — заперечення знахідного.",
+  "kogo? co?": "кого? що?",
+  "Mam starszego brata.": "У мене є старший брат.",
+  "Mam małą siostrę.": "У мене є маленька сестра.",
+  "Jem ciemny chleb i żółty ser.": "Я їм темний хліб і твердий сир.",
+  "Lubię żółty ser.": "Я люблю твердий сир.",
+  "Piję zieloną herbatę, zimny sok i duże piwo.": "Я п’ю зелений чай, холодний сік і велике пиво.",
+  "Nie mam starszego brata.": "У мене немає старшого брата.",
+  "Nie mam małej siostry.": "У мене немає маленької сестри.",
+  "Nie jem ciemnego chleba i żółtego sera.": "Я не їм темного хліба і твердого сиру.",
+  "Nie lubię żółtego sera.": "Я не люблю твердого сиру.",
+  "Nie piję zielonej herbaty, zimnego soku i dużego piwa.": "Я не п’ю зеленого чаю, холодного соку і великого пива.",
+  "Kto nie lubi?": "Хто не любить?",
+  "Język polski": "Польська мова",
+  "Wychowanie fizyczne": "Фізичне виховання",
+  "Język angielski": "Англійська мова",
+  "1. Julia nie lubi (1)": "1. Юлія не любить (1)",
+  "2. Emilia nie lubi (6)": "2. Емілія не любить (6)",
+  ". 3. Antek nie lubi (1)": ". 3. Антек не любить (1)",
+  "nie lubię": "я не люблю",
+  "Ta reguła dotyczy także innych czasowników, która wymagają biernika w zdaniach afirmatywnych (zobacz lekcja 3), np. czytać, pisać, oglądać, widzieć, chcieć, mieć, pić, prosić, zamawiać itd.": "Це правило стосується й інших дієслів, які у стверджувальних реченнях вимагають знахідного відмінка (див. урок 3), напр. читати, писати, дивитися, бачити, хотіти, мати, пити, просити, замовляти тощо.",
+  "0. Antek bardzo lubi": "0. Антек дуже любить",
+  ",ale nie lubi": ", але не любить",
+  ". 1. Tata czyta teraz": ". 1. Тато зараз читає",
+  ", bo nie chce oglądać": ", бо не хоче дивитися",
+  ". 2. Na obiad często zamawiamy": ". 2. На обід ми часто замовляємо",
+  "i nigdy nie zamawiamy": "і ніколи не замовляємо",
+  "zupa pomidorowa": "томатний суп",
+  "zupy pomidorowej": "томатний суп",
+  ". 3. Nasza mama zawsze lubiła": ". 3. Наша мама завжди любила",
+  "języka polskiego": "польська мова",
+  ", ale nie lubiła": ", але не любила",
+  ". 4. Na śniadanie lubię pić": ". 4. На сніданок я люблю пити",
+  "zimy sok pomarańczowy": "холодний апельсиновий сік",
+  "zimnego soku pomarańczowego": "холодний апельсиновий сік",
+  ". Nigdy nie piję": ". Я ніколи не п’ю",
+  "ciepłe mleko": "тепле молоко",
+  "ciepłego mleka": "тепле молоко",
+  ". 5. Julia lubi": ". 5. Юлія любить",
+  ". Często robi zdjęcia, ale rzadko czyta, bo nie lubi": ". Вона часто фотографує, але рідко читає, бо не любить",
+  ". 6. Od czasu do czasu Emilka pisze": ". 6. Час від часу Емілька пише",
+  "tradycyjny list": "традиційний лист",
+  "tradycyjnego listu": "традиційний лист",
+  "do babci, ponieważ babcia nie ma": "бабусі, бо бабуся не має",
+  ". 7. Czy masz": ". 7. Чи маєш ти",
+  "? Nie, dzisiaj nie mam": "? Ні, сьогодні не маю",
+  ". 8. Ty lubisz naprawdę": ". 8. Ти справді любиш",
+  ", a ja nie lubię": ", а я не люблю",
+  "taksówka, taxi": "таксі",
+  "to bardzo podobne czasowniki:": "— дуже схожі дієслова:",
+  "jeśli coś robisz jeden raz (albo właśnie teraz), używasz czasownika": "якщо робиш щось один раз (або саме зараз), уживаєш дієслово",
+  "jeśli coś robisz kilka razy, używasz czasownika": "якщо робиш щось кілька разів, уживаєш дієслово",
+  "chodzimy razem do szkoły, ale": "ходимо разом до школи, але",
+  "idę sam.": "іду сам.",
+  "jeździ rowerem, ale": "їздить велосипедом, але",
+  "jedzie tramwajem.": "їде трамваєм.",
+  "Odmiana czasowników iść i chodzić oraz jechać i jeździć": "Відмінювання дієслів iść і chodzić та jechać і jeździć",
+  "teraz, w tym momencie, jeden raz": "зараз, у цю мить, один раз",
+  "regularnie, często, zawsze itp. lubię + chodzić/jeździć": "регулярно, часто, завжди тощо; lubię (люблю) + chodzić/jeździć",
+  "on, ona, ono": "він, вона, воно",
+  "oni, one": "вони",
+  "0. Adam zawsze": "0. Адам завжди",
+  "do szkoły, ale jutro nie": "до школи, але завтра не",
+  "do szkoły. 1. Często": "до школи. 1. Ми часто",
+  "na mecz. 2. Interesuję się muzyką i lubię": "на матч. 2. Я цікавлюся музикою і люблю",
+  "na koncerty. 3. Tata i Antek": "на концерти. 3. Тато й Антек",
+  "dzisiaj do teatru. 4. Teodor nigdy nie": "сьогодні до театру. 4. Теодор ніколи не",
+  "do biblioteki. 5. Marta lubi": "до бібліотеки. 5. Марта любить",
+  "do parku. 6. Julia czasami": "до парку. 6. Юлія іноді",
+  "do szkoły z Moniką, ale dzisiaj": "до школи з Монікою, але сьогодні",
+  "sama. 7. Kot lubi": "сама. 7. Кіт любить",
+  "po dachu.": "по даху.",
+  "Posłuchaj i powtórz.": "Послухай і повтори.",
+  "Tata nigdy nie": "Тато ніколи не",
+  "autobusem. Zawsze": "автобусом. Завжди",
+  "samochodem. Mama lubi": "автомобілем. Мама любить",
+  "na rowerze. Bruno często": "на велосипеді. Бруно часто",
+  "do szkoły z Judytą. Oni nie lubią": "до школи з Юдитою. Вони не люблять",
+  "autobusem. Lubisz": "автобусом. Ти любиш",
+  "rowerem? Jak często": "велосипедом? Як часто ви",
+  "do Polski? Dzisiaj": "до Польщі? Сьогодні ми",
+  "do centrum na zakupy. Nigdy nie": "до центру по покупки. Я ніколи не",
+  "samochodem szybko.": "автомобілем швидко.",
+  "robić zakupy np. kupować ubrania w galerii handlowej = iść na/robić shopping, skleping": "робити покупки, напр. купувати одяг у торговому центрі = (розмовне) iść na shopping, robić shopping, skleping — «шопінг»",
+  "do szkoły, na mecz, dzisiaj, po dachu, na rowerze = rowerem": "до школи, на матч, сьогодні, по даху, на велосипеді = велосипедом",
+  "Czasownik jechać /jeździć łączy się z narzędnikiem (instrumental).": "Дієслово jechać / jeździć (їхати / їздити) поєднується з орудним відмінком.",
+  "(czym?) + narzędnik:": "(чим?) + орудний відмінок:",
+  "samochodem, rowerem, tramwajem": "автомобілем, велосипедом, трамваєм",
+  "ale też:": "але також:",
+  "jeździć: na rowerze, na rolkach, na nartach, konno/na koniu": "їздити: на велосипеді, на роликах, на лижах, верхи/на коні",
+  "na rolkach": "на роликах",
+  "konno/na koniu": "верхи/на коні",
+  "rowerem/na rowerze": "велосипедом/на велосипеді",
+  "na nartach": "на лижах",
+  "Ten budynek to Uniwersytet Adama Mickiewicza w Poznaniu. Bardzo ładny, prawda? Kiedy byłam dzieckiem, chciałam tutaj studiować. Mieszkaliśmy w centrum Poznania, koło opery. Do szkoły chodziłam pieszo przez Park Adama Mickiewicza. Ale potem przeprowadziliśmy się do Krakowa i jeździłam do szkoły podstawowej autobusem. Pamiętam nawet numer - 103. A do liceum jeździłam tramwajem numer 13. Wysiadałam na trzecim przystanku. Na uniwersytet jeździłam rowerem. O, a tutaj jest Stary Rynek i Ratusz. Tam, wysoko mieszkają dwa koziołki. Codziennie w południe wychodzą na zewnątrz i ludzie mogą je obserwować. Poznań to stare miasto, ma dużo zabytków, ale też bardzo nowoczesną architekturę, na przykład dworzec kolejowy. Idziemy na dworzec! Z dworca można pojechać pociągiem do Berlina, do Warszawy, do Krakowa, do Łodzi... Do Poznania można szybko dojechać pociągiem, albo samochodem autostradą A1. Niedaleko dworca są Międzynarodowe Targi Poznańskie. Pojedziemy teraz tramwajem numer 10 albo 15 do Parku Cytadela. To bardzo duży park, w którym możemy trochę odpocząć. Z parku pojedziemy taksówką nad Jezioro Maltańskie. To rekreacyjna część Poznania. Tam zaplanujemy nasze wycieczki do Gniezna i Kalisza. To co, zamawiamy taksówkę?": "Ця будівля — Університет імені Адама Міцкевича в Познані. Дуже гарна, правда? Коли я була дитиною, я хотіла тут навчатися. Ми жили в центрі Познані, біля опери. До школи я ходила пішки через парк Адама Міцкевича. Але потім ми переїхали до Кракова, і до початкової школи я їздила автобусом. Пам’ятаю навіть номер — 103. А до ліцею їздила трамваєм номер 13. Виходила на третій зупинці. До університету їздила велосипедом. О, а тут Старий Ринок і Ратуша. Там, угорі, живуть два козлики. Щодня опівдні вони виходять назовні, і люди можуть на них подивитися. Познань — старе місто, тут багато історичних пам’яток, але є й дуже сучасна архітектура, наприклад залізничний вокзал. Ходімо на вокзал! З вокзалу можна поїхати потягом до Берліна, Варшави, Кракова, Лодзі… До Познані можна швидко доїхати потягом або автомобілем — автострадою А1. Недалеко від вокзалу — Міжнародний Познанський ярмарок. Зараз ми поїдемо трамваєм номер 10 або 15 до парку «Цитадель». Це дуже великий парк, у якому можна трохи відпочити. З парку поїдемо на таксі до Мальтанського озера. Це рекреаційна частина Познані. Там ми сплануємо наші поїздки до Гнєзна й Каліша. То що, замовляємо таксі?",
+  "budynek, pieszo, przeprowadzić się, wysiadać, wysoko, wychodzić, na zewnątrz, dużo zabytków, zabytek, nowoczesny, niedaleko, dojechać, część, wszyscy, nawet": "будівля, пішки, переїхати (на нове місце), виходити (з транспорту), високо, виходити, назовні, багато пам’яток, пам’ятка, сучасний, недалеко, доїхати, частина, всі, навіть",
+  "0. Oni oglądają Uniwersytet Adama Mickiewicza.": "0. Вони оглядають Університет імені Адама Міцкевича.",
+  "1. Mama nie zna Poznania.": "1. Мама не знає Познані.",
+  "2. Mama studiowała w Poznaniu.": "2. Мама навчалася в університеті в Познані.",
+  "3. Mama jeździła do szkoły przez Park Adama Mickiewicza.": "3. Мама їздила до школи через парк Адама Міцкевича.",
+  "4. W Krakowie mama jeździła do szkoły podstawowej autobusem.": "4. У Кракові мама їздила до початкової школи автобусом.",
+  "5. Tramwaj miał numer 103.": "5. Трамвай мав номер 103.",
+  "6. Poznańskie koziołki można oglądać o godzinie 12.00.": "6. Познанських козликів можна побачити о 12:00.",
+  "7. Do Parku Cytadela można pojechać tramwajem.": "7. До парку «Цитадель» можна поїхати трамваєм.",
+  "8. Rodzina jedzie nad jezioro autobusem.": "8. Сім’я їде до озера автобусом.",
+  "miasto (do Krakowa),": "місто (до Кракова),",
+  "kraj (do Polski),": "країна (до Польщі),",
+  "budynek i park (do domu, do kina, do parku)": "будівля і парк (додому, до кіно, до парку)",
+  "duży otwarty teren (plac, parking),": "велика відкрита територія (площа, стоянка),",
+  "obiekt sportowy (stadion, basen)": "спортивний об’єкт (стадіон, басейн)",
+  "uniwersytet, dworzec, pocztę": "університет, вокзал, пошта",
+  "Teraz jest lato. Rodzice i dzieci zaplanowali wakacje w Europie. Przyjechali": "Зараз літо. Батьки й діти запланували канікули в Європі. Вони приїхали",
+  "Polski. Zwiedzają polskie miasta. Samolot leciał z Nowego Jorku": "Польщі. Вони оглядають польські міста. Літак летів із Нью-Йорка",
+  "Warszawy bardzo długo, dlatego najpierw poszli": "Варшави дуже довго, тому спершу вони пішли",
+  "hotelu, bo tam mieli zarezerwowany nocleg. Byli w Warszawie kilka dni, a potem pojechali": "готелю, бо там мали заброньований нічліг. Вони були у Варшаві кілька днів, а потім поїхали",
+  "Olsztyna. Chodzili na spacery": "Ольштина. Вони ходили на прогулянки",
+  "lasu i": "лісу і",
+  "rynek. Potem pojechali nad Bałtyk. Nad morzem często chodzili": "ринкову площу. Потім поїхали на Балтику. На морі вони часто ходили",
+  "plażę oraz": "пляж, а також",
+  "restauracji. Teraz są w Poznaniu. W Poznaniu mama chodziła": "ресторану. Зараз вони в Познані. У Познані мама ходила",
+  "szkoły podstawowej. Dzisiaj poszli": "початкової школи. Сьогодні вони пішли",
+  "rynek i": "ринкову площу і",
+  "uniwersytet. Mama dobrze zna Poznań, bo mieszkała tutaj jako dziecko. Potem z całą rodziną przeprowadziła się": "університет. Мама добре знає Познань, бо жила тут у дитинстві. Потім з усією сім’єю вона переїхала",
+  "Krakowa. W Krakowie chodziła": "Кракова. У Кракові вона ходила",
+  "liceum i": "ліцею і",
+  "uniwersytet. Teraz wszyscy jadą tramwajem": "університет. Зараз усі їдуть трамваєм",
+  "Parku Cytadela. Potem planują pojechać taksówką": "парку «Цитадель». Потім вони планують поїхати на таксі",
+  "Centrum Rekreacji \"Malta\" nad Jeziorem Maltańskim. Tam chcą zaplanować swoją podróż": "Центру відпочинку «Мальта» на Мальтанському озері. Там вони хочуть спланувати свою подорож",
+  "Gniezna i": "Гнєзна і",
+  "zwiedzać, nocleg, kilka, las": "оглядати (пам’ятки), нічліг, кілька, ліс",
+  "Urodziłam się w Poznaniu. Tutaj chodziłam do": "Я народилася в Познані. Тут я ходила до",
+  "szkoły podstawowej": "початкової школи",
+  ", ale tylko trzy lata. Potem moi rodzice przeprowadzili się do": ", але лише три роки. Потім мої батьки переїхали до",
+  ". Mieszkałam w Krakowie i tutaj skończyłam liceum i studia. Na": ". Я жила в Кракові й тут закінчила ліцей та університет. До",
+  "jeździłam rowerem. Potem wyjechałam do": "я їздила велосипедом. Потім я виїхала до",
+  "Nowy Jork": "Нью-Йорк",
+  "Nowego Jorku": "Нью-Йорк",
+  ". Często mówiłam moim dzieciom, że pojedziemy na wakacje do": ". Я часто казала своїм дітям, що ми поїдемо на канікули до",
+  ". Wszyscy zawsze chcieliśmy pojechać do": ". Ми всі завжди хотіли поїхати до",
+  ", bo tu jest bardzo interesująco. Planujemy zwiedzić całą Polskę. Jutro planujemy pojechać do": ", бо тут дуже цікаво. Ми плануємо оглянути всю Польщу. Завтра плануємо поїхати до",
+  ". Dzisiaj cały dzień spędziliśmy w Poznaniu. Najpierw poszliśmy na zabytkowy": ". Сьогодні ми цілий день провели в Познані. Спершу пішли на старовинну",
+  ", potem na": ", потім на",
+  ", który jest bardzo nowoczesny. Tramwajem pojechaliśmy do": ", який дуже сучасний. Трамваєм ми поїхали до",
+  "Park Cytadela": "парк «Цитадель»",
+  "Parku Cytadela": "парк «Цитадель»",
+  ", a potem taksówką na": ", а потім на таксі в",
+  "do Centrum Rekreacji „Malta”. Teraz wracamy już do": "до Центру відпочинку «Мальта». Зараз ми вже повертаємося до",
+  ", bo wszyscy jesteśmy bardzo zmęczeni. W domu czeka na nas tata. Wieczorem pójdziemy razem do": ", бо всі ми дуже втомлені. Удома на нас чекає тато. Увечері підемо разом до",
+  ", a potem może do": ", а потім, можливо, до",
+  "na kolację.": "на вечерю.",
+  "Umiem zapytać:": "Я вмію запитати:",
+  "co lubisz i czego nie lubisz?": "що ти любиш і чого не любиш?",
+  "czym jeździsz?": "чим ти їздиш?",
+  "dokąd idziesz?": "куди ти йдеш?",
+  "Znam struktury:": "Я знаю конструкції:",
+  "iść/chodzić (czym?) (dokąd?)": "іти/ходити (чим?) (куди?)",
+  "jechać/jeździć (czym?) (dokąd?)": "їхати/їздити (чим?) (куди?)",
+  "iść/jechać do + dopełniacz/na + biernik": "іти/їхати: do + родовий / na + знахідний",
+  "utworzyć formę dopełniacza w liczbie pojedynczej": "утворити форму родового відмінка однини",
+  "znam dwie funkcje dopełniacza (negacja biernika, określenie celu/kierunku)": "я знаю дві функції родового відмінка (заперечення знахідного, позначення мети/напрямку)",
+  "wybrać przyimek po czasowniku ruchu (iść do + dopełniacz/iść na + biernik)": "вибрати прийменник після дієслова руху (iść do + родовий / iść na + знахідний)",
+  "utworzyć liczebnik porządkowy od liczebnika głównego": "утворити порядковий числівник від кількісного",
+  "odmieniać czasowniki iść/chodzić, jechać/jeździć": "відмінювати дієслова iść/chodzić, jechać/jeździć (іти/ходити, їхати/їздити)",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "system edukacji w Polsce i nazwy przedmiotów w szkole": "систему освіти в Польщі та назви шкільних предметів",
+  "środki transportu": "засоби транспорту",
+  "Poznań, ratusz, poznańskie koziołki, dworzec w Poznaniu, Międzynarodowe Targi Poznańskie, Centrum Rekreacji 'Malta', opera w Poznaniu, Uniwersytet Adama Mickiewicza, park im. Adama Mickiewicza, Gniezno, Kalisz": "Познань, ратуша, познанські козлики, вокзал у Познані, Міжнародний Познанський ярмарок, Центр відпочинку «Мальта», опера в Познані, Університет імені Адама Міцкевича, парк імені Адама Міцкевича, Гнєзно, Каліш"
+ },
+ "vocab": [
+  {
+   "pl": "jedenaście",
+   "uk": "одинадцять",
+   "note": "[єдена́шьчє]"
+  },
+  {
+   "pl": "dwanaście",
+   "uk": "дванадцять",
+   "note": "[двана́шьчє]"
+  },
+  {
+   "pl": "trzynaście",
+   "uk": "тринадцять",
+   "note": "[тшина́шьчє]"
+  },
+  {
+   "pl": "czternaście",
+   "uk": "чотирнадцять",
+   "note": "[чтерна́шьчє]"
+  },
+  {
+   "pl": "piętnaście",
+   "uk": "п’ятнадцять",
+   "note": "[пєтна́шьчє]"
+  },
+  {
+   "pl": "szesnaście",
+   "uk": "шістнадцять",
+   "note": "[шесна́шьчє]"
+  },
+  {
+   "pl": "siedemnaście",
+   "uk": "сімнадцять",
+   "note": "[шєдемна́шьчє]"
+  },
+  {
+   "pl": "osiemnaście",
+   "uk": "вісімнадцять",
+   "note": "[ошємна́шьчє]"
+  },
+  {
+   "pl": "dziewiętnaście",
+   "uk": "дев’ятнадцять",
+   "note": "[джєвєтна́шьчє]"
+  },
+  {
+   "pl": "pierwszy",
+   "uk": "перший",
+   "note": "{{pierwsza}}, {{pierwsze}}; [пє́рфши]"
+  },
+  {
+   "pl": "drugi",
+   "uk": "другий",
+   "note": "{{druga}}, {{drugie}}; [дру́ґі]"
+  },
+  {
+   "pl": "trzeci",
+   "uk": "третій",
+   "note": "{{trzecia}}, {{trzecie}}; [тше́чі]"
+  },
+  {
+   "pl": "szkoła",
+   "uk": "школа",
+   "note": "{{chodzić do szkoły}}; [шко́ўа]"
+  },
+  {
+   "pl": "studia",
+   "uk": "навчання у виші",
+   "note": "лише множина: {{na studiach}}; [сту́д’я]"
+  },
+  {
+   "pl": "uczeń",
+   "uk": "учень",
+   "note": "жінка — {{uczennica}}; [у́чень]"
+  },
+  {
+   "pl": "nauczyciel",
+   "uk": "учитель",
+   "note": "жінка — {{nauczycielka}}; [научи́чєл]"
+  },
+  {
+   "pl": "lekcja",
+   "uk": "урок",
+   "note": "хибний друг: «лекція» — {{wykład}}; [ле́кц’я]"
+  },
+  {
+   "pl": "egzamin",
+   "uk": "іспит",
+   "note": "ч.р.; [еґза́мін]"
+  },
+  {
+   "pl": "długopis",
+   "uk": "ручка (кулькова)",
+   "note": "ч.р.; [дўуґо́піс]"
+  },
+  {
+   "pl": "książka",
+   "uk": "книжка",
+   "note": "[кшьо́ншка]"
+  },
+  {
+   "pl": "zeszyt",
+   "uk": "зошит",
+   "note": "[зе́шит]"
+  },
+  {
+   "pl": "tramwaj",
+   "uk": "трамвай",
+   "note": "{{jechać tramwajem}}; [тра́мвай]"
+  },
+  {
+   "pl": "autobus",
+   "uk": "автобус",
+   "note": "{{jechać autobusem}}; [аўто́бус]"
+  },
+  {
+   "pl": "taksówka",
+   "uk": "таксі",
+   "note": "ж.р.; [таксу́фка]"
+  },
+  {
+   "pl": "samolot",
+   "uk": "літак",
+   "note": "ч.р.; [само́лот]"
+  },
+  {
+   "pl": "przystanek",
+   "uk": "зупинка",
+   "note": "ч.р.; {{na przystanku}}; [пшиста́нек]"
+  },
+  {
+   "pl": "dworzec",
+   "uk": "вокзал",
+   "note": "ч.р.; {{na dworcu}}; [дво́жец]"
+  },
+  {
+   "pl": "wysiadać",
+   "uk": "виходити (з транспорту)",
+   "note": "{{wysiadam}}; док. {{wysiąść}}; [вишя́дачь]"
+  },
+  {
+   "pl": "pieszo",
+   "uk": "пішки",
+   "note": "[пє́шо]"
+  },
+  {
+   "pl": "piętro",
+   "uk": "поверх",
+   "note": "с.р.; наземний поверх — {{parter}}; [пє́нтро]"
+  },
+  {
+   "pl": "raz",
+   "uk": "раз",
+   "note": "{{dwa razy}}, {{pięć razy}}; [рас]"
+  },
+  {
+   "pl": "kilka",
+   "uk": "кілька",
+   "note": "+ родовий мн.: {{kilka dni}}; [кі́лка]"
+  },
+  {
+   "pl": "ludzie",
+   "uk": "люди",
+   "note": "одн. {{człowiek}}; [лу́джє]"
+  },
+  {
+   "pl": "budynek",
+   "uk": "будівля, будинок",
+   "note": "ч.р.; [буди́нек]"
+  },
+  {
+   "pl": "trudny",
+   "uk": "важкий, складний",
+   "note": "протилежне — {{łatwy}}; [тру́дни]"
+  },
+  {
+   "pl": "skończyć",
+   "uk": "закінчити",
+   "note": "{{skończę, skończysz}}; недок. {{kończyć}}; [ско́ньчичь]"
+  },
+  {
+   "pl": "dostać",
+   "uk": "отримати",
+   "note": "{{dostanę, dostaniesz}}; недок. {{dostawać}}; [до́стачь]"
+  },
+  {
+   "pl": "studiować",
+   "uk": "навчатися у виші",
+   "note": "{{studiuję, studiujesz}}; [студйо́вачь]"
+  },
+  {
+   "pl": "przeprowadzić się",
+   "uk": "переїхати (на нове житло)",
+   "note": "{{przeprowadziłem się do Polski}}; [пшепрова́джічь шє]"
+  },
+  {
+   "pl": "do",
+   "uk": "до; у, в (куди)",
+   "note": "+ родовий: {{do szkoły}}, {{do pracy}}"
+  },
+  {
+   "pl": "bez",
+   "uk": "без",
+   "note": "+ родовий: {{bez cukru}}; [бес]"
+  },
+  {
+   "pl": "dla",
+   "uk": "для",
+   "note": "+ родовий: {{dla pana}}, {{dla mnie}}"
+  },
+  {
+   "pl": "Nie mam czasu.",
+   "uk": "У мене немає часу.",
+   "note": "після {{nie}} — родовий; [нє́ мам ча́су]"
+  },
+  {
+   "pl": "Dokąd idziesz?",
+   "uk": "Куди ти йдеш?",
+   "note": "[до́конт і́джєш]"
+  },
+  {
+   "pl": "Nie pamiętam.",
+   "uk": "Не пам’ятаю.",
+   "note": "[нє памє́нтам]"
+  },
+  {
+   "pl": "Czym jeździsz?",
+   "uk": "Чим ти їздиш?",
+   "note": "[чим є́жьджіш]"
+  },
+  {
+   "pl": "szkoła podstawowa",
+   "uk": "основна школа (1–8 класи)",
+   "note": "у Польщі — 8 класів; [шко́ўа потставо́ва]"
+  },
+  {
+   "pl": "zdać egzamin",
+   "uk": "скласти іспит",
+   "note": "{{zdam, zdasz}}; {{zdawać}} — складати (ще без результату); [здачь еґза́мін]"
+  },
+  {
+   "pl": "na pierwszym piętrze",
+   "uk": "на другому поверсі",
+   "note": "поверхи рахують від {{parter}}; [на пє́рфшим пє́нтше]"
+  },
+  {
+   "pl": "Nie mam samochodu.",
+   "uk": "У мене немає машини.",
+   "note": "заперечення + родовий; [нє́ мам самохо́ду]"
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+{
+ "title": "Відпочиваємо біля моря!",
+ "intro": "Урок про щоденний розпорядок, дні тижня, кольори, одяг і покупки в магазині одягу. Ти навчишся розповідати, що робиш уранці, вдень і ввечері, називати речі, які носиш, питати про розмір і ціну, просити приміряти та робити компліменти. Граматика — три дієвідміни теперішнього часу і знахідний відмінок множини.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Що ти зазвичай робиш уранці, а що опівдні?",
+   "sum": [
+    "Я можу розповісти про свій день: {{Rano wstaję, biorę prysznic, jem śniadanie i idę do pracy}}; {{Wieczorem oglądam telewizję}}.",
+    "Я можу назвати дні тижня і сказати «коли»: {{w poniedziałek}}, {{we wtorek}}, {{w środę}}, {{w sobotę}}, {{w niedzielę}}.",
+    "Я знаю три дієвідміни: I — {{piszę}}, {{piszesz}}; {{pracuję}}, {{pracujesz}}; II — {{robię}}, {{robisz}}; III — {{czytam}}, {{czytasz}}; у 3-й особі однини немає кінцевого «-ть»: {{robi}}, {{czyta}}.",
+    "Я знаю, що {{się}} — окреме слово ({{ubieram się}}), і пам’ятаю основи {{idę}}, {{jadę}}, {{biorę}}, {{chcę}}, {{śpię}}."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Сукня чи спідниця? Біла чи червона?",
+   "sum": [
+    "Я знаю кольори й назви одягу, взуття та аксесуарів: {{biała bluzka}}, {{czarne spodnie}}, {{granatowa sukienka}}.",
+    "Я можу сказати, у що я вдягнений і що ношу зазвичай: {{Mam na sobie niebieski sweter}}, {{Zwykle noszę dżinsy}}.",
+    "Я знаю, що знахідний множини (крім чоловіків-осіб) дорівнює називному: {{noszę czarne buty}}, {{lubię eleganckie sukienki}}.",
+    "Я знаю хибних друзів: {{granatowy}} — темно-синій, {{marynarka}} — піджак, {{garnitur}} — чоловічий костюм, {{sukienka}} — сукня, {{kozaki}} — чоботи, {{magazyn}} — журнал."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Можна приміряти?",
+   "sum": [
+    "Я можу купити одяг: {{Chcę zobaczyć sukienki}}, {{Jaki rozmiar?}}, {{Czy mogę przymierzyć?}}, {{Ile kosztuje ta sukienka?}}, {{Proszę tę sukienkę}}.",
+    "Я можу сказати, що річ не підходить: {{Jest za duży}} / {{Jest za mały}}, {{Poproszę mniejszy rozmiar}} / {{większy rozmiar}}; заплатити {{kartą}} або {{gotówką}}; чек — {{paragon}}.",
+    "Я можу зробити комплімент і відповісти: {{Podoba mi się twoja sukienka}}, {{Podobają mi się twoje buty}}, {{Pasuje ci ten kolor}} — {{Dziękuję, miło mi to słyszeć}}.",
+    "Я знаю різницю: при {{podobać się}} те, що подобається, стоїть у називному, а кому — у давальному ({{mi}}, {{ci}}); {{lubić}} + знахідний."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про свій день і тиждень, описати, у що я вдягнений, купити одяг і зробити комплімент.",
+    "Я знаю три дієвідміни ({{piszę}}, {{robię}}, {{czytam}}) і знахідний відмінок множини ({{noszę czarne buty}})."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Що вони роблять?",
+   "help": "Це словник розпорядку дня; дієслова подано в інфінітиві. Частини доби: {{rano}} — уранці, {{przed południem}} — до полудня, {{w południe}} — опівдні, {{po południu}} — після полудня, {{wieczorem}} — увечері, {{w nocy}} — уночі.\nДослівний переклад тут підводить: {{myć zęby}} — «чистити зуби» (дослівно «мити»); {{brać prysznic}} — «приймати душ» (дослівно «брати»); {{uprawiać sport}} — «займатися спортом»; {{oglądać telewizję}} — «дивитися телевізор» ({{telewizja}} — телебачення, сам апарат — {{telewizor}}); {{wracać do domu}} — «повертатися додому».\n{{się}} пишеться окремо: {{budzić się}}, {{uczyć się}}, {{spotykać się}}. {{jechać tramwajem}} — орудний без прийменника, як «їхати трамваєм».\nВимова: {{prysznic}} [при́шніц], {{zęby}} [зе́мби], {{jechać}} [є́хачь], {{wstawać}} [фста́вачь]."
+  },
+  "1/c-1-2": {
+   "title": "2. Послухай, а потім прочитай діалог і визнач, правда це чи неправда.",
+   "help": "Звороти для планів: {{Co robimy dzisiaj?}} — «Що робимо сьогодні?»; {{możemy}} + інфінітив — «можемо…»; {{chcę}} + інфінітив — «я хочу…»; {{Co wy na to?}} — «Що ви на це?»; {{Świetny pomysł}} — «Чудова ідея»; {{Mnie też się podoba}} — «Мені теж подобається».\nХибні друзі: {{latarnia}} тут — маяк; {{pamiątki}} — сувеніри; {{pomysł}} — ідея; {{opalać się}} — засмагати (не «опалювати»); {{zdjęcie}} — фото ({{robić zdjęcia}} — фотографувати); {{spędzić}} — провести (час).\nНа {{Smacznego!}} відповідають {{Dziękuję, nawzajem}} — «Дякую, навзаєм».\nУ завданні перевіряй, хто саме що пропонує і коли: {{przed południem}}, {{po obiedzie}}, {{po południu}}, {{wieczorem}}."
+  },
+  "1/c-1-3": {
+   "title": "3. Що вони кажуть? Познач правильну форму.",
+   "help": "Форму дієслова визначає підмет: ім’я — це «він» або «вона», два імені чи {{dzieci}} — «вони». Закінчення-підказки: {{-ę}} або {{-m}} — я; {{-sz}} — ти; {{-my}} — ми (укр. «-мо»); {{-cie}} — ви (укр. «-те»); {{-ą}} — вони.\nУ 3-й особі однини польське дієслово не має кінцевого «-ть»: {{myje}}, {{pije}}, {{rozmawia}} — «миє», «п’є», «розмовляє».\n{{się}} стоїть окремо й належить дієслову: {{ubieracie się}}, {{budzi się}}. {{brać}} змінює основу: {{biorę}}, {{bierzesz}}, {{bierze}}, {{bierzemy}}, {{bierzecie}}, {{biorą}}; {{jeść}} — {{jem}}, {{jesz}}, {{je}}, {{jedzą}}.\n{{kolega}} — приятель, товариш (не лише колега по роботі)."
+  },
+  "1/c-1-3a": {
+   "title": "ГРАМАТИКА",
+   "help": "**I дієвідміна**: {{-ę}}, {{-esz}}, {{-e}}, {{-emy}}, {{-ecie}}, {{-ą}} — близько до українських «-у, -еш, -е, -емо, -ете, -уть». Відмінності: «ми» — {{-emy}} (не «-емо»), «ви» — {{-ecie}}, «вони» — {{-ą}}: {{piszemy}}, {{piszecie}}, {{piszą}}.\nДієслова на {{-ować}} мають {{-uję}}, як укр. «-увати → -ую»: {{pracować}} → {{pracuję}}, {{pracujesz}}; на {{-awać}} — {{-aję}}: {{wstawać}} → {{wstaję}} (як «вставати → встаю»).\nОснову треба запам’ятати: {{iść}} → {{idę}}, {{idziesz}}, {{idą}}; {{jechać}} → {{jadę}}, {{jedziesz}}, {{jadą}}; {{brać}} → {{biorę}}, {{bierzesz}}, {{biorą}}; {{pisać}} → {{piszę}}, {{piszesz}}; {{myć}} → {{myję}}; {{pić}} → {{piję}}; {{chcieć}} → {{chcę}}, {{chcesz}}, {{chcą}}.\n{{pan}}, {{pani}} вживаються з формою «він/вона» ({{Pani wstaje wcześnie?}}), {{państwo}} — з формою «вони». {{oni}} — про групу, де є хоч один чоловік; {{one}} — про жінок, дітей, речі.\nВимова: кінцеве {{-ę}} — майже [е] ({{piszę}} [пі́ше]), кінцеве {{-ą}} — носове [оў]."
+  },
+  "1/c-1-4": {
+   "title": "4. Яка форма правильна?",
+   "help": "Усі дієслова тут на {{-ować}}: у теперішньому часі {{-owa-}} змінюється на {{-uj-}}, далі закінчення I дієвідміни: {{pracować}} → {{pracuję}}, {{pracujesz}}, {{pracuje}}, {{pracujemy}}, {{pracujecie}}, {{pracują}} — як укр. «працювати → працюю».\nШукай підмет: {{rodzina}} — однина («вона»), тому дієслово на {{-e}}; {{ja}} видає закінчення {{-ę}}, {{wy}} — {{-ecie}}.\nКерування: {{interesować się}} + орудний ({{Czym się interesujesz?}} — «Чим ти цікавишся?»); {{dziękować za}} + знахідний; {{dyskutować o}} + місцевий — «дискутувати про»."
+  },
+  "1/c-1-5": {
+   "title": "5. Відмінюємо дієслова. Впиши правильні форми.",
+   "help": "Спершу визнач особу за підметом, потім згадай основу — у цих дієслів вона змінюється. Достатньо знати форми «я» і «ти»: «він», «ми», «ви» будуються від основи «ти» ({{-e}}, {{-emy}}, {{-ecie}}), а «вони» — від основи «я» + {{-ą}}:\n• на {{-awać}}: {{dawać}} → {{daję}}, {{dajesz}} (так само {{wstawać}});\n• {{brać}} → {{biorę}}, {{bierzesz}};\n• {{myć}} → {{myję}}, {{myjesz}} (так само {{pić}});\n• {{chcieć}} → {{chcę}}, {{chcesz}};\n• {{iść}} → {{idę}}, {{idziesz}};\n• {{pisać}} → {{piszę}}, {{piszesz}};\n• {{jechać}} → {{jadę}}, {{jedziesz}}.\n{{Państwo Rossini}} (пан і пані Россіні) — це «вони», дієслово в 3-й особі множини. {{wcześnie}} — рано; {{o 8.00}} — о восьмій."
+  },
+  "1/c-1-5a": {
+   "title": "ГРАМАТИКА",
+   "help": "**II дієвідміна**: {{-ę}}, {{-isz}} / {{-ysz}}, {{-i}} / {{-y}}, {{-imy}} / {{-ymy}}, {{-icie}} / {{-ycie}}, {{-ą}} — відповідає українській на «-иш, -ить». Головна пастка: у 3-й особі однини немає «-ть» — {{robi}}, {{mówi}}, {{płaci}}, {{tańczy}}; у множині {{-ą}}, а не «-ять» — {{robią}}, {{mówią}}.\n{{-y-}} пишемо після {{cz}}, {{sz}}, {{ż}}, {{rz}} ({{tańczysz}}, {{uczysz}}), в інших випадках {{-i-}} ({{lubisz}}, {{dzwonisz}}).\nУ формах «я» і «вони» приголосний основи може чергуватися: {{płacić}} → {{płacę}}, {{płacą}} (але {{płacisz}}); {{nosić}} → {{noszę}}, {{noszą}} (але {{nosisz}}); {{budzić}} → {{budzę}}, {{budzą}}. В українській таке чергування лише в «я» (ношу — носять), у польській — і в «вони».\n{{spać}} відмінюється особливо: {{śpię}}, {{śpisz}}, {{śpi}}, {{śpimy}}, {{śpicie}}, {{śpią}} (у таблиці одрук — має бути {{śpisz}}). {{tańczyć}} належить сюди, хоча українською «танцювати — танцюю»."
+  },
+  "1/c-1-6": {
+   "title": "6. Lubię, lubisz, lubimy… Яка форма правильна?",
+   "help": "Тут дієслова II дієвідміни: «я» — {{-ę}}, «ти» — {{-isz}} / {{-ysz}}, «він/вона/воно» — {{-i}} / {{-y}} (без «-ть»), «ми» — {{-imy}} / {{-ymy}}, «ви» — {{-icie}} / {{-ycie}}, «вони» — {{-ą}}.\nПідмет із двох імен — це «вони». {{ono}} — «воно» (наприклад, про дитину — {{dziecko}}).\nКерування, якого немає в українській: {{dzwonić do}} + родовий — {{dzwonię do koleżanki}} («дзвоню подрузі»); {{uczyć się}} + родовий — {{uczę się języka polskiego}} («вчу польську мову»); {{płacić za}} + знахідний — {{za bilet}}.\n{{spać}}: {{śpię}}, {{śpisz}}, {{śpi}}, {{śpią}}."
+  },
+  "1/c-1-6a": {
+   "title": "ГРАМАТИКА",
+   "help": "**III дієвідміна** — дієслова на {{-ać}}: {{-am}}, {{-asz}}, {{-a}}, {{-amy}}, {{-acie}}, {{-ają}}: {{czytam}}, {{czytasz}}, {{czyta}}, {{czytamy}}, {{czytacie}}, {{czytają}} (в уроці 1 — «дієвідміна -m, -sz»).\nГоловна пастка для українця — форма «я» на {{-m}}: {{czytam}} — «я читаю», {{mam}} — «я маю», {{mieszkam}} — «я мешкаю»; «ми» — на {{-my}}: {{czytamy}}, {{mamy}}.\nТак само {{mieć}}: {{mam}}, {{masz}}, {{ma}}, {{mamy}}, {{macie}}, {{mają}}.\nНе всі дієслова на {{-ać}} сюди належать: {{pisać}} → {{piszę}}, {{brać}} → {{biorę}}, {{spać}} → {{śpię}}, а дієслова на {{-ować}}, {{-awać}} ідуть за I дієвідміною ({{pracuję}}, {{wstaję}}).\nЄ ще невелика група на {{-em}}, {{-esz}}: {{rozumieć}} → {{rozumiem}}, {{rozumiesz}}, {{rozumie}}, {{rozumieją}}; {{jeść}} → {{jem}}, {{jesz}}, {{je}}, {{jedzą}}; {{wiedzieć}} → {{wiem}}, {{wiesz}}, {{wie}}, {{wiedzą}}."
+  },
+  "1/c-1-7": {
+   "title": "7. Заповни таблицю.",
+   "help": "{{słuchać}} (слухати) відмінюється за III дієвідміною: до основи {{słucha-}} додаємо {{-m}}, {{-sz}}, нічого, {{-my}}, {{-cie}}, {{-ją}}. Форма «він/вона/воно» — це сама основа без закінчення.\n{{słuchać}} вимагає родового відмінка: {{słucham muzyki}}, {{słucham radia}} — «слухаю музику, радіо»."
+  },
+  "1/c-1-8": {
+   "title": "8. Впиши правильну форму.",
+   "help": "У тексті змішано всі дієвідміни — спочатку визнач тип дієслова:\n• на {{-ować}} → {{-uje}}: {{pracować}}, {{gotować}}, {{fotografować}}, {{rysować}}, {{malować}}, {{planować}};\n• на {{-ać}} (III) → {{-a}}, у множині {{-ają}}: {{mieszkać}}, {{czytać}}, {{rozmawiać}}, {{pytać}}, {{uprawiać}};\n• на {{-ić}} / {{-yć}} (II) → {{-i}} / {{-y}}, у множині {{-ą}}: {{lubić}}, {{mówić}}, {{uczyć się}}, {{tłumaczyć}};\n• особливі (див. таблиці вище): {{być}}, {{mieć}}, {{chcieć}}, {{pisać}}, {{spać}}; {{rozumieć}} — як {{umieć}}: {{umiem}}, {{umie}}.\nДе в дужках є {{się}}, впиши його після дієслова окремим словом.\nПісля {{być}} професія стоїть в орудному: {{jest architektem}}, {{jest lekarzem}}. Хибні друзі: {{pamiętnik}} — щоденник (пам’ятник — {{pomnik}}); {{tłumaczyć}} — перекладати або пояснювати; {{sztuka}} — мистецтво; {{humor}} — настрій; {{rysować}} — малювати олівцем, {{malować}} — фарбами; {{studia}} — навчання у виші."
+  },
+  "1/c-1-8a": {
+   "title": "Що ти робиш у понеділок?",
+   "help": "Дні тижня пишуться з малої літери: {{poniedziałek}}, {{wtorek}}, {{środa}}, {{czwartek}}, {{piątek}}, {{sobota}}, {{niedziela}}. {{tydzień}} — тиждень, а {{niedziela}} — лише неділя.\n«Коли?» — {{w}} + знахідний, як в українській «у середу»: {{w poniedziałek}}, {{we wtorek}}, {{w środę}}, {{w czwartek}}, {{w piątek}}, {{w sobotę}}, {{w niedzielę}}. Жіночі назви змінюють {{-a}} на {{-ę}}; перед {{wtorek}} — {{we}}, щоб було легше вимовити.\nВимова: {{środa}} [шьро́да], {{wtorek}} [фто́рек], {{czwartek}} [чфа́ртек], {{piątek}} [пйо́нтек], {{niedziela}} [нєджє́ля].\n{{Kiedy masz czas?}} — «Коли ти маєш час?»; до незнайомих — {{Kiedy ma pan czas?}} / {{Kiedy ma pani czas?}}"
+  },
+  "1/c-1-9": {
+   "title": "9. Розклади по днях, коли і що планує робити родина Россіні.",
+   "help": "Кожне речення починається з дня тижня у формі {{w}} + знахідний — поклади його під відповідний день: {{W środę}} → {{Środa}}, {{We wtorek}} → {{Wtorek}}.\nФорма «ми» закінчується на {{-my}}: {{spacerujemy}}, {{kupujemy}}, {{odpoczywamy}}, {{oglądamy}}, {{jedziemy}}, {{jesteśmy}} («ми є»).\nКерування: {{spacerować po}} + місцевий ({{po Kołobrzegu}}), {{jechać do}} + родовий ({{do Świnoujścia}}), {{spotykać się z}} + орудний ({{ze znajomymi}}).\n{{żubry}} — зубри; {{bagaże}} — багаж (одн. {{bagaż}}; про кілька валіз — множина); {{bilety}} — квитки."
+  },
+  "2/c-2-1": {
+   "title": "1. Який це колір?",
+   "help": "Кольори — прикметники, вони узгоджуються з іменником: {{biały sweter}}, {{biała bluzka}}, {{białe buty}}. Хибні друзі: {{granatowy}} — **темно-синій** (не гранатовий); {{niebieski}} — синій, блакитний; {{brązowy}} — коричневий.\nОдяг-пастки: {{sukienka}} — сукня; {{marynarka}} — піджак; {{garnitur}} — чоловічий костюм; {{kostium}} — жіночий костюм, а {{kostium kąpielowy}} — купальник; {{koszula}} — сорочка; {{płaszcz}} — пальто; {{kozaki}} — високі чоботи; {{magazyn}} — журнал (магазин — {{sklep}}).\nІнші слова: {{rajstopy}} — колготки, {{podkoszulek}} — футболка, {{kąpielówki}} — плавки, {{klapki}} — шльопанці, {{szpilki}} — туфлі на підборах, {{szalik}} — шарф, {{pasek}} — ремінь, {{torebka}} — сумочка, {{kolczyki}} — сережки, {{korale}} — намисто, {{zegarek}} — наручний годинник, {{pierścionek}} — каблучка.\nЛише множина: {{spodnie}}, {{dżinsy}}, {{rajstopy}}, {{okulary}}. Чоловічий рід: {{krawat}} (краватка), {{parasol}} (парасоля).\nВимова: {{żółty}} [жу́ўти], {{różowy}} [ружо́ви], {{brązowy}} [бронзо́ви], {{płaszcz}} [пўашч], {{spódnica}} [спудні́ца]."
+  },
+  "2/c-2-1a": {
+   "title": "ГРАМАТИКА. Антек має нові черевики, а Юлія — окуляри!",
+   "help": "Дві конструкції зі знахідним відмінком:\n• {{mam na sobie}} + знахідний — що на мені **зараз**: {{Mam na sobie białą bluzkę}}. Українською «на мені біла блузка» — називний, а в польській після {{mam}} обов’язково знахідний;\n• {{noszę}} + знахідний — що я ношу **зазвичай**: {{Zwykle noszę dżinsy}}.\n{{mieć}}: {{mam}}, {{masz}}, {{ma}}, {{mamy}}, {{macie}}, {{mają}}. {{nosić}}: {{noszę}}, {{nosisz}}, {{nosi}}, {{nosimy}}, {{nosicie}}, {{noszą}}.\nЗнахідний однини: ж.р. — прикметник {{-ą}}, іменник {{-ę}} ({{czerwoną spódnicę}}); ч.р. неістот і с.р. — як називний ({{brązowy sweter}}); множина — як називний ({{czarne buty}})."
+  },
+  "2/c-2-2": {
+   "title": "2. У що вони одягнені? Доповни.",
+   "help": "У кожному реченні два пропуски: дієслово й одяг. Якщо в реченні є {{na sobie}} — потрібна форма {{mieć}} ({{mam}}, {{masz}}, {{ma}}, {{macie}}); якщо немає — форма {{nosić}} ({{noszę}}, {{nosi}}, {{nosimy}}, {{noszą}}). Особу підкаже підмет.\nСлова часу теж підказують: {{teraz}}, {{dziś}}, {{dzisiaj}} → {{mieć na sobie}}; {{zwykle}}, {{zawsze}}, {{czasem}}, {{od czasu do czasu}} → {{nosić}}.\nОдяг добирай за малюнком біля речення; він уже стоїть у знахідному відмінку: {{czerwoną spódnicę}}, {{szary garnitur}}, {{białe skarpetki}}."
+  },
+  "2/c-2-2a": {
+   "title": "ГРАМАТИКА",
+   "help": "Для всього, **крім чоловіків-осіб**, знахідний множини дорівнює називному: {{To są modne kurtki}} → {{Mają na sobie modne kurtki}}. Закінчення іменників: {{-y}} ({{buty}}, {{okulary}}), {{-i}} після {{k}}, {{g}} ({{sukienki}}, {{kurtki}}), {{-e}} після м’яких ({{koszule}}), {{-a}} в середньому роді ({{muzea}}, {{piwa}}); прикметник — на {{-e}}: {{nowe}}, {{eleganckie}}.\nВідмінність від української: у нас назви істот у множині мають знахідний = родовий («знаю цих дівчат», «люблю котів»), а в польській — як називний: {{znam te dziewczyny}}, {{lubię koty}}. Лише для чоловіків знахідний = родовий: {{znam tych panów}}.\nПримітка до таблиці: {{kurtka}} насправді жіночого роду, а {{okulary}} вживаються тільки в множині — на правило це не впливає."
+  },
+  "2/c-2-3": {
+   "title": "3. Познач правильну відповідь.",
+   "help": "Після {{zna}}, {{kupują}}, {{ma na sobie}}, {{nosi}}, {{kolekcjonuje}}, {{zwiedza}} потрібен знахідний; у множині він збігається з називним. Прикметник та іменник мусять узгоджуватися: обидва в множині — прикметник на {{-e}}, іменник на {{-y}}, {{-i}}, {{-e}} або {{-a}}.\nВідкидай варіанти на {{-ami}} (орудний), {{-ach}} (місцевий), на {{-ów}} чи без закінчення (родовий) і ті, де прикметник не узгоджений з іменником.\nПастка з української: «знає цих молодих дівчат» — у нас родовий, а польською тут форма, що збігається з називним множини.\n{{zwiedzać}} — оглядати (місто, музей) як турист; {{ubrania}} — одяг, одн. {{ubranie}}; {{włoski}} — італійський."
+  },
+  "3/c-3-1": {
+   "title": "1. Ідемо на закупи! Прочитай і послухай.",
+   "help": "Готові фрази для магазину одягу:\n• {{Chcę zobaczyć sukienki}} — «Хочу подивитися сукні»;\n• {{Jaki rozmiar?}} — {{Rozmiar 34}};\n• {{Czy mogę przymierzyć?}} — «Можна приміряти?»; {{przymierzalnia}} — примірочна;\n• {{Ile kosztuje ta sukienka?}} — «Скільки коштує ця сукня?»;\n• {{Proszę tę sukienkę}} — «Я беру цю сукню»;\n• {{Płacę kartą}} / {{gotówką}}; {{paragon}} — касовий чек, він потрібен для повернення чи обміну.\nЗнахідний указівного займенника: {{ta sukienka}} → {{tę sukienkę}}; «її» — {{ją}}: {{Chcę ją}}.\n{{Pasuje ci ten kolor}} — «Тобі личить цей колір»; {{Świetnie wyglądasz}} — «Чудово виглядаєш»; {{Do zobaczenia}} — «До зустрічі»; {{Pa}} — «Бувай».\nВимова: {{przymierzyć}} [пшимє́жичь], {{rozmiar}} [ро́змяр], {{tę}} [те]."
+  },
+  "3/c-3-2": {
+   "title": "2. Емілія хоче новий купальник. Доповни діалог.",
+   "help": "Дивись на граматику навколо пропуску: після {{nowy}} потрібен іменник чоловічого роду; після {{kostiumy}} — прикметник у множині на {{-e}}; після {{Jakie}} — іменник у множині; після {{muszę}} — інфінітив; {{płacić}} чим? — орудний.\nКорисне в магазині: {{Jest za duży}} / {{Jest za mały}} — «завеликий / замалий» ({{za}} + прикметник = «занадто»); {{mniejszy rozmiar}} / {{większy rozmiar}} — менший / більший розмір; {{Ten pasuje}} — «цей підходить»; {{drogi}} — дорогий, {{tani}} — дешевий; {{promocja}}, {{rabat}} — акція, знижка; {{okazja}} — вигідна нагода; {{reszta}} — решта; {{Zapraszam ponownie}} — «Приходьте ще».\n{{Masz rację}} — «Ти маєш рацію»; {{wolę}} (від {{woleć}}) — «я волію»; {{zrezygnować z}} + родовий — відмовитися від чогось."
+  },
+  "3/c-3-3": {
+   "title": "3. Прочитай, послухай і розташуй у тому порядку, в якому чуєш.",
+   "help": "Шість коротких діалогів-компліментів: слухай записи й розташуй картки в тому порядку, в якому вони звучать.\nЯк зробити комплімент: {{Ładnie wyglądasz}} — «Гарно виглядаєш»; {{Pasuje ci ten kolor}} / {{Ładnie ci w tym kolorze}} — «Тобі личить цей колір»; {{Podoba mi się twoja sukienka}}; {{Fajne masz buty!}} (розмовне).\nЯк відповісти: {{Dziękuję}}; {{Dzięki}} (лише на «ти»); {{Miło mi to słyszeć}} — «Приємно це чути»; {{Jesteś miła}} / {{Jesteś miły}} — «Ти мила / милий»; {{Serio?}} — «Серйозно?»\n{{ci}} — «тобі»; у листах його з ввічливості пишуть з великої літери. У картці одрук {{wyglądzasz}} — правильно {{wyglądasz}}."
+  },
+  "3/c-3-3a": {
+   "title": "ГРАМАТИКА. Компліменти польською.",
+   "help": "{{podobać się}} працює як українське «подобатися»: що подобається — у називному, кому — у давальному: {{Podoba mi się twój sweter}}; у множині — {{Podobają mi się twoje buty}}. Давальний: {{mi}} (мені), {{ci}} (тобі), {{mu}} (йому), {{jej}} (їй).\n{{się}} стоїть одразу після короткого займенника: {{Podoba mi się}}, {{Czy podoba ci się?}}\n{{lubić}} + знахідний — про сталу симпатію чи вподобання: {{Lubię tę sukienkę}}, {{Lubię kawę}}; {{podobać się}} — про враження від вигляду. Хибний друг: «любити» людину (кохати) — {{kochać}}; {{lubię cię}} означає лише «ти мені симпатичний».\nПрисвійні: {{twój}} (ч.р.), {{twoja}} (ж.р.), {{twoje}} (с.р. і множина)."
+  },
+  "3/c-3-4": {
+   "title": "4. Склади речення.",
+   "help": "Зразок: {{Podoba mi się twoja spódnica}} — дієслово, потім {{mi}}, потім {{się}}, далі присвійний займенник та іменник. Якщо іменник у множині — дієслово {{Podobają}} і займенник {{twoje}}; для чоловічого роду — {{twój}}, для жіночого — {{twoja}}.\nРечення починається зі слова з великої літери. {{podkoszulek}} — футболка (ч.р.)."
+  },
+  "3/c-3-5": {
+   "title": "5. У що вони одягнені? Послухай і добери одяг Юлії, Емільки та Антека.",
+   "help": "Для кожної людини познач усі речі, які називає запис, — їх кілька.\nНазви одягу звучать із кольором; закінчення прикметника підкаже рід і число: {{-ą}} — ж.р. ({{białą bluzkę}}), {{-y}} / {{-i}} — ч.р. ({{niebieski sweter}}), {{-e}} — множина або с.р. ({{czarne spodnie}}).\nПеред прослуховуванням повтори назви одягу й кольорів зі станції 2."
+  },
+  "4/umiem": {
+   "title": "ЦЕ Я ВМІЮ!",
+   "help": "Перш ніж позначати {{tak}} чи {{nie}}, перевір себе вголос: розкажи про свій день ({{Rano wstaję, biorę prysznic, jem śniadanie i idę do pracy}}), назви дні тижня, скажи, що на тобі зараз ({{Mam na sobie…}}), попроси приміряти річ ({{Czy mogę przymierzyć?}}) і зроби комплімент ({{Podoba mi się twoja sukienka}}).\nКраєзнавство: {{Kołobrzeg}}, {{Międzyzdroje}}, {{Świnoujście}} — курорти на Балтиці; {{Szczecin}} — головне місто Західнопоморського воєводства; {{bursztyn}} — бурштин, типовий балтійський сувенір."
+  }
+ },
+ "tr": {
+  "CO ONA/ON ZWYKLE ROBI RANO?": "ЩО ВОНА/ВІН ЗАЗВИЧАЙ РОБИТЬ УРАНЦІ?",
+  "iść do pracy/iść do szkoły": "іти на роботу / іти до школи",
+  "jechać tramwajem/autobusem": "їхати трамваєм/автобусом",
+  "pić kawę/herbatę": "пити каву/чай",
+  "jeść śniadanie": "снідати",
+  "budzić się": "прокидатися",
+  "brać prysznic": "приймати душ",
+  "ubierać się": "одягатися",
+  "myć zęby": "чистити зуби",
+  "CO ONA/ON ZWYKLE ROBI PRZED POŁUDNIEM?": "ЩО ВОНА/ВІН ЗАЗВИЧАЙ РОБИТЬ ДО ПОЛУДНЯ?",
+  "uczyć się": "вчитися",
+  "robić zakupy": "робити покупки",
+  "CO ONA/ON ZWYKLE ROBI W POŁUDNIE?": "ЩО ВОНА/ВІН ЗАЗВИЧАЙ РОБИТЬ ОПІВДНІ?",
+  "gotować obiad": "готувати обід",
+  "mieć przerwę na kawę": "мати перерву на каву",
+  "CO ONA/ON ZWYKLE ROBI PO POŁUDNIU?": "ЩО ВОНА/ВІН ЗАЗВИЧАЙ РОБИТЬ ПІСЛЯ ПОЛУДНЯ?",
+  "jeść obiad": "обідати",
+  "czytać gazetę": "читати газету",
+  "iść na spacer": "іти на прогулянку",
+  "wracać do domu": "повертатися додому",
+  "uprawiać sport": "займатися спортом",
+  "robić zadanie domowe": "робити домашнє завдання",
+  "CO ONA/ON ZWYKLE ROBI WIECZOREM?": "ЩО ВОНА/ВІН ЗАЗВИЧАЙ РОБИТЬ УВЕЧЕРІ?",
+  "oglądać telewizję": "дивитися телевізор",
+  "spotykać się ze znajomymi/kolegami": "зустрічатися зі знайомими/приятелями",
+  "pisać maile": "писати електронні листи",
+  "rozmawiać przez telefon": "розмовляти по телефону",
+  "CO ONA/ON ZWYKLE ROBI W NOCY?": "ЩО ВОНА/ВІН ЗАЗВИЧАЙ РОБИТЬ УНОЧІ?",
+  "iść spać": "іти спати",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "propozycje, województwo, latarnia, plaża, spędzić, pogoda, zakupy, pamiątki, pierścionek, bursztyn, muszelki, sprawdzić, zobaczyć, piękne, pomysł, podoba": "пропозиції, воєводство, маяк, пляж, провести (час), погода, покупки, сувеніри, каблучка, бурштин, мушлі, перевірити, побачити, гарні, ідея, подобається",
+  "Co robimy dzisiaj? Macie jakieś propozycje?": "Що робимо сьогодні? Маєте якісь пропозиції?",
+  "Teraz jemy śniadanie, a przed południem możemy iść na spacer po Kołobrzegu i zobaczyć latarnię.": "Зараз снідаємо, а до полудня можемо піти на прогулянку Колобжегом і подивитися на маяк.",
+  "A plaża? Ja chcę się opalać i robić zdjęcia na plaży.": "А пляж? Я хочу засмагати й фотографувати на пляжі.",
+  "Dobrze, możemy spędzić popołudnie na plaży, bo jest świetna pogoda.": "Добре, можемо провести пообіддя на пляжі, бо погода чудова.",
+  "A ja chcę iść na zakupy i kupić pamiątki, może pierścionek z bursztynem, a dla koleżanek muszelki.": "А я хочу піти на закупи й купити сувеніри — може, каблучку з бурштином, а подружкам мушлі.",
+  "Antek, a ty? Co chcesz robić?": "Антеку, а ти? Що ти хочеш робити?",
+  "Ja chcę odpoczywać, a po południu iść do kina, co wy na to?": "Я хочу відпочивати, а після полудня піти в кіно. Що ви на це скажете?",
+  "A jaki film jest w kinie?": "А який фільм іде в кіно?",
+  "Nie wiem, ale mamy gazetę i sprawdzimy.": "Не знаю, але в нас є газета — перевіримо.",
+  "Dobrze. To teraz jemy śniadanie, ubieramy się i idziemy zobaczyć miasto, a po obiedzie proponuję małe zakupy pamiątek. Po południu tato z Antkiem idzie do kina, a my z dziewczynami na plażę. Dobry pomysł?": "Добре. Тож зараз снідаємо, одягаємося та йдемо дивитися місто, а після обіду пропоную купити трохи сувенірів. Після полудня тато з Антеком іде в кіно, а ми з дівчатами — на пляж. Гарна ідея?",
+  "A wieczorem zrobimy piękne zdjęcia nad morzem, dobrze?": "А ввечері зробимо гарні фото біля моря, добре?",
+  "Świetny pomysł.": "Чудова ідея.",
+  "Mnie też się podoba.": "Мені теж подобається.",
+  "To jemy śniadanie. Smacznego!": "То снідаймо. Смачного!",
+  "Dziękujemy, nawzajem.": "Дякуємо, навзаєм.",
+  "0. Rodzina wie, co chce dziś robić.": "0. Родина знає, що хоче сьогодні робити.",
+  "1. Tato chce spacerować po plaży.": "1. Тато хоче гуляти пляжем.",
+  "2. Emilia planuje kupić pamiątki dla koleżanek.": "2. Емілія планує купити сувеніри для подружок.",
+  "3. Antek proponuje wyjście do kina.": "3. Антек пропонує піти в кіно.",
+  "4. Tato wie, jaki film jest w kinie.": "4. Тато знає, який фільм іде в кіно.",
+  "5. Po śniadaniu cała rodzina idzie na zakupy.": "5. Після сніданку вся родина йде на закупи.",
+  "6. Wieczorem Emilia chce robić zdjęcia nad morzem.": "6. Увечері Емілія хоче фотографувати біля моря.",
+  "budzi się": "прокидатися",
+  "myjemy zęby": "чистити зуби",
+  "myje zęby": "чистити зуби",
+  "myją zęby": "чистити зуби",
+  "ubierasz się": "одягатися",
+  "ubieracie się": "одягатися",
+  "ubieram się": "одягатися",
+  "śniadanie. 5. Emilka i Julia": "сніданок. 5. Емілька та Юлія",
+  "sok. 6. Co ty": "сік. 6. Що ти",
+  "robić? 7. Antek": "робити? 7. Антек",
+  "prysznic. 8. My": "душ. 8. Ми",
+  "z kolegą.": "з приятелем.",
+  "KONIUGACJE CZASOWNIKA": "ДІЄВІДМІНИ ДІЄСЛОВА",
+  "KONIUGACJA I": "I ДІЄВІДМІНА",
+  "Np. wstawać, myć się, pić, brać, chcieć, pisać iść, jechać,": "Напр.: вставати, митися, пити, брати, хотіти, писати, іти, їхати,",
+  "czasowniki, które kończą się na – ować: np. pracować, próbować": "дієслова, що закінчуються на -ować, напр.: працювати, пробувати",
+  "on/ona/ono": "він/вона/воно",
+  "pan/pani": "пан/пані (ввічливе «Ви»)",
+  "oni/one": "вони",
+  "Uwaga! Niektóre czasowniki zmieniają temat w odmianie przez osoby np.: wstawać (wstaję, wstajesz), pisać (piszę, piszesz), iść (idę, idziesz), jechać (jadę, jedziesz).": "Увага! Деякі дієслова змінюють основу під час відмінювання за особами, напр.: вставати (wstaję, wstajesz), писати (piszę, piszesz), іти (idę, idziesz), їхати (jadę, jedziesz).",
+  "0. Mama zawsze wszystko": "0. Мама завжди все",
+  "1. Rodzina Rossini często": "1. Родина Россіні часто",
+  "po parku. 3. Czym (ty) się": "парком. 3. Чим (ти)",
+  "za prezent. 5. Ja codziennie": "за подарунок. 5. Я щодня",
+  ". 6. Dlaczego wy nie": ". 6. Чому ви не",
+  "o polityce? 7. Antek jeszcze nie": "про політику? 7. Антек ще не",
+  ". 8. My często": ". 8. Ми часто",
+  "zupę na obiad.": "суп на обід.",
+  "(wstawać) o 8.00.": "(вставати) о 8:00.",
+  "1. Piotr zwykle": "1. Пйотр зазвичай",
+  "(brać) prysznic wieczorem. 2. Czy (ty) często": "(брати, приймати) душ увечері. 2. Чи часто (ти)",
+  "(pić) herbatę na śniadanie? 3. Mama zawsze": "(пити) чай на сніданок? 3. Мама завжди",
+  "(wstawać) bardzo wcześnie. 4. Co oni": "(вставати) дуже рано. 4. Що вони",
+  "(chcieć) jeść na obiad? 5. Czy wy teraz": "(хотіти) їсти на обід? 5. Ви зараз",
+  "(iść) do kina? 6. Julia zawsze bardzo długo": "(іти) в кіно? 6. Юлія завжди дуже довго",
+  "(myć) zęby. 7. Oni": "(мити, чистити) зуби. 7. Вони",
+  "(pisać) zadanie domowe. 8. Państwo Rossini": "(писати) домашнє завдання. 8. Пан і пані Россіні",
+  "(jechać) z dziećmi do Świnoujścia.": "(їхати) з дітьми до Свіноуйсьця.",
+  "KONIUGACJA II": "II ДІЄВІДМІНА",
+  "np. mówić, lubić, dzwonić, robić, płacić, tańczyć, uczyć, spać, budzić, nosić": "напр.: говорити, любити, дзвонити, робити, платити, танцювати, вчити, спати, будити, носити",
+  "-isz/-ysz": "закінчення -isz/-ysz",
+  "-i/-y": "закінчення -i/-y",
+  "-imy/-ymy": "закінчення -imy/-ymy",
+  "-icie/-ycie": "закінчення -icie/-ycie",
+  "Uwaga! Spać (ja śpię, ty spisz).": "Увага! Spać — спати: ja śpię, ty śpisz (у таблиці одрук «spisz»).",
+  "nosić, długo, wcześnie, bilet": "носити, довго, рано, квиток",
+  "robić zdjęcia.": "фотографувати.",
+  "1. Ona często": "1. Вона часто",
+  "do koleżanki. 2. My": "подрузі. 2. Ми",
+  "uczycie się": "вчитися",
+  "uczą się": "вчитися",
+  "uczymy się": "вчитися",
+  "języka polskiego. 3. Antek zawsze długo": "польської мови. 3. Антек завжди довго",
+  ". 4. Ludwik i Katarzyna": ". 4. Людвік і Катажина",
+  "w klubie. 5. Czy rozumiesz, co ono": "у клубі. 5. Ти розумієш, що воно",
+  "? 6. Julia często": "? 6. Юлія часто",
+  "budzicie się": "прокидатися",
+  "budzisz się": "прокидатися",
+  "bardzo wcześnie. 7. Co ty teraz": "дуже рано. 7. Що ти зараз",
+  "3 zł za bilet.": "3 зл за квиток.",
+  "KONIUGACJA III": "III ДІЄВІДМІНА",
+  "np. czekać, czytać, mieszkać, oglądać, nazywać, słuchać, pływać, szukać, grać, pytać, przepraszać, mieć, ubierać, wracać, odpoczywać,": "напр.: чекати, читати, мешкати (жити), дивитися, називати, слухати, плавати, шукати, грати, питати, перепрошувати, мати, одягати, повертатися, відпочивати,",
+  "on, ona, ono": "він, вона, воно",
+  "oni, one": "вони",
+  "rodzina, kolorowo,odwiedzić, słowa, tłumaczy, rysuje,pamiętnik, najchętniej, maluje,potem, podróż": "родина, яскраво (кольорово), відвідати, слова, перекладає (пояснює), малює (олівцем), щоденник, найохочіше, малює (фарбами), потім, подорож",
+  "(mieszkać) w Nowym Jorku, ale": "(жити) в Нью-Йорку, але",
+  "(być) z Polski. Kate": "(бути) з Польщі. Кейт",
+  "(mieć) miłą rodzinę - to Ludwik, Antek, Julia i Emilia. Oni": "(мати) милу родину — це Людвік, Антек, Юлія та Емілія. Вони",
+  "(lubić) podróżować i teraz (oni)": "(любити) подорожувати і зараз (вони)",
+  "(być) w Polsce. Kate jest architektem i dużo": "(бути) в Польщі. Кейт — архітекторка і багато",
+  "(pracować). Ona": "(працювати). Вона",
+  "(interesować się) sztuką i": "(цікавитися) мистецтвом і",
+  "(gotować) dobre jedzenie. Katarzyna zwykle": "(готувати) смачну їжу. Катажина зазвичай",
+  "(ubierać się) kolorowo i": "(одягатися) яскраво і",
+  "(mieć) oryginalny styl.| W Polsce (ona)": "(мати) оригінальний стиль. | У Польщі (вона)",
+  "(chcieć) odwiedzić rodzinę. Ludwik": "(хотіти) відвідати родину. Людвік",
+  "(być) lekarzem. Pracuje w klinice rehabilitacji. On jest optymistą i zawsze": "(бути) лікарем. Він працює в клініці реабілітації. Він оптиміст і завжди",
+  "(mieć) dobry humor. Ludwik lubi uprawiać sport, codziennie": "(мати) гарний настрій. Людвік любить займатися спортом, щодня",
+  "(czytać) gazety i": "(читати) газети і",
+  "(uczyć się) nowych słów po polsku. Julia i Emilia": "(вчити) нові польські слова. Юлія та Емілія",
+  "(być) sympatycznymi dziewczynami. Julia często": "(бути) симпатичними дівчатами. Юлія часто",
+  "(rozmawiać) i": "(розмовляти) і",
+  "(mailować) z koleżankami. Ona słabo": "(листуватися електронною поштою) з подружками. Вона слабко",
+  "(mówić) po polsku, ale dużo": "(говорити) польською, але багато",
+  "(rozumieć).| Emilia jest wesoła i aktywna. Dużo": "(розуміти). | Емілія весела й активна. Вона багато",
+  "(tłumaczyć) nowe słowa,| ładnie": "(перекладати) нові слова, | гарно",
+  "(pisać) pamiętnik z podróży po Polsce. Antek zawsze długo": "(писати) щоденник подорожі Польщею. Антек завжди довго",
+  "(spać), bo najchętniej": "(спати), бо найохочіше",
+  "(uczyć się) w nocy.| To kreatywny, utalentowany chłopak. Bardzo ładnie": "(вчитися) вночі. | Це креативний, талановитий хлопець. Він дуже гарно",
+  "(malować), często": "(малювати), часто",
+  "(uprawiać) sport,| a teraz": "(займатися) спортом, | а зараз",
+  "(planować) studia w Polsce.": "(планувати) навчання в Польщі.",
+  "DNI TYGODNIA": "ДНІ ТИЖНЯ",
+  "Julia: Kiedy masz czas?": "Юлія: Коли ти маєш час?",
+  "Ania: Mam czas w środę.": "Аня: Я маю час у середу.",
+  "Konstrukcja: w + biernik": "Конструкція: w + знахідний відмінок",
+  "(w poniedziałek, w sobotę…)": "(у понеділок, у суботу…)",
+  "W niedzielę kupujemy bilety i pakujemy bagaże!": "У неділю купуємо квитки та пакуємо багаж!",
+  "W piątek oglądamy żubry.": "У п’ятницю дивимося на зубрів.",
+  "W środę jesteśmy na Festiwalu Gwiazd w Międzyzdrojach i w Muzeum Muszli.": "У середу ми на Фестивалі зірок у Мендзиздроях і в Музеї мушель.",
+  "W sobotę jesteśmy w Zamku Książąt Pomorskich w Szczecinie.": "У суботу ми в Замку поморських князів у Щецині.",
+  "We wtorek odpoczywamy na plaży i kupujemy pamiątki.": "У вівторок відпочиваємо на пляжі й купуємо сувеніри.",
+  "W poniedziałek spacerujemy po Kołobrzegu.": "У понеділок гуляємо Колобжегом.",
+  "W czwartek jedziemy do Świnoujścia i spotykamy się ze znajomymi.": "У четвер їдемо до Свіноуйсьця й зустрічаємося зі знайомими.",
+  "Julia, czy wiesz jaki to kolor?": "Юліє, ти знаєш, який це колір?",
+  "Nie wiem, ale mama na pewno wie.": "Не знаю, але мама точно знає.",
+  "Mamo, jaki to kolor?": "Мамо, який це колір?",
+  "To jest biały, żółty, pomarańczowy, różowy, czerwony, brązowy, zielony, niebieski, fioletowy, granatowy, szary, czarny.": "Це білий, жовтий, помаранчевий, рожевий, червоний, коричневий, зелений, синій (блакитний), фіолетовий, темно-синій, сірий, чорний.",
+  "Dziękuję! Muszę powtórzyć.": "Дякую! Мушу повторити.",
+  "Mamo, jaki kolor lubisz?": "Мамо, який колір ти любиш?",
+  "Lubię zielony, żółty i fioletowy, a ty?": "Я люблю зелений, жовтий і фіолетовий, а ти?",
+  "Ja lubię niebieski i biały. A Emilka najbardziej lubi różowy :-)": "А я люблю синій і білий. А Емілька найбільше любить рожевий :-)",
+  "To nieprawda! Różowy lubią tylko małe dziewczynki, a ja nie jestem mała!": "Це неправда! Рожевий люблять лише маленькі дівчатка, а я не маленька!",
+  "na pewno, najbardziej, dziewczynki, o modzie": "напевно (точно), найбільше, дівчатка, про моду",
+  "Mamo, co czytasz? Czy to magazyn o modzie?": "Мамо, що ти читаєш? Це журнал про моду?",
+  "Tak, to katalog z modą. Chcesz oglądać ze mną?": "Так, це каталог моди. Хочеш подивитися зі мною?",
+  "Tak, oczywiście, uwielbiam modę!": "Так, звісно, я обожнюю моду!",
+  "Ja też! Ale nie wiem, jak to się mówi po polsku. Mamo, co to jest?": "Я теж! Але не знаю, як це сказати польською. Мамо, що це?",
+  "Odzież damska": "Жіночий одяг",
+  "strój/kostium kąpielowy": "купальник",
+  "krótkie spodnie/szorty": "короткі штани / шорти",
+  "sukienka (długa i krótka)": "сукня (довга й коротка)",
+  "piżama/koszula nocna": "піжама / нічна сорочка",
+  "żakiet (żakiet+spódnica": "жакет (жакет + спідниця",
+  "spódnica (długa i szeroka/": "спідниця (довга й широка /",
+  "krótka/mini i wąska)": "коротка / міні й вузька)",
+  "Odzież męska": "Чоловічий одяг",
+  "marynarka + spodnie": "піджак + штани",
+  "spodnie dżinsowe/dżinsy": "джинсові штани / джинси",
+  "muszka/mucha": "краватка-метелик",
+  "Obuwie/buty": "Взуття",
+  "półbuty damskie": "жіночі туфлі",
+  "półbuty męskie": "чоловічі туфлі",
+  "buty sportowe/adidasy": "спортивне взуття / кросівки",
+  "okulary przeciwsłoneczne": "сонцезахисні окуляри",
+  "Mamo, wiemy już jak nazywają się ubrania po polsku, więc możemy iść na zakupy?": "Мамо, ми вже знаємо, як називається одяг польською, то можемо піти на закупи?",
+  "Tak, oczywiście, ale po południu, po obiedzie.": "Так, звісно, але після полудня, по обіді.",
+  "Ale fajnie! Bardzo się cieszę.": "Як класно! Я дуже рада.",
+  "Ja też. Chcę nową sukienkę albo spódnicę, a ty?": "Я теж. Хочу нову сукню або спідницю, а ти?",
+  "A ja kostium kąpielowy, żeby kąpać się w morzu!": "А я — купальник, щоб купатися в морі!",
+  "Dobrze, a teraz idziemy na obiad!": "Добре, а зараз ідемо обідати!",
+  "oczywiście, fajnie, cieszę się, w morzu": "звісно, класно, я радію, у морі",
+  "dzisiaj/teraz/w tym momencie": "сьогодні / зараз / у цей момент",
+  "mam na sobie+": "на мені (я маю на собі) +",
+  ".... (mieć) dziś na sobie ...": "(мати) сьогодні на собі",
+  "białą.. bluzkę": "білу блузку",
+  "......(biała bluzka).": "(біла блузка).",
+  "zwykle/od czasu do czasu/często/zawsze": "зазвичай / час від часу / часто / завжди",
+  "Ona zwykle .": "Вона зазвичай",
+  "brązowy sweter.": "коричневий светр.",
+  "(brązowy sweter).": "(коричневий светр).",
+  "1. Katarzyna teraz": "1. Катажина зараз",
+  "na sobie": "на собі",
+  "2. Ja dziś": "2. Я сьогодні",
+  "3. My zwykle": "3. Ми зазвичай",
+  "4. Wy teraz": "4. Ви зараз",
+  "5. Julia i Emilia od czasu do czasu": "5. Юлія та Емілія час від часу",
+  "6. (Ja) zawsze": "6. (Я) завжди",
+  "7. Ludwik czasem": "7. Людвік іноді",
+  "8. Czy (ty) dzisiaj": "8. Чи (ти) сьогодні",
+  "czerwoną spódnicę": "червону спідницю",
+  "fioletową bluzkę": "фіолетову блузку",
+  "szary garnitur": "сірий костюм",
+  "niebieski sweter": "синій светр",
+  "białe skarpetki": "білі шкарпетки",
+  "czarne buty": "чорні черевики",
+  "okulary słoneczne": "сонцезахисні окуляри",
+  "BIERNIK LICZBY MNOGIEJ = MIANOWNIK LICZBY MNOGIEJ": "ЗНАХІДНИЙ ВІДМІНОК МНОЖИНИ = НАЗИВНИЙ ВІДМІНОК МНОЖИНИ",
+  "Rodzaj męski": "Чоловічий рід",
+  "Przykład: Często noszę sportow": "Приклад: Я часто ношу спортивне взуття.",
+  "Oni mają na sobie modn": "На них модні куртки.",
+  "Rodzaj żeński": "Жіночий рід",
+  "Przykład: Emila ma now": "Приклад: Емілія має нові окуляри.",
+  "Ona lubi elegancki": "Вона любить елегантні сукні.",
+  "Rodzaj nijaki": "Середній рід",
+  "Przykład: Katarzyna lubi ciekaw": "Приклад: Катажина любить цікаві музеї.",
+  "Oni kupują dwa polski": "Вони купують два польські пива.",
+  "0. Piotr zna te": "0. Пйотр знає цих",
+  "młode dziewczyna": "молоді дівчина",
+  "młode dziewczyny": "молодих дівчат",
+  "młodą dziewczynę": "молоду дівчину",
+  ". 1. Oni kupują": ". 1. Вони купують",
+  "nowe sandały": "нові сандалі",
+  "nowymi sandałami": "нові сандалі",
+  "nowym sandałem": "нові сандалі",
+  ". 2. Czy Antek zna te": ". 2. Чи знає Антек ці",
+  "polski słowa": "польське слово",
+  "polskim słowem": "польське слово",
+  "polskie słowa": "польське слово",
+  "? 3. Emilka ma na sobie": "? 3. Емілька має на собі",
+  "różowe skarpetki": "рожеві шкарпетки",
+  "różowa skarpetki": "рожеві шкарпетки",
+  "różowych skarpetek": "рожеві шкарпетки",
+  ". 4. Czy one lubią nosić": ". 4. Чи люблять вони носити",
+  "krótkie sukienka": "коротка сукня",
+  "krótka sukienka": "коротка сукня",
+  "krótkie sukienki": "коротка сукня",
+  "? 5. Julia kolekcjonuje": "? 5. Юлія колекціонує",
+  "ładna bronsoletka": "гарний браслет",
+  "ładne bransoletki": "гарний браслет",
+  "ładnymi bransoletkami": "гарний браслет",
+  ". 6. Katarzyna często nosi": ". 6. Катажина часто носить",
+  "kolorowych ubrań": "кольоровий одяг",
+  "kolorowe ubrania": "кольоровий одяг",
+  "kolorowymi ubraniami": "кольоровий одяг",
+  ". 7. Ludwik często kupuje": ". 7. Людвік часто купує",
+  "włoskie butów": "італійські черевики",
+  "włoskich butach": "італійські черевики",
+  "włoskie buty": "італійські черевики",
+  ". 8. Rodzina Rossini zwiedza": ". 8. Родина Россіні оглядає",
+  "polskie miasta": "польське місто",
+  "polskie miastem": "польське місто",
+  "polski miasto": "польське місто",
+  "godziny, bawcie się, pomóc, zobaczyć, rozmiar, wybór, Tam, wyglądasz, pasuje Ci, paragon": "години, розважайтеся, допомогти, побачити (подивитися), розмір, вибір, там, виглядаєш, тобі личить, касовий чек",
+  "Mamo, to my z tatą idziemy do kina, a wy macie czas na zakupy.": "Мамо, тоді ми з татом ідемо в кіно, а ви маєте час на покупки.",
+  "Tak, spotkamy się za 3 godziny. Bawcie się dobrze!": "Так, зустрінемося за 3 години. Гарно вам провести час!",
+  "Do zobaczenia.": "До зустрічі.",
+  "Super! Idziemy.": "Супер! Ходімо.",
+  "Dzień dobry.": "Добрий день.",
+  "Dzień dobry. Czy mogę pomóc?": "Добрий день. Чи можу я допомогти?",
+  "Chcę zobaczyć sukienki.": "Я хочу подивитися сукні.",
+  "Jaki kolor i rozmiar?": "Який колір і розмір?",
+  "Ja chcę krótką i niebieską, rozmiar 34. Czy są takie?": "Я хочу коротку й синю, розмір 34. Такі є?",
+  "Mamy duży wybór. Są sukienki krótkie i długie, szerokie i wąskie.": "У нас великий вибір. Є сукні короткі й довгі, широкі й вузькі.",
+  "Chcę tę krótką i wąską. Czy mogę przymierzyć?": "Я хочу ось цю коротку й вузьку. Можна приміряти?",
+  "Tak, proszę. Tam jest przymierzalnia.": "Так, прошу. Он там примірочна.",
+  "Julia, czy ta sukienka jest dobra?": "Юліє, ця сукня підходить?",
+  "Tak, ale chcę przymierzyć jeszcze granatową.": "Так, але я хочу приміряти ще темно-синю.",
+  "Świetnie wyglądasz! Pasuje Ci ten kolor.": "Ти чудово виглядаєш! Тобі личить цей колір.",
+  "Tak? Naprawdę?": "Так? Справді?",
+  "Tak, ta sukienka jest bardzo ładna.": "Так, ця сукня дуже гарна.",
+  "To co robimy? Kupujemy?": "То що робимо? Купуємо?",
+  "Tak, chcę ją.": "Так, я її хочу.",
+  "Ile kosztuje ta granatowa sukienka?": "Скільки коштує ця темно-синя сукня?",
+  "Kosztuje 125 zł.": "Коштує 125 зл.",
+  "Dobrze, proszę tę sukienkę.": "Добре, я беру цю сукню.",
+  "Czy pani płaci kartą, czy gotówką?": "Ви платите карткою чи готівкою?",
+  "Proszę, to sukienka i paragon.": "Прошу, ось сукня і чек.",
+  "Mama i Julia:": "Мама та Юлія:",
+  "A teraz coś dla mnie. Idziemy.": "А тепер щось для мене. Ходімо.",
+  "Do widzenia.": "До побачення.",
+  "Dziękuję, do widzenia.": "Дякую, до побачення.",
+  "Mamo, ja chcę mieć nowy": "Мамо, я хочу мати новий",
+  "Ale ten stary, który masz, jest bardzo": "Але той старий, що в тебе є, дуже",
+  "Tak, ale nie jest modny! Chcę różowy.": "Так, але він не модний! Я хочу рожевий.",
+  "Różowe kostiumy są dla małych dzieci!": "Рожеві купальники — для малих дітей!",
+  "Masz rację. To może zielony.": "Твоя правда. Тоді, може, зелений.",
+  "Dobrze, proszę nam pokazać kostiumy": "Добре, покажіть нам, будь ласка, купальники",
+  "dla dziewczynek.": "для дівчаток.",
+  "Proszę bardzo. Tu są żółte, pomarańczowe, czerwone i zielone. Jakie": "Будь ласка. Ось жовті, помаранчеві, червоні та зелені. Які",
+  "panią interesują?": "Вас цікавлять?",
+  "Chcę zobaczyć te zielone kostiumy.": "Я хочу подивитися ось ці зелені купальники.",
+  "Myślę, że rozmiar S jest dobry.": "Думаю, розмір S підійде.",
+  "Proszę, to jest zielony kostium, rozmiar S, a tam jest": "Прошу, ось зелений купальник, розмір S, а он там",
+  "Dziękuję. Idę przymierzyć.": "Дякую. Іду приміряти.",
+  "I co? Jak wyglądasz?": "Ну що? Як ти виглядаєш?",
+  "Jest za duży. Muszę": "Він завеликий. Мені треба",
+  "mniejszy rozmiar. Możesz poprosić o rozmiar XS?": "менший розмір. Можеш попросити розмір XS?",
+  "Czy rozmiar XS jest dobry?": "Розмір XS підходить?",
+  "Tak, ten pasuje. A": "Так, цей підходить. А",
+  "Myślę, że jest drogi, ale może jest promocja.": "Думаю, він дорогий, але, може, є акція.",
+  "Tak, dziś mamy rabat na wszystkie kostiumy. To": "Так, сьогодні в нас знижка на всі купальники. Це",
+  "Mamo, czy możemy kupić ten kostium, bardzo Cię": "Мамо, чи можемо ми купити цей купальник? Дуже тебе",
+  "Dobrze, ale musisz zrezygnować z nowych okularów słonecznych.": "Добре, але тобі доведеться відмовитися від нових сонцезахисних окулярів.",
+  "Nie ma problemu. Wolę nowy kostium!": "Без проблем. Мені більше хочеться новий купальник!",
+  "Czy mogę płacić": "Чи можу я заплатити",
+  "Niestety nie, tylko gotówką.": "На жаль, ні, лише готівкою.",
+  "Dziękuję. Tu jest reszta i": "Дякую. Ось решта і",
+  "Dziękujemy i do widzenia.": "Дякуємо і до побачення.",
+  "i zapraszam ponownie.": "і приходьте ще.",
+  "Do widzenia": "До побачення",
+  "Antek: Fajne masz buty!": "Антек: Класні в тебе черевики!",
+  "Tomek: Dzięki.": "Томек: Спасибі.",
+  "Adam: Podobają mi się twoje okulary.": "Адам: Мені подобаються твої окуляри.",
+  "Julia: Dziękuję, miło mi to słyszeć.": "Юлія: Дякую, мені приємно це чути.",
+  "Ludwik: Ładnie Ci w tym kolorze.": "Людвік: Тобі гарно в цьому кольорі.",
+  "Kate: Bardzo dziękuję.": "Кейт: Дуже дякую.",
+  "Kate: Pasuje Ci ten kolor.": "Кейт: Тобі личить цей колір.",
+  "Julia: Dziękuję!": "Юлія: Дякую!",
+  "Julia: Ładnie wyglądzasz.": "Юлія: Ти гарно виглядаєш.",
+  "Emilia: Dziękuję, jesteś miła.": "Емілія: Дякую, ти мила.",
+  "Anna: Podoba mi się twoja sukienka.": "Анна: Мені подобається твоя сукня.",
+  "Julia: Serio? Dziękuję.": "Юлія: Серйозно? Дякую.",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "Dzięki=dziękuję": "Dzięki = dziękuję: розмовне «дякую»",
+  "podobać się +": "подобатися +",
+  "Podoba mi się twoja spódnica i twój sweter. (Podoba mi się + mianownik l. poj.)": "Мені подобається твоя спідниця і твій светр. (Podoba mi się + називний відмінок однини.)",
+  "Podobają mi się twoje buty i spodnie. (Podobają mi się + mianownik l. mn.)": "Мені подобаються твої черевики і штани. (Podobają mi się + називний відмінок множини.)",
+  "Mama uczy": "Мама вчить",
+  "Kiedy używamy czasownika lubić, kiedy podobać? Po polsku jeśli coś nam się podoba, to znaczy, że uznajemy to za ładne, miłe, sympatyczne. Czasownika lubić używamy, kiedy czujemy do kogoś sympatię, coś sprawia nam przyjemność. (np. Ona mi się podoba, bo jest ładna, ale za dużo mówi, więc jej nie lubię.).": "Коли вживаємо дієслово lubić, а коли podobać się? Якщо польською щось нам «się podoba», це означає, що ми вважаємо це гарним, милим, симпатичним. Дієслово lubić вживаємо, коли відчуваємо до когось симпатію або коли щось дає нам приємність. (Напр.: Вона мені подобається, бо гарна, але забагато говорить, тому я її не люблю.)",
+  "a) Julia.": "a) Юлія.",
+  "b) Emilka.": "b) Емілька.",
+  "c) Antek.": "c) Антек.",
+  "umiem mówić o rutynie dnia codziennego": "вмію розповідати про свій щоденний розпорядок",
+  "znam dni tygonia": "знаю дні тижня",
+  "znam kolory po polsku": "знаю кольори польською",
+  "znam nazwy ubrań i obuwia": "знаю назви одягу та взуття",
+  "umiem zrobić zakupy w sklepie odzieżowym": "вмію зробити покупки в магазині одягу",
+  "umiem powiedzieć komplement i zareagować na niego": "вмію сказати комплімент і відповісти на нього",
+  "znam wszystkie koniugacje czasownika": "знаю всі дієвідміни дієслова",
+  "umiem tworzyć liczbę mnogą biernika i używać tych form": "вмію утворювати знахідний відмінок множини й уживати ці форми",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Wiem, co to jest:": "Я знаю, що це таке:",
+  "Kołobrzeg (Latarnia w Kołobrzegu)": "Колобжег (маяк у Колобжегу)",
+  "Skansen Słowian i Wikingów w Wolinie": "Скансен слов’ян і вікінгів у Воліні",
+  "Międzyzdroje; zagroda żubrów.": "Мендзиздроє; загорода із зубрами."
+ },
+ "vocab": [
+  {
+   "pl": "wstawać",
+   "uk": "вставати",
+   "note": "{{wstaję, wstajesz}}; док. {{wstać}}; [фста́вачь]"
+  },
+  {
+   "pl": "budzić się",
+   "uk": "прокидатися",
+   "note": "{{budzę się, budzisz się}}; [бу́джічь шє]"
+  },
+  {
+   "pl": "ubierać się",
+   "uk": "одягатися",
+   "note": "{{ubieram się}}; [убє́рачь шє]"
+  },
+  {
+   "pl": "iść",
+   "uk": "іти",
+   "note": "{{idę, idziesz}}; {{idą}}; [ішьчь]"
+  },
+  {
+   "pl": "wracać",
+   "uk": "повертатися",
+   "note": "{{wracam do domu}}; док. {{wrócić}}; [вра́цачь]"
+  },
+  {
+   "pl": "odpoczywać",
+   "uk": "відпочивати",
+   "note": "{{odpoczywam}}; [отпочи́вачь]"
+  },
+  {
+   "pl": "spać",
+   "uk": "спати",
+   "note": "{{śpię, śpisz}}; {{śpią}}; [спачь]"
+  },
+  {
+   "pl": "dzwonić",
+   "uk": "дзвонити, телефонувати",
+   "note": "{{do}} + родовий: {{dzwonię do mamy}}; [дзво́нічь]"
+  },
+  {
+   "pl": "nosić",
+   "uk": "носити",
+   "note": "{{noszę, nosisz}}; [но́шічь]"
+  },
+  {
+   "pl": "czekać",
+   "uk": "чекати",
+   "note": "{{na}} + знахідний: {{czekam na autobus}}; [че́качь]"
+  },
+  {
+   "pl": "szukać",
+   "uk": "шукати",
+   "note": "+ родовий: {{szukam pracy}}; [шу́качь]"
+  },
+  {
+   "pl": "brać",
+   "uk": "брати",
+   "note": "{{biorę, bierzesz}}; {{biorą}}; док. {{wziąć}}; [брачь]"
+  },
+  {
+   "pl": "rano",
+   "uk": "вранці; ранок",
+   "note": "[ра́но]"
+  },
+  {
+   "pl": "wieczorem",
+   "uk": "увечері",
+   "note": "{{wieczór}} — вечір; [вєчо́рем]"
+  },
+  {
+   "pl": "dzisiaj",
+   "uk": "сьогодні",
+   "note": "також {{dziś}}; [джі́шяй]"
+  },
+  {
+   "pl": "tydzień",
+   "uk": "тиждень",
+   "note": "мн. {{tygodnie}}; {{w tym tygodniu}}; [ти́джєнь]"
+  },
+  {
+   "pl": "poniedziałek",
+   "uk": "понеділок",
+   "note": "{{w poniedziałek}}; [понєджя́ўек]"
+  },
+  {
+   "pl": "wtorek",
+   "uk": "вівторок",
+   "note": "{{we wtorek}}; [фто́рек]"
+  },
+  {
+   "pl": "środa",
+   "uk": "середа",
+   "note": "{{w środę}}; [шьро́да]"
+  },
+  {
+   "pl": "czwartek",
+   "uk": "четвер",
+   "note": "{{w czwartek}}; [чфа́ртек]"
+  },
+  {
+   "pl": "piątek",
+   "uk": "п’ятниця",
+   "note": "ч.р.; {{w piątek}}; [пьо́нтек]"
+  },
+  {
+   "pl": "sobota",
+   "uk": "субота",
+   "note": "{{w sobotę}}; [собо́та]"
+  },
+  {
+   "pl": "niedziela",
+   "uk": "неділя",
+   "note": "{{w niedzielę}}; [нєджє́ла]"
+  },
+  {
+   "pl": "ubranie",
+   "uk": "одяг",
+   "note": "с.р.; [убра́нє]"
+  },
+  {
+   "pl": "spodnie",
+   "uk": "штани",
+   "note": "лише множина; [спо́днє]"
+  },
+  {
+   "pl": "koszula",
+   "uk": "сорочка",
+   "note": "[кошу́ла]"
+  },
+  {
+   "pl": "kurtka",
+   "uk": "куртка"
+  },
+  {
+   "pl": "buty",
+   "uk": "взуття, черевики",
+   "note": "множина; одн. {{but}}; [бу́ти]"
+  },
+  {
+   "pl": "rozmiar",
+   "uk": "розмір",
+   "note": "[ро́змяр]"
+  },
+  {
+   "pl": "kolor",
+   "uk": "колір",
+   "note": "[ко́лор]"
+  },
+  {
+   "pl": "biały",
+   "uk": "білий",
+   "note": "[бя́ўи]"
+  },
+  {
+   "pl": "czarny",
+   "uk": "чорний",
+   "note": "[ча́рни]"
+  },
+  {
+   "pl": "czerwony",
+   "uk": "червоний",
+   "note": "[черво́ни]"
+  },
+  {
+   "pl": "zielony",
+   "uk": "зелений",
+   "note": "[жєло́ни]"
+  },
+  {
+   "pl": "niebieski",
+   "uk": "синій, блакитний",
+   "note": "[нєбє́скі]"
+  },
+  {
+   "pl": "drogi",
+   "uk": "дорогий",
+   "note": "вищ. ст. {{droższy}}; [дро́ґі]"
+  },
+  {
+   "pl": "tani",
+   "uk": "дешевий",
+   "note": "вищ. ст. {{tańszy}}; [та́ні]"
+  },
+  {
+   "pl": "paragon",
+   "uk": "чек (касовий)",
+   "note": "ч.р.; [пара́ґон]"
+  },
+  {
+   "pl": "Kiedy masz czas?",
+   "uk": "Коли ти маєш час?",
+   "note": "[кє́ди маш час]"
+  },
+  {
+   "pl": "Czy mogę przymierzyć?",
+   "uk": "Чи можна приміряти?",
+   "note": "{{przymierzalnia}} — примірочна; [чи мо́ґе пшимє́жичь]"
+  },
+  {
+   "pl": "Czy mogę pomóc?",
+   "uk": "Чи можу я допомогти?",
+   "note": "[чи мо́ґе по́муц]"
+  },
+  {
+   "pl": "Podoba mi się.",
+   "uk": "Мені подобається.",
+   "note": "{{Podoba mi się ta kurtka.}}; [подо́ба мі шє]"
+  },
+  {
+   "pl": "Masz rację.",
+   "uk": "Ти маєш рацію.",
+   "note": "[маш ра́ц’є]"
+  },
+  {
+   "pl": "Do zobaczenia.",
+   "uk": "До зустрічі.",
+   "note": "[до зобаче́ня]"
+  },
+  {
+   "pl": "Niestety nie.",
+   "uk": "На жаль, ні.",
+   "note": "[нєсте́ти нє]"
+  },
+  {
+   "pl": "za duży",
+   "uk": "завеликий",
+   "note": "{{za mały}} — замалий; [за ду́жи]"
+  },
+  {
+   "pl": "Jaki rozmiar?",
+   "uk": "Який розмір?",
+   "note": "[я́кі ро́змяр]"
+  },
+  {
+   "pl": "myć zęby",
+   "uk": "чистити зуби",
+   "note": "{{myję, myjesz}}; [мичь зе́мби]"
+  },
+  {
+   "pl": "po południu",
+   "uk": "після обіду, по обіді",
+   "note": "[по поўу́дню]"
+  },
+  {
+   "pl": "nawzajem",
+   "uk": "навзаєм, і вам також",
+   "note": "відповідь на {{Smacznego!}} чи {{Miłego dnia!}}; [навза́єм]"
+  }
+ ]
+}

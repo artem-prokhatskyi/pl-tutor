@@ -1,0 +1,598 @@
+{
+ "title": "Перепрошую, як дійти до готелю «Copernicus»?",
+ "intro": "У цьому уроці ти вчишся орієнтуватися в польському місті: називати магазини, установи й зупинки, питати дорогу та розуміти вказівки «прямо — ліворуч — праворуч». Граматика уроку: куди ми йдемо (do + родовий, na + знахідний), сторони світу та родовий відмінок для належності й кількості (sukienka Emilki, kilogram sera). Це потрібно щодня — щоб знайти аптеку, вокзал чи потрібну установу, пояснити, куди тобі треба, і купити продукти на вагу.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Місто",
+   "sum": [
+    "Я можу назвати головні місця в місті: {{przystanek}}, {{dworzec}}, {{apteka}}, {{sklep spożywczy}}, {{poczta}}, {{szpital}}, {{kantor}}.",
+    "Я можу сказати, куди йду: {{idę do banku}}, {{do apteki}}, {{do szpitala}}; {{na dworzec}}, {{na pocztę}}, {{na policję}}.",
+    "Я знаю, що до будівель — {{do}} + родовий, на відкриті місця й до деяких установ — {{na}} + знахідний; «іду в магазин» — {{idę do sklepu}}, не з {{w}}.",
+    "Я знаю сторони світу: рух — {{na północ}}, місце — {{na północy}}; {{północ}} — і «північ», і «опівніч», {{południe}} — і «південь», і «полудень»."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Перепрошую, як дійти до…",
+   "sum": [
+    "Я можу спитати дорогу: {{Przepraszam pana}} / {{Przepraszam panią, jak dojść do dworca?}}; транспортом — {{Jak dojechać do…?}}",
+    "Я можу зрозуміти вказівки: {{iść prosto}}, {{skręcić w lewo}}, {{skręcić w prawo}}, {{przejść przez ulicę}}, {{dojść do końca ulicy}}, {{zawrócić}}.",
+    "Я можу відповісти, якщо не знаю дороги або не зрозумів: {{Nie jestem stąd}}, {{Proszę powtórzyć}}.",
+    "Я знаю різницю: {{w lewo}} / {{w prawo}} — куди повернути; {{po lewej stronie}} / {{po prawej stronie}} — де щось розташоване.",
+    "Я знаю хибних друзів: {{prosto}} — «прямо», а не «просто»; {{chyba}} — «мабуть», а не «хіба»."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Кінець світу!",
+   "sum": [
+    "Я можу сказати, чиє це: {{To jest sukienka Emilki}}, {{okulary taty}}; питання — {{czyj?}}, {{czyja?}}, {{czyje?}}",
+    "Я можу попросити потрібну кількість: {{kilogram sera}}, {{kromka chleba}}, {{butelka mleka}}, {{20 dekagramów kiełbasy}}.",
+    "Я знаю, що другий іменник стоїть у родовому й не змінюється: {{ból gardła}}, {{bilet wstępu}}, {{Idę do gabinetu dyrektora}}; після {{dużo}}, {{mało}}, {{trochę}} — теж родовий.",
+    "Я знаю, що родовий чоловічого роду неживих має {{-u}} або {{-a}} ({{cukru}}, {{soku}}, але {{chleba}}, {{sera}}), і запам’ятовую форму разом зі словом."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу спитати дорогу й зрозуміти відповідь, сказати, куди йду ({{do}} / {{na}}), і попросити потрібну кількість продукту.",
+    "Я знаю різницю: {{znam}} + іменник, {{wiem}} + підрядне речення, {{umiem}} + інфінітив."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Що це?",
+   "help": "**Хибні друзі:** {{sklep}} — магазин (не «склеп»); {{dworzec}} — вокзал; {{kantor}} — обмін валют (не «контора»); {{rynek}} — центральна площа міста, а базар — {{plac targowy}}; {{blok}} — багатоповерхівка; {{galeria handlowa}} — торговий центр; {{księgarnia}} — книгарня (бібліотека — {{biblioteka}}); {{komunikacja}} — тут міський транспорт.\n**Вимова:** {{rz}} після {{p}}, {{t}}, {{k}} звучить як [ш]: {{przystanek}} [пшиста́нек], {{przejście}} [пше́йшьчє], {{skrzyżowanie}} [скшижова́нє]; {{ó}} = [у]: {{postój}} [по́стуй], {{kościół}} [ко́шьчуў]. Наголос — на передостанньому складі: {{ulica}} [улі́ца], {{apteka}} [апте́ка], {{muzeum}} [музе́ум].\nУ кожній групі перетягни підпис до малюнка; {{kino}} і {{teatr}} трапляються двічі — у групах E та F."
+  },
+  "1/c-1-2": {
+   "title": "2. Do чи na? Прочитай діалог.",
+   "help": "Головна пастка для українця: наше «в / у + знахідний» (іду в магазин, у банк) польською — {{do}} + родовий: {{idę do sklepu}}, {{do banku}}, {{do apteki}}, {{do kina}}; так само до людей: {{do lekarza}}.\n{{na}} + знахідний — для відкритих місць, подій і кількох установ, які треба запам’ятати: {{na rynek}}, {{na dworzec}}, {{na lotnisko}}, {{na pocztę}}, {{na policję}}, {{na koncert}}.\nКоли ти вже там: після {{do}} буде {{w}} + місцевий ({{jestem w sklepie}}, {{w banku}}), після {{na}} — {{na}} + місцевий ({{jestem na poczcie}}, {{na dworcu}}).\n{{dokąd?}} — куди?, {{skąd?}} — звідки? У розмові замість {{dokąd}} часто кажуть {{gdzie idziesz?}}"
+  },
+  "1/c-1-3": {
+   "title": "3. Заповни таблицю. Увага! Добери форму іменника.",
+   "help": "Після {{do}} — родовий відмінок однини:\n• чоловічий рід (неживі) — здебільшого {{-u}}: {{do domu}}, {{do banku}}, {{do sklepu}}, {{do hotelu}}; але частина слів має {{-a}}: {{do szpitala}}, {{do kościoła}}, {{do ratusza}}. Їх треба запам’ятати — українське закінчення тут не підказка (до шпиталю, до костелу);\n• жіночий рід — {{-y}} ({{do szkoły}}), а після {{k}}, {{g}}, м’яких приголосних і в словах на {{-cja}}, {{-ia}} — {{-i}}: {{do apteki}}, {{do biblioteki}}, {{do restauracji}}, {{do galerii}}.\nПісля {{na}} — знахідний: чоловічий неживий і середній рід збігаються з називним ({{na rynek}}, {{na parking}}, {{na osiedle}}), жіночий {{-a}} змінюється на {{-ę}}: {{na pocztę}}, {{na ulicę}}, {{na policję}}.\nКінцеве {{-ę}} вимовляй майже як [е]: {{pocztę}} [по́чте]. У {{kościół}} → {{kościoła}} {{ó}} чергується з {{o}}."
+  },
+  "1/c-1-3a": {
+   "title": "ГРАМАТИКА",
+   "help": "Тут усе як в українській: рух — {{na}} + знахідний ({{jedziemy na północ}}, {{na południe}}, {{na wschód}}, {{na zachód}}), місце — {{na}} + місцевий ({{na północy}}, {{na południu}}, {{na wschodzie}}, {{na zachodzie}}). Назва країни чи міста після цього стоїть у родовому: {{na północy Polski}}, {{na południu Ukrainy}}.\n**Увага на значення:** {{północ}} — це і «північ», і «опівніч» ({{o północy}} — опівночі); {{południe}} — і «південь», і «полудень» ({{w południe}} — опівдні).\n**Вимова:** {{północ}} [пу́ўноц], {{południe}} [поўу́днє], {{wschód}} [фсхут], {{zachód}} [за́хут] — {{ó}} = [у], кінцеве {{d}} оглушується. У {{wschód}} → {{na wschodzie}} {{ó}} змінюється на {{o}}, а {{d}} — на {{dzi}}."
+  },
+  "1/c-1-4": {
+   "title": "4. Статика чи динаміка? Які з виділених у тексті дієслів мають динамічний характер, а які — статичний?",
+   "help": "**Статичні** дієслова відповідають на питання {{gdzie?}} (де?) і вимагають місцевого відмінка: {{leży na północy}}, {{jest}}, {{znajduje się}}, {{jest zlokalizowana na wschodzie}}. **Динамічні** відповідають на {{dokąd?}} (куди?): {{pojechać na północ}}, {{dojechać do Gdańska}}, {{pójść}}, {{kierować się na południe}}.\nЯк і в українській, {{iść}} / {{pójść}} — пішки, {{jechać}} / {{pojechać}} — транспортом; сам транспорт стоїть в орудному без прийменника: {{jechać rowerem}}, {{tramwajem}}, {{autostradą}}.\n**Хибні друзі:** {{zwiedzić}} — оглянути, відвідати місто чи музей; {{korek}} — затор ({{stać w korku}}); {{statek}} — корабель; {{rejs}} — подорож водою; {{kolej}} — залізниця; {{słynąć z}} + родовий — славитися чимось.\nПідказка: подивися, що стоїть після дієслова, — «де» чи «куди»."
+  },
+  "2/c-2-1": {
+   "title": "1. Де ми? Послухай діалог і виріши, які речення правдиві, а які — хибні.",
+   "help": "Як спитати дорогу в незнайомої людини: {{Przepraszam pana}} / {{Przepraszam panią, jak dojść do…?}} + родовий ({{do dworca}}, {{do apteki}}); якщо транспортом — {{Jak dojechać do…?}} Після {{przepraszam}} стоїть знахідний ({{pana}}, {{panią}}), а не кличний, і далі — 3-тя особа: {{Czy pan jest z Torunia?}}\nМинулий час має особові закінчення й рід: {{zabłądziłyśmy}} — «ми заблукали» про жінок; чоловіки або мішана компанія скажуть {{zabłądziliśmy}}; один чоловік — {{zabłądziłem}}, одна жінка — {{zabłądziłam}}.\n{{pytać o}} + знахідний: {{pytać o drogę}}. **Хибний друг:** {{chyba}} — «мабуть», а не «хіба».\nКорисне на щодень: {{Nie jestem stąd}}, {{Nic nie szkodzi}}, {{O co chodzi?}}, {{jeszcze raz}}.\n**Вимова:** {{zabłądzić}} [забўо́ньджічь] — {{ą}} перед {{dzi}} = [онь]; {{stąd}} [стонт]; {{mężczyzna}} [меншчи́зна] — слово чоловічого роду, хоч і на {{-a}}."
+  },
+  "2/c-2-2": {
+   "title": "2. Яка це мапа? Прочитай і вибери мапу, що відповідає опису дороги.",
+   "help": "Розрізняй: {{w lewo}} / {{w prawo}} — куди повернути (ліворуч / праворуч), {{po lewej stronie}} / {{po prawej stronie}} — де щось розташоване (з лівого / правого боку).\n**Хибний друг:** {{prosto}} — «прямо», а не «просто» («просто» польською — {{po prostu}}).\nПрийменники: {{koło}} + родовий — біля ({{koło Domu Mikołaja Kopernika}}); {{aż do}} + родовий — аж до ({{aż do Rynku}}); {{przez}} + знахідний — через ({{przez Rynek}}); {{skręcić w}} + знахідний ({{w ulicę Żeglarską}}, {{w tę ulicę}}). «Іти вулицею» — орудний без прийменника, як в українській: {{iść tą ulicą}}.\n{{czyli}} — тобто; {{jakieś sto metrów}} — приблизно сто метрів.\nПідказка: веди пальцем по кожній мапі й відкидай ту, де не збігається вже перший поворот."
+  },
+  "2/c-2-3": {
+   "title": "3. Послухай і вибери мапу, що відповідає опису дороги.",
+   "help": "Перед прослуховуванням глянь на три мапи й знайди, чим відрізняються маршрути. Слухай опорні слова: порядкові числівники ({{pierwszy}}, {{drugi}}, {{trzeci}} — перший, другий, третій), напрямки ({{w lewo}}, {{w prawo}}, {{prosto}}) і дієслова {{skręcić}}, {{przejść przez}}, {{dojść do}}.\n**Вимова:** {{skręcić}} [скре́ньчічь] — {{ę}} перед {{ci}} = [ень]; {{trzeci}} [тше́чі]; {{w prawo}} звучить як [ф пра́во], {{w lewo}} — [в ле́во]."
+  },
+  "2/c-2-4": {
+   "title": "4. З інструкції нижче вибери формулювання, що відповідають дорозі, позначеній на мапі.",
+   "help": "У кожній парі вибери варіант, що відповідає маршруту на мапі; простеж дорогу крок за кроком від початку.\nГраматика вказівок: «до якого місця» — {{do}} + родовий ({{do pierwszego skrzyżowania}}, {{do końca ulicy}}); «де саме» — {{na}} + місцевий ({{na skrzyżowaniu}}, {{na rondzie}}, {{na końcu ulicy}}, {{na przejściu dla pieszych}}); поворот — {{skręcić w prawo}}, {{skręcić w ulicę}} + знахідний.\n{{trzeba}} + інфінітив — треба; {{musicie}} — «ви мусите» до кількох людей, а до однієї незнайомої людини — {{musi pan}} / {{musi pani}}.\n{{rondo}} — кругове перехрестя, «кільце»: {{na rondzie}} ({{d}} змінюється на {{dzi}})."
+  },
+  "2/c-2-5": {
+   "title": "5. Послухай інформацію й вибери мапу, що відповідає опису дороги.",
+   "help": "Знову стеж за порядком: звідки починаємо, котре перехрестя, куди поворот, з якого боку ціль ({{po lewej stronie}} чи {{po prawej stronie}}).\nУ справжній розмові не соромся перепитати: {{Proszę powtórzyć}} — повторіть, будь ласка; {{Proszę mówić wolniej}} — говоріть, будь ласка, повільніше; {{Czy to daleko?}} — це далеко?; {{Czy może pan pokazać na mapie?}} / {{Czy może pani pokazać na mapie?}} — можете показати на мапі?\n**Вимова:** {{powtórzyć}} [пофту́жичь] — {{w}} перед {{t}} оглушується, {{ó}} = [у], {{rz}} = [ж]."
+  },
+  "3/c-3-1": {
+   "title": "1. Чиє це?",
+   "help": "Послухай розмову (її текст є на початку станції) і розклади речі за власниками.\nНалежність у польській — це родовий відмінок власника після речі: {{sukienka Emilki}}, {{okulary taty}}, {{tablet Julii}}, {{podkoszulek Antka}}. Українські присвійні форми на зразок «татові окуляри», «Емільчина сукня» польською так не передають — тільки {{okulary taty}}, {{sukienka Emilki}}.\nПитання узгоджується з річчю: {{czyj telefon?}}, {{czyja sukienka?}}, {{czyje okulary?}}\nФорми: {{tata}} → {{taty}}, {{Antek}} → {{Antka}} (випадає {{e}}), {{Julia}} → {{Julii}}.\n**Хибні друзі:** {{bałagan}} — безлад (не «балаган»); {{niebieski}} — синій, блакитний. **Вимова:** {{ręcznik}} [ре́нчнік] — {{ę}} перед {{cz}} = [ен]; {{rzeczy}} [же́чи]."
+  },
+  "3/c-3-1a": {
+   "title": "ГРАМАТИКА",
+   "help": "Тут можна спиратися на українську: «кабінет директора», «склянка соку», «концерт музики» будуються так само. Другий іменник стоїть у родовому й не змінюється, хоч як відмінюється перший: {{dom babci}} → {{do domu babci}}, {{talerz zupy}} → {{z talerzem zupy}}.\nВідмінності: 1) замість присвійних «татова», «бабусин» — лише родовий: {{książka taty}}, {{dom babci}}; 2) {{słuchać}} вимагає родового ({{słucham koncertu}}, {{słucham muzyki}}), а не знахідного, як українське «слухаю концерт».\nЗакінчення родового однини: чоловічий рід, істоти — {{-a}} ({{dyrektora}}), неживі — {{-u}} або {{-a}} ({{soku}}, але {{banana}}); жіночий рід — {{-y}} / {{-i}} ({{zupy}}, {{babci}}); середній рід — {{-a}} ({{gardła}}, {{pisania}}).\nДля аптеки: ліки «від» чогось — {{na}} + знахідний: {{tabletki na ból gardła}}, {{syrop na kaszel}}. {{mam ochotę na}} + знахідний — мені хочеться."
+  },
+  "3/c-3-2": {
+   "title": "2. З’єднай іменники в логічні пари відповідно до ілюстрацій.",
+   "help": "Три групи пар: чиє? ({{gabinet profesora}}), скільки чого? ({{kromka chleba}}) і який? ({{bilet wstępu}}). Слова для перетягування вже стоять у родовому — добирай за змістом малюнка.\nНазви їжі чоловічого роду часто мають у родовому {{-a}}, хоч це й неживі предмети: {{chleba}}, {{sera}}, {{pomidora}}; але {{cukru}}, {{oleju}}. Родовий множини: {{jabłko}} → {{kilogram jabłek}}, {{nagranie}} → {{studio nagrań}}.\nСлова: {{kromka}} — скибка хліба; {{kostka}} — кубик, брусок ({{kostka cukru}}); {{kubek}} — горнятко; {{ciastko}} — тістечко; {{papież}} — Папа Римський; {{bilet wstępu}} — вхідний квиток.\n**Вимова:** {{łyżeczka}} [ўиже́чка]; {{wstępu}} [фсте́мпу] — {{ę}} перед {{p}} = [ем]."
+  },
+  "3/c-3-3": {
+   "title": "3. Яка форма правильна?",
+   "help": "Правило те саме: власник або «ціле» стоїть після першого іменника в родовому — разом зі своїм займенником: {{mój tata}} → {{mojego taty}}, {{moja siostra}} → {{mojej siostry}}, {{nasza mama}} → {{naszej mamy}}.\n{{tata}} відмінюється як жіночі іменники на {{-a}} ({{taty}}, {{tatę}}, {{tatą}}), але займенник і прикметник при ньому чоловічі: {{mojego taty}}.\nПерший іменник стоїть у тому відмінку, якого вимагає речення: підмет — у називному, після {{być}} — в орудному ({{było stolicą}}).\nНе перенось українського давального: «пам’ятник Копернику» польською — родовий, {{pomnik Kopernika}}."
+  },
+  "3/c-3-4": {
+   "title": "4. Скільки чого?",
+   "help": "До кожного продукту пасує кілька мір, тому підписи повторюються. Після міри — родовий: {{kilogram sera}}, {{kromka chleba}}, {{słoik kawy}}, {{paczka makaronu}}, {{butelka mleka}}, {{plasterek kiełbasy}}, {{łyżeczka cukru}}.\nСлова для магазину: {{plasterek}} — скибочка (сиру, ковбаси); {{kromka}} — скибка хліба; {{kostka}} — брусок, кубик; {{słoik}} — скляна банка; {{puszka}} — бляшанка (не «пушка»); {{pudełko}} — коробка; {{paczka}} — пачка.\nУ польських магазинах вагу називають у декаграмах: {{dekagram}}, розмовно {{deko}}, — це 10 г, тож {{20 deko}} — це 200 г: {{Poproszę 20 deko sera}}.\nПісля {{dużo}}, {{mało}}, {{trochę}} — теж родовий, як в українській: {{dużo czasu}}, {{trochę mleka}}. {{dużo}} — «багато» (а «дуже» — {{bardzo}}). {{wielu}} кажуть про чоловіків і мішані групи людей: {{wielu turystów}}."
+  },
+  "3/c-3-5": {
+   "title": "5. Яка форма правильна?",
+   "help": "Тут два типи пропусків. Де варіанти — форми одного слова, потрібен родовий після міри або після {{dużo}}, {{trochę}}: {{kubek kawy}}, {{dużo pracy}}. Де варіанти — різні міри, вибирай ту, що пасує до продукту за змістом: молоко не продають «кубиком», а хліб не їдять «ложкою».\nСама міра після дієслова стоїть у знахідному, тому жіночі слова мають {{-ę}}: {{kromka}} → {{jedną kromkę}}, {{paczka}} → {{paczkę}}, {{kostka}} → {{kostkę}}.\n{{kupiłam}}, {{miałam}} — так каже жінка; чоловік скаже {{kupiłem}}, {{miałem}}.\nСлова: {{przepis}} — рецепт страви (а рецепт від лікаря — {{recepta}}); {{w ostatni weekend}} — минулих вихідних; {{za dużo}} — забагато."
+  },
+  "3/c-3-6": {
+   "title": "6. Прочитай текст і зверни увагу на підкреслені конструкції з родовим відмінком. Дай відповіді на запитання до тексту.",
+   "help": "Підкреслені конструкції — це «іменник + родовий»: {{program Muzycznego Lata}}, {{czas relaksu}}, {{trochę kultury}}, {{koncert jazzu progresywnego}}, {{Bulwary Wisły}}. Прикметник теж стоїть у родовому: чоловічий і середній рід — {{-ego}} ({{Starego Piernika}}), жіночий — {{-ej}} ({{muzyki romantycznej}}). Польське {{g}} — завжди [ґ]: {{Starego}} [старе́ґо].\nЗаперечення, як і в українській, змінює знахідний на родовий: {{lubię muzykę filmową}}, але {{nie lubię muzyki romantycznej}}.\n{{nad Wisłę}} — куди? (знахідний), {{nad Wisłą}} — де? (орудний).\nРозмовне: {{fajny}} — класний; {{pomysł}} — ідея; {{mam ochotę na}} + знахідний — мені хочеться; {{jestem na tak}} — я за; {{chętnie}} — охоче."
+  },
+  "3/c-3-7": {
+   "title": "7. Яка форма правильна?",
+   "help": "Кожен пропуск — другий іменник у назві, тож потрібен родовий, як у {{Rynek Starego Miasta}} чи {{ulica Mickiewicza}}.\nНайважче — чоловічий рід неживих: одні слова мають {{-u}} ({{sok}} → {{soku}}, {{relaks}} → {{relaksu}}, {{cukier}} → {{cukru}}), інші — {{-a}} ({{chleb}} → {{chleba}}, {{ser}} → {{sera}}, {{październik}} → {{października}}). Надійного правила немає — запам’ятовуй форму разом зі словом. Середній рід: {{lato}} → {{lata}}; жіночий: {{Warszawa}} → {{Warszawy}}.\nДата теж у родовому, як в українській: {{17 lipca}} — сімнадцятого липня.\n{{film akcji}} — бойовик; {{tańce dworskie}} — придворні танці (від {{dwór}} — двір; не плутай із {{dworzec}} — вокзал).\n**Вимова:** {{świat}} [шьфят] — {{w}} після {{ś}} оглушується."
+  },
+  "4/umiem": {
+   "title": "ЦЕ Я ВМІЮ!",
+   "help": "Пройдися списком і чесно познач «так» чи «ні»; якщо десь «ні» — повернися на відповідну станцію.\nЗверни увагу на три дієслова: {{znam}} + іменник — знаю щось або когось ({{znam Toruń}}); {{wiem}} + підрядне речення — знаю, що / де / хто ({{wiem, gdzie leży Toruń}}); {{umiem}} + інфінітив — вмію ({{umiem zapytać o drogę}}). Українське «знаю» покриває і {{znam}}, і {{wiem}}, тому їх легко сплутати.\nПеревір себе вголос: {{Przepraszam, jak dojść do dworca?}}, {{Proszę iść prosto, a potem skręcić w lewo}}, {{Poproszę pół kilograma sera}}."
+  }
+ },
+ "tr": {
+  "Tato, rynek w Toruniu jest kwadratowy?": "Тату, ринкова площа в Торуні квадратна?",
+  "Tak, kwadratowy. I bardzo regularny. Budynki są stare, zabytkowe. To jest centralny punkt miasta.": "Так, квадратна. І дуже правильної форми. Будинки старі, історичні. Це центральна точка міста.",
+  "Tu jest wszystko! I ratusz, i hotel, i restauracja, i bank...": "Тут є все! І ратуша, і готель, і ресторан, і банк...",
+  "...i pomnik Mikołaja Kopernika!": "...і пам’ятник Миколаю Копернику!",
+  "Tu są dwa pomniki! Ten drugi to pomnik flisaka. Pomnik-fontanna.": "Тут два пам’ятники! Другий — це пам’ятник плотогонові. Пам’ятник-фонтан.",
+  "A. transport i komunikacja w mieście": "A. транспорт і сполучення в місті",
+  "przystanek tramwajowy": "трамвайна зупинка",
+  "przejście dla pieszych": "пішохідний перехід",
+  "przystanek autobusowy": "автобусна зупинка",
+  "postój taksówek": "стоянка таксі",
+  "B. miejsca": "B. місця",
+  "C. architektura historyczna i współczesna (budynki)": "C. історична та сучасна архітектура (будівлі)",
+  "D. zakupy": "D. покупки",
+  "sklep spożywczy": "продуктовий магазин",
+  "plac targowy": "базарна площа, ринок",
+  "galeria handlowa": "торговий центр",
+  "E. usługi": "E. послуги",
+  "F. instytucje": "F. установи",
+  "Dzień w Toruniu może być interesujący, prawda?": "День у Торуні може бути цікавим, правда?",
+  "Jasne, że tak! Dokąd idziemy?": "Звісно, що так! Куди йдемо?",
+  "Możemy iść „do” albo „na”, wiesz?": "Ми можемо йти «do» або «na», знаєш?",
+  "Nie rozumiem...": "Не розумію...",
+  "Idziemy „do”, jeśli to jest np. budynek, a „na” jeśli to jest teren otwarty albo ważna instytucja.": "Йдемо «do», якщо це, наприклад, будівля, а «na» — якщо це відкрита територія або важлива установа.",
+  "Skąd to wiesz?": "Звідки ти це знаєш?",
+  "Z kompendium gramatycznego.": "З граматичного довідника.",
+  "A jakiś przykład?": "А якийсь приклад?",
+  "Proszę bardzo - możemy pójść do kina albo do teatru. Możemy też pójść na lotnisko albo na pocztę.": "Будь ласка: можемо піти в кіно або в театр. А ще можемо піти в аеропорт або на пошту.",
+  "Rozumiem. Idziemy „do” plus dopełniacz. Idziemy „na” plus biernik. Znam te formy.": "Розумію. Йдемо «do» плюс родовий відмінок. Йдемо «na» плюс знахідний. Я знаю ці форми.",
+  "idziemy do + dopełniacz": "йдемо do + родовий відмінок",
+  "idziemy na + biernik": "йдемо na + знахідний відмінок",
+  "- y/- i": "закінчення -y / -i",
+  "jak mianownik": "як називний",
+  "jedziemy na": "їдемо на",
+  "północny wschód/zachód": "північний схід / захід",
+  "południowy wschód/zachód": "південний схід / захід",
+  "znajdujemy się na": "перебуваємо на",
+  "północnym wschodzie/zachodzie": "північному сході / заході",
+  "południowym wschodzie/zachodzie": "південному сході / заході",
+  "Północ, południe, wschód i zachód to części dużej całości (kraju, Polski). Wyrażamy to przy pomocy struktury:": "Північ, південь, схід і захід — це частини великого цілого (країни, Польщі). Ми виражаємо це за допомогою конструкції:",
+  "dynamicznie: Jedziemy na północ Polski.": "динамічно (рух): Їдемо на північ Польщі.",
+  "statycznie: Jesteśmy na północy Polski.": "статично (місце): Ми на півночі Польщі.",
+  "Drugi rzeczownik (Polski) zawsze w tej konstrukcji ma formę dopełniacza.": "Другий іменник (Polski) у цій конструкції завжди має форму родового відмінка.",
+  "Toruń to miasto nad Wisłą.": "Торунь — це місто над Віслою.",
+  "na północy Polski, w województwie kujawsko-pomorskim. Miasto ma dobre połączenie z resztą Polski. Od 2011 roku autostradą A1 można": "на півночі Польщі, у Куявсько-Поморському воєводстві. Місто має добре сполучення з рештою Польщі. З 2011 року автострадою A1 можна",
+  "na północ Polski, do Gdańska. Od 2013 roku na południe - do Łodzi. Drogą krajową można pojechać z Torunia na wschód albo na zachód. Na północnym zachodzie Torunia": "на північ Польщі, до Гданська. З 2013 року — на південь, до Лодзі. Національною дорогою з Торуня можна поїхати на схід або на захід. На північному заході від Торуня",
+  "Bydgoszcz. Na północny zachód (do Bydgoszczy) można": "Бидгощ. На північний захід (до Бидгоща) можна",
+  "szybką koleją miejską, tak zwaną BiT City (Bydgoszcz i Toruń).": "швидкісною міською залізницею, так званою BiT City (Бидгощ і Торунь).",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "leżeć, pojechać, dojechać, kierować się, pójść, znajdować się, jest zlokalizowany, województwo, połączenie, reszta, droga krajowa, kolej miejska, komunikacja miejska, rejs, tramwaj wodny, stać w korku, zwiedzić, słynąć": "лежати (бути розташованим), поїхати, доїхати, прямувати, піти, перебувати (знаходитися), розташований, воєводство, сполучення, решта, національна дорога, міська залізниця, громадський транспорт, водна прогулянка (рейс), водний трамвай, стояти в заторі, оглянути (відвідати), славитися",
+  "W Toruniu dobrze funkcjonuje komunikacja miejska: tramwaje, autobusy i taksówki. Dla turystów przygotowano specjalne atrakcje: rejsy statkiem i tramwajem wodnym po Wiśle. Z północy na południe miasta najszybciej można dojechać rowerem, który nigdy nie stoi w korku. Specjalnie dla rowerów przygotowana została Wiślana Trasa Rowerowa. W Toruniu urodził się Mikołaj Kopernik. Jeśli chcemy zwiedzić Dom Kopernika, musimy": "У Торуні добре працює громадський транспорт: трамваї, автобуси й таксі. Для туристів підготували особливі розваги: прогулянки Віслою на кораблі та водному трамваї. З півночі на південь міста найшвидше можна доїхати велосипедом, який ніколи не стоїть у заторі. Спеціально для велосипедів облаштовано Вісляний велосипедний маршрут. У Торуні народився Миколай Коперник. Якщо хочемо оглянути Будинок Коперника, мусимо",
+  "kierować się": "прямувати",
+  "na południe od ratusza. Natomiast jeśli chcemy zwiedzić Planetarium, musimy": "на південь від ратуші. А якщо хочемо відвідати Планетарій, мусимо",
+  "na północ od ratusza. Na południowym zachodzie Torunia": "на північ від ратуші. На південному заході Торуня",
+  "znajduje się": "знаходиться",
+  "najstarsze w Polsce ZOO. To miasto słynie także z produkcji toruńskich pierników. Produkuje je fabryka \"Kopernik\", która": "найстаріший у Польщі зоопарк. Це місто славиться також виробництвом торунських пряників. Їх виготовляє фабрика «Коперник», яка",
+  "zlokalizowana jest": "розташована",
+  "na północnym wschodzie miasta.": "на північному сході міста.",
+  "czasowniki statyczne (gdzie?)": "статичні дієслова (де?)",
+  "czasowniki dynamiczne (dokąd?)": "динамічні дієслова (куди?)",
+  "jest zlokalizowana": "розташована",
+  "proszę/musi pani/musi pan/musisz/trzeba:": "будь ласка / Ви (пані) мусите / Ви (пане) мусите / ти мусиш / треба:",
+  "skręcić w drugą ulicę w lewo": "повернути на другу вулицю ліворуч",
+  "na skrzyżowaniu iść w prawo": "на перехресті йти праворуч",
+  "iść prosto": "йти прямо",
+  "skręcić w lewo": "повернути ліворуч",
+  "skręcić w prawo": "повернути праворуч",
+  "dojść do końca ulicy": "дійти до кінця вулиці",
+  "przejść przez plac": "перейти через площу",
+  "przejść przez ulicę/": "перейти через вулицю /",
+  "przejść przez przejście dla pieszych": "перейти пішохідним переходом",
+  "przejść przez most": "перейти через міст",
+  "Posłuchaj dialogu.": "Послухай діалог.",
+  "zabłądzić, skrzyżowanie, nie jestem stąd, nic nie szkodzi, jeszcze raz, o co chodzi": "заблукати, перехрестя, я не звідси, нічого страшного, ще раз, у чому річ",
+  "Emilia, gdzie my jesteśmy?": "Еміліє, де ми?",
+  "Nie wiem. Ty masz mapę.": "Не знаю. Мапа ж у тебе.",
+  "No tak, ale nie wiem, gdzie jesteśmy. Chyba zabłądziłyśmy. Emilia, zapytasz jak dość do Planetarium?": "Ну так, але я не знаю, де ми. Мабуть, ми заблукали. Еміліє, спитаєш, як дійти до Планетарію?",
+  "Dobrze, zapytam. Po polsku?": "Добре, спитаю. Польською?",
+  "Oczywiście, że po polsku :)": "Звісно, що польською :)",
+  "Przepraszam panią, zabłądziłyśmy i nie wiemy, jak dojść do Planetarium.": "Перепрошую, пані, ми заблукали й не знаємо, як дійти до Планетарію.",
+  "Ja też nie wiem, nie jestem stąd.": "Я теж не знаю, я не звідси.",
+  "Nic nie szkodzi, dziękuję.": "Нічого страшного, дякую.",
+  "Julia, ta pani jest turystką i nie wie, jak dojść do Planetarium.": "Юліє, ця пані — туристка й не знає, як дійти до Планетарію.",
+  "Zapytaj jeszcze raz, ok?": "Спитай ще раз, добре?",
+  "Przepraszam pana, czy pan jest z Torunia?": "Перепрошую, пане, Ви з Торуня?",
+  "Tak, a o co chodzi?": "Так, а в чому річ?",
+  "Gdzie jest Planetarium? Jak tam dojść?": "Де Планетарій? Як туди дійти?",
+  "Pokażę wam drogę na mapie.": "Я покажу вам дорогу на мапі.",
+  "Świetnie, proszę, tu jest nasza mapa.": "Чудово, прошу, ось наша мапа.",
+  "0. Dziewczyny nie mają mapy miasta.": "0. Дівчата не мають мапи міста.",
+  "1. Emilia i Julia zabłądziły.": "1. Емілія та Юлія заблукали.",
+  "2. Dziewczęta wiedzą, jak dojść do Planetarium.": "2. Дівчата знають, як дійти до Планетарію.",
+  "3. Julia pyta o drogę.": "3. Юлія питає дорогу.",
+  "4. Kobieta jest turystką.": "4. Жінка — туристка.",
+  "5. Emilia pyta o drogę mężczyznę.": "5. Емілія питає дорогу в чоловіка.",
+  "6. Mężczyzna nie jest stąd.": "6. Чоловік не звідси.",
+  "7. Emilia pyta o drogę dwa razy.": "7. Емілія питає дорогу двічі.",
+  "8. Mężczyzna chce pokazać drogę na mapie.": "8. Чоловік хоче показати дорогу на мапі.",
+  "Jesteśmy koło Domu Mikołaja Kopernika. Musicie iść teraz na wschód, czyli w prawo do pierwszego skrzyżowania i na tym skrzyżowaniu skręcić w lewo w ulicę Żeglarską. Tą ulicą proszę iść prosto aż do Rynku. Po lewej stronie jest pomnik Kopernika i Ratusz. Musicie iść dalej prosto przez Rynek aż do ulicy Chełmińskiej. Po lewej stronie jest pomnik psa Filusia. Ulicą Chełmińską proszę iść aż do ulicy Franciszkańskiej - to jest pierwsza ulica po lewej stronie. Musicie skręcić w tę ulicę i iść prosto jakieś sto metrów. Planetarium jest po lewej stronie.": "Ми біля Будинку Миколая Коперника. Зараз вам треба йти на схід, тобто праворуч, до першого перехрестя й на цьому перехресті повернути ліворуч, на вулицю Жеглярську. Цією вулицею йдіть прямо аж до Ринку. Ліворуч — пам’ятник Копернику й Ратуша. Далі вам треба йти прямо через Ринок аж до вулиці Хелмінської. Ліворуч — пам’ятник псові Філюсю. Вулицею Хелмінською йдіть аж до вулиці Францисканської — це перша вулиця ліворуч. Вам треба повернути на цю вулицю та пройти прямо десь сто метрів. Планетарій — ліворуч.",
+  "Jesteśmy koło": "Ми біля",
+  "Domu Mikołaja Kopernika": "Будинку Миколая Коперника",
+  ". Musicie iść teraz na": ". Зараз вам треба йти на",
+  ", czyli w": ", тобто",
+  "do pierwszego skrzyżowania. Na skrzyżowaniu trzeba przejść przez ulicę Ducha Świętego na przejściu dla pieszych i iść dalej prosto, do drugiego": "до першого перехрестя. На перехресті треба перейти вулицю Святого Духа пішохідним переходом і йти далі прямо, до другого",
+  ". Na drugim": ". На другому",
+  "skrzyżowaniu musicie skręcić w": "перехресті вам треба повернути",
+  "w ulicę Fosa Staromiejska. Dalej iść prosto do końca tej ulicy, jakieś 500 metrów. Na końcu ulicy trzeba skręcić w": "на вулицю Фоса Старомєйська. Далі йти прямо до кінця цієї вулиці, десь 500 метрів. У кінці вулиці треба повернути",
+  "i iść jakieś 100 metrów. Planetarium jest po": "і пройти десь 100 метрів. Планетарій розташований з",
+  "Ale tu bałagan! Musimy posprzątać! Czyje to jest?": "Ну й безлад тут! Треба поприбирати! Чиє це?",
+  "Ta sukienka.": "Ця сукня.",
+  "Sukienka na pewno nie jest moja. To sukienka Emilki.": "Сукня точно не моя. Це сукня Емільки.",
+  "Czerwona sukienka jest moja, ale niebieska Julii. A ten podkoszulek z napisem \"I love Poland\" jest Antka.": "Червона сукня моя, а синя — Юлії. А ця футболка з написом «I love Poland» — Антека.",
+  "Ok, czerwona sukienka Emilii, niebieska sukienka Julki i podkoszulek Antka.": "Гаразд: червона сукня Емілії, синя сукня Юльки й футболка Антека.",
+  "Mamo, a te okulary? Chyba są twoje, nie?": "Мамо, а ці окуляри? Мабуть, твої, так?",
+  "Nie, to są okulary taty.": "Ні, це татові окуляри.",
+  "Aha, a gazeta?": "Ага, а газета?",
+  "Gazeta też jest taty.": "Газета теж татова.",
+  "Wszystkie rzeczy na stole są taty: i okulary, i gazeta, i telefon komórkowy i przewodnik po Toruniu.": "Усі речі на столі татові: і окуляри, і газета, і мобільний телефон, і путівник Торунем.",
+  "Emilia, a twoje rzeczy są wszędzie! Tu jest twoja sukienka, tam twoje szorty, tutaj twój aparat fotograficzny, a tam twój słownik języka polskiego.": "Еміліє, а твої речі всюди! Тут твоя сукня, там твої шорти, ось тут твій фотоапарат, а там твій словник польської мови.",
+  "Emilka, faktycznie twoje rzeczy są wszędzie. Możesz je posprzątać?": "Емілько, справді, твої речі всюди. Можеш їх прибрати?",
+  "Tak, mogę. Ale Julia musi posprzątać swoje rzeczy. Tu leży tablet Julii, tam leży jej niebieska sukienka i kapelusz, a tam jest krem Julii.": "Так, можу. Але Юлія мусить прибрати свої речі. Тут лежить планшет Юлії, там лежать її синя сукня й капелюх, а там крем Юлії.",
+  "Antek, które rzeczy są twoje?": "Антеку, які речі твої?",
+  "Książka jest Antka i ręcznik też jest Antka. Ten banan też jest Antka. I skarpetki też!": "Книжка — Антека, і рушник теж Антека. Цей банан теж Антека. І шкарпетки теж!",
+  "No, jeszcze tylko moje rzeczy i gotowe! Dziękuję wam za pomoc!": "Ну, ще тільки мої речі — і готово! Дякую вам за допомогу!",
+  "niebieska sukienka": "синя сукня",
+  "aparat fotograficzny": "фотоапарат",
+  "czerwona sukienka": "червона сукня",
+  "telefon komórkowy": "мобільний телефон",
+  "podkoszulek z napisem": "футболка з написом",
+  "słownik języka polskiego": "словник польської мови",
+  "przewodnik po Toruniu": "путівник Торунем",
+  "Jeśli dwa rzeczowniki stanowią jedną, zintegrowaną informację, drugi rzeczownik ma zawsze formę dopełniacza i może:": "Якщо два іменники становлять одну цілісну інформацію, другий іменник завжди має форму родового відмінка й може:",
+  "wskazywać właściciela, np.": "вказувати на власника, напр.:",
+  "książka taty, dom babci, gabinet dyrektora": "татова книжка, бабусин будинок, кабінет директора",
+  "(czyj? czyja? czyje?)": "(чий? чия? чиє?)",
+  "Nie widziałem książki taty.": "Я не бачив татової книжки.",
+  "Remontujemy dom babci.": "Ми ремонтуємо бабусин будинок.",
+  "Idę do gabinetu dyrektora.": "Я йду до кабінету директора.",
+  "wskazywać część jakiejś całości, np.": "вказувати на частину якогось цілого, напр.:",
+  "kawałek banana, szklanka soku, talerz zupy": "шматок банана, склянка соку, тарілка супу",
+  "Poproszę kawałek banana.": "Дайте, будь ласка, шматок банана.",
+  "Mam ochotę na szklankę soku.": "Мені хочеться склянку соку.",
+  "Idę do stołu z talerzem zupy.": "Я йду до столу з тарілкою супу.",
+  "opisywać inny rzeczownik (drugi rzeczownik opisuje pierwszy), np.": "описувати інший іменник (другий іменник описує перший), напр.:",
+  "ból gardła, szkoła pisania po polsku, koncert muzyki renesansowej": "біль у горлі, школа письма польською, концерт ренесансної музики",
+  "(czego? jaki? jaka? jakie?)": "(чого? який? яка? яке?)",
+  "To są tabletki na ból gardła.": "Це таблетки від болю в горлі.",
+  "Słucham koncertu muzyki renesansowej.": "Я слухаю концерт ренесансної музики.",
+  "We wszystkich wskazanych przykładach odmieniamy tylko pierwszy rzeczownik, drugi ma zawsze formę dopełniacza.": "У всіх наведених прикладах відмінюємо лише перший іменник, другий завжди має форму родового відмінка.",
+  "muzyki klasycznej": "класичної музики",
+  "0. Okulary przeciwsłoneczne": "0. Сонцезахисні окуляри",
+  "mój tata": "мій тато",
+  "mojego taty": "мого тата",
+  "moim tatą": "моїм татом",
+  "są czarne. 1. Nie podoba mi się czerwona sukienka": "чорні. 1. Мені не подобається червона сукня",
+  "mojej siostry": "моя сестра",
+  "moja siostra": "моя сестра",
+  "moją siostrę": "моя сестра",
+  "naszą mamę": "наша мама",
+  "naszej mamy": "наша мама",
+  "nasza mama": "наша мама",
+  "jest bardzo interesująca. 3.": "дуже цікава. 3.",
+  "Domu naszej babci": "Будинок нашої бабусі",
+  "Dom naszej babci": "Будинок нашої бабусі",
+  "Domem naszej babci": "Будинок нашої бабусі",
+  "jest bardzo stary i piękny. 4. Dzisiaj oglądałyśmy pomnik": "дуже старий і гарний. 4. Сьогодні ми оглядали пам’ятник",
+  "Mikołaj Kopernik": "Миколай Коперник",
+  "Mikołaja Kopernika": "Миколай Коперник",
+  "Mikołajem Kopernikiem": "Миколай Коперник",
+  "w Toruniu. 5. Najpiękniejsza część Torunia leży na prawym brzegu": "у Торуні. 5. Найгарніша частина Торуня лежить на правому березі",
+  ". 6. Dawno temu Gniezno było stolicą": ". 6. Давним-давно Гнезно було столицею",
+  ". 7. To jest gazeta": ". 7. Це газета",
+  "coca cola": "кока-кола",
+  "pół kilograma": "пів кілограма",
+  "Czy masz dużo czasu dzisiaj?": "У тебе сьогодні багато часу?",
+  "Teraz mam mało pracy.": "Зараз у мене мало роботи.",
+  "Czy mogę prosić trochę mleka?": "Можна попросити трохи молока?",
+  "W Toruniu jest wielu turystów.": "У Торуні багато туристів.",
+  "0. Codziennie rano piję kubek": "0. Щоранку я п’ю горнятко",
+  "z mlekiem. 1. Kilogram": "з молоком. 1. Кілограм",
+  "to za dużo! 2. Czy mogę prosić trochę": "— це забагато! 2. Можна попросити трохи",
+  "? 3. W ostatni weekend miałam naprawdę dużo": "? 3. Минулих вихідних я мала справді багато",
+  ", żeby czytać. 4. Dzisiaj kupiłam": ", щоб читати. 4. Сьогодні я купила",
+  "mleka i": "молока і",
+  "wody mineralnej. 5. Zjesz tylko jedną": "мінеральної води. 5. З’їси тільки одну",
+  "chleba, czy więcej? 6. Przepis jest prosty: jajko,": "хліба чи більше? 6. Рецепт простий: яйце,",
+  "mleka, sól i omlet gotowy! 7. Idę do sklepu kupić": "молока, сіль — і омлет готовий! 7. Іду до магазину купити",
+  "Antek: Tato, mam program": "Антек: Тату, у мене є програма",
+  "Muzycznego Lata": "«Музичного літа»",
+  "w Toruniu. Może pójdziemy na koncert? Tata: To fajna propozycja. Jest ciepły wieczór,": "в Торуні. Може, підемо на концерт? Тато: Класна пропозиція. Теплий вечір,",
+  "czas relaksu": "час відпочинку",
+  "... Dziewczęta! Macie ochotę na": "... Дівчата! Маєте охоту на",
+  "trochę kultury": "трохи культури",
+  "? Mama: Bardzo fajny pomysł. Co jest w programie? Antek:": "? Мама: Дуже класна ідея. Що в програмі? Антек:",
+  "Klub Starego Piernika": "Клуб Старого Пряника",
+  "koncert jazzu progresywnego": "концерт прогресивного джазу",
+  ". Julia: Nie. Dziękuję. Tata: To nie jest propozycja dla nas. Co jest jeszcze? Antek: Rynek Staromiejski, cykl": ". Юлія: Ні. Дякую. Тато: Це пропозиція не для нас. Що є ще? Антек: Староміський ринок, цикл",
+  "\"Kwestia Smaku\"": "«Справа смаку»",
+  "- serenady. Emilia: To może być interesujące! Julia: Nie, nie dla mnie. Serenady są romantyczne, a ja nie lubię muzyki romantycznej. Antek: To może to?": "— серенади. Емілія: Це може бути цікаво! Юлія: Ні, не для мене. Серенади романтичні, а я не люблю романтичної музики. Антек: То, може, це?",
+  "Bulwary Wisły": "Бульвари Вісли",
+  "\"Muzyka z ekranu\"": "«Музика з екрана»",
+  ". Co myślicie? Tata: No, dla mnie interesujące. A dla was? Emilia: Dla mnie nie, ale lubię chodzić nad Wisłę, więc jestem na tak! Julia: Ja też się zgadzam! Mamo, a ty? Mama: Bardzo chętnie. Lubię i Wisłę i muzykę filmową! Idziemy! 0. Antek czyta program Muzycznego Lata i proponuje koncert.": ". Що думаєте? Тато: Ну, для мене цікаво. А для вас? Емілія: Для мене ні, але я люблю ходити до Вісли, тож я за! Юлія: Я теж згодна! Мамо, а ти? Мама: Дуже охоче. Я люблю і Віслу, і музику з фільмів! Ходімо! 0. Антек читає програму «Музичного літа» і пропонує концерт.",
+  "1. Mama ma ochotę na koncert dzisiaj wieczorem.": "1. Мама має охоту піти на концерт сьогодні ввечері.",
+  "2. Julia chce pójść do Klubu Starego Piernika.": "2. Юлія хоче піти до Клубу Старого Пряника.",
+  "3. Emilia i Julia lubią muzykę romantyczną.": "3. Емілія та Юлія люблять романтичну музику.",
+  "4. Wszyscy chcą pójść nad Wisłę.": "4. Усі хочуть піти до Вісли.",
+  "5. Mama lubi i Wisłę, i muzykę filmową.": "5. Мама любить і Віслу, і музику з фільмів.",
+  "Program Muzycznego": "Програма Музичного",
+  "w Toruniu: Sobota, 17 lipca. Klub Starego": "в Торуні: субота, 17 липня. Клуб Старого",
+  "progresywnego (godzina 22.00). Bulwary": "прогресивного (о 22.00). Бульвари",
+  "- cykl \"Muzyka z ekranu\", film akcji (godzina 20.00). Rynek Staromiejski, cykl \"Kwestia": "— цикл «Музика з екрана», бойовик (о 20.00). Староміський ринок, цикл «Справа",
+  "\" - serenady (godzina 20.00). Pub Koniec": "» — серенади (о 20.00). Паб «Кінець",
+  "- (godzina 21.00). Dom": "— (о 21.00). Будинок",
+  "- menuety i inne tańce dworskie (godzina 18.00).": "— менуети та інші придворні танці (о 18.00).",
+  "znam słownictwo związane z miastem": "знаю лексику, пов’язану з містом",
+  "umiem nazwać obiektu w mieście": "вмію назвати об’єкти в місті",
+  "umiem nazwać kierunki świata": "вмію назвати сторони світу",
+  "umiem zapytać o drogę": "вмію спитати дорогу",
+  "rozumiem instrukcje": "розумію вказівки",
+  "umiem rozpoznać czasowniki dynamiczne i statyczne": "вмію розпізнати динамічні та статичні дієслова",
+  "zapytać 'gdzie jesteś?' i 'dokąd idziesz?'": "спитати «де ти?» і «куди йдеш?»",
+  "znam formy dopełniacza": "знаю форми родового відмінка",
+  "znam funkcje dopełniacza w zdaniu": "знаю функції родового відмінка в реченні",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam następujące miejsca i obiekty:": "Знаю такі місця та об’єкти:",
+  "znam najważniejsze obiekty w centrum Torunia": "знаю найважливіші об’єкти в центрі Торуня",
+  "wiem gdzie leży Toruń, Bydgoszcz i Koniec Świata": "знаю, де розташовані Торунь, Бидгощ і «Кінець світу»",
+  "wiem, kto to był Mikołaj Kopernik": "знаю, ким був Миколай Коперник"
+ },
+ "vocab": [
+  {
+   "pl": "bank",
+   "uk": "банк",
+   "note": "{{w banku}}"
+  },
+  {
+   "pl": "apteka",
+   "uk": "аптека",
+   "note": "{{w aptece}}"
+  },
+  {
+   "pl": "poczta",
+   "uk": "пошта",
+   "note": "{{na poczcie}}; [по́чта]"
+  },
+  {
+   "pl": "piekarnia",
+   "uk": "пекарня",
+   "note": "[пєка́рня]"
+  },
+  {
+   "pl": "kantor",
+   "uk": "обмінник валют",
+   "note": "ч.р.; [ка́нтор]"
+  },
+  {
+   "pl": "szpital",
+   "uk": "лікарня",
+   "note": "ч.р.; {{w szpitalu}}; [шпі́тал]"
+  },
+  {
+   "pl": "kościół",
+   "uk": "костел, церква",
+   "note": "ч.р.; {{w kościele}}; [ко́шьчюў]"
+  },
+  {
+   "pl": "policja",
+   "uk": "поліція",
+   "note": "[полі́ц’я]"
+  },
+  {
+   "pl": "lotnisko",
+   "uk": "аеропорт",
+   "note": "с.р.; {{na lotnisku}}; [лотні́ско]"
+  },
+  {
+   "pl": "most",
+   "uk": "міст"
+  },
+  {
+   "pl": "skrzyżowanie",
+   "uk": "перехрестя",
+   "note": "с.р.; [скшижова́нє]"
+  },
+  {
+   "pl": "rondo",
+   "uk": "кільце (круговий рух)",
+   "note": "с.р.; [ро́ндо]"
+  },
+  {
+   "pl": "rynek",
+   "uk": "ринкова площа (у старому місті); ринок",
+   "note": "ч.р.; [ри́нек]"
+  },
+  {
+   "pl": "centrum",
+   "uk": "центр",
+   "note": "с.р., в однині не відмінюється: {{w centrum}}; [це́нтрум]"
+  },
+  {
+   "pl": "miasto",
+   "uk": "місто",
+   "note": "{{w mieście}}; [мя́сто]"
+  },
+  {
+   "pl": "droga",
+   "uk": "дорога",
+   "note": "[дро́ґа]"
+  },
+  {
+   "pl": "prosto",
+   "uk": "прямо",
+   "note": "{{iść prosto}}; [про́сто]"
+  },
+  {
+   "pl": "skręcić",
+   "uk": "повернути (вбік)",
+   "note": "{{skręcę, skręcisz}}; недок. {{skręcać}}; [скре́ньчічь]"
+  },
+  {
+   "pl": "przejść",
+   "uk": "перейти",
+   "note": "{{przejdę, przejdziesz}}; {{przez}} + знахідний: {{przejść przez ulicę}}; [пшейшьчь]"
+  },
+  {
+   "pl": "dojść",
+   "uk": "дійти",
+   "note": "{{dojdę, dojdziesz}}; {{do}} + родовий; [дойшьчь]"
+  },
+  {
+   "pl": "zawrócić",
+   "uk": "розвернутися, повернути назад",
+   "note": "{{zawrócę, zawrócisz}}; [завру́чічь]"
+  },
+  {
+   "pl": "stąd",
+   "uk": "звідси",
+   "note": "[стонт]"
+  },
+  {
+   "pl": "dalej",
+   "uk": "далі",
+   "note": "[да́лей]"
+  },
+  {
+   "pl": "północ",
+   "uk": "північ",
+   "note": "ж.р.; {{na północy}}; [пу́ўноц]"
+  },
+  {
+   "pl": "południe",
+   "uk": "південь; полудень",
+   "note": "с.р.; {{na południu}}; [поўу́днє]"
+  },
+  {
+   "pl": "wschód",
+   "uk": "схід",
+   "note": "{{na wschodzie}}; [фсхут]"
+  },
+  {
+   "pl": "zachód",
+   "uk": "захід",
+   "note": "{{na zachodzie}}; [за́хут]"
+  },
+  {
+   "pl": "trzeba",
+   "uk": "треба",
+   "note": "+ інфінітив: {{trzeba skręcić w lewo}}; [тше́ба]"
+  },
+  {
+   "pl": "kawałek",
+   "uk": "шматок",
+   "note": "ч.р.; {{kawałek chleba}}; [кава́ўек]"
+  },
+  {
+   "pl": "butelka",
+   "uk": "пляшка",
+   "note": "{{butelka wody}}; [буте́лка]"
+  },
+  {
+   "pl": "kilogram",
+   "uk": "кілограм",
+   "note": "розмовне {{kilo}}; [кіло́ґрам]"
+  },
+  {
+   "pl": "pół",
+   "uk": "пів, половина",
+   "note": "{{pół kilo}}, {{pół chleba}}; [пуў]"
+  },
+  {
+   "pl": "litr",
+   "uk": "літр",
+   "note": "{{litr mleka}}"
+  },
+  {
+   "pl": "paczka",
+   "uk": "пачка; посилка",
+   "note": "[па́чка]"
+  },
+  {
+   "pl": "mało",
+   "uk": "мало",
+   "note": "+ родовий: {{mało czasu}}; [ма́ўо]"
+  },
+  {
+   "pl": "więcej",
+   "uk": "більше",
+   "note": "від {{dużo}}; [вє́нцей]"
+  },
+  {
+   "pl": "czyj",
+   "uk": "чий",
+   "note": "{{czyja}}, {{czyje}}; {{Czyj to telefon?}}; [чий]"
+  },
+  {
+   "pl": "mapa",
+   "uk": "карта, мапа"
+  },
+  {
+   "pl": "Jak dojść do apteki?",
+   "uk": "Як дійти до аптеки?",
+   "note": "[як дойшьчь до апте́кі]"
+  },
+  {
+   "pl": "Gdzie jest bank?",
+   "uk": "Де банк?",
+   "note": "[ґджє єст банк]"
+  },
+  {
+   "pl": "Nie jestem stąd.",
+   "uk": "Я не звідси (не місцевий).",
+   "note": "[нє є́стем стонт]"
+  },
+  {
+   "pl": "Nic nie szkodzi.",
+   "uk": "Нічого страшного.",
+   "note": "[ніц нє шко́джі]"
+  },
+  {
+   "pl": "O co chodzi?",
+   "uk": "У чому річ?",
+   "note": "[о цо хо́джі]"
+  },
+  {
+   "pl": "Nie wiem.",
+   "uk": "Не знаю.",
+   "note": "{{wiedzieć}}: {{wiem, wiesz}}; {{wiedzą}}; [нє́ вєм]"
+  },
+  {
+   "pl": "w lewo",
+   "uk": "ліворуч (куди)",
+   "note": "{{skręcić w lewo}}; [в ле́во]"
+  },
+  {
+   "pl": "w prawo",
+   "uk": "праворуч (куди)",
+   "note": "{{skręcić w prawo}}; [ф пра́во]"
+  },
+  {
+   "pl": "po lewej stronie",
+   "uk": "ліворуч, з лівого боку",
+   "note": "праворуч — {{po prawej stronie}}; [по ле́вей стро́нє]"
+  },
+  {
+   "pl": "przejście dla pieszych",
+   "uk": "пішохідний перехід",
+   "note": "[пше́йшьчє дла пє́ших]"
+  },
+  {
+   "pl": "sklep spożywczy",
+   "uk": "продуктовий магазин",
+   "note": "[склеп спожи́фчи]"
+  },
+  {
+   "pl": "jeszcze raz",
+   "uk": "ще раз",
+   "note": "[є́шче рас]"
+  }
+ ]
+}

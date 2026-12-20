@@ -1,0 +1,762 @@
+{
+ "title": "Який гарний будинок!",
+ "intro": "У цьому уроці ти навчишся розповідати, де і як живеш: називати типи житла, кімнати, меблі й техніку, описувати, що де стоїть. Окрема частина — оренда: як читати оголошення, зателефонувати власникові та розпитати про ціну й комунальні. Граматика уроку — місцевий відмінок (w domu, na stole, o mieszkaniu) і прийменники місця.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Їдемо до тітки Аделі",
+   "sum": [
+    "Я можу назвати типи житла й приміщення: {{blok}}, {{kamienica}}, {{dom jednorodzinny}}; {{kuchnia}}, {{łazienka}}, {{sypialnia}}, {{salon}}, {{przedpokój}}.",
+    "Я можу сказати, де живу, і розповісти про переїзд: {{Mieszkam w bloku, na trzecim piętrze}}; {{Przeprowadziłam się do domu za miastem}}.",
+    "Я знаю, що в Польщі {{parter}} — це наш перший поверх, а {{pierwsze piętro}} — наш другий."
+   ]
+  },
+  "2": {
+   "title": "Де місцевий відмінок?",
+   "sum": [
+    "Я можу сказати, де щось є ({{w sklepie}}, {{na stole}}, {{w hotelu}}, {{w kuchni}}, {{na ulicy}}) і про що думаю ({{myślę o rodzinie}}).",
+    "Я знаю, що місцевий відмінок ({{miejscownik}}) уживається тільки з прийменниками {{w}}, {{na}}, {{po}}, {{o}}, {{przy}}; прикметник має {{-ym}} / {{-im}} та {{-ej}}: {{w dużym domu}}, {{w małej kuchni}}.",
+    "Я знаю закінчення: тверда основа → {{-e}} з чергуванням ({{w wodzie}}, {{na rowerze}}); ч.р. і с.р. на м’який та {{k}}, {{g}}, {{ch}} → {{-u}} ({{w łóżku}}); ж.р. — {{w łazience}}, {{na podłodze}}, {{w kuchni}}, {{na ulicy}}."
+   ]
+  },
+  "3": {
+   "title": "Станція 2 — Під столом чи на дивані?",
+   "sum": [
+    "Я можу назвати меблі й техніку: {{stół}}, {{krzesło}}, {{fotel}}, {{kanapa}}, {{szafa}}, {{łóżko}}, {{lodówka}}, {{pralka}}.",
+    "Я можу сказати, де лежить річ: {{na kanapie}}, {{na stole}}, {{pod stołem}}.",
+    "Я знаю хибних друзів: {{dywan}} — килим, {{kanapa}} — диван, {{krzesło}} — стілець, {{fotel}} — крісло."
+   ]
+  },
+  "4": {
+   "title": "Під столом чи на дивані?",
+   "sum": [
+    "Я можу описати кімнату: {{Na środku leży dywan, pod oknem stoi biurko, na ścianie wisi plakat}}.",
+    "Я знаю, який відмінок після прийменника: {{na}}, {{w}}, {{przy}} + місцевий ({{przy oknie}}); {{nad}}, {{pod}}, {{przed}}, {{za}}, {{między … a …}} + орудний ({{nad łóżkiem}}); {{obok}}, {{naprzeciwko}} + родовий ({{obok biurka}}).",
+    "Я знаю, що місцевий множини однаковий для всіх родів: {{-ach}} та {{-ych}} / {{-ich}} — {{w drogich restauracjach}}."
+   ]
+  },
+  "5": {
+   "title": "Станція 3 — Трикімнатна в оренду",
+   "sum": [
+    "Я можу зрозуміти оголошення про житло: {{do wynajęcia}}, {{do sprzedania}}, {{umeblowane}}, {{wyposażone}}, {{po remoncie}}, {{cena do uzgodnienia}}.",
+    "Я можу подзвонити за оголошенням: {{Dzwonię w sprawie ogłoszenia. Czy oferta jest jeszcze aktualna? Kiedy mogę zobaczyć mieszkanie?}}",
+    "Я можу сказати, що шукаю: {{Szukam mieszkania}} ({{szukać}} + родовий); {{Chcę, żeby mieszkanie było umeblowane}}.",
+    "Я знаю різницю: {{czynsz}} — плата за оренду, {{opłaty}} — комунальні платежі; {{wynająć}} — і здати, і винайняти."
+   ]
+  },
+  "6": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу назвати типи житла, приміщення й меблі, описати кімнату та зрозуміти оголошення про оренду.",
+    "Я знаю місцевий відмінок і прийменники місця: {{w}}, {{na}}, {{pod}}, {{nad}}, {{obok}}."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Добери підписи до ілюстрацій.",
+   "help": "Типи житла:\n• {{blok}} — багатоквартирний будинок, багатоповерхівка: {{mieszkam w bloku}};\n• {{kamienica}} — старий міський мурований будинок на кілька квартир;\n• {{dom jednorodzinny}} — приватний будинок на одну сім’ю;\n• {{bliźniak}} — будинок на дві сім’ї зі спільною стіною (буквально «близнюк»);\n• {{szeregowiec}} — таунхаус, будинок у ряду однакових ({{szereg}} — ряд);\n• {{dworek}} — шляхетська садиба; {{pałac}} — палац; {{zamek}} — замок.\nХибні друзі: {{blok}} — це будинок, а не «блок»; {{zamek}} — ще й замо́к у дверях та блискавка на одязі.\nВимова: {{bliźniak}} [блі́жьняк], {{pałac}} [па́ўац], {{szeregowiec}} [шереґо́вєц]."
+  },
+  "1/c-1-2": {
+   "title": "2. Послухай діалог і познач, про які види житла вони розмовляють.",
+   "help": "У розмові назви житла звучать не у словниковій формі, а після прийменників: {{w bloku}}, {{w kamienicy}}, {{w dworku}}, {{w jaskini}} — впізнавай їх на слух за початком слова.\nПознач малюнки в тому порядку, в якому про них говорять. Текст цього діалогу є в наступному завданні — спершу спробуй без нього."
+  },
+  "1/c-1-3": {
+   "title": "3. Прочитай діалог і познач, які речення правдиві, а які — ні.",
+   "help": "Минулий час має особові закінчення: {{mieszkałaś}} (ти жила), {{chcieliśmy}} (ми хотіли), {{chcieliście}}, {{przeprowadziliście się}} (ви — група з чоловіком).\n{{mieszkać w}} + місцевий: {{w bloku}}, {{w kamienicy}}, {{w dworku}}, {{w jaskini}}; {{w centrum}} в однині не змінюється. {{Kielce}} — назва у множині: {{w Kielcach}}, {{w centrum Kielc}}.\nЯк в українській: {{Nie widziałaś naszego mieszkania}} — родовий після заперечення; {{brakowało nam miejsca}} — нам бракувало місця.\nХибні друзі: {{zwiedzać}} — оглядати пам’ятки, місто; {{zabytek}} — пам’ятка архітектури; {{pisarz}} — письменник; {{przewodnik}} — путівник (і екскурсовод).\n{{ciociu}} — кличний відмінок від {{ciocia}}; {{do cioci}} — родовий."
+  },
+  "1/c-1-4": {
+   "title": "4. Підпиши приміщення в будинку тітки Аделі.",
+   "help": "{{pokój}} — кімната (мн. {{pokoje}}); {{przedpokój}} — передпокій; {{salon}} — вітальня; {{sypialnia}} — спальня; {{pokój gościnny}} — кімната для гостей; {{pokój dla dzieci}} — дитяча.\nХибний друг: {{łazienka}} — ванна кімната, а не лазня. Туалет — {{toaleta}} або {{ubikacja}}.\nВимова: {{pokój}} [по́куй] — {{ó}} = [у]; {{przedpokój}} [пшетпо́куй] — {{rz}} після {{p}} звучить як [ш]; {{łazienka}} [ўажє́нка]; {{sypialnia}} [сип’я́льня]."
+  },
+  "1/c-1-5": {
+   "title": "5. Добери визначення до назв.",
+   "help": "{{pomieszczenie}} — приміщення; {{w którym}} — «в якому» (місцевий від {{który}}).\nДієслова стоять у формі «ми» на {{-my}}: {{gotujemy}}, {{jemy}}, {{śpimy}}, {{pracujemy}}, {{odpoczywamy}}, {{myjemy się}}.\n{{brać prysznic}} — приймати душ ({{biorę}}, {{bierzesz}}, {{bierzemy}}); {{kąpać się}} — приймати ванну, купатися ({{kąpię się}}, {{kąpiesz się}}).\n{{gabinet}} удома — робочий кабінет; {{garderoba}} — гардеробна кімната; {{jadalnia}} — їдальня; {{buty}} — будь-яке взуття.\n{{przyjmować gości}} — приймати гостей: {{goście}} у знахідному множини мають форму {{gości}}."
+  },
+  "1/c-1-6": {
+   "title": "6. Доповни текст.",
+   "help": "Форму слова підказує прийменник перед пропуском:\n• {{w}} (де?) → місцевий: {{w bloku}}, {{w mieszkaniu}};\n• {{z}} (з чим?) і {{za}} (де?) → орудний: {{z tarasem}}, {{za miastem}}; орудний без прийменника — «чим їхати»: {{autobusem}};\n• {{do}} → родовий: {{do lasu}}; {{dużo}} + родовий: {{dużo czasu}};\n• {{po}} (після) → місцевий: {{po filmie}}.\nБез прийменника після {{mieć}}, {{widzieć}} — знахідний: {{ma łazienkę}}, {{widzi staw}}.\n{{na dziesiątym piętrze}}: у Польщі {{parter}} не вважають поверхом, тому це одинадцятий поверх за українським рахунком.\n{{45 m2}} читається {{czterdzieści pięć metrów kwadratowych}}. {{pieszo}} і {{na nogach}} — пішки."
+  },
+  "2/c-1-7": {
+   "title": "7. Прочитай текст ще раз і зверни увагу на виділені форми.",
+   "help": "**Місцевий відмінок** ({{miejscownik}}), як і в українській, буває тільки з прийменником: {{w}}, {{na}}, {{po}}, {{o}}, {{przy}}. Закінчення схожі на наші: {{w ogrodzie}}, {{w teatrze}}, {{na stole}}, {{w kinie}}.\nДе українська підводить:\n• {{o}} + місцевий = «про»: {{myślę o mojej rodzinie}} (у нас «про» + знахідний);\n• {{po}} + місцевий = «після»: {{po spektaklu}}, {{po filmie}}; а також «по»: {{po Polsce}};\n• прикметник має {{-ym}} / {{-im}} (ч., с.р.) та {{-ej}} (ж.р.): {{w dużym domu}}, {{w małym mieszkaniu}}, {{o mojej rodzinie}} — не «-ому».\n{{dom}} → {{w domu}} — виняток із закінченням {{-u}}.\nХибний друг: {{ogród}} — сад біля будинку, а не лише город."
+  },
+  "2/c-1-6a": {
+   "title": "Граматика: місцевий відмінок",
+   "help": "Як утворити місцевий однини:\n• тверда основа (усі роди) → {{-e}} з пом’якшенням: {{sklep}} → {{w sklepie}}, {{kino}} → {{w kinie}}, {{Warszawa}} → {{w Warszawie}}; чергування {{t}} → {{ci}}, {{d}} → {{dzi}}, {{r}} → {{rz}}, {{ł}} → {{l}}: {{na uniwersytecie}}, {{w wodzie}}, {{na rowerze}}, {{na regale}};\n• чоловічий і середній рід на м’який чи стверділий приголосний та на {{k}}, {{g}}, {{ch}} → {{-u}}: {{w hotelu}}, {{w łóżku}}, {{w pokoju}} (порівняй: у ліжку, у парку);\n• жіночий рід на {{k}}, {{g}}, {{ch}} → {{-ce}}, {{-dze}}, {{-sze}}: {{o matce}}, {{o nodze}}, {{o musze}} (як рука — на руці, нога — на нозі);\n• жіночий рід на м’який → {{-i}}: {{w kuchni}}, {{w restauracji}}; на {{c}}, {{cz}}, {{sz}}, {{rz}}, {{ż}} → {{-y}}: {{na ulicy}}.\nПрикметник: {{-ym}} (після {{k}}, {{g}} — {{-im}}) та {{-ej}}: {{w dużym sklepie}}, {{w drogim hotelu}}, {{w polskiej restauracji}}.\nВинятки: {{dom}} → {{w domu}}; {{miasto}} → {{w mieście}}, {{las}} → {{w lesie}}."
+  },
+  "3/c-2-1": {
+   "title": "1. Добери підписи до ілюстрацій.",
+   "help": "Хибні друзі: {{krzesło}} — стілець, а крісло — {{fotel}}; {{kanapa}} — диван (бутерброд — {{kanapka}}).\n{{biurko}} — письмовий стіл; {{stół}} — обідній стіл; {{stolik}} — маленький, журнальний столик; {{regał}} — стелаж із полицями; {{półka}} — одна полиця.\nРід: {{krzesło}}, {{biurko}}, {{łóżko}} — середній; {{fotel}}, {{regał}}, {{stół}} — чоловічий.\nВимова: {{krzesło}} [кше́сўо] — {{rz}} після {{k}} = [ш]; {{łóżko}} [ўу́шко]; {{półka}} [пу́ўка]; {{stół}} [стуў]."
+  },
+  "3/c-2-2": {
+   "title": "2. Добери підписи до ілюстрацій.",
+   "help": "Хибні друзі: {{dywan}} — килим (диван — {{kanapa}}); {{lustro}} — дзеркало (люстра — {{żyrandol}}).\nПари, які легко сплутати: {{zlew}} — мийка на кухні, {{umywalka}} — умивальник у ванній; {{zmywarka}} — посудомийна машина, {{pralka}} — пральна.\n{{lodówka}} — холодильник (від {{lód}} — лід); {{wanna}} — сама ванна, а кімната — {{łazienka}}; {{prysznic}} — душ.\nВимова: {{prysznic}} [при́шніц], {{lodówka}} [лоду́фка] — {{w}} перед {{k}} оглушується; {{umywalka}} [умива́лька]."
+  },
+  "4/c-2-3": {
+   "title": "3. Визнач, який це відмінок.",
+   "help": "Прийменник визначає відмінок — так само, як в українській:\n• {{nad}}, {{pod}}, {{między … a …}} (також {{przed}}, {{za}}) + **орудний** ({{narzędnik}}): {{nad stołem}}, {{pod szafą}};\n• {{na}}, {{w}} (також {{przy}}) + **місцевий** ({{miejscownik}}): {{na stole}}, {{w szafie}};\n• {{obok}}, {{naprzeciwko}} + **родовий** ({{dopełniacz}}): {{obok szafy}}, {{naprzeciwko biurka}}.\nВпізнавай за закінченнями: орудний — {{-ą}} (ж.) та {{-em}} (ч., с.); родовий — {{-y}} / {{-i}} (ж.) та {{-a}} / {{-u}} (ч., с.).\n«Між … і …» польською — {{między … a …}}.\nДієслова розташування: {{stoi}} — стоїть, {{leży}} — лежить, {{wisi}} — висить, {{znajduje się}} — розташований."
+  },
+  "4/c-2-4": {
+   "title": "4. У тітки Аделі троє дітей. Добери описи до дитячих кімнат. Увага: один опис не підходить до жодної ілюстрації.",
+   "help": "Знайди в описі дві-три прикметні речі (велосипед на стіні, гітара, скейтборд) і шукай їх на малюнках.\nОрієнтири: {{po prawej stronie}} / {{po lewej stronie}} + родовий ({{po prawej stronie łóżka}}); {{na lewo od szafy}}; {{na środku pokoju}} — посередині кімнати; {{pod ścianą}} — під стіною; {{naprzeciwko drzwi}} — навпроти дверей.\n{{szafa na ubrania}}, {{regał na książki}} — {{na}} + знахідний означає призначення: шафа для одягу.\n{{dużo}} + родовий множини: {{dużo poduszek}}, {{dużo komiksów}}, {{dużo klocków}}.\nСлова: {{dywan}} — килим; {{klocki}} — кубики, конструктор; {{kask}} — шолом; {{zeszyt}} — зошит; {{drzwi}} — двері (лише множина)."
+  },
+  "4/c-2-4a": {
+   "title": "5. Прочитай, чим цікавляться діти, і виріши, яка кімната належить Томекові, яка — Асі, а яка — Войтекові.",
+   "help": "Зістав захоплення з речами в кімнатах із попереднього завдання: пазли, гітара, комікси, кубики, скейтборд.\n{{na}} + місцевий: {{jeździć na rowerze}}, {{jeździć na deskorolce}} ({{k}} → {{c}}), {{grać na gitarze}}, {{grać na komputerze}}.\nВік — через {{mieć}}: {{ma 16 lat}}; після 2, 3, 4 кажуть {{lata}} ({{mam 23 lata}}), після 5 і більше — {{lat}}.\n{{słuchać}} + родовий: {{słuchać muzyki}} (у нас — слухати музику).\n{{książki kryminalne}} — детективи; {{układać puzzle}} — складати пазли."
+  },
+  "4/c-2-5": {
+   "title": "6. Познач слово, яке чуєш.",
+   "help": "На питання «де?» після {{w}} і {{na}} звучить місцевий відмінок, тож шукай серед варіантів саме його: {{szafa}} → {{w szafie}}, {{okno}} → {{w oknie}}, {{hotel}} → {{w hotelu}}.\nЧергування на слух: {{k}} → {{c}} ({{szafka}} → {{w szafce}}), {{ł}} → {{l}} ({{szkoła}} → {{w szkole}}), {{sł}} → {{śl}} ({{masło}} → {{w maśle}}).\nВаріанти на {{-ę}} — знахідний («куди?»: {{idę na ulicę}}), на {{-ą}} та {{-em}} — орудний. Кінцеве {{-ę}} вимовляють майже як [е], тому вслухайся в приголосний перед закінченням."
+  },
+  "4/c-2-6": {
+   "title": "7. Вибери правильну відповідь.",
+   "help": "Усі речення відповідають на «де?», тому після {{w}}, {{na}}, {{po}} потрібен місцевий. Визнач тип основи:\n• тверда → {{-ie}}: {{okno}} → {{w oknie}}, {{Polska}} → {{w Polsce}};\n• ч. і с.р. на {{l}}, {{j}}, {{k}}, {{g}}, {{ch}} → {{-u}}: {{fotel}} → {{na fotelu}}, {{łóżko}} → {{w łóżku}};\n• ж.р. на {{-ia}}, {{-ja}} → {{-i}}: {{sypialnia}} → {{w sypialni}}; на {{-ca}} → {{-y}}: {{praca}} → {{w pracy}}; на {{-ka}} → {{-ce}}: {{szafka}} → {{w szafce}}.\nФорми на {{-ę}}, {{-ą}}, {{-em}} — це знахідний та орудний, вони тут зайві.\n{{umówić się z}} + орудний — домовитися про зустріч; {{podczas wakacji}} — під час відпустки ({{podczas}} + родовий)."
+  },
+  "4/c-2-7": {
+   "title": "8. Добери відповідне слово.",
+   "help": "Усі слова в банку вже стоять у місцевому відмінку — добирай за змістом. Після {{w tym}}, {{w swoim}}, {{w czerwonym}} має бути іменник чоловічого або середнього роду.\nСловникові форми: {{kubek}} → {{w kubku}} (випадає {{e}}), {{bar}} → {{w barze}}, {{winda}} → {{w windzie}}, {{samochód}} → {{w samochodzie}}, {{Gdańsk}} → {{w Gdańsku}}, {{kolacja}} → {{po kolacji}}, {{pokój}} → {{w pokoju}}.\n{{po}} + місцевий тут означає «після».\nХибний друг: {{winda}} — ліфт. {{kubek}} — горнятко, кухоль; {{na rogu}} — на розі вулиці.\n{{poczekaj na nas}}: {{czekać na}} + знахідний, як українське «чекати на».\nУ тексті одруківка: {{Zawszę}} — правильно {{zawsze}}."
+  },
+  "4/c-2-8": {
+   "title": "9. Впиши правильну форму іменника.",
+   "help": "Подивись на останній приголосний основи:\n• твердий → {{-ie}} / {{-e}} з чергуванням: {{okno}} → {{w oknie}}, {{teatr}} → {{w teatrze}}, {{stół}} → {{na stole}}; подвоєне {{nn}} зберігається: {{Anna}} → {{o Annie}};\n• ч. і с.р. на {{l}}, {{j}}, {{k}}, {{g}}, {{ch}} та на {{c}}, {{cz}}, {{sz}}, {{rz}}, {{ż}} → {{-u}}: {{hotel}} → {{w hotelu}}, {{łóżko}} → {{w łóżku}}, {{garaż}} → {{w garażu}};\n• ж.р. на {{-ia}}, {{-ja}} → {{-i}}: {{sypialnia}} → {{w sypialni}}; на {{-ca}} → {{-y}}: {{praca}} → {{w pracy}}.\nПиши з польськими літерами — без них відповідь зарахується лише як «майже».\nХибний друг: {{sklep}} — магазин."
+  },
+  "4/c-2-9": {
+   "title": "10. Впиши правильну форму прикметника.",
+   "help": "Прикметник у місцевому: чоловічий і середній рід — {{-ym}} (після {{k}}, {{g}} — {{-im}}), жіночий — {{-ej}} (після {{k}}, {{g}} — {{-iej}}): {{w nowym domu}}, {{w drogim hotelu}}, {{w nowej szkole}}, {{w polskiej szkole}}.\nУкраїнське «-ому» тут не працює: «у великому» — {{w dużym}}.\nВказівні слова змінюються так само: {{w tym pokoju}}, {{w tej szkole}}.\nРід бери з іменника після пропуску: слова на {{-i}}, {{-ce}} тут жіночого роду, на {{-u}} — чоловічого.\nУ реченні 2 іменник стоїть в орудному ({{jedzie samochodem}} — чим?), але закінчення прикметника таке саме: {{-ym}}."
+  },
+  "4/c-1-6a": {
+   "title": "Граматика: місцевий відмінок множини",
+   "help": "Множина однакова для всіх родів: іменник — {{-ach}}, прикметник — {{-ych}} / {{-ich}}. Це майже як українські -ах, -их: {{w drogich restauracjach}} — у дорогих ресторанах, {{na wygodnych fotelach}} — на зручних кріслах.\n{{-ich}} пишемо після {{k}}, {{g}} та м’яких: {{drogich}}, {{wysokich}}, {{tanich}}.\n{{o dzieciach}} — про дітей. Кілька назв країн мають {{-ech}}: {{w Niemczech}}, {{we Włoszech}}, {{na Węgrzech}}.\n{{chodzić w}} + місцевий — носити одяг: {{chodzimy w sukienkach}}."
+  },
+  "4/c-2-10": {
+   "title": "11. Впиши правильну відповідь.",
+   "help": "Відкинь закінчення називного й додай {{-ach}}: {{sklep}} → {{w sklepach}}, {{ulica}} → {{na ulicach}}, {{okno}} → {{w oknach}}. Після м’якого пишемо {{-iach}}: {{sypialnia}} → {{w sypialniach}}.\nУ слові {{mebel}} у непрямих відмінках випадає {{e}}: множина — {{meble}}. {{wakacje}} має лише множину.\nДієслова з {{o}} + місцевий: {{myśleć o}}, {{czytać o}}, {{zapomnieć o}} — в українській тут «про» + знахідний.\nХибні друзі: {{zapomnieć}} — забути (запам’ятати — {{zapamiętać}}); {{kraj}} — країна.\n{{rysować po}} + місцевий — малювати по чомусь, на поверхні."
+  },
+  "4/c-2-11": {
+   "title": "12. А так виглядає спальня тітки Аделі. Впиши правильну форму.",
+   "help": "Спершу глянь на прийменник перед пропуском:\n• {{po}} ({{po prawej …}}), {{przy}}, {{na}}, {{w}} → місцевий;\n• {{obok}} → родовий;\n• {{między … a …}} → орудний.\nУ дужках {{szafki}}, {{szafy}} стоять у множині — потрібен місцевий множини на {{-ach}}.\nЧергування в місцевому: {{g}} → {{dz}} ({{noga}} → {{na nodze}}), {{n}} → {{ni}} ({{kino}} → {{w kinie}}).\n{{przy}} — біля, при: {{przy stole}}; {{w rogu pokoju}} — у кутку кімнати; {{lampka nocna}} — нічник."
+  },
+  "4/c-2-13": {
+   "title": "13. Вікторина. Дай відповіді на питання.",
+   "help": "Відповідь — одне слово в називному відмінку, з польськими літерами ({{ł}}, {{ó}}, {{ż}}).\nНе переплутай хибних друзів: стілець — {{krzesło}}, крісло — {{fotel}}; килим — {{dywan}}, диван — {{kanapa}}.\n{{w którym}}, {{na którym}} — «в якому», «на якому»: місцевий від {{który}}.\n{{mebel}} — один предмет меблів (множина — {{meble}}); {{trzymać}} — тримати, зберігати; {{żeby było świeże}} — щоб було свіже."
+  },
+  "5/c-3-1": {
+   "title": "1. Добери відповідник.",
+   "help": "{{wynająć}} має два значення: здати в оренду ({{wynająć mieszkanie studentom}} — кому? давальний) і винайняти ({{wynająć mieszkanie od właściciela}}). {{do wynajęcia}} — «здається в оренду».\n{{czynsz}} — щомісячна плата за оренду; {{opłaty}} — комунальні та інші рахунки ({{prąd}}, {{woda}}, {{gaz}}, {{internet}}). У реальних оголошеннях {{czynsz}} інколи означає лише внесок до адміністрації будинку, тому питай: {{Co wchodzi w cenę?}}\n{{umeblowane}} — з меблями; {{wyposażone}} — з побутовою технікою.\n{{szukać}} + родовий: {{szukam mieszkania}}, {{szukam pokoju}} (у нас — шукаю квартиру).\nЩе два слова, які трапляться при оренді: {{kaucja}} — застава, {{umowa najmu}} — договір оренди.\nВимова: {{czynsz}} [чинш]; {{wynajęcia}} [винає́ньчя] — {{ę}} перед {{ć}} звучить як [ень]."
+  },
+  "5/c-3-2": {
+   "title": "2. Прочитай оголошення й виріши, про що вони.",
+   "help": "Тип оголошення видно з перших слів: {{Mam do wynajęcia…}} / {{Do wynajęcia…}} — здаю; {{szuka}}, {{szukają}} — хтось шукає житло; {{Sprzedam…}} / {{Do sprzedania…}} — продаю.\nСлова з оголошень:\n• {{kawalerka}} — однокімнатна квартира; {{dwupokojowe}}, {{trzypokojowe}} — дво-, трикімнатна;\n• {{wolne od zaraz}} — вільна вже зараз; {{cena do uzgodnienia}} — ціна договірна;\n• {{po remoncie}} — після ремонту, {{do remontu}} — потребує ремонту;\n• {{młode małżeństwo}} — молоде подружжя; {{niedrogie}} — недороге.\nХибний друг: {{dobra komunikacja z centrum}} — зручний транспорт до центру ({{komunikacja}} — громадський транспорт)."
+  },
+  "5/c-3-3": {
+   "title": "3. Прочитай оголошення ще раз і дай відповіді на питання.",
+   "help": "Відповідь — номер оголошення (маленька цифра в кутку картки); якщо підходять кілька, для кожного є окреме поле.\n{{jest do wynajęcia}} — здається; {{jest do sprzedania}} — продається.\n{{na dziesiątym piętrze}} — {{na}} + місцевий; {{o trzypokojowym mieszkaniu}} — {{o}} + місцевий («про»).\n{{studentki}} — тільки дівчата (хлопці або мішана група — {{studenci}}).\n{{w kamienicy}}, {{w centrum Kielc}} — шукай ці слова в текстах оголошень."
+  },
+  "5/c-3-4": {
+   "title": "4. Допоможи тітці Аделі й Антекові скласти оголошення. Встав пропущені слова.",
+   "help": "Оголошення будується так: що здається → де → площа й поверх → стан → ціна → контакт.\nПрикметники узгоджуються з {{mieszkanie}} (середній рід), тому мають {{-e}}: {{dwupokojowe mieszkanie}}, {{mieszkanie jest wyposażone}}.\n{{w}} + місцевий: {{w kamienicy}}, {{w centrum}}; {{po}} = «після»: {{po remoncie}}, {{po 20.00}}.\n{{1000 zł/miesięcznie}} читається {{tysiąc złotych miesięcznie}} — тисяча злотих на місяць.\n{{Proszę dzwonić}} — «телефонуйте, будь ласка»."
+  },
+  "5/c-3-5": {
+   "title": "5. Прочитай інформацію про людей і виріши, хто відповість на оголошення тітки Аделі.",
+   "help": "Порівняй вимоги кожної людини з оголошенням тітки: 45 м², три кімнати, центр Кельців, багатоповерхівка, мебльована, 1000 злотих плюс комунальні.\nПобажання висловлюють через {{żeby}} + форму минулого часу: {{Chcę, żeby mieszkanie było umeblowane}}; {{Ważne, żeby było blisko do pracy}} — як українське «щоб було».\n{{szukać}} + родовий: {{szukam mieszkania}}, {{szukamy małego mieszkania}}. {{bez mebli}} — без меблів.\n{{dwójka dzieci}} — двоє дітей; {{z mężem}} — з чоловіком ({{mąż}}); {{ok.}} = {{około}} — приблизно."
+  },
+  "5/c-3-6": {
+   "title": "6. Послухай і виріши, які речення правдиві, а які — ні.",
+   "help": "Це телефонна розмова за оголошенням; її текст є в наступному завданні. Слухай числа: плату за оренду, комунальні, на скільки років, годину зустрічі.\n{{za trzy lata}} — через три роки ({{za}} + знахідний про час); {{na rok}}, {{na trzy lata}} — на рік, на три роки.\n{{w sumie}} — разом, загалом; {{aktualne}} — ще чинне.\n{{umawiać się na}} + знахідний — домовлятися на певний час: {{umawiamy się na 19.00}}."
+  },
+  "5/c-3-7": {
+   "title": "7. Послухай діалог ще раз і розташуй репліки в правильному порядку.",
+   "help": "Готові фрази для дзвінка за оголошенням:\n• {{Telefonuję w sprawie ogłoszenia}} — телефоную щодо оголошення (у розмові частіше {{dzwonię}});\n• {{Czy oferta jest jeszcze aktualna?}}\n• {{Jak duże są opłaty co miesiąc?}} — скільки виходить комунальних;\n• {{Kiedy mogę zobaczyć mieszkanie?}}\nДо незнайомої жінки — {{pani}} + 3-тя особа: {{Czy remontowała pani kuchnię?}}; до пари або родини — {{państwo}} + 3-тя особа множини: {{jeśli wynajmują państwo}}.\nПісля заперечення — родовий: {{nie remontowałam łazienki}}.\nПорядок: {{Halo, słucham?}} → привітання й мета дзвінка → питання про термін, ремонт, оплату → домовленість про огляд → прощання."
+  },
+  "5/c-3-8": {
+   "title": "8. Доповни опис.",
+   "help": "Слова в банку вже стоять у потрібній формі — дивись на відмінок: після {{w}} — місцевий, після {{do trzeciego}} — родовий, після {{jest}} / {{stoi}} — називний.\nРід підкаже прикметник перед пропуском: {{niewielka}}, {{duża}} — жіночий; {{wygodny}}, {{drugi}} — чоловічий.\nОрієнтири: {{najpierw}} — спочатку; {{na wprost}} + родовий — прямо навпроти; {{po lewej stronie drzwi}} — ліворуч від дверей; {{przed nią}} — перед нею; {{wejście do}} — вхід до.\n{{kuchenka}} — плита; {{szafki}} — шафки.\nУ тексті одруківка: {{tez}} — правильно {{też}}."
+  },
+  "6/umiem": {
+   "title": "Це я вмію!",
+   "help": "Перевір себе на практиці: опиши вголос свою кімнату п’ятьма реченнями з {{na}}, {{w}}, {{pod}}, {{nad}}, {{obok}} і склади коротке оголошення, що починається з {{Szukam mieszkania do wynajęcia}}.\n{{przyimki}} — прийменники; {{miejscownik liczby pojedynczej i mnogiej}} — місцевий відмінок однини та множини; {{pomieszczenie}} — приміщення; {{wyposażenie}} — обладнання, техніка."
+  }
+ },
+ "tr": {
+  "Daleko jeszcze do cioci Adeli?": "Ще далеко до тітки Аделі?",
+  "Jeszcze chwila. Ludwik, skręć teraz w lewo i na następnym skrzyżowaniu w prawo.": "Ще трішки. Людвіку, зараз поверни ліворуч, а на наступному перехресті — праворуч.",
+  "A nie w prawo i prosto?": "А не праворуч і прямо?",
+  "To droga do starego mieszkania Adeli, teraz przeprowadziła się do domu za miastem.": "То дорога до старої квартири Аделі, а тепер вона переїхала в будинок за містом.",
+  "Aha, to jedziemy.": "Ага, тоді їдьмо.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "przeprowadzić się, za miastem": "переїхати, за містом",
+  "dom jednorodzinny": "приватний будинок на одну сім’ю",
+  "okolica, jaskinia": "місцевість (околиця), печера",
+  "Piękny ten dom, a jaka okolica.": "Який гарний будинок, а яка місцевість!",
+  "Dziękuję bardzo. Też jesteśmy bardzo zadowoleni.": "Дуже дякую. Ми теж дуже задоволені.",
+  "Dlaczego się przeprowadziliście, ciociu?": "Чому ви переїхали, тітонько?",
+  "Nie widziałaś naszego mieszkania - było bardzo małe i brakowało nam miejsca.": "Ти не бачила нашої квартири — вона була дуже мала, і нам бракувало місця.",
+  "Kiedyś mieszkałaś w centrum Kielc, tak?": "Колись ти жила в центрі Кельців, так?",
+  "Tak, w wysokim bloku.": "Так, у високій багатоповерхівці.",
+  "A nie chciałaś mieszkać w kamienicy? Tam też są duże mieszkania.": "А ти не хотіла жити в старій кам’яниці? Там теж є великі квартири.",
+  "Chcieliśmy mieszkać za miastem - blisko lasu.": "Ми хотіли жити за містом — біля лісу.",
+  "A nie chcieliście mieszkać w dworku? Tu niedaleko są jakieś dworki, prawda?": "А ви не хотіли жити в садибі? Тут неподалік є якісь садиби, правда?",
+  "Tak Emilko, ale te dworki to raczej zabytki do zwiedzania.": "Так, Емілько, але ці садиби — радше пам’ятки, які оглядають туристи.",
+  "Mamo, pojedziemy zwiedzać dworki?": "Мамо, ми поїдемо оглядати садиби?",
+  "Tak, planujemy zobaczyć dworek w Nagłowicach, gdzie mieszkał Mikołaj Rej. Chcemy też zwiedzić pałac w Oblęgorku, gdzie mieszkał Henryk Sienkiewicz.": "Так, ми плануємо побачити садибу в Нагловицях, де жив Міколай Рей. Ще хочемо оглянути палац в Обленгорку, де жив Генрик Сенкевич.",
+  "Czytałam w przewodniku, że to byli sławni polscy pisarze, a ich domy są bardzo ładne.": "Я читала в путівнику, що це були славетні польські письменники, а їхні будинки дуже гарні.",
+  "Ciekawe, kto mieszkał w jaskini Raj? He, he..": "Цікаво, хто жив у печері Рай? Хе-хе…",
+  "Przecież nie można mieszkać w jaskini.": "Та ж у печері жити не можна.",
+  "To nie wiesz, że kiedyś ludzie mieszkali w jaskiniach?": "То ти не знаєш, що колись люди жили в печерах?",
+  "Uff… dobrze, że teraz są inne mieszkania": "Уф… добре, що тепер є інше житло",
+  "Odpowiedz na pytania.": "Дай відповіді на питання.",
+  "0. Ciocia przeprowadziła się z bloku do domu.": "0. Тітка переїхала з багатоповерхівки в будинок.",
+  "1. Mieszkanie cioci w bloku było duże.": "1. Квартира тітки в багатоповерхівці була велика.",
+  "2. Ciocia chciała mieszkać w kamienicy, ale tam są tylko małe mieszkania.": "2. Тітка хотіла жити в кам’яниці, але там лише малі квартири.",
+  "3. Ciocia Adela chciała mieszkać blisko lasu.": "3. Тітка Аделя хотіла жити біля лісу.",
+  "4. Rodzina będzie zwiedzać dworek, w którym mieszkał Henryk Sienkiewicz.": "4. Родина оглядатиме садибу, в якій жив Генрик Сенкевич.",
+  "5. W Nagłowicach mieszkał Mikołaj Rej.": "5. У Нагловицях жив Міколай Рей.",
+  "6. Antek nie wie, kto mieszkał w jaskini Raj.": "6. Антек не знає, хто жив у печері Рай.",
+  "7. Emilka cieszy się, że teraz ludzie nie mieszkają w jaskiniach.": "7. Емілька радіє, що тепер люди не живуть у печерах.",
+  "pokój dla dzieci": "дитяча кімната",
+  "pokój gościnny": "кімната для гостей",
+  "Pierwsze pomieszczenie w mieszkaniu, tam zostawiamy buty i kurtkę.": "Перше приміщення у квартирі, там ми залишаємо взуття й куртку.",
+  "Pomieszczenie, w którym gotujemy i przygotowujemy jedzenie, czasem też jemy.": "Приміщення, де ми варимо й готуємо їжу, а іноді й їмо.",
+  "pokój, w którym odpoczywamy, przyjmujemy gości.": "кімната, де ми відпочиваємо й приймаємо гостей.",
+  "Pomieszczenie, w którym myjemy się, bierzemy prysznic albo się kąpiemy.": "Приміщення, де ми миємося, приймаємо душ або ванну.",
+  "Pokój, w którym pracujemy": "Кімната, де ми працюємо",
+  "Pomieszczenie, w którym mamy ubrania i buty. Każda kobieta chce takie mieć.": "Приміщення, де ми тримаємо одяг і взуття. Кожна жінка хоче таке мати.",
+  "pokój, w którym jemy.": "кімната, де ми їмо.",
+  "Pokój, w którym śpimy": "Кімната, де ми спимо",
+  "pomieszczenie, aneks kuchenny, oczywiście, staw, ptaki, słychać, zamiast": "приміщення, кухонна зона (кухня-ніша), звичайно, ставок, птахи, чути, замість",
+  "Ciocia Adela się przeprowadziła. Kiedyś mieszkała w": "Тітка Аделя переїхала. Колись вона жила в",
+  ", na dziesiątym piętrze,": ", на десятому поверсі,",
+  "w małym trzypokojowym": "у малій трикімнатній",
+  ". Jej mieszkanie miało tylko 45 m2,": ". Її квартира мала лише 45 м²,",
+  "z aneksem": "з кухонною",
+  "kuchennym, dwie niewielkie sypialnie, łazienkę i malutki": "зоною, дві невеликі спальні, ванну кімнату й малесенький",
+  ". Teraz mieszka w dużym": ". Тепер вона живе у великому",
+  "z tarasem i": "з терасою та",
+  ". Jej dom ma 220 m2, pięć sypialni, salon,": ". Її будинок має 220 м², п’ять спалень, вітальню,",
+  ", kuchnię z": ", кухню з",
+  "i trzy łazienki i oczywiście dużą": "і три ванні кімнати, і, звичайно, велику",
+  "– ulubione miejsce cioci. Kiedyś ciocia mieszkała": "— улюблене місце тітки. Колись тітка жила",
+  "Kielc, z okna widziała całe miasto, a do pracy chodziła": "Кельців, з вікна бачила все місто, а на роботу ходила",
+  ". Teraz ciocia mieszka": ". Тепер тітка живе",
+  ", z tarasu widzi": ", з тераси бачить",
+  "i staw, ale do pracy musi jechać prawie godzinę": "і ставок, але на роботу мусить їхати майже годину",
+  "Ciocia bardzo lubi swój": "Тітка дуже любить свій",
+  "dom, cieszy się, kiedy dzieci bawią się w ogrodzie i chodzą": "будинок, радіє, коли діти граються в саду й ходять",
+  "do lasu. Czasem denerwuje się, że musi długo jechać do": "до лісу. Іноді вона нервує, що мусить довго їхати на",
+  "i nie może wracać": "і не може повертатися",
+  "w nocy na nogach do domu po": "вночі пішки додому після",
+  "w teatrze albo filmie w kinie.": "в театрі чи фільму в кіно.",
+  "Ale teraz każdy ma dużo": "Зате тепер у кожного багато",
+  "dla siebie, a za": "для себе, а за",
+  "zamiast samochodów słychać ptaki.": "замість машин чути птахів.",
+  "Ciocia Adela się przeprowadziła. Kiedyś mieszkała": "Тітка Аделя переїхала. Колись вона жила",
+  "w bloku": "в багатоповерхівці",
+  "na dziesiątym piętrze, w małym trzypokojowym mieszkaniu": "на десятому поверсі, у малій трикімнатній квартирі",
+  ". Jej mieszkanie miało tylko 45 m2, salon z aneksem kuchennym, dwie niewielkie sypialnie, łazienkę i malutki balkon. Teraz mieszka": ". Її квартира мала лише 45 м², вітальню з кухонною зоною, дві невеликі спальні, ванну кімнату й малесенький балкон. Тепер вона живе",
+  "w dużym domu": "у великому будинку",
+  "z tarasem i ogrodem. Jej dom ma 220 m2, pięć sypialni, salon, gabinet, kuchnię z jadalnią i trzy łazienki i oczywiście dużą garderobę – ulubione miejsce cioci. Kiedyś ciocia mieszkała": "з терасою та садом. Її будинок має 220 м², п’ять спалень, вітальню, кабінет, кухню з їдальнею і три ванні кімнати, і, звичайно, велику гардеробну — улюблене місце тітки. Колись тітка жила",
+  "w centrum": "у центрі",
+  "Kielc, z okna widziała całe miasto, a do pracy chodziła pieszo. Teraz ciocia mieszka za miastem, z tarasu widzi las i staw, ale do pracy musi jechać prawie godzinę samochodem. Ciocia bardzo lubi swój nowy dom, cieszy się, kiedy dzieci bawią się": "Кельців, з вікна бачила все місто, а на роботу ходила пішки. Тепер тітка живе за містом, з тераси бачить ліс і ставок, але на роботу мусить їхати майже годину машиною. Тітка дуже любить свій новий будинок, радіє, коли діти граються",
+  "w ogrodzie": "в саду",
+  "i chodzą na spacer do lasu. Czasem denerwuje się, że musi spędzać tak dużo czasu": "й ходять на прогулянку до лісу. Іноді вона нервує, що мусить проводити так багато часу",
+  "w samochodzie": "в машині",
+  "i nie może wracać w nocy na nogach do domu": "і не може повертатися вночі пішки додому",
+  "po spektaklu w teatrze": "після вистави в театрі",
+  "po filmie w kinie": "після фільму в кіно",
+  ". Ale teraz każdy ma dużo miejsca dla siebie, a za oknem zamiast samochodów słychać ptaki.": ". Зате тепер у кожного багато місця для себе, а за вікном замість машин чути птахів.",
+  "Zaznaczone słowa to formy miejscownika. Miejscownik występuje po prepozycjach:": "Виділені слова — це форми місцевого відмінка. Місцевий відмінок уживається після прийменників:",
+  "Adela jest teraz": "Аделя зараз",
+  "w sypialni": "у спальні",
+  ", a Kate z dziećmi": ", а Кейт з дітьми —",
+  "w salonie": "у вітальні",
+  "Książka leży": "Книжка лежить",
+  "na stole w dużym pokoju.": "на столі у великій кімнаті.",
+  "Po spektaklu": "Після вистави",
+  "poszliśmy do parku.": "ми пішли до парку.",
+  "Lubię podróżować": "Я люблю подорожувати",
+  "po Polsce": "по Польщі",
+  "po Europie": "по Європі",
+  "Często myślę": "Я часто думаю",
+  "o mojej rodzinie": "про мою родину",
+  "MIEJSCOWNIK POJEDYNCZEJ": "МІСЦЕВИЙ ВІДМІНОК ОДНИНИ",
+  "jakim? jakiej?": "якому? якій?",
+  "o kim? o czym?": "про кого? про що? (на кому? на чому?)",
+  "[m] [n] [f]": "[ч.р.] [с.р.] [ж.р.]",
+  "Zakończone na:": "Основа закінчується на:",
+  "p, b, , f, w, t, d, s, z, m, n, r, ł": "p, b, f, w, t, d, s, z, m, n, r, ł (тверді приголосні)",
+  "Jestem w": "Я в",
+  "Myślę o": "Я думаю про",
+  "[m] [n]": "[ч.р.] [с.р.]",
+  "po pozostałych spółgłoskach": "після решти приголосних",
+  "Mieszkam w": "Я живу в",
+  "Śpię w": "Я сплю в",
+  "Zakończone na: k,g,ch": "Основа закінчується на: k, g, ch",
+  "Czytam o": "Я читаю про",
+  "l, j, i, ś, ń, ć, ź": "l, j, i, ś, ń, ć, ź (м’які приголосні)",
+  "Jem w": "Я їм у",
+  "Gotuję w": "Я готую в",
+  "c, dz, cz, sz, rz, ż": "c, dz, cz, sz, rz, ż (стверділі приголосні)",
+  "Parkuję na": "Я паркуюся на",
+  "d + e = dzie (woda – w wodzie),": "d + e = dzie (woda – w wodzie: вода — у воді),",
+  "t + e = cie (uniwersytet – na uniwersytecie),": "t + e = cie (uniwersytet – na uniwersytecie: університет — в університеті),",
+  "ł + e = le (regał – na regale),": "ł + e = le (regał – na regale: стелаж — на стелажі),",
+  "r + e = rze (rower – na rowerze)": "r + e = rze (rower – na rowerze: велосипед — на велосипеді)",
+  "k + e = ce (Polka – o Polce)": "k + e = ce (Polka – o Polce: полька — про польку)",
+  "g + e = dze (noga – o nodze)": "g + e = dze (noga – o nodze: нога — про ногу)",
+  "ch + e = sze (mucha – o musze)": "ch + e = sze (mucha – o musze: муха — про муху)",
+  "Miejscownik występuje po następujących przyimkach:": "Місцевий відмінок уживається після таких прийменників:",
+  "na, po, o, przy, w(e).": "na (на), po (по, після), o (про), przy (біля, при), w(e) (у, в).",
+  "mieszkasz? - Mieszkam w Polsce, w Krakowie.": "ти живеш? — Я живу в Польщі, у Кракові.",
+  "planujesz wakacje? - W lipcu.": "ти плануєш відпустку? — У липні.",
+  "Na czym": "На чому",
+  "jeździsz - na nartach czy na snowboardzie?": "ти катаєшся — на лижах чи на сноуборді?",
+  "O kim": "Про кого",
+  "często myślisz?": "ти часто думаєш?",
+  "Mamo, nie wiem gdzie jest moja książka o Koziołku Matołku, którą dostałam od cioci. Wszędzie jej szukam.": "Мамо, я не знаю, де моя книжка про Козлика Матолка, яку мені подарувала тітка. Я всюди її шукаю.",
+  "A gdzie ostatnio ją czytałaś?": "А де ти читала її востаннє?",
+  "Czytałam ją na kanapie, ale nie ma ani na kanapie, ani na stole.": "Я читала її на дивані, але її немає ні на дивані, ні на столі.",
+  "A patrzyłaś pod stołem?": "А під столом ти дивилася?",
+  "O! Jest pod stołem ... dziękuję ciociu": "О! Вона під столом… дякую, тітонько",
+  "nad szafą, nad regałem, nad biurkiem": "над шафою, над стелажем, над письмовим столом",
+  "pod szafą, pod regałem, pod biurkiem": "під шафою, під стелажем, під письмовим столом",
+  "na szafie, na regale, na biurku": "на шафі, на стелажі, на письмовому столі",
+  "w szafie, w regale, w biurku": "у шафі, у стелажі, у письмовому столі",
+  "obok szafy, obok regału, obok biurka": "біля шафи, біля стелажа, біля письмового стола",
+  "naprzeciwko szafy, naprzeciwko regału, naprzeciwko biurka": "навпроти шафи, навпроти стелажа, навпроти письмового стола",
+  "między szafą a stołem, między regałem a biurkiem": "між шафою і столом, між стелажем і письмовим столом",
+  "Szafa stoi na podłodze.": "Шафа стоїть на підлозі.",
+  "Lodówka znajduje się w kuchni.": "Холодильник стоїть на кухні.",
+  "Lampa wisi nad stołem.": "Лампа висить над столом.",
+  "Książka leży na stole.": "Книжка лежить на столі.",
+  "komiksy, wycieczki, deskorolka, kask, plakat": "комікси, екскурсії (поїздки), скейтборд, шолом, плакат",
+  "Ten pokój jest duży i jasny. Naprzeciwko drzwi jest łóżko, na którym leży dużo kolorowych poduszek. Nad łóżkiem wiszą dwa piękne rysunki zwierząt. Po prawej stronie łóżka jest szafa na ubrania, a obok niej stoi regał na książki. Obok regału jest czerwony fotel, a obok fotela stoi wysoka lampa. Pod lampą jest gitara. Po prawej stronie jest okno, a pod oknem stoi biurko. Na biurku leżą puzzle. Obok biurka stoi rower.": "Ця кімната велика й світла. Навпроти дверей стоїть ліжко, на якому лежить багато кольорових подушок. Над ліжком висять два гарні малюнки тварин. Праворуч від ліжка — шафа для одягу, а біля неї стоїть стелаж для книжок. Біля стелажа — червоне крісло, а біля крісла стоїть висока лампа. Під лампою — гітара. Праворуч є вікно, а під вікном стоїть письмовий стіл. На столі лежать пазли. Біля стола стоїть велосипед.",
+  "Ten pokój nie jest ani duży, ani mały. Na środku leży kolorowy dywan. Po prawej stronie jest duże okno, pod oknem stoi biurko. Na biurku jest komputer, książki i zeszyty. Obok biurka stoi regał. Jest na nim dużo komiksów i książek. Po prawej stronie jest łóżko. Obok łóżka leży deskorolka i kask. Na ścianie nad łóżkiem wisi duży plakat z rycerzami Yedi. Naprzeciwko łóżka, na ścianie wisi rower. Obok roweru, po lewej stronie leży duży plecak i buty sportowe. Po lewej stronie drzwi jest zielona szafa.": "Ця кімната ні велика, ні мала. Посередині лежить кольоровий килим. Праворуч — велике вікно, під вікном стоїть письмовий стіл. На столі — комп’ютер, книжки й зошити. Біля стола стоїть стелаж. На ньому багато коміксів і книжок. Праворуч стоїть ліжко. Біля ліжка лежать скейтборд і шолом. На стіні над ліжком висить великий плакат із лицарями-джедаями. Навпроти ліжка на стіні висить велосипед. Біля велосипеда, ліворуч, лежать великий рюкзак і кросівки. Ліворуч від дверей — зелена шафа.",
+  "Ten pokój jest mały, ale bardzo kolorowy. Na środku pokoju leży dywan, na dywanie leży dużo klocków i samochodów. Po prawej stronie jest okno, a pod oknem stoi łóżko. Obok łóżka leży deskorolka i kask. Po lewej stronie jest drugie okno. Pod tym oknem stoi biurko, na biurku stoi radio i leżą samochody. Obok biurka jest gitara.": "Ця кімната мала, але дуже барвиста. Посередині кімнати лежить килим, на килимі — багато кубиків і машинок. Праворуч є вікно, а під вікном стоїть ліжко. Біля ліжка лежать скейтборд і шолом. Ліворуч — друге вікно. Під цим вікном стоїть письмовий стіл, на столі стоїть радіо й лежать машинки. Біля стола — гітара.",
+  "Po lewej stronie, pod ścianą stoi łóżko. Na łóżku leży gitara i komiksy. Pod oknem stoi biurko, a na biurku jest komputer i puzzle. Obok biurka stoi kolorowa szafa, a obok szafy na ścianie wisi rower. Na lewo od szafy stoi regał z książkami i mapami. Na środku pokoju leży kolorowy dywan, a na dywanie jest dużo klocków.": "Ліворуч, під стіною, стоїть ліжко. На ліжку лежать гітара й комікси. Під вікном стоїть письмовий стіл, а на столі — комп’ютер і пазли. Біля стола стоїть кольорова шафа, а біля шафи на стіні висить велосипед. Ліворуч від шафи стоїть стелаж із книжками та мапами. Посередині кімнати лежить кольоровий килим, а на килимі багато кубиків.",
+  "ma 16 lat. Lubi jeździć na deskorolce i na rowerze, słuchać muzyki i grać na komputerze. Jest fanem filmów SF. Lubi czytać komiksy i książki kryminalne. Często jeździ z kolegami na wycieczki.": "має 16 років. Любить кататися на скейтборді й на велосипеді, слухати музику та грати на комп’ютері. Він фанат науково-фантастичних фільмів. Любить читати комікси й детективи. Часто їздить із друзями на екскурсії.",
+  "ma 14 lat. Lubi grać na gitarze i układać skomplikowane puzzle. Często jeździ na rowerze, lubi też pływać. Bardzo ładnie rysuje, szczególnie zwierzęta.": "має 14 років. Любить грати на гітарі та складати складні пазли. Часто їздить на велосипеді, а ще любить плавати. Дуже гарно малює, особливо тварин.",
+  "ma 9 lat. Lubi układać klocki lego i sterować samochodami. Uczy się jeździć na deskorolce. Często czyta komiksy. Chce grać na gitarze. Lubi słuchać muzyki i tańczyć.": "має 9 років. Любить складати конструктор «Лего» й керувати машинками. Вчиться кататися на скейтборді. Часто читає комікси. Хоче грати на гітарі. Любить слухати музику й танцювати.",
+  "Pokój Tomka": "Кімната Томека",
+  "Pokój Wojtka": "Кімната Войтека",
+  "Pokój Asi": "Кімната Асі",
+  "1. Mój kot zawsze śpi na": "1. Мій кіт завжди спить на",
+  ". 2. Dorota już dwie godziny jest w": ". 2. Дорота вже дві години у",
+  ". 3. Lubię siedzieć na tym": ". 3. Я люблю сидіти на цьому",
+  ". 4. Nie spotkali Piotra w": ". 4. Вони не зустріли Пьотра в",
+  ". 5. Często czytam w": ". 5. Я часто читаю в",
+  ". 6. Dokumenty leżą na": ". 6. Документи лежать на",
+  ". 7. W tym": ". 7. У цьому",
+  "jest bardzo dużo rzeczy. 8. W": "дуже багато речей. 8. У",
+  "są nasze rowery i narty.": "стоять наші велосипеди й лижі.",
+  "0. Ciocia Adela gotuje obiad w": "0. Тітка Аделя готує обід на",
+  ". 1. Słownik leży na": ". 1. Словник лежить на",
+  ". 2. Kasia i Tomek są teraz w": ". 2. Кася й Томек зараз у",
+  ". 3. Podczas wakacji spaliśmy w": ". 3. Під час відпустки ми спали в",
+  ". 4. Mapa i przewodnik są w": ". 4. Мапа й путівник у",
+  ". 5. Umówiłam się z mamą w": ". 5. Я домовилася зустрітися з мамою в",
+  ". 6. Widziałam Antka wczoraj na": ". 6. Я бачила Антека вчора на",
+  ". 7. John planuje podróż po": ". 7. Джон планує подорож по",
+  "0. Kanapki leżą na": "0. Канапки лежать на",
+  "1. Umówiłam się na piwo w tym": "1. Я домовилася піти на пиво в цьому",
+  "na rogu.": "на розі.",
+  "2. Pomnik Neptuna znajduje się w": "2. Пам’ятник Нептунові стоїть у",
+  "3. Tomek czyta książkę w swoim": "3. Томек читає книжку у своїй",
+  "4. Ewa spotkała Anię w": "4. Ева зустріла Аню в",
+  "5. Zadzwonię do ciebie po": "5. Я зателефоную тобі після",
+  "6. Poczekaj na nas w": "6. Зачекай на нас у",
+  "7. Zawszę piję kawę w czerwonym": "7. Я завжди п’ю каву в червоному",
+  "0. Wszystkie ubrania są w": "0. Увесь одяг у",
+  ". (szafa) 1. Lubię siedzieć na czerwonym": ". (шафа) 1. Я люблю сидіти на червоному",
+  ". (fotel) 2. Często robimy zakupy w tym małym": ". (крісло) 2. Ми часто робимо покупки в цьому малому",
+  ". (sklep) 3. Anna bardzo lubi kąpać się w": ". (магазин) 3. Анна дуже любить купатися у",
+  ". (wanna) 4. Komputer stoi na": ". (ванна) 4. Комп’ютер стоїть на",
+  ". (biurko) 5. Codziennie Ewa i Adam jeżdżą na": ". (письмовий стіл) 5. Ева й Адам щодня їздять на",
+  ". (rower) 6. Spotykamy się w": ". (велосипед) 6. Ми зустрічаємося в",
+  "na rogu. (kawiarnia) 7. Musisz zaparkować samochód na": "на розі. (кав’ярня) 7. Ти мусиш припаркувати машину на",
+  "0. Piotr często je kolację w": "0. Пьотр часто вечеряє в",
+  "restauracji. (droga) 1. Wszystkie ubrania są w tej": "ресторані. (дорога) 1. Увесь одяг у цій",
+  "walizce. (mała) 2. Anna jedzie do pracy": "валізі. (мала) 2. Анна їде на роботу",
+  "samochodem. (nowy) 3. Lubię siedzieć na tym": "машиною. (новий) 3. Я люблю сидіти на цьому",
+  "fotelu. (wygodny) 4. Tomek i Jacek mieszkają w": "кріслі. (зручний) 4. Томек і Яцек живуть у",
+  "pokoju. (duży) 5. Pięknie wyglądasz w tej": "кімнаті. (великий) 5. Ти чудово виглядаєш у цій",
+  "sukience. (długa) 6. Aneta mieszka w": "сукні. (довга) 6. Анета живе у",
+  "bloku. (wysoki) 7. Wszystkie książki są w": "багатоповерхівці. (високий) 7. Усі книжки в",
+  "plecaku. (kolorowy)": "рюкзаку. (кольоровий)",
+  "MIEJSCOWNIK L. MNOGA": "МІСЦЕВИЙ ВІДМІНОК МНОЖИНИ",
+  "O kim? O czym?": "Про кого? Про що?",
+  "Siedzimy na": "Ми сидимо на",
+  "Chodzimy w": "Ми ходимо в",
+  "Rozmawiamy o": "Ми розмовляємо про",
+  "0. Oni rzadko jedzą w drogich": "0. Вони рідко їдять у дорогих",
+  ". (restauracja) 1. Antek czyta magazyn o nowoczesnych": ". (ресторан) 1. Антек читає журнал про сучасні",
+  ". (komputer) 2. Julia myśli o zagranicznych": ". (комп’ютер) 2. Юлія думає про закордонні",
+  ". (wakacje) 3. Kate podróżowała po egzotycznych": ". (канікули) 3. Кейт подорожувала по екзотичних",
+  ". (kraj) 4. Czytamy ogłoszenia o nowych": ". (країна) 4. Ми читаємо оголошення про нові",
+  ". (mieszkanie) 5. Przygotowałam kawę w kolorowych": ". (квартира) 5. Я приготувала каву в кольорових",
+  ". (filiżanka) 6. Moja córka rysuje po eleganckich": ". (філіжанка) 6. Моя донька малює на елегантних",
+  ". (mebel) 7. Zapomniałam o ważnych": ". (предмет меблів) 7. Я забула про важливі",
+  "Po prawej": "З правого",
+  "(strona) przy": "(бік) біля",
+  "(ściana) stoi duże łóżko. Obok": "(стіна) стоїть велике ліжко. Біля",
+  "(łóżko) są małe szafki. Na": "(ліжко) — маленькі тумбочки. На",
+  "(szafki) stoi lampka nocna. Między": "(тумбочки) стоїть нічник. Між",
+  "(sofa) a szafą stoi mały stolik. Na": "(софа) і шафою стоїть маленький столик. На",
+  "(podłoga) leży dywan. Przy": "(підлога) лежить килим. Біля",
+  "(okno) stoi biurko, a na": "(вікно) стоїть письмовий стіл, а на",
+  "(biurko) jest komputer i leży kilka książek. W rogu pokoju stoją dwie szafy. W": "(письмовий стіл) — комп’ютер і лежить кілька книжок. У кутку кімнати стоять дві шафи. У",
+  "(szafy) są ubrania. Obok szaf jest regał z książkami.": "(шафи) — одяг. Біля шаф стоїть стелаж із книжками.",
+  "0. Pokój, w którym śpimy.": "0. Кімната, де ми спимо.",
+  "1. Pierwsze pomieszczenie w mieszkaniu, zostawiamy tam buty i kurtki.": "1. Перше приміщення у квартирі, там ми залишаємо взуття й куртки.",
+  "2. Mebel, na którym siedzimy.": "2. Меблі, на яких ми сидимо.",
+  "3. Dekoracja pokoju, leży na podłodze.": "3. Прикраса кімнати, лежить на підлозі.",
+  "4. Tam trzymamy jedzenie, żeby było świeże, stoi w kuchni.": "4. Там ми тримаємо їжу, щоб вона була свіжа; стоїть на кухні.",
+  "5. Pomieszczenie, w którym gotujemy.": "5. Приміщення, де ми готуємо їжу.",
+  "6. Mebel, na którym śpimy.": "6. Меблі, на яких ми спимо.",
+  "7. Mebel, na którym siedzimy w salonie.": "7. Меблі, на яких ми сидимо у вітальні.",
+  "8. Pomieszczenie, w którym się myjemy, bierzemy prysznic.": "8. Приміщення, де ми миємося, приймаємо душ.",
+  "Co robisz, ciociu?": "Що ти робиш, тітонько?",
+  "Piszę ogłoszenie, bo chcę wynająć swoje stare mieszkanie.": "Пишу оголошення, бо хочу здати в оренду свою стару квартиру.",
+  "Chcę, żeby mieszkał tam ktoś inny i co miesiąc płacił mi za to.": "Хочу, щоб там жив хтось інший і щомісяця платив мені за це.",
+  "Aaa, teraz rozumiem. Chcesz wynająć rodzinie czy studentom?": "А-а, тепер розумію. Ти хочеш здати родині чи студентам?",
+  "Jeszcze nie wiem, na razie piszę ogólne ogłoszenie. Chcesz mi pomóc?": "Ще не знаю, поки що пишу загальне оголошення. Хочеш мені допомогти?",
+  "Mam mieszkanie do wynajęcia": "Здаю квартиру в оренду",
+  "Szukam mieszkania do wynajęcia": "Шукаю квартиру в оренду",
+  "cena za elektryczność, wodę, Internet, itp...": "плата за електрику, воду, інтернет тощо…",
+  "mieszkanie/dom/pokój, w którym są meble.": "квартира/будинок/кімната, де є меблі.",
+  "cena, jaką płaci się za wynajmowanie mieszkania": "ціна, яку платять за оренду квартири",
+  "mieszkanie/dom/pokój, w którym jest lodówka, pralka, zmywarka itp.": "квартира/будинок/кімната, де є холодильник, пральна машина, посудомийна машина тощо.",
+  "chcę mieszkać u kogoś i płacić za to co miesiąc.": "я хочу жити в когось і щомісяця платити за це.",
+  "moje mieszkanie, w którym mieszka ktoś inny i płaci mi za to co miesiąc.": "моя квартира, де живе хтось інший і щомісяця платить мені за це.",
+  "Mam do wynajęcia": "Здаю в оренду",
+  "Szukam do wynajęcia": "Шукаю в оренду",
+  "Chcę sprzedać": "Хочу продати",
+  "W którym ogłoszeniu: a. jest do wynajęcia umeblowane mieszkanie?": "У якому оголошенні: a. здається в оренду мебльована квартира?",
+  "b. mieszkanie jest na dziesiątym piętrze?": "b. квартира на десятому поверсі?",
+  "c. cena jest do uzgodnienia?": "c. ціна договірна?",
+  "d. oferowane mieszkanie jest w centrum Kielc?": "d. запропонована квартира розташована в центрі Кельців?",
+  "e. do sprzedania jest dom?": "e. продається будинок?",
+  "f. mieszkanie jest w kamienicy?": "f. квартира в кам’яниці?",
+  "g. mieszkania szukają studentki?": "g. квартиру шукають студентки?",
+  "h. jest informacja o trzypokojowym mieszkaniu?": "h. є інформація про трикімнатну квартиру?",
+  "Do wynajęcia": "Здається в оренду",
+  "mieszkanie w": "квартира в",
+  "Mieszkanie ma 45m2 i jest na dziesiątym piętrze w": "Квартира має 45 м² і розташована на десятому поверсі в",
+  "Jest po remoncie i": "Вона після ремонту й",
+  ". Czynsz: 1000 zł/miesięcznie +": ". Орендна плата: 1000 злотих на місяць +",
+  "Cena do": "Ціна",
+  ". Kontakt: 123868280. Proszę dzwonić po 20.00.": ". Контакт: 123868280. Телефонуйте, будь ласка, після 20.00.",
+  "Mam na imię Piotr i jestem studentem. Razem z moimi trzema kolegami szukam mieszkania do wynajęcia w centrum Kielc. Każdy z nas chce mieć swój pokój. Dobrze, żeby mieszkanie było nowoczesne, a bez mebli, bo chcemy sami kupić meble. Mieszkanie może być w bloku albo w kamienicy.": "Мене звати Пьотр, я студент. Разом із трьома моїми друзями шукаю квартиру в оренду в центрі Кельців. Кожен із нас хоче мати свою кімнату. Добре, щоб квартира була сучасна й без меблів, бо меблі ми хочемо купити самі. Квартира може бути в багатоповерхівці або в кам’яниці.",
+  "Nazywam się Aneta Kruk. Szukam mieszkania dla mojej rodziny – męża i dwójki dzieci. Bardzo chcę, żeby mieszkanie miało ogródek albo duży taras. Nie musi być w centrum miasta. Dobrze, żeby było umeblowane i po remoncie.": "Мене звати Анета Крук. Я шукаю квартиру для своєї родини — чоловіка й двох дітей. Дуже хочу, щоб квартира мала садок або велику терасу. Вона не мусить бути в центрі міста. Добре, щоб була мебльована й після ремонту.",
+  "Mam na imię Anna. Razem z mężem szukamy małego mieszkania w centrum Kielc. Może być w bloku albo w kamienicy. Ważne, żeby było blisko do pracy i czynsz był ok. 1000 zł/za miesiąc. Chcemy, żeby mieszkanie było umeblowane.": "Мене звати Анна. Ми з чоловіком шукаємо малу квартиру в центрі Кельців. Може бути в багатоповерхівці або в кам’яниці. Важливо, щоб було близько до роботи й орендна плата була приблизно 1000 злотих на місяць. Ми хочемо, щоб квартира була мебльована.",
+  "Jestem Wojtek. Szukam mieszkania w centrum Kielc. Może być kawalerka albo dwupokojowe. Ważne, żeby było duże i nowoczesne. Minimum 60m2. Nie chcę, żeby było umeblowane, bo mam już meble. Czynsz około 1000 złotych za miesiąc plus opłaty.": "Я Войтек. Шукаю квартиру в центрі Кельців. Може бути однокімнатна або двокімнатна. Важливо, щоб вона була велика й сучасна. Щонайменше 60 м². Я не хочу, щоб вона була мебльована, бо меблі в мене вже є. Орендна плата — близько 1000 злотих на місяць плюс комунальні.",
+  "Na ogłoszenie cioci Adeli odpowie:": "На оголошення тітки Аделі відповість:",
+  "0. Ogłoszenie o mieszkaniu do wynajęcia jest aktualne.": "0. Оголошення про оренду квартири ще актуальне.",
+  "1. Anna szuka mieszkania tylko na rok.": "1. Анна шукає квартиру лише на рік.",
+  "2. W mieszkaniu Adeli za trzy lata będzie mieszkał jej syn.": "2. У квартирі Аделі через три роки житиме її син.",
+  "3. Kuchnia nie jest po remoncie.": "3. На кухні ремонту не робили.",
+  "4. W łazience jest mała wanna, umywalka, toaleta i pralka.": "4. У ванній кімнаті є маленька ванна, умивальник, унітаз і пральна машина.",
+  "5. W sumie opłaty za mieszkanie to ok. 1400 złotych.": "5. Разом платежі за квартиру становлять близько 1400 злотих.",
+  "6. Anna chce zobaczyć mieszkanie.": "6. Анна хоче подивитися квартиру.",
+  "7. Adela i Anna umawiają się na 19.00 następnego dnia.": "7. Аделя й Анна домовляються на 19.00 наступного дня.",
+  "Mieszkanie jest po remoncie, tak? Czy remontowała pani także kuchnię i łazienkę?": "Квартира після ремонту, так? Ви ремонтували також кухню й ванну кімнату?",
+  "Może jutro rano? Koło 9.00.": "Може, завтра вранці? Близько 9.00.",
+  "Czy planuje pani wynajmować mieszkanie długo? Szukamy mieszkania na minimum trzy lata.": "Ви плануєте здавати квартиру надовго? Ми шукаємо квартиру щонайменше на три роки.",
+  "To bardzo dobrze, bo to mieszkanie dla mojego syna. A on właśnie za trzy lata kończy szkołę.": "Це дуже добре, бо ця квартира — для мого сина. А він якраз через три роки закінчує школу.",
+  "Do widzenia.": "До побачення.",
+  "Kiedy mogę zobaczyć mieszkanie?": "Коли я можу подивитися квартиру?",
+  "Dobry wieczór, nazywam się Anna Bryk, telefonuję w sprawie ogłoszenia. Czy oferta jest jeszcze aktualna?": "Добрий вечір, мене звати Анна Брик, я телефоную щодо оголошення. Пропозиція ще актуальна?",
+  "Rozumiem. Jak duże są opłaty co miesiąc?": "Зрозуміло. А скільки виходить комунальних щомісяця?",
+  "Dobrze, to do zobaczenia jutro.": "Добре, тоді до завтра.",
+  "Malowałam całe mieszkanie, ale nie remontowałam łazienki. Ale łazienka wygląda dobrze – jest kabina prysznicowa, umywalka, toaleta i mała pralka.": "Я фарбувала всю квартиру, але ванну кімнату не ремонтувала. Проте ванна виглядає добре — є душова кабіна, умивальник, унітаз і маленька пральна машина.",
+  "Halo, słucham?": "Алло, слухаю?",
+  "Dobry wieczór. Tak, oczywiście.": "Добрий вечір. Так, звичайно.",
+  "Czynsz to 1000 złotych, ale jeśli wynajmują państwo na 3 lata, to może być 900 zł, do tego opłaty stałe około 500 zł.": "Орендна плата — 1000 злотих, але якщо ви винаймаєте на 3 роки, то може бути 900 злотих; до цього постійні платежі — близько 500 злотих.",
+  "Mieszkanie cioci Adeli w": "Квартира тітки Аделі в",
+  "nie jest duże, ale jest bardzo ładne. Najpierw jest": "невелика, але дуже гарна. Спочатку йде",
+  "po lewej stronie jest niewielka": "ліворуч — невелика",
+  ", a w niej umywalka, prysznic, toaleta i": ", а в ній умивальник, душ, унітаз і",
+  "Obok łazienki, tez po lewej stronie jest": "Біля ванної кімнати, теж ліворуч, —",
+  ". W kuchni jest duża lodówka, szafki, kuchenka, zmywarka": ". На кухні є великий холодильник, шафки, плита, посудомийна машина",
+  ". Naprzeciwko kuchni jest pokój. Pod ścianą stoi kanapa, a naprzeciwko kanapy,": ". Навпроти кухні — кімната. Під стіною стоїть диван, а навпроти дивана,",
+  "pod oknem stoi": "під вікном, стоїть",
+  ". Po prawej stronie biurka jest": ". Праворуч від письмового стола —",
+  "z książkami,": "із книжками,",
+  "a po lewej stronie stoi wygodny": "а ліворуч стоїть зручне",
+  ". Na wprost przedpokoju jest drugi": ". Прямо навпроти передпокою — друга",
+  "Po lewej stronie drzwi jest duża": "Ліворуч від дверей — великий",
+  ", a przed nią na podłodze kolorowy dywan. Na dywanie stoi stolik.": ", а перед ним на підлозі — кольоровий килим. На килимі стоїть столик.",
+  "Po lewej stronie pod ścianą jest małe biurko. Po prawej stronie biurka jest": "Ліворуч під стіною — малий письмовий стіл. Праворуч від стола —",
+  ", obok okna jest telewizor.": ", біля вікна стоїть телевізор.",
+  "Po prawej stronie telewizora jest wejście do trzeciego": "Праворуч від телевізора — вхід до третьої",
+  ". Naprzeciwko drzwi jest": ". Навпроти дверей —",
+  "Po lewej stronie okna stoi duża": "Ліворуч від вікна стоїть велика",
+  "z ubraniami, a po prawej stronie okna jest biurko.": "з одягом, а праворуч від вікна — письмовий стіл.",
+  "Obok biurka stoi": "Біля стола стоїть",
+  ". Z pokoju można wyjść na": ". З кімнати можна вийти на",
+  "znam typy budynków mieszkalnych": "я знаю типи житлових будинків",
+  "znam rodzaje pomieszczeń": "я знаю види приміщень",
+  "znam nazwy mebli i wyposażenia mieszkania": "я знаю назви меблів і обладнання квартири",
+  "umiem opisać pokój i mieszkanie": "я вмію описати кімнату й квартиру",
+  "znam podstawowe słowa związane z wynajmowaniem mieszkania": "я знаю основні слова, пов’язані з орендою квартири",
+  "umiem czytać i redagować proste ogłoszenia dotyczące wynajmowania mieszkania": "я вмію читати й складати прості оголошення про оренду квартири",
+  "znam przyimki i zasady ich użycia": "я знаю прийменники та правила їх уживання",
+  "znam zasady tworzenia i używania miejscownika liczby pojedynczej i mnogiej.": "я знаю правила творення й уживання місцевого відмінка однини та множини.",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Znam poniższe miejsca i obiekty:": "Я знаю такі місця й об’єкти:",
+  "Pałac Sienkiewicza w Oblęgorku": "Палац Сенкевича в Обленгорку",
+  "Dworek Reja w Nagłowicach": "Садиба Рея в Нагловицях",
+  "Jaskinia Raj": "Печера Рай"
+ },
+ "vocab": [
+  {
+   "pl": "mieszkanie",
+   "uk": "квартира",
+   "note": "с.р.; [мєшка́нє]"
+  },
+  {
+   "pl": "dom",
+   "uk": "дім, будинок",
+   "note": "{{w domu}} — вдома"
+  },
+  {
+   "pl": "pokój",
+   "uk": "кімната",
+   "note": "ч.р.; мн. {{pokoje}}; також «мир»; [по́куй]"
+  },
+  {
+   "pl": "kuchnia",
+   "uk": "кухня",
+   "note": "[ку́хня]"
+  },
+  {
+   "pl": "łazienka",
+   "uk": "ванна кімната",
+   "note": "[ўажє́нка]"
+  },
+  {
+   "pl": "sypialnia",
+   "uk": "спальня",
+   "note": "[сипя́лня]"
+  },
+  {
+   "pl": "przedpokój",
+   "uk": "передпокій",
+   "note": "[пшетпо́куй]"
+  },
+  {
+   "pl": "balkon",
+   "uk": "балкон",
+   "note": "[ба́лкон]"
+  },
+  {
+   "pl": "toaleta",
+   "uk": "туалет",
+   "note": "ж.р.; [тоале́та]"
+  },
+  {
+   "pl": "ogród",
+   "uk": "сад (біля дому), город",
+   "note": "ч.р.; {{w ogrodzie}}; [о́ґрут]"
+  },
+  {
+   "pl": "stół",
+   "uk": "стіл",
+   "note": "{{na stole}}; [стуў]"
+  },
+  {
+   "pl": "krzesło",
+   "uk": "стілець",
+   "note": "с.р.; [кше́сўо]"
+  },
+  {
+   "pl": "łóżko",
+   "uk": "ліжко",
+   "note": "[ўу́шко]"
+  },
+  {
+   "pl": "szafa",
+   "uk": "шафа",
+   "note": "[ша́фа]"
+  },
+  {
+   "pl": "lodówka",
+   "uk": "холодильник",
+   "note": "ж.р.; [лоду́фка]"
+  },
+  {
+   "pl": "pralka",
+   "uk": "пральна машина",
+   "note": "ж.р.; [пра́лка]"
+  },
+  {
+   "pl": "okno",
+   "uk": "вікно",
+   "note": "мн. {{okna}}; [о́кно]"
+  },
+  {
+   "pl": "drzwi",
+   "uk": "двері",
+   "note": "лише множина; [д-жві]"
+  },
+  {
+   "pl": "ściana",
+   "uk": "стіна",
+   "note": "[шьчя́на]"
+  },
+  {
+   "pl": "podłoga",
+   "uk": "підлога",
+   "note": "[подўо́ґа]"
+  },
+  {
+   "pl": "meble",
+   "uk": "меблі",
+   "note": "одн. {{mebel}} (ч.р.); [ме́бле]"
+  },
+  {
+   "pl": "prysznic",
+   "uk": "душ",
+   "note": "ч.р.; {{brać prysznic}} — приймати душ; [при́шніц]"
+  },
+  {
+   "pl": "pod",
+   "uk": "під",
+   "note": "де? + орудний: {{pod stołem}}; [пот]"
+  },
+  {
+   "pl": "nad",
+   "uk": "над",
+   "note": "+ орудний: {{nad stołem}}; {{nad morzem}} — на морі; [нат]"
+  },
+  {
+   "pl": "obok",
+   "uk": "поруч, біля",
+   "note": "+ родовий: {{obok okna}}"
+  },
+  {
+   "pl": "między",
+   "uk": "між",
+   "note": "+ орудний: {{między oknem a szafą}}; [мє́ндзи]"
+  },
+  {
+   "pl": "przed",
+   "uk": "перед",
+   "note": "+ орудний: {{przed domem}}; [пшет]"
+  },
+  {
+   "pl": "naprzeciwko",
+   "uk": "навпроти",
+   "note": "+ родовий: {{naprzeciwko banku}}; [напшечі́фко]"
+  },
+  {
+   "pl": "wynająć",
+   "uk": "винайняти; здати в оренду",
+   "note": "{{wynajmę, wynajmiesz}}; недок. {{wynajmować}}; [вина́йоньчь]"
+  },
+  {
+   "pl": "czynsz",
+   "uk": "орендна плата; квартплата",
+   "note": "ч.р.; [чинш]"
+  },
+  {
+   "pl": "opłaty",
+   "uk": "комунальні платежі",
+   "note": "множина; одн. {{opłata}}; [опўа́ти]"
+  },
+  {
+   "pl": "ogłoszenie",
+   "uk": "оголошення",
+   "note": "с.р.; [оґўоше́нє]"
+  },
+  {
+   "pl": "kawalerka",
+   "uk": "однокімнатна квартира, студія",
+   "note": "[кавале́рка]"
+  },
+  {
+   "pl": "remont",
+   "uk": "ремонт",
+   "note": "{{mieszkanie po remoncie}}; [ре́монт]"
+  },
+  {
+   "pl": "umeblowany",
+   "uk": "умебльований",
+   "note": "{{mieszkanie umeblowane}}; [умеблова́ни]"
+  },
+  {
+   "pl": "miesięcznie",
+   "uk": "щомісяця, на місяць",
+   "note": "{{2000 zł miesięcznie}}; [мєшє́нчнє]"
+  },
+  {
+   "pl": "właściciel",
+   "uk": "власник",
+   "note": "жінка — {{właścicielka}}; [вўашьчі́чєл]"
+  },
+  {
+   "pl": "kaucja",
+   "uk": "застава (при оренді)",
+   "note": "повертають після виїзду; [ка́ўц’я]"
+  },
+  {
+   "pl": "stać",
+   "uk": "стояти",
+   "note": "{{stoję, stoisz}}; {{stoją}}; [стачь]"
+  },
+  {
+   "pl": "wisieć",
+   "uk": "висіти",
+   "note": "{{lampa wisi nad stołem}}; [ві́шєчь]"
+  },
+  {
+   "pl": "do wynajęcia",
+   "uk": "здається в оренду",
+   "note": "{{mieszkanie do wynajęcia}}; [до винає́ньчя]"
+  },
+  {
+   "pl": "Szukam mieszkania.",
+   "uk": "Шукаю квартиру.",
+   "note": "{{szukać}} + родовий; [шу́кам мєшка́ня]"
+  },
+  {
+   "pl": "Ile wynosi czynsz?",
+   "uk": "Яка орендна плата?",
+   "note": "[і́ле вино́ші чинш]"
+  },
+  {
+   "pl": "Kiedy mogę zobaczyć mieszkanie?",
+   "uk": "Коли можна подивитися квартиру?",
+   "note": "[кє́ди мо́ґе зоба́чичь мєшка́нє]"
+  },
+  {
+   "pl": "Halo, słucham?",
+   "uk": "Алло, слухаю?",
+   "note": "[ха́ло сўу́хам]"
+  },
+  {
+   "pl": "Dzwonię w sprawie ogłoszenia.",
+   "uk": "Телефоную щодо оголошення.",
+   "note": "[дзво́нє ф спра́вє оґўоше́ня]"
+  },
+  {
+   "pl": "na rogu",
+   "uk": "на розі (вулиць)",
+   "note": "{{róg}} — ріг, кут; [на ро́ґу]"
+  },
+  {
+   "pl": "umowa najmu",
+   "uk": "договір оренди",
+   "note": "[умо́ва на́йму]"
+  },
+  {
+   "pl": "klatka schodowa",
+   "uk": "під’їзд, сходова клітка",
+   "note": "[кла́тка сходо́ва]"
+  },
+  {
+   "pl": "Czy oferta jest aktualna?",
+   "uk": "Чи пропозиція ще актуальна?",
+   "note": "[чи офе́рта єст актуа́лна]"
+  }
+ ]
+}

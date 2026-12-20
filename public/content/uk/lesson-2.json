@@ -1,0 +1,764 @@
+{
+ "title": "Оглядаємо Мазури!",
+ "intro": "У цьому уроці ти навчишся розповідати, що робиш і що плануєш, як часто це робиш і чим цікавишся, — це основа будь-якої розмови зі знайомими, сусідами чи колегами. З граматики — теперішній час дієслів (три схеми відмінювання) та орудний відмінок: цікавитися чимось, бути кимось, їхати чимось, розмовляти з кимось.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Що ти робиш? Що плануєш робити?",
+   "sum": [
+    "Я можу спитати {{Co robisz?}}, {{Co planujesz robić?}} і відповісти: {{Słucham muzyki}}, {{Planuję zwiedzać}}.",
+    "Я можу сказати, як часто щось роблю: {{zawsze}}, {{zwykle}}, {{często}}, {{czasami}}, {{rzadko}}, {{nigdy nie}}.",
+    "Я знаю три схеми теперішнього часу: {{rozmawiam}}, {{rozmawiasz}}; {{robię}}, {{robisz}}; {{piszę}}, {{piszesz}} — і дієслова на {{-ować}}: {{planuję}}, {{planujesz}}.",
+    "Я знаю, що після {{lubię}}, {{planuję}}, {{mogę}}, {{chcę}} стоїть інфінітив: {{Lubię jeździć na rowerze}}; «говорити польською» — {{mówić po polsku}}."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Я цікавлюся спортом, історією та польською граматикою.",
+   "sum": [
+    "Я можу розповісти про захоплення: {{Interesuję się sportem}}, {{Lubię pływać}}, {{Lubię muzykę}} — і спитати: {{Czym się interesujesz?}}",
+    "Я знаю орудний відмінок іменників: ч.р. і с.р. — {{-em}} ({{teatrem}}, {{kinem}}), ж.р. — {{-ą}} ({{historią}}), множина — {{-ami}} ({{grami}}).",
+    "Я знаю, що прикметник-категорія стоїть після іменника ({{muzyka klasyczna}}, {{język polski}}), а оцінка — перед ним ({{dobra muzyka}}).",
+    "Я знаю хибних друзів: {{sztuka}} — мистецтво, {{pasja}} — захоплення, {{zwiedzać}} — оглядати (місто, музей)."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — У Юлії побачення з вродливим хлопцем!",
+   "sum": [
+    "Я можу сказати, хто я: {{Jestem Ukraińcem}} / {{Jestem Ukrainką}}, {{Jestem instruktorem}}.",
+    "Я можу сказати, чим їду і з ким: {{Jadę autobusem}}, {{rowerem}}; {{z mamą}}, {{z bratem}}, {{z kolegami}}.",
+    "Я знаю, що після {{być}} і {{z}} стоїть орудний, а після {{to}} — називний: {{To jest instruktor}}.",
+    "Я знаю орудний прикметників: {{-ym}} / {{-im}} ({{miłym}}, {{wysokim}}), ж.р. {{-ą}}, множина {{-ymi}} / {{-imi}}; після {{k}}, {{g}} іменник має {{-iem}}: {{chłopakiem}}."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про себе трьома реченнями: що роблю, як часто і чим цікавлюся.",
+    "Я знаю три схеми теперішнього часу, орудний відмінок і місце прикметника біля іменника."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Що вони роблять?",
+   "help": "Польський інфінітив закінчується на {{-ć}} (укр. «-ти»): {{planować}} — планувати, {{zwiedzać}} — оглядати (місто, музей), {{rozmawiać}} — розмовляти, {{jeść}} — їсти, {{pić}} — пити, {{pisać}} — писати, {{tańczyć}} — танцювати, {{robić zdjęcia}} — робити знімки ({{zdjęcie}} — фото).\nДе керування не таке, як в українській:\n• {{słuchać}} + родовий: {{słuchać muzyki}} (а не «muzykę»);\n• {{uczyć się}} + родовий: {{uczę się polskiego}};\n• {{jeździć samochodem}} — орудний без прийменника; {{grać na gitarze}} — як в українській.\n{{chodzić}}, {{jeździć}} — «ходити», «їздити» (регулярно), як і в українській, на відміну від {{iść}}, {{jechać}} — «йти», «їхати».\nВимова: {{jeździć}} [єжьджічь], {{zdjęcia}} [здйеньчя], {{zwiedzać}} [звєдзачь], {{tańczyć}} [таньчичь], {{jeść}} [єшьчь], {{chodzić}} [ходжічь]."
+  },
+  "1/c-1-2": {
+   "title": "2. Натисни на слово, яке чуєш.",
+   "help": "Усі слова — інфінітиви, тому кожне закінчується м’яким {{-ć}} [чь]; розрізняй їх за початком і серединою слова. Наголос — на передостанньому складі: {{planować}} [пляно́вачь], {{rozmawiać}} [розма́вячь], {{fotografować}} [фотоґрафо́вачь], {{zwiedzać}} [звє́дзачь].\nНе сплутай {{słuchać}} [сўухачь] (слухати) і {{pisać}} [пісачь] (писати), {{jeść}} [єшьчь] (їсти) і {{grać}} [ґрачь] (грати)."
+  },
+  "1/c-1-3": {
+   "title": "3. Познач, що вони кажуть.",
+   "help": "Форму дієслова вибирай за підметом. Зразок — {{mówić}}: {{ja mówię}}, {{ty mówisz}}, {{on / ona mówi}}, {{my mówimy}}, {{wy mówicie}}, {{oni mówią}}; так само змінюються {{robić}} та {{uczyć się}}. Інфінітив ({{robić}}, {{uczyć się}}) одразу після підмета не ставлять — він іде лише після іншого дієслова: {{uczę się mówić}}, {{planuję pisać}}, {{mogę pisać}}.\n{{mówić po polsku}}, {{po angielsku}} — «говорити польською, англійською»: {{po}} + форма на {{-u}}.\nПодвійне заперечення, як в українській: {{Nic nie mówię}} — «Я нічого не кажу».\nКличний відмінок: {{Tato!}}, {{Emilko!}} — як укр. «Тату!», «Емілько!».\nСлова: {{jutro}} — завтра, {{oczywiście}} [очивішьчє] — звичайно, {{razem}} — разом, {{tylko}} — тільки. Хибний друг: {{ważne}} — «важливо», а не «важко»."
+  },
+  "1/c-1-4": {
+   "title": "4. Доповни таблицю.",
+   "help": "У таблиці три схеми теперішнього часу:\n• **-am, -asz**: {{rozmawiam}}, {{rozmawiasz}}, {{rozmawia}}, {{rozmawiamy}}, {{rozmawiacie}}, {{rozmawiają}};\n• **-ę, -isz / -ysz**: {{robię}}, {{robisz}}, {{robi}}, {{robimy}}, {{robicie}}, {{robią}}; після {{cz}}, {{sz}}, {{ż}}, {{rz}} пишуть {{y}}: {{uczę się}}, {{uczysz się}}, {{uczy się}}, {{uczą się}};\n• **-ę, -esz**: {{piszę}}, {{piszesz}}, {{pisze}}, {{piszemy}}, {{piszecie}}, {{piszą}} — {{s}} змінюється на {{sz}} в усіх формах, як в укр. «писати — пишу».\nПорівняй з українською: у 3-й особі немає «-ть» ({{robi}} — робить, {{robią}} — роблять), «ми» — {{-my}}, «ви» — {{-cie}}. Форми «я» і «вони» відрізняються лише кінцевою голосною: {{robię}} [робє] — {{robią}} [робьоў].\n{{się}} не змінюється і пишеться окремо: {{uczę się}}, {{uczymy się}}."
+  },
+  "1/c-1-5": {
+   "title": "5. Яка форма правильна?",
+   "help": "Після {{lubić}} стоїть інфінітив: {{Lubię czytać}}, {{Lubimy tańczyć}}. Саме дієслово відмінюється як {{mówić}}: {{-ę}}, {{-isz}}, {{-i}}, {{-imy}}, {{-icie}}, {{-ą}}. Множинний підмет ({{dzieci}}, {{Antek i Julia}}, {{oni}}) вимагає форми на {{-ą}}: {{mówią}}, {{chodzą}}.\n{{pić kawę}} — знахідний відмінок жіночого роду на {{-ę}} ({{kawa}} → {{kawę}}, як «кава → каву»); {{chodzić do szkoły}} — {{do}} + родовий.\nСлова: {{rower}} — велосипед (пор. зах.-укр. «ровер»), {{samochód}} [самохут] — автомобіль, {{pociąg}} [почьонк] — потяг, {{taksówka}} [таксуфка] — таксі, {{dlaczego}} — чому, {{woleć}} — воліти, надавати перевагу. {{pisać maila}} — «писати електронного листа»."
+  },
+  "1/c-1-6": {
+   "title": "6. Яка форма правильна?",
+   "help": "Дієслова на {{-ować}} — зразок {{pracować}}: {{pracuję}}, {{pracujesz}}, {{pracuje}}, {{pracujemy}}, {{pracujecie}}, {{pracują}} — суфікс {{-owa-}} змінюється на {{-uj-}}, як в укр. «працювати — працюю». У першому діалозі тато говорить про всю родину («ми»); {{planujcie}} — це наказовий спосіб («плануйте»), він тут не підходить.\nНеправильні дієслова з цього тексту: {{jechać}} — {{jadę}}, {{jedziesz}}, {{jedzie}}, {{jedziemy}}, {{jedziecie}}, {{jadą}}; {{chcieć}} — {{chcę}} [хце], {{chcesz}} [хцеш].\nТеперішній час часто означає найближче майбутнє: {{Jutro pracuję}} («Завтра я працюю»), {{Jedziemy razem?}}"
+  },
+  "1/c-1-7": {
+   "title": "7. Доповни таблицю.",
+   "help": "Усі дієслова на {{-ować}} відмінюються однаково: {{-uję}}, {{-ujesz}}, {{-uje}}, {{-ujemy}}, {{-ujecie}}, {{-ują}}. Це та сама логіка, що в українській («-увати» → «-ую, -уєш»), тому форми на зразок «planowam» неможливі.\nЗа цією схемою: {{pracować}} → {{pracuję}}, {{kupować}} → {{kupuję}}, {{studiować}} → {{studiuję}}, {{dziękować}} → {{dziękuję}}, {{interesować się}} → {{interesuję się}}.\nВимова: {{pracuję}} [працує] (я) і {{pracują}} [працуйоў] (вони) відрізняються лише кінцем слова — вимовляй його чітко. {{Uwaga!}} — «Увага!»"
+  },
+  "1/c-1-8": {
+   "title": "8. Яка форма правильна?",
+   "help": "Після {{lubię}} — інфінітив: {{Lubię gotować}}. Після підмета — особова форма: {{Mama gotuje}}. Форми на {{-uje}} (він, вона) і {{-uję}} (я) відрізняються лише останньою літерою. {{Aniu}} — кличний відмінок від {{Ania}}: звертаються до однієї людини, тож потрібна форма «ти» на {{-ujesz}}.\nХибні друзі: {{szpital}} — звичайна лікарня (не лише військовий «шпиталь»); {{tankować}} — заправляти авто пальним. {{benzyna}} — жіночого роду, у знахідному {{benzynę}}.\nСлова: {{tutaj}} — тут, {{dużo}} — багато, {{chleb}} [хлеп] — хліб, {{interesować się}} — цікавитися"
+  },
+  "1/c-1-9": {
+   "title": "9. Куди пасує ця форма? Посортуй.",
+   "help": "Сортуй за закінченням: {{-ę}} → {{ja}} ({{piszę}}, {{lubię}}); {{-sz}} → {{ty}}; {{-my}} → {{my}}; {{-cie}} → {{wy}}; {{-ą}} → {{oni}} / {{one}}; форма без особового закінчення ({{mówi}}, {{tańczy}}, {{pisze}}, {{studiuje}}) → {{on}} / {{ona}} / {{ono}}. Найлегше сплутати {{pisze}} (він) і {{piszę}} (я).\nЧастотність: {{zawsze}} — завжди, {{zwykle}} — зазвичай, {{często}} — часто, {{czasami}} — іноді, {{rzadko}} — рідко, {{raczej nigdy}} — майже ніколи, {{nigdy}} — ніколи. З {{nigdy}} обов’язкове {{nie}}: {{Nigdy nie mówię po polsku}}.\nХибний друг: {{tłumaczyć}} — перекладати (а також пояснювати). {{jeździć}} у 1-й особі — {{jeżdżę}} [єжджє], далі {{jeździsz}}, {{jeździ}}.\nВимова: {{często}} [ченсто], {{rzadko}} [жатко], {{zwykle}} [звиклє], {{głośno}} [ґўошьно]."
+  },
+  "1/c-1-10": {
+   "title": "10. Впиши дієслова. Зважай на граматичні форми.",
+   "help": "Яке дієслово потрібне, видно з контексту: {{robić zdjęcia}}, {{słuchać muzyki}}, {{tańczyć}}, {{rozmawiać}}, {{jeździć}}. Постав його в потрібну особу: до однієї людини — {{-sz}} ({{tańczysz}}, {{jeździsz}}), до двох (Emilka i Antek) — {{-cie}}. Пиши з польськими літерами ({{ń}}, {{ź}}, {{ę}}).\nПісля заперечення прямий додаток стоїть у родовому відмінку: {{Lubię muzykę}}, але {{Nie lubię muzyki}}.\n{{Jak często?}} — «Як часто?»; {{codziennie}} [цоджєннє] — щодня."
+  },
+  "2/c-2-1": {
+   "title": "1. Які тут дієслова? З’єднай склади.",
+   "help": "Склади з’єднуються у вісім інфінітивів; кожен закінчується на {{-ć}}. Більшість ти вже бачив на станції 1, нові — {{biegać}} (бігати), {{czytać}} (читати) і {{dyskutować}} (дискутувати).\nСлова зі вступного діалогу: {{bocian}} [бочян] — лелека, {{żaglówka}} [жаґлуфка] — вітрильник, {{pływać}} [пўивачь] — плавати, {{opalać się}} — засмагати, {{pomysł}} [помисў] — ідея, {{gotować}} — готувати їжу, {{uprawiać sport}} — займатися спортом, {{piłka nożna}} — футбол, {{języki obce}} — іноземні мови, {{po włosku}} — італійською, {{wieczorem}} — увечері.\nХибний друг: {{sztuka}} — мистецтво (а не «штука»)."
+  },
+  "2/c-2-2": {
+   "title": "2. Що ти любиш робити?",
+   "help": "Дві конструкції про вподобання:\n• {{lubić}} + інфінітив ({{Lubię czytać}}) або + знахідний відмінок ({{Lubię muzykę}}, {{matematykę}} — жіночий рід {{-a}} → {{-ę}});\n• {{interesować się}} + орудний відмінок, як укр. «цікавитися чимось»: {{literaturą}}, {{fotografią}}, {{grami komputerowymi}}.\nДе в українській «-ою», у польській {{-ą}}; множина {{-ami}} збігається з українською «-ами».\n{{podróżować}} [подружовачь] — подорожувати: {{podróżuję}}; {{chodzić na koncerty}} — ходити на концерти; {{bo}} — бо. Добирай речення до малюнків за ключовим словом."
+  },
+  "2/c-2-2a": {
+   "title": "ГРАМАТИКА: CZYM SIĘ INTERESUJESZ? (Чим ти цікавишся?)",
+   "help": "**Орудний відмінок** (narzędnik, питання {{Kim?}} {{Czym?}}):\n• чоловічий і середній рід — {{-em}}: {{sport}} → {{sportem}}, {{teatr}} → {{teatrem}}, {{kino}} → {{kinem}};\n• жіночий рід — {{-ą}}: {{muzyka}} → {{muzyką}}, {{historia}} → {{historią}};\n• множина всіх родів — {{-ami}}: {{filmy}} → {{filmami}}.\nПорівняй: «спортом» — {{sportem}}, «музикою» — {{muzyką}}, «фільмами» — {{filmami}}. На відміну від української, {{kino}} відмінюється: {{Interesuję się kinem}}.\nПрикметник жіночого роду теж має {{-ą}}: {{polską gramatyką}}.\nВимова: кінцеве {{-ą}} — носове [оў] (не «у», не «он» і не «ом»): {{muzyką}} [музикоў]."
+  },
+  "2/c-2-3": {
+   "title": "3. Впиши правильну форму, а потім послухай і перевір.",
+   "help": "Слово в дужках стоїть у називному відмінку — впиши його в орудному: приголосний або {{-o}} → {{-em}} ({{piwo}} → {{piwem}}, {{teatr}} → {{teatrem}}); {{-a}} → {{-ą}} ({{muzyka}} → {{muzyką}}, {{historia}} → {{historią}}). Не забудь літеру {{ą}}. Прикметник узгоджується: {{muzyką klasyczną}}.\n{{Tenis to moja pasja}} — зі зв’язкою {{to}} іменник лишається в називному відмінку.\nСлова: {{pasja}} — захоплення (хибний друг: не «пасія»); {{oglądać filmy}} — дивитися фільми; {{zwierzęta}} — тварини; {{szczególnie}} [шчеґульнє] — особливо; {{grać w tenisa}} — грати в теніс."
+  },
+  "2/c-2-4": {
+   "title": "4. Яке це хобі?",
+   "help": "Назву захоплення впиши в називному відмінку (словникова форма), з малої літери: наприклад {{taniec}}, {{fotografia}}.\nПравопис міжнародних слів: {{ch}} = [х] ({{chór}} [хур] — хор), {{-ia}} після приголосного = [ья] ({{biologia}} [бьольоґья]), {{g}} = [ґ].\nУ словах на {{-yka}} / {{-ika}} наголос падає на третій склад від кінця: {{fizyka}} [фі́зика], {{gramatyka}} [ґрама́тика], {{polityka}} [полі́тика].\n{{hobby}} [хоббі] — середнього роду й не відмінюється: {{to hobby}}, {{nasze hobby}}. {{zamek}} — замок, множина {{zamki}}."
+  },
+  "2/c-2-5": {
+   "title": "5. З’єднай речення.",
+   "help": "Перша частина — запитання й відповідь. Питальне слово визначає форму відповіді: {{Czym?}} → одне слово в орудному ({{Historią.}}); {{Co robi?}} → дієслово в 3-й особі; {{Co lubisz robić?}} → {{Lubię}} + інфінітив. Коротка відповідь одним словом у потрібному відмінку — цілком природна.\nДруга частина ({{Podobne}} — «схожі»): з’єднай речення, близькі за змістом, — хто читає книжки, той цікавиться літературою."
+  },
+  "2/c-2-6": {
+   "title": "6. З’єднай у пари.",
+   "help": "В українській прикметник майже завжди стоїть перед іменником, у польській — залежить від значення:\n• **категорія, різновид, термін** — після іменника: {{muzyka klasyczna}}, {{piłka nożna}}, {{język polski}}, {{gry komputerowe}};\n• **якість, оцінка** — перед іменником: {{dobra muzyka}}, {{nowy samochód}}, {{ambitne kino}}.\nДобираючи пари, дивись на закінчення: {{sport}} (ч.р.) → {{-y}}; іменники на {{-a}} → прикметник на {{-a}} ({{rockowa}}, {{francuska}}); {{kino}}, {{muzeum}} (с.р.) → {{-e}}; множина {{książki}}, {{gry}}, {{filmy}} → теж {{-e}}.\n{{książki kryminalne}} — детективи ({{kryminał}} — детектив)."
+  },
+  "2/c-2-7": {
+   "title": "7. Яка форма правильна?",
+   "help": "Перевірка словом «дуже»: якщо можна сказати {{bardzo}} ({{bardzo nowy}}, {{bardzo duże}}, {{bardzo interesująca}}) — це якість, і прикметник стоїть перед іменником. Якщо ні («дуже археологічний» не скажеш) — це категорія, прикметник іде після іменника: {{muzeum archeologiczne}}, {{literatura kryminalna}}. У власних і адміністративних назвах — так само після: {{Kanał Elbląski}}, {{województwo warmińsko-mazurskie}}.\nХибний друг: {{duży}} — великий. Слова: {{jezioro}} [єжьоро] — озеро, {{województwo}} [воєвутстфо] — воєводство (як область), {{samochód}} [самохут] — автомобіль."
+  },
+  "3/c-3-1": {
+   "title": "1. Послухай діалог і познач, які речення правдиві, а які хибні.",
+   "help": "{{Prawda}} — правда, {{Fałsz}} [фаўш] — неправда. Спершу прочитай твердження, потім слухай; текст діалогу є в наступному завданні — не підглядай.\n{{On jest instruktorem}}: після {{być}} професію чи національність ставлять в орудному відмінку — в українській тут зазвичай називний («Він інструктор»).\nСлова: {{randka}} — побачення, {{żeglarstwo}} [жеґлярстфо] — вітрильний спорт, {{śpiewać}} [шьпєвачь] — співати, {{spacer}} [спацер] — прогулянка, {{proponować}} — пропонувати. {{Antek}} → {{z Antkiem}}: {{e}} з основи випадає."
+  },
+  "3/c-3-2": {
+   "title": "2. Прочитай діалог і знайди 7 форм орудного відмінка.",
+   "help": "Орудний відмінок ({{Kim?}} {{Czym?}}) потрібен у чотирьох ситуаціях:\n• після {{być}}, коли кажеш, хто ти: {{On jest Polakiem}}, {{Ona jest moją mamą}} — в українській тут зазвичай називний, у польській після {{jestem}}, {{jest}} — тільки орудний;\n• з {{interesować się}}: {{Interesuję się kinem}};\n• транспорт без прийменника: {{Jedziemy autobusem}};\n• {{z}} у значенні «разом із»: {{z bratem}}, {{kawa z mlekiem}}.\n**Закінчення.** Іменники: ч.р. і с.р. {{-em}} (після {{k}}, {{g}} — {{-iem}}), ж.р. {{-ą}}, множина {{-ami}}. Прикметники: ч.р. і с.р. {{-ym}} / {{-im}}, ж.р. {{-ą}}, множина {{-ymi}} / {{-imi}}.\n**Пастки під час пошуку:** {{z Włoch}} — «з Італії» ({{z}} «звідки» + родовий), це не орудний; після {{to}} стоїть називний: {{Nowy Jork to duże miasto}}.\nСлова з діалогу: {{wakacje}} — канікули, відпустка; {{żeglować}} — ходити під вітрилами; {{piosenka}} — пісня; {{zapraszam cię}} — запрошую тебе."
+  },
+  "3/c-3-3": {
+   "title": "3. Впиши правильну форму, а потім послухай і перевір свої відповіді.",
+   "help": "Слова в дужках стоять у називному відмінку — постав в орудний і прикметник, і іменник; у кожен пропуск — одне слово:\n• прикметник ч.р.: {{-y}} → {{-ym}}; іменник чоловічого роду на {{-a}} отримує {{-ą}}: {{dobry tata}} → {{z dobrym tatą}};\n• після {{k}}, {{g}} — {{-iem}}: {{wysoki Polak}} → {{wysokim Polakiem}};\n• транспорт — без прийменника: {{rower}} → {{rowerem}}; {{ó}} в останньому складі змінюється на {{o}}: {{wieczór}} → {{wieczorem}}.\n{{kolega}} — приятель, товариш (не лише колега по роботі); {{chłopak Julki}} — «хлопець Юльки», тобто її бойфренд.\n{{Ty masz 16 lat}} — вік називають дієсловом {{mieć}}: дослівно «ти маєш 16 років». {{z nami}} — з нами; {{No właśnie}} — якраз, власне; {{nie powinnaś}} — «тобі не слід» (до дівчини)."
+  },
+  "3/c-3-4": {
+   "title": "4. Яка форма правильна?",
+   "help": "Питальне слово називає відмінок: {{Z kim?}}, {{Kim?}}, {{Czym?}} — завжди орудний; друга форма в кожній парі — називний, вона тут зайва.\nЗакінчення: {{-a}} → {{-ą}} ({{Anną}}, {{tatą}}); приголосний → {{-em}} ({{rowerem}}, {{tramwajem}}); після {{k}}, {{g}} — {{-iem}} ({{chłopakiem}}, {{pociągiem}}); множина — {{-ami}} ({{koleżankami}}).\nУ назвах мов прикметник стоїть після іменника й теж в орудному ({{-im}} після {{k}}): {{język angielski}} → {{językiem angielskim}}. {{język}} [єнзик] — мова (і язик).\n{{jadą}} — їдуть (від {{jechać}}), {{idą}} — йдуть (від {{iść}}); {{koleżanka}} — приятелька, подруга."
+  },
+  "3/c-3-5": {
+   "title": "5. Що пасує? Доповни текст.",
+   "help": "Дивись на слово перед пропуском: після {{lubi}} / {{lubią}} потрібен інфінітив ({{chodzić}}, {{jeździć}}, {{rozmawiać}}); після {{interesuje się … i}} — іменник в орудному ({{muzyką}}, {{matematyką}}, {{fotografią}}, {{piłką nożną}}).\n{{chodzić na koncerty}} («куди?» — {{na}} + знахідний), але {{jeździć na rowerze}} («на чому?» — {{na}} + місцевий), як в українській.\nСлова: {{ponieważ}} [понєваш] — бо, оскільки; {{też}} — теж; {{szczególnie}} — особливо; {{mecz}} — матч."
+  },
+  "3/c-3-6": {
+   "title": "6. Склади зі слів логічні речення.",
+   "help": "Порядок: підмет + дієслово + додаток; дві частини з’єднує {{a}} (зіставлення), {{ale}} (але) чи {{ponieważ}} (бо). Підказки: велика літера — початок речення, кома — кінець першої частини, крапка — кінець речення.\nЗразок: {{Kate interesuje się kinem, a Julia interesuje się fotografią}}. Із запереченням: {{nie interesują się kinem}} — {{nie}} стоїть перед дієсловом, {{się}} — після.\nУ групах слів порядок сталий: прийменник + прикметник + іменник ({{z przystojnym chłopakiem}}); {{instruktorem żeglarstwa}} — «інструктором вітрильного спорту»."
+  },
+  "4/umiem": {
+   "title": "ЦЕ Я ВМІЮ!",
+   "help": "Перевір себе вголос — дай відповідь на кожне запитання про себе: {{Co robisz?}} — {{Uczę się polskiego}}; {{Co planujesz robić?}} — {{Planuję}} + інфінітив; {{Czym się interesujesz?}} — {{Interesuję się}} + орудний; {{Jak często…?}} — {{często}}, {{rzadko}}, {{nigdy nie…}}; {{Z kim rozmawiasz?}} — {{Z kolegą}}, {{z mamą}}.\nКраєзнавство: {{Warmia}} і {{Mazury}} — озерний край на північному сході Польщі з головним містом {{Olsztyn}}; {{Śniardwy}} [шьнярдви] — найбільше польське озеро; {{Bitwa pod Grunwaldem}} — Грюнвальдська битва 1410 року ({{pod}} + орудний, як укр. «під Грюнвальдом»).\nВимова: {{Mrągowo}} [мронґово], {{Mikołajki}} [мікоўайкі], {{ławeczka}} [ўавечка]."
+  }
+ },
+ "tr": {
+  "Uczę się polskiego.": "Я вчу польську.",
+  "Planuję kupić mapę.": "Я планую купити мапу.",
+  "Rozmawiam z Julią.": "Я розмовляю з Юлією.",
+  "Rozmawiam z Antkiem.": "Я розмовляю з Антеком.",
+  "Słucham muzyki.": "Я слухаю музику.",
+  "chodzić (do kina)": "ходити (в кіно)",
+  "jeździć (samochodem)": "їздити (машиною)",
+  "grać (na gitarze)": "грати (на гітарі)",
+  "robić zdjęcia/": "робити знімки /",
+  "uczyć się": "вчитися",
+  "słuchać muzyki": "слухати музику",
+  "robić zdjęcia": "робити знімки",
+  "Dialog a)": "Діалог а)",
+  "- Kate, co": "— Кейт, що",
+  "- Słucham muzyki.": "— Слухаю музику.",
+  "Słownik słów najnowszych": "Словник найновіших слів",
+  "muzyka = muza, nuta": "музика = muza, nuta (молодіжний сленг)",
+  "rozmawiać = gadać": "розмовляти = gadać (розм. «балакати»)",
+  "Dialog b)": "Діалог б)",
+  "- Tato, co": "— Тату, що",
+  "- Mama słucha muzyki. A ty, Emilko? Co robisz?": "— Мама слухає музику. А ти, Емілько? Що робиш?",
+  "- Ja? Ja": "— Я? Я",
+  "uczę się": "вчитися",
+  "uczy się": "вчитися",
+  "mówić po polsku.": "говорити польською.",
+  "Uczyć się": "Вчитися",
+  "Uczysz się": "Вчитися",
+  "Uczy się": "Вчитися",
+  "mówić po polsku! To bardzo ważne!": "говорити польською! Це дуже важливо!",
+  "Dialog c)": "Діалог в)",
+  "- Julia i Antek, a co wy": "— Юліє й Антеку, а що ви",
+  "z bratem.": "з братом.",
+  "- Tak, my": "— Так, ми",
+  "po angielsku.": "англійською.",
+  "Dialog d)": "Діалог г)",
+  "- Ludwik, co robi Emilia?": "— Людвіку, що робить Емілія?",
+  "- A co": "— А що",
+  "Antek i Julia?": "Антек і Юлія?",
+  "- Po polsku?": "— Польською?",
+  "- Nie, po angielsku.": "— Ні, англійською.",
+  "- Ludwik, a ty? Co ty robisz?": "— Людвіку, а ти? Що ти робиш?",
+  "- Ja nic nie": "— Я нічого не",
+  "Sprawdź w słowniku Emilki": "Перевір у словничку Емільки",
+  "dzieci, jutro, oczywiście, teraz, mogę, rozumiesz, ale, razem, nic...": "діти, завтра, звичайно, зараз, можу, розумієш, але, разом, нічого…",
+  "Dialog e)": "Діалог ґ)",
+  "Mama: Dzieci, co planujecie robić jutro?": "Мама: Діти, що ви плануєте робити завтра?",
+  "Emilia: Ja planuję robić zdjęcia, czyli fotografować.": "Емілія: Я планую робити знімки, тобто фотографувати.",
+  "Julia: Ja planuję pisać mój blog. Oczywiście, po angielsku.": "Юлія: Я планую писати свій блог. Звичайно, англійською.",
+  "Tata: A teraz, kto": "Тато: А тепер — хто",
+  "co planujemy jutro?": "що ми плануємо на завтра?",
+  "Mama: Ja mogę pisać po polsku.": "Мама: Я можу писати польською.",
+  "Tata: Tak, tylko ty rozumiesz, mówisz": "Тато: Так, тільки ти розумієш, говориш",
+  "dobrze po polsku. Ale planujemy razem, ok?": "добре польською. Але плануємо разом, гаразд?",
+  "Mama: Tak, ja": "Мама: Так, я",
+  "ale planujemy razem.": "але плануємо разом.",
+  "on, ona, ono": "він, вона, воно",
+  "uczymy się": "вчимося",
+  "uczycie się": "вчитеся",
+  "oni, one": "вони (oni / one)",
+  "uczą się": "вчаться",
+  "uczysz się": "вчишся",
+  "pić kawę.": "пити каву.",
+  "słuchać muzyki.": "слухати музику.",
+  "2. Tato, dlaczego nic nie": "2. Тату, чому ти нічого не",
+  "3. Antek i Julia": "3. Антек і Юлія",
+  "teraz maila.": "зараз електронного листа.",
+  "5. Czy wy": "5. Чи ви",
+  "po polsku?": "польською?",
+  "na rowerze?": "на велосипеді?",
+  "do szkoły.": "до школи.",
+  "lubić, taksówka, rower, nic, szkoła, czy, pociąg, woleć, samochód...": "любити, таксі, велосипед, нічого, школа, чи, потяг, воліти (надавати перевагу), автомобіль…",
+  "szkoła = buda": "школа = buda (шкільний сленг; дослівно «буда»)",
+  "chodzić do budy": "ходити до школи (сленг)",
+  "- Mama słucha muzyki, Emilia uczy się, Antek i Julia rozmawiają. W tej sytuacji ja jadę kupić mapę regionu. Jutro": "— Мама слухає музику, Емілія вчиться, Антек і Юлія розмовляють. У такій ситуації я їду купити мапу регіону. Завтра",
+  "zwiedzać. Emilia! Jadę kupić mapę regionu. Chcesz jechać? Jedziemy razem? Ty i ja?": "оглядати цікаві місця. Еміліє! Я їду купити мапу регіону. Хочеш поїхати? Їдемо разом? Ти і я?",
+  "- Tak, tato! Ty i ja! Razem!": "— Так, тату! Ти і я! Разом!",
+  "- Tata i Emilia": "— Тато й Емілія",
+  "kupić mapę regionu. A co wy": "купити мапу регіону. А що ви",
+  "robić? Antek, co": "робити? Антеку, що",
+  "kupić, zwiedzać, chcieć (ja chcę)": "купити, оглядати (місто, пам’ятки), хотіти (я хочу)",
+  "Wszystkie czasowniki zakończone na –ować (np. fotografować, malować, spacerować, pracować) odmieniają się według tego schematu.": "Усі дієслова на -ować (напр., fotografować — фотографувати, malować — малювати, spacerować — прогулюватися, pracować — працювати) відмінюються за цією схемою.",
+  "w szpitalu.": "у лікарні.",
+  "jutro zwiedzać Olsztyn.": "завтра оглядати Ольштин.",
+  "3. Lubię tutaj": "3. Я люблю тут",
+  "4. Aniu, gdzie": "4. Аню, де",
+  "pracować, tutaj, gdzie, chleb, bardzo, dużo, interesować się, tankować, benzyna": "працювати, тут, де, хліб, дуже, багато, цікавитися, заправляти авто, бензин",
+  "5. On bardzo dużo": "5. Він дуже багато",
+  "6. Czym się": "6. Чим ти",
+  "FORMY CZASOWNIKA": "ФОРМИ ДІЄСЛОВА",
+  "Czasownik ma formę bezokolicznika i formy osobowe. Formy osobowe mogą być w liczbie pojedynczej (ja, ty, on, ona, ono) i mnogiej (my, wy, oni, one). W języku polskim są trzy schematy odmiany (koniugacje).": "Дієслово має форму інфінітива та особові форми. Особові форми бувають в однині (я, ти, він, вона, воно) і в множині (ми, ви, вони). У польській мові є три схеми відмінювання (дієвідміни).",
+  "Liczba pojedyncza/singular": "Однина",
+  "ON/ONA/ONO": "ВІН / ВОНА / ВОНО",
+  "Liczba mnoga/plural": "Множина",
+  "ONI/ONE": "ВОНИ (oni / one)",
+  "ZAWSZE TŁUMACZĘ POLSKIE SŁOWA!": "Я ЗАВЖДИ ПЕРЕКЛАДАЮ ПОЛЬСЬКІ СЛОВА!",
+  "Często słucham muzyki, ale nigdy głośno.": "Я часто слухаю музику, але ніколи голосно.",
+  "Zawsze jeżdżę samochodem i rzadko kupuję mapę.": "Я завжди їжджу машиною і рідко купую мапу.",
+  "Zwykle dużo rozmawiam z Julią.": "Зазвичай я багато розмовляю з Юлією.",
+  "Raczej nigdy nie mówię po polsku, ale czasami czytam słownik.": "Я майже ніколи не говорю польською, але іноді читаю словник.",
+  "Zawsze tłumaczę polskie słowa i często robię zdjęcia.": "Я завжди перекладаю польські слова і часто роблю знімки.",
+  "głośno, słownik, tłumaczyć": "голосно, словник, перекладати",
+  "Jeśli chcesz powiedzieć, jak często coś robisz, potrzebujesz tych informacji:": "Якщо хочеш сказати, як часто ти щось робиш, тобі знадобляться ці слова:",
+  "RACZEJ NIGDY": "МАЙЖЕ НІКОЛИ",
+  "(nigdy nie + czasownik)": "(nigdy nie + дієслово)",
+  "- Julia jak często": "— Юліє, як часто ти",
+  "- Julia! Jak często": "— Юліє! Як часто ти",
+  "country ? - Nigdy! Nie lubię muzyki country!": "кантрі? — Ніколи! Я не люблю музику кантрі!",
+  "- Ludwik! Jak często": "— Людвіку! Як часто ти",
+  "? - Rzadko. Nie lubię tańczyć, ale Kate bardzo lubi.": "? — Рідко. Я не люблю танцювати, а от Кейт дуже любить.",
+  "- Emilka i Antek! Jak często": "— Емілько й Антеку! Як часто ви",
+  "po polsku? - Teraz codziennie!": "польською? — Тепер щодня!",
+  "- Kate! Jak często": "— Кейт! Як часто ти",
+  "samochodem? - Często.": "машиною? — Часто.",
+  "Mamo! Co to jest?": "Мамо! Що це?",
+  "To jest bocian. W Polsce mieszka dużo bocianów.": "Це лелека. У Польщі живе багато лелек.",
+  "Może pojedziemy tu. Lubię pływać żaglówką.": "Може, поїдемо сюди. Я люблю плавати на вітрильнику.",
+  "A ja bardzo lubię pływać i opalać się. To świetny pomysł!": "А я дуже люблю плавати й засмагати. Це чудова ідея!",
+  "A wieczorem jedziemy zobaczyć pola Grunwaldu. To ważne historyczne miejsce.": "А ввечері їдемо подивитися на поля Грюнвальда. Це важливе історичне місце.",
+  "A lubicie słuchać muzyki country? W Mrągowie jest festiwal muzyki country!": "А ви любите слухати музику кантрі? У Мронгові є фестиваль музики кантрі!",
+  "Ja nie jadę! Nie lubię słuchać muzyki country.": "Я не їду! Я не люблю слухати музику кантрі.",
+  "Czym się interesujesz i co lubisz robić?": "Чим ти цікавишся і що любиш робити?",
+  "Interesuję się architekturą i sztuką.": "Я цікавлюся архітектурою та мистецтвом.",
+  "A ja interesuję się historią i medycyną naturalną. Bardzo lubię gotować. I jeść!": "А я цікавлюся історією та натуральною медициною. Дуже люблю готувати. І їсти!",
+  "Ja interesuję się modą, starymi filmami i literaturą amerykańską.": "Я цікавлюся модою, старими фільмами та американською літературою.",
+  "Ja lubię pływać, biegać, grać w piłkę nożną, jeździć na rowerze… Interesuję się sportem i językami obcymi. Mówię trochę po włosku i dobrze po polsku.": "Я люблю плавати, бігати, грати у футбол, їздити на велосипеді… Цікавлюся спортом та іноземними мовами. Трохи говорю італійською і добре — польською.",
+  "A ja teraz bardzo interesuję się polską gramatyką!": "А я зараз дуже цікавлюся польською граматикою!",
+  "KONSTRUKCJA lubię + VERB INFINITIVE": "КОНСТРУКЦІЯ lubię + ІНФІНІТИВ",
+  "Co lubisz robić?": "Що ти любиш робити?",
+  "uprawiać sport": "займатися спортом",
+  "czytać książki": "читати книжки",
+  "chodzić do teatru i kina": "ходити до театру й кіно",
+  "Lubię czytać, interesuję": "Я люблю читати, цікавлюся",
+  "się literaturą.": "літературою.",
+  "Lubię jeździć na rowerze.": "Я люблю їздити на велосипеді.",
+  "Interesuję się fotografią,": "Я цікавлюся фотографією,",
+  "lubię robić zdjęcia.": "люблю робити знімки.",
+  "Często podróżuję,": "Я часто подорожую,",
+  "lubię zwiedzać.": "люблю оглядати нові місця.",
+  "Chodzę na koncerty,": "Я ходжу на концерти,",
+  "bo lubię muzykę.": "бо люблю музику.",
+  "Lubię matematykę.": "Я люблю математику.",
+  "Lubię grać na komputerze,": "Я люблю грати на комп’ютері,",
+  "interesuję się grami": "цікавлюся іграми",
+  "Dlaczego mówimy Interesuję się polsk": "Чому ми кажемо: Interesuję się polsk",
+  "INTERESUJĘ SIĘ + NARZĘDNIK (INSTRUMENTAL)": "INTERESUJĘ SIĘ + ОРУДНИЙ ВІДМІНОК",
+  "W języku polskim rzeczowniki odmieniają się przez 7 przypadków. Forma podstawowa to mianownik np. sport, muzyka, kino. Kiedy mówimy o zainteresowaniach i używamy konstrukcji “Interesuję się…” to musimy zmienić formę na narzędnik np.": "У польській мові іменники змінюються за 7 відмінками. Основна форма — називний відмінок, напр. sport, muzyka, kino. Коли ми говоримо про зацікавлення й уживаємо конструкцію «Interesuję się…», форму треба змінити на орудний відмінок, напр.:",
+  "Interesuję się sportem, muzyką i kinem.": "Я цікавлюся спортом, музикою та кіно.",
+  "NARZĘDNIK L. POJ. / INSTRUMENTAL SINGULAR": "ОРУДНИЙ ВІДМІНОК ОДНИНИ",
+  "RZECZOWNIK/NOUN": "ІМЕННИК",
+  "Czym się interesujesz?": "Чим ти цікавишся?",
+  "Interesuję się": "Я цікавлюся",
+  "[ m, f, n ]": "[m, f, n] — усі роди",
+  "- Czym się interesuje Ewa? - Ewa interesuje się": "— Чим цікавиться Ева? — Ева цікавиться",
+  "(kino). Lubi oglądać filmy.": "(кіно). Вона любить дивитися фільми.",
+  "- Czym się interesuje Piotr? - Piotr interesuje się": "— Чим цікавиться Пйотр? — Пйотр цікавиться",
+  "(sport). Trenuje boks.": "(спорт). Він займається боксом.",
+  "- Czym wy się interesujecie? - My interesujemy się": "— Чим ви цікавитеся? — Ми цікавимося",
+  "- Co lubi Jurek? - Jurek lubi matematykę, szczególnie interesuje się": "— Що любить Юрек? — Юрек любить математику, особливо цікавиться",
+  "- Co lubi Ania? Czym się interesuje? - Ania lubi zwierzęta i interesuje się": "— Що любить Аня? Чим вона цікавиться? — Аня любить тварин і цікавиться",
+  "- Co lubisz robić? Czym się interesujesz? - Lubię podróżować i interesuję się": "— Що ти любиш робити? Чим цікавишся? — Я люблю подорожувати й цікавлюся",
+  "- Interesujecie się": "— Ви цікавитеся",
+  "(piłka) nożną? - Tak, bardzo. Piłka nożna to nasze hobby.": "(piłka nożna — футбол)? — Так, дуже. Футбол — це наше хобі.",
+  "- Czym się interesujesz? - Lubię czytać, szczególnie interesuję się": "— Чим ти цікавишся? — Я люблю читати, особливо цікавлюся",
+  "- Lubisz teatr? - Tak, teatr to moja pasja - interesuję się": "— Любиш театр? — Так, театр — моє захоплення, я цікавлюся",
+  "- Interesujesz się": "— Ти цікавишся",
+  "(sport)? Lubisz grać w tenisa? - Tak, tenis to moja pasja.": "(спорт)? Любиш грати в теніс? — Так, теніс — моє захоплення.",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "0. klasyczna, pop, rock, disco -": "0. класична, поп, рок, диско —",
+  "1. poezja, książki, Czesław Miłosz -": "1. поезія, книжки, Чеслав Мілош —",
+  "2. eksperymenty, laboratorium -": "2. експерименти, лабораторія —",
+  "3. algebra, geometria, trygonometria -": "3. алгебра, геометрія, тригонометрія —",
+  "4. stare domy, zamki, ruiny -": "4. старі будинки, замки, руїни —",
+  "5. boks, tenis, piłka nożna -": "5. бокс, теніс, футбол —",
+  "6. dramat, komedia, tragedia -": "6. драма, комедія, трагедія —",
+  "7. Napoleon, Sobieski, Ludwik XIV -": "7. Наполеон, Собеський, Людовік XIV —",
+  "8. horror, komedia, serial -": "8. фільм жахів, комедія, серіал —",
+  "9. Ameryka, Europa, Azja -": "9. Америка, Європа, Азія —",
+  "Pytanie - odpowiedź": "Запитання — відповідь",
+  "1. Czym się interesujesz?": "1. Чим ти цікавишся?",
+  "2. Co robi Antek?": "2. Що робить Антек?",
+  "3. Co lubisz robić?": "3. Що ти любиш робити?",
+  "Rozmawia z bratem.": "Розмовляє з братом.",
+  "Lubię grać w tenisa.": "Я люблю грати в теніс.",
+  "Julia czyta książki.": "Юлія читає книжки.",
+  "Mama interesuje się muzyką.": "Мама цікавиться музикою.",
+  "Antek lubi grać w tenisa.": "Антек любить грати в теніс.",
+  "Interesuje się sportem.": "Цікавиться спортом.",
+  "Interesuje się literaturą.": "Цікавиться літературою.",
+  "Lubi chodzić na koncerty.": "Любить ходити на концерти.",
+  "MUZYKA KLASYCZNA CZY KLASYCZNA MUZYKA?": "MUZYKA KLASYCZNA ЧИ KLASYCZNA MUZYKA? (де стоїть прикметник)",
+  "Przymiotnik znajduje się przed rzeczownikiem, jeśli opisuje cechę, która może się zmienić, nie jest trwała, na przykład:": "Прикметник стоїть перед іменником, якщо описує ознаку, яка може змінитися, не є постійною, наприклад:",
+  "ambitne kino": "амбітне (серйозне) кіно",
+  ". Przymiotnik znajduje się po rzeczowniku, jeśli opisuje kategorię, np.": ". Прикметник стоїть після іменника, якщо називає категорію, напр.",
+  "muzeum etnograficzne": "етнографічний музей",
+  "(to muzeum jest zawsze etnograficzne).": "(цей музей завжди етнографічний).",
+  "interesująca książka": "цікава книжка",
+  "książka interesująca": "цікава книжка",
+  "kryminalna literatura": "детективна література",
+  "literatura kryminalna": "детективна література",
+  "archeologiczne muzeum": "археологічний музей",
+  "muzeum archeologiczne": "археологічний музей",
+  "eksperymentalny teatr": "експериментальний театр",
+  "teatr eksperymentalny": "експериментальний театр",
+  "nowy samochód": "новий автомобіль",
+  "samochód nowy": "новий автомобіль",
+  "warmińsko mazurskie województwo": "Вармінсько-Мазурське воєводство",
+  "województwo warmińsko mazurskie": "Вармінсько-Мазурське воєводство",
+  "Elbląski Kanał": "Ельблонзький канал",
+  "Kanał Elbląski": "Ельблонзький канал",
+  "duże jezioro": "велике озеро",
+  "jezioro duże": "велике озеро",
+  "randka = spotkanie chłopaka i dziewczyny; oni się bardzo lubią, chodzą razem do kina albo na spacer": "randka (побачення) = зустріч хлопця й дівчини; вони дуже подобаються одне одному, ходять разом у кіно або на прогулянку",
+  "0. Julia rozmawia z Antkiem.": "0. Юлія розмовляє з Антеком.",
+  "1. Julia mieszka w Ameryce.": "1. Юлія живе в Америці.",
+  "2. Chłopak ma na imię Łukasz.": "2. Хлопця звати Лукаш.",
+  "3. Chłopak mieszka w Warszawie.": "3. Хлопець живе у Варшаві.",
+  "4. Chłopak lubi grać na gitarze.": "4. Хлопець любить грати на гітарі.",
+  "5. On jest instruktorem żeglarstwa.": "5. Він інструктор із вітрильного спорту.",
+  "6. Chłopak lubi śpiewać muzykę country.": "6. Хлопець любить співати кантрі.",
+  "7. Chłopak proponuje spacer.": "7. Хлопець пропонує прогулянку.",
+  "Wiemy już, że narzędnika używamy w strukturze Interesuję się + narzędnik, ale ma on jeszcze inne funkcje. Używamy go także, kiedy:": "Ми вже знаємо, що орудний відмінок уживається в конструкції Interesuję się + орудний, але він має й інші функції. Його вживають також, коли:",
+  "prezentujemy siebie lub inne osoby np.:": "представляємо себе чи інших людей, напр.:",
+  "To jest Polak. On jest": "Це поляк. Він є",
+  "Kate to moja mama. Kate jest": "Кейт — моя мама. Кейт є",
+  "moją mamą": "моєю мамою",
+  "To jest miły chłopak. On jest": "Це милий хлопець. Він є",
+  "miłym chłopakiem": "милим хлопцем",
+  "To są ładne kobiety. One są": "Це гарні жінки. Вони є",
+  "ładnymi kobietami": "гарними жінками",
+  "mówimy o środkach transportu np.:": "говоримо про засоби транспорту, напр.:",
+  "To jest autobus. Jedziemy": "Це автобус. Ми їдемо",
+  "To jest nowy samochód. Jedziemy": "Це новий автомобіль. Ми їдемо",
+  "nowym samochodem": "новим автомобілем",
+  "To jest żaglówką. Pływamy": "Це вітрильник. Ми плаваємо",
+  "po przyimku z, który wyraża relacje typu \"partner\" (tata z Emilką) lub \"dodatek\" (kawa z mlekiem) np.:": "після прийменника z, який виражає відношення типу «партнер» (tata z Emilką — тато з Емількою) або «додаток» (kawa z mlekiem — кава з молоком), напр.:",
+  "tata + Emilia = tata": "тато + Емілія = тато",
+  "z Emilią": "з Емілією",
+  ". Tata idzie": ". Тато йде",
+  "ja + brat = ja": "я + брат = я",
+  "z bratem": "з братом",
+  "Antek + kolega + kolega = Antek": "Антек + приятель + приятель = Антек",
+  "z kolegami": "з приятелями",
+  ". Antek idzie": ". Антек іде",
+  "do kina.": "в кіно.",
+  "NARZĘDNIK / INSTRUMENTAL": "ОРУДНИЙ ВІДМІНОК",
+  "PRZYMIOTNIK/ADJECTIVE": "ПРИКМЕТНИК",
+  "Jakim? Jaką? Jakim?": "Яким? Якою? Яким?",
+  "Kim? Czym?": "Ким? Чим?",
+  "Mateusz jest": "Матеуш є",
+  "Spotykam się z": "Я зустрічаюся з",
+  "To jest kanapka z": "Це канапка з",
+  "Kate jest": "Кейт є",
+  "To jest sałatka z": "Це салат із",
+  "Emilka jest": "Емілька є",
+  "Lubię jeździć": "Я люблю їздити",
+  "W języku polskim nie występują połączenia": "У польській мові не буває сполучень",
+  "k+y": "k+y («ки»)",
+  "g+y": "g+y («ґи»)",
+  ", dlatego, jeżeli temat rzeczownika lub przymiotnika kończy się na": ", тому, якщо основа іменника або прикметника закінчується на",
+  ", to końcówka zmienia się": ", то закінчення змінюється на",
+  "(przymiotnik rodzaju męskiego lub nijakiego),": "(прикметник чоловічого або середнього роду),",
+  "(rzeczownik rodzaju męskiego lub nijakiego) lub": "(іменник чоловічого або середнього роду) або",
+  "(przymiotnik liczby mnogiej). Rzeczowniki rodzaju męskiego zakończone na": "(прикметник у множині). Іменники чоловічого роду на",
+  "mają w rzeczowniku końcówkę jak rzeczowniki rodzaju żeńskiego": "мають таке саме закінчення, як іменники жіночого роду:",
+  ", ale przymiotnik ma końcówkę": ", але прикметник має закінчення",
+  "-ym/-im": "-ym / -im (як у чоловічому роді)",
+  ". Na przykład:": ". Наприклад:",
+  "Anna spotyka się z przystojn": "(Анна зустрічається з вродливим чоловіком.) Anna spotyka się z przystojn",
+  ". Antek jest fajn": ". (Антек — класний приятель.) Antek jest fajn",
+  "Narzędnik odpowiada na pytania: Kim? Czym?": "Орудний відмінок відповідає на питання: Kim? (ким?) Czym? (чим?)",
+  "Kto? Co?": "Хто? Що?",
+  "to jest?": "to jest? (Хто це?)",
+  "Kim on/ona jest?": "Хто він / вона? (дослівно: ким він / вона є?)",
+  "To jest znany architekt.": "Це відомий архітектор.",
+  "On jest znanym architektem.": "Він є відомим архітектором.",
+  "To jest moja mama.": "Це моя мама.",
+  "Ona jest moją mamą.": "Вона є моєю мамою.",
+  "Z kim się spotykasz?": "З ким ти зустрічаєшся?",
+  "To jest sympatyczny Polak.": "Це симпатичний поляк.",
+  "Spotykam się z sympatycznym Polakiem.": "Я зустрічаюся із симпатичним поляком.",
+  "To jest sport ekstremalny.": "Це екстремальний спорт.",
+  "Interesuję się sportem ekstremalnym.": "Я цікавлюся екстремальним спортом.",
+  "To jest literatura francuska.": "Це французька література.",
+  "Interesuję się literaturą francuską.": "Я цікавлюся французькою літературою.",
+  "Czym lubisz jeździć?": "Чим ти любиш їздити?",
+  "To jest rower.": "Це велосипед.",
+  "Lubię jeździć rowerem.": "Я люблю їздити велосипедом.",
+  "Julia! Jedziesz z nami na koncert do Mrągowa?": "Юліє! Їдеш із нами на концерт до Мронгова?",
+  "Nie. Julia nie jedzie. Ona nie lubi słuchać muzyki country.": "Ні. Юлія не їде. Вона не любить слухати музику кантрі.",
+  "Hmm… No właśnie chcę jechać na koncert, ale chcę jechać z": "Гм… Я якраз хочу поїхати на концерт, але хочу поїхати з",
+  "Z kim?": "З ким?",
+  "Z moim": "З моїм",
+  "(nowy kolega).": "(новий приятель).",
+  "Ludwik i Kate razem:": "Людвік і Кейт разом:",
+  "Kto to jest Mateusz?": "Хто такий Матеуш?",
+  "To mój kolega. On jest": "Це мій приятель. Він є",
+  "(instruktor) żeglarstwa.": "(інструктор) із вітрильного спорту.",
+  "Julia. Ty masz 16 lat!": "Юліє. Тобі 16 років!",
+  "Ale Mateusz jest bardzo": "Але Матеуш є дуже",
+  "(miły i spokojny chłopak).": "(милий і спокійний хлопець).",
+  "To może pojedziemy razem: ja, mama, Antek, Emilia, ty i Mateusz.": "То, може, поїдемо разом: я, мама, Антек, Емілія, ти й Матеуш.",
+  "Ale Mateusz chce jechać": "Але Матеуш хоче їхати",
+  "A ty jedziesz": "А ти їдеш",
+  "(autobus), a Mateusz może jechać z nami. Ok?": "(автобус), а Матеуш може їхати з нами. Гаразд?",
+  "No dobrze.": "Ну добре.",
+  "Czy Mateusz jest": "Чи Матеуш є",
+  "(nowy chłopak) Julki?": "(новий хлопець) Юльки?",
+  "Nie. A ty nie powinnaś się tym interesować!": "Ні. А тобі не слід цим цікавитися!",
+  "0. Z kim rozmawia Ludwik?": "0. З ким розмовляє Людвік?",
+  "- Ludwik rozmawia z": "— Людвік розмовляє з",
+  "1. Z kim dyskutuje Julia?": "1. З ким дискутує Юлія?",
+  "- Julia dyskutuje z": "— Юлія дискутує з",
+  "2. Z kim spotyka się Julia?": "2. З ким зустрічається Юлія?",
+  "- Julia spotyka się z": "— Юлія зустрічається з",
+  "3. Czym Julia jedzie na koncert?": "3. Чим Юлія їде на концерт?",
+  "- Julia jedzie": "— Юлія їде",
+  "4. Czym interesuje się Emilia?": "4. Чим цікавиться Емілія?",
+  "- Emilia interesuje się": "— Емілія цікавиться",
+  "językiem polskim": "польська мова",
+  "język polski": "польська мова",
+  "(mój) chłopak, chłopak Julki (moja) dziewczyna, dziewczyna Mateusza bardzo dobry kolega/koleżanka, oni mają randki, idą razem do kina albo na spacer": "(мій) хлопець, хлопець Юльки; (моя) дівчина, дівчина Матеуша = дуже близький приятель / приятелька; у них побачення, вони йдуть разом у кіно або на прогулянку",
+  "5. Kim jest Mateusz?": "5. Хто такий Матеуш?",
+  "- Mateusz jest": "— Матеуш є",
+  "6. Czym oni jadą na koncert?": "6. Чим вони їдуть на концерт?",
+  "- Oni jadą": "— Вони їдуть",
+  "7. Z kim jedziemy na Mazury?": "7. З ким ми їдемо на Мазури?",
+  "- Jedziemy na Mazury z": "— Ми їдемо на Мазури з",
+  "To jest Kate Rossini. Kate mówi": "Це Кейт Россіні. Кейт говорить",
+  "po polsku": "польською",
+  "i po angielsku.": "й англійською.",
+  "Kate interesuje się architekturą i": "Кейт цікавиться архітектурою та",
+  "Ona lubi": "Вона любить",
+  "na koncerty.": "на концерти.",
+  "To jest Ludwik. On interesuje się teatrem i": "Це Людвік. Він цікавиться театром і",
+  "na rowerze i grać w tenisa.": "на велосипеді й грати в теніс.",
+  "To jest Emila. Emilia lubi robić zdjęcia, ponieważ ona interesuje się": "Це Емілія. Емілія любить робити знімки, бо цікавиться",
+  ". Lubi też mówić po polsku.": ". Вона також любить говорити польською.",
+  "To jest Antek i Julia. Oni lubią": "Це Антек і Юлія. Вони люблять",
+  "i jeździć na rowerze.": "і їздити на велосипеді.",
+  "Antek i Ludwik interesują się sportem, szczególnie": "Антек і Людвік цікавляться спортом, особливо",
+  ". Czasami chodzą na mecz.": ". Іноді вони ходять на матч.",
+  "piłką nożną": "футболом",
+  "matematyka = matma, majca": "математика = matma, majca (шкільний сленг)",
+  "interesuje się": "цікавиться",
+  "do kina,": "у кіно,",
+  "do teatru.": "до театру.",
+  "interesują się": "цікавляться",
+  "na koncert,": "на концерт,",
+  "spotyka się": "зустрічається",
+  "Umiem zapytać:": "Я вмію запитати:",
+  "Co robisz?": "Що ти робиш?",
+  "Co planujesz robić?": "Що ти плануєш робити?",
+  "Jak często coś robisz?": "Як часто ти щось робиш?",
+  "Z kim rozmawiasz?": "З ким ти розмовляєш?",
+  "Znam struktury:": "Я знаю конструкції:",
+  "mówić po... (mówić polsku/po angielsku)": "mówić po… — говорити якоюсь мовою (польською / англійською)",
+  "forma osobowa czasownika + bezokolicznik (planować kupić/czytać, lubię jeździć/grać)": "особова форма дієслова + інфінітив (планувати купити / читати, люблю їздити / грати)",
+  "interesować się + narzędnik": "interesować się (цікавитися) + орудний відмінок",
+  "rozmawiać /iść z + narzędnik": "rozmawiać / iść z (розмовляти / йти з) + орудний відмінок",
+  "utworzyć formę narzędnika (instrumental) w liczbie pojedynczej i mnogiej (sg i pl)": "утворити форму орудного відмінка в однині та множині",
+  "odmieniać czasowniki w czasie teraźniejszym": "відмінювати дієслова в теперішньому часі",
+  "wybrać pozycję przymiotnika": "вибрати місце прикметника",
+  "Kompetencja kulturowa": "Культурна компетенція",
+  "Wiem, co to jest:": "Я знаю, що це таке:",
+  "Bociania Wieś w Żywkowie": "Лелече село в Живкові",
+  "Piknik country w Mrągowie": "Пікнік кантрі у Мронгові",
+  "Wioska Żeglarska w Mikołajkach": "Вітрильне містечко в Міколайках",
+  "Pola Grunwaldu": "Поля Грюнвальда",
+  "Bitwa pod Grunwaldem": "Грюнвальдська битва",
+  "ławeczka Kopernika": "лавочка Коперника"
+ },
+ "vocab": [
+  {
+   "pl": "robić",
+   "uk": "робити",
+   "note": "{{robię, robisz}}; {{robią}}; док. {{zrobić}}; [ро́бічь]"
+  },
+  {
+   "pl": "pracować",
+   "uk": "працювати",
+   "note": "{{pracuję, pracujesz}}; [працо́вачь]"
+  },
+  {
+   "pl": "rozmawiać",
+   "uk": "розмовляти",
+   "note": "{{rozmawiam}}; {{z}} + орудний; [розма́вячь]"
+  },
+  {
+   "pl": "mówić",
+   "uk": "говорити, казати",
+   "note": "{{mówię, mówisz}}; док. {{powiedzieć}}; [му́вічь]"
+  },
+  {
+   "pl": "uczyć się",
+   "uk": "вчитися, вчити",
+   "note": "+ родовий: {{uczę się polskiego}}; [у́чичь шє]"
+  },
+  {
+   "pl": "pisać",
+   "uk": "писати",
+   "note": "{{piszę, piszesz}}; [пі́сачь]"
+  },
+  {
+   "pl": "czytać",
+   "uk": "читати",
+   "note": "{{czytam, czytasz}}; [чи́тачь]"
+  },
+  {
+   "pl": "słuchać",
+   "uk": "слухати",
+   "note": "+ родовий: {{słucham muzyki}}; [сўу́хачь]"
+  },
+  {
+   "pl": "lubić",
+   "uk": "любити, подобатися",
+   "note": "{{lubię, lubisz}}; {{lubię czytać}}; [лу́бічь]"
+  },
+  {
+   "pl": "chcieć",
+   "uk": "хотіти",
+   "note": "{{chcę, chcesz}}; {{chcą}}; [хчєчь]"
+  },
+  {
+   "pl": "jechać",
+   "uk": "їхати",
+   "note": "{{jadę, jedziesz}}; {{jadą}}; [є́хачь]"
+  },
+  {
+   "pl": "jeździć",
+   "uk": "їздити (регулярно)",
+   "note": "{{jeżdżę, jeździsz}}; [є́жьджічь]"
+  },
+  {
+   "pl": "chodzić",
+   "uk": "ходити",
+   "note": "{{chodzę, chodzisz}}; [хо́джічь]"
+  },
+  {
+   "pl": "kupować",
+   "uk": "купувати",
+   "note": "{{kupuję, kupujesz}}; док. {{kupić}}; [купо́вачь]"
+  },
+  {
+   "pl": "grać",
+   "uk": "грати",
+   "note": "{{grać w tenisa}}, {{grać na gitarze}}; [ґрачь]"
+  },
+  {
+   "pl": "oglądać",
+   "uk": "дивитися (фільм, телевізор)",
+   "note": "{{oglądam}}; док. {{obejrzeć}}; [оґло́ндачь]"
+  },
+  {
+   "pl": "interesować się",
+   "uk": "цікавитися",
+   "note": "+ орудний: {{interesuję się sportem}}; [інтересо́вачь шє]"
+  },
+  {
+   "pl": "spotykać się",
+   "uk": "зустрічатися",
+   "note": "{{z}} + орудний; док. {{spotkać się}}; [споти́качь шє]"
+  },
+  {
+   "pl": "zawsze",
+   "uk": "завжди",
+   "note": "[за́фше]"
+  },
+  {
+   "pl": "zwykle",
+   "uk": "зазвичай"
+  },
+  {
+   "pl": "często",
+   "uk": "часто",
+   "note": "[че́нсто]"
+  },
+  {
+   "pl": "czasami",
+   "uk": "іноді, часом",
+   "note": "[часа́мі]"
+  },
+  {
+   "pl": "rzadko",
+   "uk": "рідко",
+   "note": "[жа́тко]"
+  },
+  {
+   "pl": "nigdy",
+   "uk": "ніколи",
+   "note": "завжди з {{nie}}: {{nigdy nie piję kawy}}; [ні́ґди]"
+  },
+  {
+   "pl": "codziennie",
+   "uk": "щодня",
+   "note": "[цоджє́ннє]"
+  },
+  {
+   "pl": "razem",
+   "uk": "разом",
+   "note": "[ра́зем]"
+  },
+  {
+   "pl": "dużo",
+   "uk": "багато",
+   "note": "хибний друг: не «дуже» ({{bardzo}}); [ду́жо]"
+  },
+  {
+   "pl": "trochę",
+   "uk": "трохи",
+   "note": "[тро́хе]"
+  },
+  {
+   "pl": "dlaczego",
+   "uk": "чому",
+   "note": "[длаче́ґо]"
+  },
+  {
+   "pl": "bo",
+   "uk": "бо, тому що"
+  },
+  {
+   "pl": "kiedy",
+   "uk": "коли",
+   "note": "[кє́ди]"
+  },
+  {
+   "pl": "teraz",
+   "uk": "зараз, тепер",
+   "note": "[те́рас]"
+  },
+  {
+   "pl": "jutro",
+   "uk": "завтра",
+   "note": "[ю́тро]"
+  },
+  {
+   "pl": "oczywiście",
+   "uk": "звичайно, авжеж",
+   "note": "[очиві́шьчє]"
+  },
+  {
+   "pl": "tylko",
+   "uk": "тільки, лише",
+   "note": "[ти́лко]"
+  },
+  {
+   "pl": "samochód",
+   "uk": "автомобіль, машина",
+   "note": "ч.р.; {{jechać samochodem}}; [само́хут]"
+  },
+  {
+   "pl": "rower",
+   "uk": "велосипед",
+   "note": "ч.р.; [ро́вер]"
+  },
+  {
+   "pl": "pociąg",
+   "uk": "потяг",
+   "note": "{{jechać pociągiem}}; [по́чьонк]"
+  },
+  {
+   "pl": "język obcy",
+   "uk": "іноземна мова",
+   "note": "{{język}} — ч.р.; мн. {{języki obce}}; [є́нзик о́пци]"
+  },
+  {
+   "pl": "Co robisz?",
+   "uk": "Що ти робиш?",
+   "note": "[цо ро́біш]"
+  },
+  {
+   "pl": "Uczę się polskiego.",
+   "uk": "Я вчу польську.",
+   "note": "[у́че шє полскє́ґо]"
+  },
+  {
+   "pl": "Trochę mówię po polsku.",
+   "uk": "Я трохи розмовляю польською.",
+   "note": "[тро́хе му́вє по по́лску]"
+  },
+  {
+   "pl": "Czym się interesujesz?",
+   "uk": "Чим ти цікавишся?",
+   "note": "[чим шє інтересу́єш]"
+  },
+  {
+   "pl": "Co lubisz robić?",
+   "uk": "Що ти любиш робити?",
+   "note": "[цо лу́біш ро́бічь]"
+  },
+  {
+   "pl": "Co to jest?",
+   "uk": "Що це?",
+   "note": "[цо то єст]"
+  },
+  {
+   "pl": "Świetny pomysł.",
+   "uk": "Чудова ідея.",
+   "note": "{{pomysł}} — ч.р.; [шьфє́тни по́мисў]"
+  },
+  {
+   "pl": "Z kim?",
+   "uk": "З ким?",
+   "note": "[с кім]"
+  },
+  {
+   "pl": "robić zdjęcia",
+   "uk": "фотографувати, робити знімки",
+   "note": "{{zdjęcie}} — с.р.; [ро́бічь зд’є́ньчя]"
+  },
+  {
+   "pl": "słuchać muzyki",
+   "uk": "слухати музику",
+   "note": "{{muzyka}} — наголос на першому складі; [сўу́хачь му́зикі]"
+  },
+  {
+   "pl": "jeździć na rowerze",
+   "uk": "їздити на велосипеді",
+   "note": "[є́жьджічь на рове́же]"
+  }
+ ]
+}

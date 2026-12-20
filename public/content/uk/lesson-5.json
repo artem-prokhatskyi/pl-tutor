@@ -1,0 +1,742 @@
+{
+ "title": "У гостях у дідуся й бабусі!",
+ "intro": "У цьому уроці ти навчишся розповідати про свою сім’ю, називати родичів, національність і вік, а також говорити про минуле. Це потрібно в будь-якій розмові про себе: із сусідами, на роботі, в установі чи в лікаря, де питають про родину, громадянство та вік, і коли треба пояснити, що вже сталося — де ти жив, працював, що робив учора.",
+ "stations": {
+  "1": {
+   "title": "Станція 1 — Хто така тітка Зося?",
+   "sum": [
+    "Я можу назвати членів сім’ї: {{rodzice}}, {{rodzeństwo}}, {{mąż}}, {{żona}}, {{syn}}, {{córka}}, {{babcia}}, {{dziadek}}, {{ciocia}}, {{wujek}}, {{kuzyn}}, {{kuzynka}}.",
+    "Я можу сказати про родича трьома способами: {{To jest mój brat}}, {{Mam brata}}, {{On jest moim bratem}}.",
+    "Я можу спитати й назвати вік: {{Ile masz lat?}} — {{Mam 34 lata}}; 1 {{rok}}, 2–4 {{lata}}, 5–21 {{lat}}, далі за останньою цифрою.",
+    "Я знаю, що {{mój}}, {{twój}}, {{nasz}}, {{wasz}} змінюються як прикметники, а {{jego}}, {{jej}}, {{ich}} не змінюються.",
+    "Я знаю хибних друзів: {{dziadek}} — дідусь (дядько — {{wujek}}), {{przystojny}} — вродливий."
+   ]
+  },
+  "2": {
+   "title": "Станція 2 — Мамо, ти полька чи американка?",
+   "sum": [
+    "Я можу сказати, хто я за національністю: {{Jestem Ukraińcem}} / {{Jestem Ukrainką}}.",
+    "Я можу назвати сусідів Польщі та сторони світу: {{na wschodzie}} — на сході, {{na południu}} — на півдні.",
+    "Я знаю, що національності пишуть з великої літери ({{Polak}}, {{Polka}}), прикметники — з малої ({{polski}}); жіноча форма майже завжди на {{-ka}}: {{Niemka}}, {{Włoszka}}.",
+    "Я знаю назви-пастки: {{Niemcy}} — Німеччина, {{Włochy}} — Італія, {{Czechy}} — Чехія; {{w Niemczech}}, {{we Włoszech}}, {{w Czechach}}."
+   ]
+  },
+  "3": {
+   "title": "Станція 3 — Коли це було?",
+   "sum": [
+    "Я можу розповісти, що було раніше: {{Wczoraj byłam w pracy}}, {{W zeszłym roku mieszkaliśmy w Krakowie}}.",
+    "Я можу назвати час події: {{wczoraj}}, {{przedwczoraj}}, {{tydzień temu}}, {{w zeszłym tygodniu}}, {{w zeszłym roku}}.",
+    "Я знаю, як утворити минулий час: основа + {{ł}} + особове закінчення — {{byłem}} / {{byłam}}, {{byłeś}} / {{byłaś}}, {{był}} / {{była}} / {{było}}.",
+    "Я знаю дві форми множини: {{-li}}, коли в групі є чоловік ({{byliśmy}}, {{byli}}), і {{-ły}} для решти ({{byłyśmy}}, {{były}}); неправильні — {{miał}} / {{mieli}}, {{jadł}} / {{jedli}}, {{szedł}} / {{szła}} / {{szli}}."
+   ]
+  },
+  "4": {
+   "title": "Це я вмію!",
+   "sum": [
+    "Я можу розповісти про сім’ю, вік і національність та описати минулі події.",
+    "Я знаю три способи сказати про родича ({{mój brat}}, {{mam brata}}, {{jestem bratem}}) і минулий час ({{byłem}} / {{byłam}})."
+   ]
+  }
+ },
+ "steps": {
+  "1/c-1-1": {
+   "title": "1. Це моя сім’я. Послухай і повтори.",
+   "help": "Більшість слів схожі на українські, але є пастки:\n• {{dziadek}} — це дідусь, а дядько — {{wujek}};\n• {{rodzice}} — батьки (тато й мама разом), {{rodzeństwo}} — рідні брати й сестри разом, {{małżeństwo}} — подружжя; два останні слова — середнього роду в однині: {{moje rodzeństwo}};\n• {{mąż}} — чоловік у значенні «чоловік дружини»; чоловік як стать — {{mężczyzna}}.\nВимова: {{mąż}} — приблизно [монш], {{córka}} [цу́рка] — {{ó}} читається як [у]; у словах {{ciocia}}, {{dziadek}}, {{dzieci}}, {{ojciec}} звуки {{ci}} та {{dzi}} м’які, шиплячі — щось середнє між [ць] і [ч], [дзь] і [дж]. Наголос майже завжди на передостанньому складі."
+  },
+  "1/c-1-1a": {
+   "title": "Граматика: mój, moja чи moje?",
+   "help": "{{mój}}, {{twój}}, {{nasz}}, {{wasz}} узгоджуються з іменником, як прикметники: {{mój brat}}, {{moja siostra}}, {{moje dziecko}}; у множині {{moje siostry}}, {{nasze dzieci}}, а про чоловіків — {{moi bracia}}. {{jego}}, {{jej}}, {{ich}} не змінюються, як і в українській. Чергування {{ó}} → {{o}}: {{mój}} — {{moja}}, {{twój}} — {{twoje}}.\nПро рідню говорять у трьох відмінках:\n• {{To jest mój mąż}} — називний після {{to jest}}, {{to są}};\n• {{Mam męża}}, {{Mam młodszą siostrę}} — знахідний після {{mieć}}; поляки кажуть «маю», а не «у мене є»;\n• {{On jest moim mężem}}, {{Ewa jest moją kuzynką}} — орудний після {{być}}. Українською тут називний («він мій чоловік»), тому це найчастіша помилка.\nТам, де українською «свій», у розмовній польській часто кажуть {{mój}}: {{Lubię mojego brata}} (можна й {{swojego}})."
+  },
+  "1/c-1-3": {
+   "title": "2. Впиши правильну форму (називний, знахідний або орудний відмінок).",
+   "help": "Спершу подивись на слово перед пропуском:\n• {{to jest}}, {{a to}} → називний: {{To jest moja mama}};\n• {{mam}}, {{ma}} → знахідний: ж.р. {{-ę}}, прикметник {{-ą}} ({{młodszą kuzynkę}}); ч.р. для істот (людей і тварин) збігається з родовим: {{-a}}, прикметник {{-ego}} ({{starszego kuzyna}});\n• {{jest}}, {{są}}, {{jestem}} + ким? → орудний: ч.р. і с.р. {{-em}}, після {{k}}, {{g}} — {{-iem}}, прикметник {{-ym}}/{{-im}} ({{moim bratem}}, {{dziadkiem}}, {{dzieckiem}}); ж.р. {{-ą}} і прикметник {{-ą}} ({{moją ciocią}}); множина {{-ami}}, прикметник {{-ymi}}/{{-imi}} ({{moimi rodzicami}}).\nПастка: {{kuzynkę}} (знахідний) і {{kuzynką}} (орудний) відрізняються лише останньою літерою — не забувай «хвостики». У слові {{mąż}} чергується {{ą}} → {{ę}}: {{męża}}, {{mężem}}."
+  },
+  "1/c-1-4": {
+   "title": "3. Встав пропущені слова.",
+   "help": "Перетягни слова в пропуски. Підказує граматика довкола пропуску: після {{moim starszym}} потрібен орудний ч.р., після {{z}} («з ким?») — теж орудний ({{z mężem}}), після {{u}} — родовий ({{u rodziców}}), після {{chce być}} — орудний. Слова з великої літери починають речення.\nХибні друзі: {{ładna}} — гарна; {{przystojny}} — вродливий (про чоловіка), а не «пристойний»; {{sztuka}} — мистецтво; {{Włochy}} — Італія, {{we Włoszech}} — в Італії; {{uprawiać sport}} — займатися спортом.\nВік: {{mam 11 lat}}, {{ma 46 lat}} — дослівно «маю 11 років»; конструкції «мені 11» у польській немає."
+  },
+  "1/c-1-5": {
+   "title": "4. Визнач, які речення правдиві, а які хибні.",
+   "help": "Познач {{Prawda}} (правда) або {{Fałsz}} (неправда). Звіряй деталі з текстом: де народився тато ({{urodził się we Włoszech}}); сестра {{starsza}} (старша) чи {{młodsza}} (молодша); {{chce być studentem}} (хоче бути) — не те саме, що {{jest studentem}}; {{często}} (часто) — протилежність до {{rzadko}} (рідко).\nВимова: {{rzadko}} [жа́тко] — {{rz}} звучить як [ж], а {{d}} перед {{k}} оглушується; {{często}} — носове [е] перед {{s}}."
+  },
+  "1/c-1-5a": {
+   "title": "Граматика. Скільки тобі років?",
+   "help": "Питання про вік: {{Ile masz lat?}} — {{Mam 35 lat}}; офіційно: {{Ile ma pan lat?}}, {{Ile ma pani lat?}}\n• 1 — {{rok}};\n• 2, 3, 4 — {{lata}};\n• 5–21 — {{lat}};\n• далі дивись на останню цифру: 2, 3, 4 → {{lata}} ({{22 lata}}, {{33 lata}}, {{54 lata}}), решта → {{lat}} ({{25 lat}}, {{30 lat}}, {{67 lat}}).\nПідказка: де українською «роки» — там {{lata}}, де «років» — там {{lat}}. Одна розбіжність: українською «21 рік», «31 рік», а польською {{21 lat}}, {{31 lat}} — {{rok}} лише для одиниці. Так само рахують гроші: {{2 złote}}, {{5 złotych}}, {{22 złote}}."
+  },
+  "1/c-1-6": {
+   "title": "5. Вибери правильну відповідь.",
+   "help": "Дивись на останню цифру числа: 2, 3, 4 → {{lata}}; усе інше, а також 12, 13, 14 → {{lat}}. Перевір себе українською: «33 роки» → {{33 lata}}, «40 років» → {{40 lat}}.\nЗверни увагу на дієслово: {{Emilia ma 11 lat}} — дослівно «Емілія має 11 років»."
+  },
+  "1/c-1-7": {
+   "title": "6. Впиши правильні слова.",
+   "help": "Впиши одне слово в називному відмінку: після {{to}} («це») відмінок не змінюється — {{Córka cioci to kuzynka}}. У самих визначеннях ужито родовий: {{ojciec}} → {{ojca}} (випадає {{ie}}), {{matka}} → {{matki}}.\nПиши з діакритичними знаками: не пропускай {{ń}}, {{ł}}, {{ż}}; м’які {{ci}}, {{dzi}} пишуться з {{i}}."
+  },
+  "2/c-2-1": {
+   "title": "1. Послухай, прочитай і доповни.",
+   "help": "Національність після {{być}} стоїть в орудному відмінку: {{Jestem Polką}}, {{Antek jest Amerykaninem}}, {{Babcia i dziadek są Polakami}}. Закінчення: ч.р. {{-em}} ({{Włochem}}, {{Hiszpanem}}, {{Niemiec}} → {{Niemcem}}), ж.р. {{-ą}} ({{Francuzką}}), множина {{-ami}} ({{Amerykanami}} — суфікс {{-in}} у множині зникає).\nНазви національностей у польській пишуть з великої літери, а прикметники — з малої: {{Niemiec}}, але {{niemiecka flaga}}.\nМинулий час має рід і особу: {{urodziłam się}} (я, жінка), {{urodził się}} (він), {{urodziliśmy się}} (ми).\nХибні друзі: {{Włochy}} — Італія, {{Włoch}} — італієць; {{chyba}} — «мабуть», а не «хіба»."
+  },
+  "2/c-2-2": {
+   "title": "2. Полька чи американка? Заповни таблицю.",
+   "help": "Стовпці: {{kraj}} — країна, {{mężczyzna}} — чоловік, {{kobieta}} — жінка, {{jaki?}} — який? (прикметник). У рядку-зразку слова {{Polka}} і {{Polak}} стоять навпаки — орієнтуйся на заголовки стовпців.\n• Чоловіки: {{-ak}} ({{Polak}}), {{-in}} ({{Amerykanin}}, {{Rosjanin}}), {{-czyk}} ({{Australijczyk}}, {{Brazylijczyk}}) або без суфікса ({{Francuz}}, {{Hiszpan}}, {{Włoch}}, {{Niemiec}}).\n• Жінки — на {{-ka}}: {{Francuzka}}, {{Hiszpanka}}, {{Niemka}}, {{Rosjanka}}, {{Włoszka}} ({{ch}} → {{sz}}).\n• Прикметник на {{-ski}} або {{-cki}}, з малої літери: {{włoski}}, {{rosyjski}}, {{niemiecki}}.\n{{Niemcy}} — це і «Німеччина», і «німці»; {{Ameryka}} тут означає США."
+  },
+  "2/c-2-3": {
+   "title": "3. Хто вони? Підпиши ілюстрації.",
+   "help": "Підпиши кожну пару за зразком: спершу жінка, потім чоловік, через кому, обидва слова з великої літери — {{Polka, Polak}}.\nПитання {{Kim oni są?}} («Хто вони?») стоїть в орудному ({{kim}} — форма від {{kto}}), і повна відповідь теж була б в орудному: {{Oni są Polakami}}. У підписі досить називного.\nУважно з написанням: {{Włoszka}}, {{Włoch}} ({{ł}} = [ў], {{ch}} = [х]), {{Hiszpanka}}, {{Niemiec}}, {{Rosjanin}}."
+  },
+  "2/c-2-4": {
+   "title": "4. Послухай і перевір.",
+   "help": "Сусіди Польщі: {{Niemcy}}, {{Czechy}}, {{Słowacja}}, {{Ukraina}}, {{Białoruś}}, {{Litwa}}, {{Rosja}}. Пари: {{Czech}} — {{Czeszka}}, {{Słowak}} — {{Słowaczka}}, {{Litwin}} — {{Litwinka}}, {{Białorusin}} — {{Białorusinka}}, {{Ukrainiec}} — {{Ukrainka}}.\nПерший пропуск стоїть після {{jest}}, тому там орудний: {{jest Czechem}}. Далі після {{mieszka}} («живе») — називний: {{mieszka tam Rosjanin i Rosjanka}}.\n{{sąsiad}} у множині — {{sąsiedzi}}; «знаєте сусідів» — {{znacie sąsiadów}}. Сторони світу: {{na wschodzie}} — на сході, {{na południu}} — на півдні ({{południe}} — це ще й «полудень»).\nВимова: у слові {{Ukraina}} наголос на {{i}} — передостанній склад; {{Czechy}} — Чехія, слово у множині: {{w Czechach}}."
+  },
+  "3/c-3-1": {
+   "title": "1. Розклади фотографії в альбомі.",
+   "help": "Послухай розмову про сімейний альбом і розстав фотографії в тому порядку, у якому про них говорять. Слухай ключові слова: {{sukienka}} — сукенка, {{wycieczka rowerowa}} — велопрогулянка, {{spływ kajakowy}} — сплав на байдарках, {{winogrona}} — виноград, {{koncert}} — концерт, {{grzyby}} — гриби. Текст діалогу є в наступній вправі — спершу спробуй без нього."
+  },
+  "3/c-3-2": {
+   "title": "2. Прочитай діалог і виконай вправу.",
+   "help": "Обери закінчення кожного речення згідно з діалогом.\nХибні друзі та корисні слова: {{wycieczka}} — екскурсія, похід, прогулянка; {{rower}} — велосипед; {{wakacje}} — канікули, відпустка (лише множина); {{winogrona}} — виноград (у польській множина), {{winnica}} — виноградник; {{pyszny}} — дуже смачний, а не «пишний»; {{jajecznica}} — яєчня; {{po południu}} — після полудня.\nУ тексті вже є минулий час: {{miałyśmy}}, {{pracowałyśmy}} — «ми» про двох жінок; {{jechaliśmy}}, {{pływaliśmy}} — «ми», коли серед нас є чоловік.\nВимова: {{grzyby}} [ґжи́би], {{rzeka}} [же́ка], {{zdjęcie}} [здє́ньчє] — {{ę}} перед {{ci}} звучить як [ень]."
+  },
+  "3/c-3-2a": {
+   "title": "Граматика. Минулий час",
+   "help": "Польський минулий час — це знайома українцям форма на {{-ł}}, {{-ła}}, {{-ło}} плюс **особове закінчення**, якого в українській немає:\n• я: {{mieszkałem}} (чоловік) / {{mieszkałam}} (жінка);\n• ти: {{mieszkałeś}} / {{mieszkałaś}};\n• він, вона, воно: {{mieszkał}}, {{mieszkała}}, {{mieszkało}} — без закінчення.\nУ множині дві форми. **Чоловічо-особова** на {{-li}} — коли в групі є хоч один чоловік: {{mieszkaliśmy}}, {{mieszkaliście}}, {{mieszkali}}. **Нечоловічо-особова** на {{-ły}} — жінки, діти, тварини, речі: {{mieszkałyśmy}}, {{mieszkałyście}}, {{mieszkały}}.\nНеправильні дієслова: {{mieć}} — {{miał}}, {{miała}}, але {{mieli}}; {{jeść}} — {{jadł}}, {{jadła}}, але {{jedli}}; {{iść}} — {{szedł}}, {{szła}}, {{szli}}, {{szły}}.\nВимова: {{ł}} = [ў], тож {{miał}} звучить як [м’яў], {{była}} — [би́ўа]. У формах на {{-liśmy}}, {{-łyśmy}}, {{-liście}}, {{-łyście}} наголос за нормою падає на третій склад від кінця."
+  },
+  "3/c-3-3": {
+   "title": "3. Познач форми минулого часу.",
+   "help": "Натискай на дієслова в минулому часі. Упізнати їх легко: перед закінченням є {{ł}} або {{l}} — {{miała}}, {{były}}, {{jechaliśmy}}, {{kupiłam}}.\nНе познач зайвого: {{pamiętam}}, {{jesz}}, {{szaleje}}, {{zbieramy}} — теперішній час; {{pokażemy}} — майбутній; {{nosić}}, {{zbierać}} — інфінітиви; {{chciałabym}} — умовний спосіб («я хотіла б»), хоч у ньому й є {{ł}}.\nДієслова на {{-ąć}}: {{płynąć}} → {{płynął}}, але {{płynęła}}, {{płynęliśmy}} — {{ą}} чергується з {{ę}}."
+  },
+  "3/c-3-4": {
+   "title": "4. Яка форма правильна?",
+   "help": "Знайди підмет і постав три запитання: яка особа (я, ти, він, ми…)? скільки людей? чи є серед них чоловік?\n• одна жінка → {{-ła}}: {{Ewa była}}; один чоловік → {{-ł}}: {{Marek był}};\n• чоловік і жінка або самі чоловіки → {{-li}}: {{Ewa i Marek byli}};\n• самі жінки → {{-ły}}, а «ми, жінки» → {{-łyśmy}};\n• {{dzieci}} → завжди {{-ły}}, навіть якщо це хлопчики, бо {{dziecko}} — середнього роду;\n• {{wy}} → {{-liście}} або {{-łyście}}.\nУ дієслові {{uczyć się}} частка {{się}} пишеться окремо й у реченні вже стоїть після пропуску."
+  },
+  "3/c-3-5": {
+   "title": "5. Добери відповідь.",
+   "help": "Перетягни дієслова в пропуски; форму підкаже підмет. {{Julia}} → {{-ła}}; {{Julia i jej koleżanki}}, {{Julia z mamą}} → {{-ły}}; {{Julia, jej siostra i brat}}, {{Julia i Antek}} → {{-li}}, бо є чоловік. {{Cała rodzina}} — іменник жіночого роду в однині, тож і дієслово в однині.\nКерування не таке, як в українській: {{słuchać}} + родовий — {{słuchać muzyki}} («слухати музику»); {{pomagać}} + давальний — {{pomagać Julii}}.\nРух — як в українській «йти — ходити», «їхати — їздити»: {{iść}}, {{jechać}} — в одному напрямку, до мети ({{iść na kawę}}, {{jechać autobusem do szkoły}}); {{chodzić}}, {{jeździć}} — загалом або як звичка ({{jeździć na rowerze}}, {{chodzić spać późno}}).\n{{brać prysznic}} — приймати душ; {{kolega}}, {{koleżanka}} — приятель, приятелька (не лише по роботі)."
+  },
+  "3/c-3-6": {
+   "title": "6. Впиши правильну форму.",
+   "help": "Відкинь {{-ć}} від інфінітива й додай {{ł}} + закінчення: {{robić}} → {{robiła}}, {{grać}} → {{grał}}. У дужках є підказка: {{oni}} → {{-li}}, {{one}} → {{-ły}}.\nПастки:\n• {{rodzina}} — однина жіночого роду, тому дієслово на {{-ła}};\n• дієслова на {{-eć}}: {{widzieć}} → {{widział}}, {{widziała}}, {{widziały}}, але {{widzieli}} — {{e}} лишається тільки перед {{-li}};\n• {{spotykać się}} пиши разом із {{się}}, окремим словом після дієслова;\n• {{dzieci z rodzicami}} — дієслово узгоджується з {{dzieci}}, тому {{-ły}}.\nСлова: {{spędzić}} — провести (час); {{zwiedzić}} — оглянути, відвідати (місто, музей); {{opowiadać}} — розповідати (не плутай з {{odpowiadać}} — відповідати)."
+  },
+  "3/c-3-7": {
+   "title": "7. Прочитай текст і визнач, які речення правдиві, а які хибні.",
+   "help": "Порівнюй кожне твердження з текстом: хто саме це робив і коли. {{po południu}} — після полудня, а {{w południe}} — рівно опівдні; {{zwiedzić winnice}} — оглянути виноградники, а {{pracować w winnicy}} — працювати на винограднику.\nЗверни увагу на узгодження: {{dzieci i dziadek spacerowali}} — {{-li}} через дідуся; {{dzieci pracowały}} — {{-ły}}.\nМісця з тексту — пам’ятки Любуського воєводства на заході Польщі: {{Park Mużakowski}} — ландшафтний парк на польсько-німецькому кордоні (спадщина ЮНЕСКО); {{Paradyż}} — цистерціанське абатство; у місті {{Świebodzin}} стоїть величезна статуя Христа Царя."
+  },
+  "4/umiem": {
+   "title": "Це я вмію!",
+   "help": "Перевір себе: чесно познач {{tak}} або {{nie}}. Якщо десь {{nie}} — повернися до відповідної станції.\n{{umiem}} — «вмію» ({{umieć}}). {{znam}} і {{wiem}} обидва означають «знаю», але не взаємозамінні: {{znać}} + іменник ({{znam zasadę}}, {{znam Kraków}}, {{znam tego pana}}), а {{wiedzieć}} + підрядне речення ({{wiem, jak mówić}}, {{wiem, co to jest}}, {{nie wiem}})."
+  }
+ },
+ "tr": {
+  "To wspaniale was widzieć.": "Як чудово вас бачити.",
+  "Też się cieszymy, babciu.": "Ми теж раді, бабусю.",
+  "Świetnie wyglądasz mamo! Ach, dobrze być w domu.": "Чудово виглядаєш, мамо! Ах, як добре бути вдома.",
+  "W domu?": "Вдома?",
+  "Tak, to zawsze jest mój dom, tu mieszkałam z moimi rodzicami – mamą i tatą i rodzeństwem – siostrą i bratem.": "Так, це завжди мій дім: тут я жила зі своїми батьками — мамою й татом — і з сестрою та братом.",
+  "Kto jest na tym zdjęciu?": "Хто на цьому фото?",
+  "Ciocia Zosia i wujek Krzysztof, czyli moja siostra i mój brat.": "Тітка Зося і дядько Кшиштоф, тобто моя сестра і мій брат.",
+  "Po obiedzie pokażę wam album, to zobaczycie mamę, kiedy była mała.": "Після обіду покажу вам альбом — побачите маму, коли вона була маленька.",
+  "Sprawdź w słowniku Emilki": "Перевір у словнику Емільки",
+  "wspaniale, cieszyć się, wyglądać, pokazać, album, suknia ślubna, oczywiście": "чудово, радіти, виглядати, показати, альбом, весільна сукня, звичайно",
+  "To moja suknia ślubna, w tym dniu ja dziadek zostaliśmy małżeństwem.": "Це моя весільна сукня; того дня ми з дідусем стали подружжям.",
+  "Małżeństwem? Mężem i żoną, tak?": "Подружжям? Чоловіком і дружиною, так?",
+  "Tak, twój dziadek jest moim mężem już 50 lat.": "Так, твій дідусь — мій чоловік уже 50 років.",
+  "O, a to jesteśmy my! Macie nasze zdjęcie.": "О, а це ж ми! У вас є наше фото.",
+  "Oczywiście, jesteście naszymi kochanymi wnukami.": "Звичайно, ви ж наші любі онуки.",
+  "A tu?": "А тут?",
+  "To Kasia, córka cioci Zosi.": "Це Кася, донька тітки Зосі.",
+  "Aha, czyli moja kuzynka.": "Ага, тобто моя двоюрідна сестра.",
+  "Tak, a to twój kuzyn Bartek.": "Так, а це твій двоюрідний брат Бартек.",
+  "babcia – mama taty albo mama mamy": "бабуся — мама тата або мама мами",
+  "matka i ojciec – rodzice": "мати й батько — батьки",
+  "wujek – brat mamy albo brat taty": "дядько — брат мами або брат тата",
+  "ojciec, tata": "батько, тато",
+  "ciocia – siostra mamy albo siostra taty": "тітка — сестра мами або сестра тата",
+  "siostra i brat – rodzeństwo": "сестра і брат — рідні брати й сестри",
+  "matka, mama": "мати, мама",
+  "dziadek – tata taty albo tata mamy": "дідусь — тато тата або тато мами",
+  "wnuk – syn syna albo syn córki": "онук — син сина або син доньки",
+  "kuzyn – syn cioci i wujka": "двоюрідний брат — син тітки й дядька",
+  "mąż i żona – małżeństwo": "чоловік і дружина — подружжя",
+  "syn i córka – dzieci": "син і донька — діти",
+  "To jest": "Це",
+  "tata i": "тато і",
+  "To są": "Це",
+  "mój mąż": "мій чоловік",
+  "moja siostra": "моя сестра",
+  "moje dziecko": "моя дитина",
+  "jej mąż/siostra/dziecko": "її чоловік/сестра/дитина",
+  "oni/one": "вони (oni — є чоловіки; one — без чоловіків)",
+  "Zaimki dzierżawcze odmieniają się przez przypadki i przyjmują końcówkę przymiotnika np": "Присвійні займенники змінюються за відмінками й мають закінчення прикметника, напр",
+  ".: To jest mój brat. On jest moim bratem. Lubię mojego brata.": ".: Це мій брат. Він мій брат. Я люблю свого брата.",
+  "O rodzinie mówimy, używając:": "Про сім’ю говоримо, вживаючи:",
+  "Mianownika, np.": "називний відмінок, напр.",
+  "To jest moja mama, to jest mój brat.": "Це моя мама, це мій брат.",
+  "Biernika, np.": "знахідний відмінок, напр.",
+  "Mam młodszą siostrę, mam wesołego dziadka.": "У мене є молодша сестра, у мене веселий дідусь.",
+  "Narzędnika, np.": "орудний відмінок, напр.",
+  "Ewa jest moją kuzynką, Piotr jest mężem Doroty.": "Ева — моя двоюрідна сестра, Пйотр — чоловік Дороти.",
+  "To jest mój mąż. Mam męża. On jest moim mężem.": "Це мій чоловік. У мене є чоловік. Він мій чоловік.",
+  "0. Ola jest": "0. Оля —",
+  "Tomka. (młodsza siostra) 1. Mam": "Томека. (молодша сестра) 1. У мене є",
+  "(brat) i": "(брат) і",
+  "(siostra). 2. To jest": "(сестра). 2. Це",
+  "(moja ciocia), a to": "(моя тітка), а це",
+  "(moja kuzynka). 3. Piotrek ma": "(моя двоюрідна сестра). 3. Пйотрек має",
+  "(żona) i": "(дружина) і",
+  "(syn). 4. Anna jest": "(син). 4. Анна —",
+  "(moja babcia) to znaczy": "(моя бабуся), тобто",
+  "(mama) mojego taty. 5. Kasia i Michał są": "(мама) мого тата. 5. Кася і Міхал —",
+  "(rodzeństwo). 6. Adam jest": "(брат і сестра). 6. Адам —",
+  "(mój mąż), a Ada": "(мій чоловік), а Ада —",
+  "(moja córka). 7. To jest": "(моя донька). 7. Це",
+  "(mój dziadek), a ja jestem jego": "(мій дідусь), а я його",
+  "(wnuk). 8. Ania ma": "(онук). 8. Аня має",
+  "(starsza siostra) i": "(старша сестра) і",
+  "(młodszy brat). 9. Asia i Ewa są": "(молодший брат). 9. Ася і Ева —",
+  "(moje kuzynki-plural). 10. Agata i Karol są": "(мої двоюрідні сестри — множина). 10. Агата і Кароль —",
+  "urodził się, niedaleko": "народився, недалеко",
+  "Mam na imię Emilia i mam 11 lat. Moja": "Мене звати Емілія, мені 11 років. Моя",
+  ", Kate, ma 46 lat, jest ładna, wesoła i": ", Кейт, має 46 років, вона гарна, весела і",
+  "Interesuje się kulturą, sztuką i architekturą. Lubi gotować. Jest Polką. Mój": "Вона цікавиться культурою, мистецтвом та архітектурою. Любить готувати. Вона полька. Мій",
+  "ma na imię Ludwik": "зветься Людвік",
+  "i ma 50 lat, urodził się we Włoszech. Tata jest": "і має 50 років, він народився в Італії. Тато",
+  ", przystojny i szczupły. Lubi uprawiać": ", вродливий і стрункий. Він любить займатися",
+  "Mam też": "У мене є також",
+  "– brata i siostrę. Antek jest moim starszym": "— брат і сестра. Антек — мій старший",
+  ", ma 19 lat i już nie chodzi do": ", йому 19 років, і він уже не ходить до",
+  "szkoły. On chce być": "школи. Він хоче бути",
+  ", ale teraz planuje podróżować po Europie. Jest wysoki, przystojny i wesoły.": ", але зараз планує подорожувати Європою. Він високий, вродливий і веселий.",
+  "uprawiać sport, interesuje się sztuką. Julia jest moją": "займатися спортом, цікавиться мистецтвом. Юлія — моя",
+  "siostrą, ma 16 lat i jest uczennicą.": "сестра, їй 16 років, вона школярка.",
+  "Jest ładna, szczupła i inteligentna.": "Вона гарна, струнка й розумна.",
+  "psychologią i bardzo lubi robić": "психологією і дуже любить робити",
+  "Teraz jesteśmy u": "Зараз ми в",
+  "mojej mamy. Babcia Aniela ma 78 lat i jest wesoła i energiczna. Bardzo lubi gotować": "моєї мами. Бабусі Анелі 78 років, вона весела й енергійна. Дуже любить готувати",
+  "i czytać": "і читати",
+  ". Dziadek Henio ma 82 lata.": ". Дідусеві Геньові 82 роки.",
+  "gra w karty, ogląda telewizję i czyta gazety.": "грає в карти, дивиться телевізор і читає газети.",
+  "Niedaleko babci i dziadka mieszka ciocia Zosia z": "Недалеко від бабусі й дідуся живе тітка Зося з",
+  "i dziećmi. Agata jest moją": "і дітьми. Агата — моя",
+  "a Wojtek kuzynem. Bardzo ich": "а Войтек — двоюрідний брат. Я їх дуже",
+  "Interesuje się": "Цікавиться",
+  "Posłuchaj i sprawdź.": "Послухай і перевір.",
+  "Mam na imię Emilia i mam 11 lat. Moja mama , Kate, ma 46 lat, jest ładna, wesoła i szczupła . Interesuje się kulturą, sztuką i architekturą. Lubi gotować. Jest Polką. Mój tata ma na imię Ludwik i ma 50 lat, urodził się we Włoszech. Tata jest wysoki, przystojny i szczupły. Lubi uprawiać sport. Mam też rodzeństwo – brata i siostrę. Antek jest moim starszym bratem, ma 19 lat i już nie chodzi do szkoły. On chce być studentem , ale teraz planuje podróżować po Europie. Jest wysoki, przystojny i wesoły. Lubi uprawiać sport, interesuje się sztuką. Julia jest moją starszą siostrą, ma 16 lat i jest uczennicą. Jest ładna, szczupła i inteligentna. Interesuje się psychologią i bardzo lubi robić zdjęcia . Teraz jesteśmy u rodziców mojej mamy. Babcia Aniela ma 78 lat i jest wesoła i energiczna. Bardzo lubi gotować i czytać książki. Dziadek Henio ma 82 lata. Często gra w karty, ogląda telewizję i czyta gazety. Niedaleko babci i dziadka mieszka ciocia Zosia z mężem i dziećmi. Agata jest moją kuzynką, a Wojtek kuzynem. Bardzo ich lubię. 0. Emilia ma 11 lat –": "Мене звати Емілія, мені 11 років. Моя мама, Кейт, має 46 років, вона гарна, весела і струнка. Цікавиться культурою, мистецтвом та архітектурою. Любить готувати. Вона полька. Мого тата звати Людвік, йому 50 років, він народився в Італії. Тато високий, вродливий і стрункий. Любить займатися спортом. У мене є також брат і сестра. Антек — мій старший брат, йому 19 років, і він уже не ходить до школи. Він хоче бути студентом, але зараз планує подорожувати Європою. Він високий, вродливий і веселий. Любить займатися спортом, цікавиться мистецтвом. Юлія — моя старша сестра, їй 16 років, вона школярка. Вона гарна, струнка й розумна. Цікавиться психологією і дуже любить фотографувати. Зараз ми в батьків моєї мами. Бабусі Анелі 78 років, вона весела й енергійна. Дуже любить готувати й читати книжки. Дідусеві Геньові 82 роки. Він часто грає в карти, дивиться телевізор і читає газети. Недалеко від бабусі й дідуся живе тітка Зося з чоловіком і дітьми. Агата — моя двоюрідна сестра, а Войтек — двоюрідний брат. Я їх дуже люблю. 0. Емілії 11 років —",
+  "1. Kate i Ludwik są rodzicami Emilki.": "1. Кейт і Людвік — батьки Емільки.",
+  "2. Tata Emilki jest Polakiem.": "2. Тато Емільки — поляк.",
+  "3. Emilka ma młodszą siostrę i starszego brata.": "3. В Емільки є молодша сестра і старший брат.",
+  "4. Antek jest studentem.": "4. Антек — студент.",
+  "5. Julia lubi robić zdjęcia.": "5. Юлія любить фотографувати.",
+  "6. Babcia Aniela jest mamą Kate.": "6. Бабуся Анеля — мама Кейт.",
+  "7. Dziadek Emilki rzadko czyta gazety.": "7. Дідусь Емільки рідко читає газети.",
+  "8. Ciocia Zosia ma syna i córkę.": "8. У тітки Зосі є син і донька.",
+  "Zasada lat/lata taka sama jak złote/złotych.": "Правило «lat / lata» таке саме, як для «złote / złotych».",
+  "Emilia ma 11": "Емілія має 11",
+  ". Moja mama ma 46": ". Моя мама має 46",
+  ". Ludwik ma 50": ". Людвік має 50",
+  ". Mój brat ma 19": ". Мій брат має 19",
+  ". Moja siostra Julia ma 16": ". Моя сестра Юлія має 16",
+  ". Babcia Aniela ma 78": ". Бабуся Анеля має 78",
+  ". Dziadek Henio ma 82": ". Дідусь Геньо має 82",
+  "0. Matka i ojciec to": "0. Мати й батько — це",
+  "1. Ojciec ojca to": "1. Батько батька — це",
+  "2. Syn i córka to": "2. Син і донька — це",
+  "3. Brat i ...": "3. Брат і ...",
+  "4. Siostra matki/ojca to": "4. Сестра матері або батька — це",
+  "5. Siostra i ...": "5. Сестра і ...",
+  "6. Siostra i brat to": "6. Сестра і брат — це",
+  "7. Mama i ...": "7. Мама і ...",
+  "8. Matka matki to": "8. Мати матері — це",
+  "9. Tata i ...": "9. Тато і ...",
+  "Mamo, babcia i dziadek są": "Мамо, бабуся й дідусь —",
+  "Tak, urodzili się i mieszkają w Polsce, więc są": "Так, вони народилися й живуть у Польщі, тож вони",
+  "Ja, Julia i Antek urodziliśmy się w Ameryce, więc jesteśmy…": "Я, Юлія й Антек народилися в Америці, тож ми…",
+  ", ty jesteś": ", ти —",
+  ", a Antek": ", а Антек —",
+  "Aha… A Ty? Jesteś": "Ага… А ти? Ти",
+  "Ja jestem": "Я",
+  ", bo urodziłam się w Polsce, ale mam też amerykańskie obywatelstwo.": ", бо народилася в Польщі, але маю також американське громадянство.",
+  "Więc jesteś": "Отже, ти",
+  ", a tatuś": ", а татко —",
+  ", bo urodził się we Włoszech.": ", бо він народився в Італії.",
+  "To skomplikowane.": "Це складно.",
+  "Trochę tak, ale w mojej klasie jest dużo dzieci, które są innej narodowości.": "Трохи так, але в моєму класі багато дітей іншої національності.",
+  "W mojej chyba też… chodź, włączymy komputer i sprawdzimy.": "У моєму, мабуть, теж… ходімо, увімкнемо комп’ютер і перевіримо.",
+  "Zobacz, Charlotta jest z Francji, jest": "Дивись, Шарлотта з Франції, вона",
+  ", a Fernando jest z Hiszpanii.": ", а Фернандо з Іспанії.",
+  "Czyli jest": "Тобто він",
+  ". A Stephen jest": ". А Стівен —",
+  "Tak, zobacz, tu jest niemiecka flaga.": "Так, дивись, тут німецький прапор.",
+  "To naprawdę bardzo interesujące.": "Це справді дуже цікаво.",
+  "Zobaczcie, to są sąsiedzi Polski.": "Дивіться, це сусіди Польщі.",
+  "To znaczy kraje, które są obok Polski.": "Тобто країни, які розташовані поруч із Польщею.",
+  "Aha.. Ten kraj to Czechy, chłopiec, który mieszka tutaj jest": "Ага… Ця країна — Чехія, а хлопчик, який тут живе, —",
+  "Tak, a dziewczynka Czeszką. Tutaj są Niemcy, tu mieszka Niemiec i": "Так, а дівчинка — чешка. Тут Німеччина, тут живуть німець і",
+  "A na wschodzie jest Rosja, mieszka tam": "А на сході — Росія, там живуть",
+  "i Rosjanka,": "і росіянка,",
+  "Litwa - Litwin i": "Литва — литовець і",
+  "i Białorusinka": "і білоруска",
+  "i Ukraina - Ukrainiec i": "і Україна — українець і",
+  "I jeszcze Słowacja na południu, tam mieszka": "І ще Словаччина на півдні, там живуть",
+  "i Słowaczka.": "і словачка.",
+  "Świetnie, znacie już wszystkich naszych sąsiadów.": "Чудово, ви вже знаєте всіх наших сусідів.",
+  "Co to za dziewczynka, babciu?": "Що це за дівчинка, бабусю?",
+  "To twoja mama, kiedy miała pięć lat.": "Це твоя мама, коли їй було п’ять років.",
+  "Ale śmiesznie wyglądała … i miała taką ładną sukienkę.": "Як кумедно вона виглядала… і мала таку гарну сукенку.",
+  "Pamiętam z ciocią Zosią miałyśmy takie same sukienki, były piękne i kolorowe, a my chciałyśmy je nosić cały czas.": "Пам’ятаю, ми з тіткою Зосею мали однакові сукенки — гарні й кольорові, і хотіли носити їх увесь час.",
+  "śmiesznie, wyglądać, wycieczka, wtedy, rzeka, spływ kajakowy, płynąć, noc, winnica, zbierać, wakacje, aparat fotograficzny, szaleć, bawić, pokazać": "кумедно, виглядати, екскурсія, тоді, річка, сплав на байдарках, пливти, ніч, виноградник, збирати, канікули, фотоапарат, шаленіти, розважати, показати",
+  "A tu wasza mama z siostrą i bratem na wycieczce rowerowej.": "А тут ваша мама із сестрою та братом на велопрогулянці.",
+  "Bardzo długo jechaliśmy wtedy. A na końcu pływaliśmy w rzece i jedliśmy jabłka.": "Ми тоді дуже довго їхали. А наприкінці плавали в річці та їли яблука.",
+  "A tu? To też w rzece?": "А тут? Це теж на річці?",
+  "Tak, to spływ kajakowy. Płynęliśmy całą rodziną.": "Так, це сплав на байдарках. Ми пливли всією сім’єю.",
+  "Pamiętam, że miałam wtedy 14 lat i było bardzo fajnie, choć do domu wracaliśmy w nocy.": "Пам’ятаю, мені тоді було 14 років і було дуже класно, хоча додому ми поверталися вночі.",
+  "A na tym zdjęciu jesz winogrona…": "А на цьому фото ти їси виноград…",
+  "Tak, wtedy razem z Zosią pracowałyśmy w winnicy i zbierałyśmy winogrona. Pod koniec wakacji kupiłam sobie pierwszy aparat fotograficzny i potem cały czas robiłam zdjęcia.": "Так, тоді ми разом із Зосею працювали на винограднику й збирали виноград. Наприкінці канікул я купила собі перший фотоапарат і потім увесь час фотографувала.",
+  "Julia ma to chyba po tobie. (wszyscy się śmieją)": "Це в Юлії, мабуть, від тебе. (усі сміються)",
+  "A tu wasza mama szaleje na koncercie Urszuli Dudziak.": "А тут ваша мама шаленіє на концерті Уршулі Дудзяк.",
+  "To zdjęcie zrobiła babcia, bo też była na tym koncercie i też świetnie się bawiła. (śmiech)": "Це фото зробила бабуся, бо теж була на тому концерті й теж чудово розважалася. (сміх)",
+  "A tutaj wszyscy zbieramy grzyby.": "А тут ми всі збираємо гриби.",
+  "O tak, dziadek budził nas wcześnie rano i jechaliśmy na grzyby, a potem babcia robiła pyszną zupę i jajecznicę.": "О так, дідусь будив нас рано-вранці, і ми їхали по гриби, а потім бабуся готувала дуже смачний суп і яєчню.",
+  "Ja też chciałabym zbierać grzyby.": "Я теж хотіла б збирати гриби.",
+  "A ja płynąć kajakiem.": "А я — попливти на байдарці.",
+  "Bardzo chętnie pokażemy wam wszystkie te atrakcje. (śmieją się).": "Ми дуже охоче покажемо вам усі ці розваги. (сміються).",
+  "czyta gazetę": "читає газету",
+  "je obiad": "обідає",
+  "ogląda zdjęcia": "розглядає фотографії",
+  ". 1. Kate i Zosia miały:": ". 1. Кейт і Зося мали:",
+  "piękne sukienki": "гарні сукенки",
+  "nowe rowery": "нові велосипеди",
+  "kolorowe książki.": "кольорові книжки.",
+  "2. Kate jechała na wycieczkę rowerową:": "2. Кейт їхала на велопрогулянку:",
+  "z rodzeństwem": "із сестрою та братом",
+  "z rodzicami": "з батьками",
+  ". 3. Na koniec wycieczki:": ". 3. Наприкінці прогулянки:",
+  "pływali w rzece": "вони плавали в річці",
+  "spali nad rzeką": "вони спали біля річки",
+  "jedli kiełbaski": "вони їли ковбаски",
+  ". 4. Kate i Zosia razem zbierały:": ". 4. Кейт і Зося разом збирали:",
+  ". 5. Pod koniec wakacji Kate kupiła nowy:": ". 5. Наприкінці канікул Кейт купила новий:",
+  ". 6. Zdjęcie na koncercie zrobiła:": ". 6. Фото на концерті зробила:",
+  ". 7. Grzyby zbierali:": ". 7. Гриби вони збирали:",
+  "po południu": "пополудні",
+  ". 8. Babcia gotowała z grzybami:": ". 8. Бабуся готувала з грибами:",
+  "Słowa, które sugerują użycie czasu przeszłego:": "Слова, які підказують, що потрібен минулий час:",
+  "w zeszłym tygodniu": "минулого тижня",
+  "w zeszłym miesiącu": "минулого місяця",
+  "w zeszłym roku": "минулого року",
+  "tydzień temu": "тиждень тому",
+  "miesiąc temu": "місяць тому",
+  "rok temu": "рік тому",
+  "wczoraj, przedwczoraj, w zeszłym tygodniu, w zeszłym miesiącu, w zeszłym roku, tydzień temu, miesiąc temu, rok temu,": "учора, позавчора, минулого тижня, минулого місяця, минулого року, тиждень тому, місяць тому, рік тому,",
+  "Czas przeszły w języku polskim tworzymy od tematu bezokolicznika (w aspekcie dokonanym lub niedokonanym) przez dodanie następujących końcówek.": "Минулий час у польській мові утворюємо від основи інфінітива (доконаного або недоконаного виду), додаючи такі закінчення.",
+  "Liczba pojedyncza": "Однина",
+  "Czas teraźniejszy": "Теперішній час",
+  "Czas przeszły": "Минулий час",
+  "Rodzaj męski": "Чоловічий рід",
+  "Rodzaj żeński": "Жіночий рід",
+  "Rodzaj nijaki": "Середній рід",
+  "on/ona/ono": "він/вона/воно",
+  "Liczba mnoga": "Множина",
+  "Rodzaj męskoosobowy": "Чоловічо-особовий рід",
+  "Rodzaj niemęskoosobowy": "Нечоловічо-особовий рід",
+  "mieszka-liśmy": "ми жили (є чоловіки)",
+  "mieszka-łyśmy": "ми жили (без чоловіків)",
+  "mieszka-liście": "ви жили (є чоловіки)",
+  "mieszka-łyście": "ви жили (без чоловіків)",
+  "mieszka-li": "вони жили (є чоловіки)",
+  "mieszka-ły": "вони жили (без чоловіків)",
+  "Rodzaj męskoosobowy = tylko osoby rodzaju męskiego (np.": "Чоловічо-особовий рід = тільки особи чоловічої статі (напр.",
+  "Piotr, brat, ojciec, profesor, student": "Пйотр, брат, батько, професор, студент",
+  "Rodzaj niemęskoosobowy = osoby rodzaju żeńskiego i nijakiego (np.": "Нечоловічо-особовий рід = особи жіночого й середнього роду (напр.",
+  "Ewa, żona, nauczycielka, studentka, dziecko": "Ева, дружина, вчителька, студентка, дитина",
+  ") , zwierzęta i rzeczy rodzaju męskiego, żeńskiego i nijakiego (np.": "), тварини й речі чоловічого, жіночого та середнього роду (напр.",
+  "kot, pies, kubek, herbata, mleko": "кіт, пес, горнятко, чай, молоко",
+  "Niektóre czasowniki odmieniają się nieregularnie np.:": "Деякі дієслова відмінюються неправильно, напр.:",
+  "mieć, jeść, iść": "мати, їсти, йти",
+  "mia-łem": "я мав",
+  "mia-łam": "я мала",
+  "mia-łeś": "ти мав",
+  "mia-łaś": "ти мала",
+  "mia-ł": "він мав",
+  "mia-ła": "вона мала",
+  "mia-ło": "воно мало",
+  "mie-liśmy": "ми мали (є чоловіки)",
+  "mia-łyśmy": "ми мали (без чоловіків)",
+  "mie-liście": "ви мали (є чоловіки)",
+  "mia-łyście": "ви мали (без чоловіків)",
+  "mie-li": "вони мали (є чоловіки)",
+  "mia-ły": "вони мали (без чоловіків)",
+  "jad-łem": "я їв",
+  "jad-łam": "я їла",
+  "jad-łeś": "ти їв",
+  "jad-łaś": "ти їла",
+  "jad-ł": "він їв",
+  "jad-ła": "вона їла",
+  "jad-ło": "воно їло",
+  "jed-liśmy": "ми їли (є чоловіки)",
+  "jad-łyśmy": "ми їли (без чоловіків)",
+  "jed-liście": "ви їли (є чоловіки)",
+  "jad-łyście": "ви їли (без чоловіків)",
+  "jed-li": "вони їли (є чоловіки)",
+  "jad-ły": "вони їли (без чоловіків)",
+  "szed-łem": "я йшов",
+  "sz-łam": "я йшла",
+  "szed-łeś": "ти йшов",
+  "sz-łaś": "ти йшла",
+  "szed-ł": "він ішов",
+  "sz-ła": "вона йшла",
+  "sz-ło": "воно йшло",
+  "sz-liśmy": "ми йшли (є чоловіки)",
+  "sz-łyśmy": "ми йшли (без чоловіків)",
+  "sz-liście": "ви йшли (є чоловіки)",
+  "sz-łyście": "ви йшли (без чоловіків)",
+  "sz-li": "вони йшли (є чоловіки)",
+  "sz-ły": "вони йшли (без чоловіків)",
+  "0. Wczoraj Ewa": "0. Учора Ева",
+  "na basenie. 1. W zeszłym tygodniu Ania i Piotr": "в басейні. 1. Минулого тижня Аня і Пйотр",
+  "interesujący film. 2. Dwa dni temu (wy)": "цікавий фільм. 2. Два дні тому (ви)",
+  "pociągiem do Gdańska. 3. Tomek": "потягом до Гданська. 3. Томек",
+  "wczoraj wieczorem w parku. 4. Ja i Agata": "учора ввечері в парку. 4. Я й Агата",
+  "przedwczoraj na spacer. 5. Dzieci": "позавчора на прогулянку. 5. Діти",
+  "na gitarze cały dzień. 6. Adam i Piotr": "на гітарі цілий день. 6. Адам і Пйотр",
+  "smaczną kolację wczoraj wieczorem. 7. Moja mama": "смачну вечерю вчора ввечері. 7. Моя мама",
+  "w Krakowie. 8. Ja i moje koleżanki": "у Кракові. 8. Я й мої подруги",
+  "po Europie. 9. Na studiach oni rzadko": "Європою. 9. Під час навчання в університеті вони рідко",
+  "się do rana. 10. Całe wakacje Paweł": "до ранку. 10. Усі канікули Павел",
+  "w restauracji.": "у ресторані.",
+  "A. Julia": "А. Юлія",
+  "Julia miała bardzo pracowity tydzień w szkole. Codziennie rano": "У Юлії був дуже напружений тиждень у школі. Щодня вранці",
+  "śniadanie i": "сніданок і",
+  "autobusem do szkoły. W szkole dużo": "автобусом до школи. У школі багато",
+  ", a na przerwach": ", а на перервах",
+  "z koleżankami. Po lekcjach Julia": "з подругами. Після уроків Юлія",
+  "i jej koleżanki": "та її подруги",
+  "razem na obiad, a potem razem": "разом на обід, а потім разом",
+  "w bibliotece.": "у бібліотеці.",
+  "We wtorek i czwartek Julia, jej siostra i brat,": "У вівторок і четвер Юлія, її сестра і брат",
+  "razem na basen": "разом у басейн",
+  "i tam": "і там",
+  "dwie godziny. W poniedziałek i piątek Julia": "дві години. У понеділок і п’ятницю Юлія",
+  "z mamą": "з мамою",
+  "na rowerze w parku, a potem": "на велосипеді в парку, а потім",
+  "Codziennie wieczorem Julia i Antek": "Щовечора Юлія й Антек",
+  "kolację dla całej rodziny.": "вечерю для всієї сім’ї.",
+  "W nocy Julia jeszcze": "Уночі Юлія ще",
+  "książki i": "книжки і",
+  "a potem": "а потім",
+  "prysznic. Codziennie": "душ. Щодня",
+  "spać bardzo późno.": "спати дуже пізно.",
+  "Dobrze, że teraz są wakacje i może relaksować się i odpoczywać.": "Добре, що зараз канікули і вона може розслабитися й відпочивати.",
+  "uczyły się": "вони вчилися (без чоловіків)",
+  "B. Antek": "Б. Антек",
+  "W zeszłym tygodniu Antek nie": "Минулого тижня Антек не",
+  "dużo pracy. Codziennie": "багато роботи. Щодня",
+  "do południa,": "до полудня,",
+  "telewizję i": "телевізор і",
+  "Po południu": "Пополудні",
+  "na kawę z kolegami. Razem": "на каву з приятелями. Разом",
+  "obiad. Potem Antek": "обід. Потім Антек",
+  "na rowerze po parku albo": "на велосипеді парком або",
+  "z psem.": "із собакою.",
+  "Julii robić kolację. Cała rodzina": "Юлії готувати вечерю. Уся сім’я",
+  "kolację na tarasie,": "вечерю на терасі,",
+  "a potem Antek albo": "а потім Антек або",
+  "przez telefon, albo": "по телефону, або",
+  "po Internecie.": "в інтернеті.",
+  "O północy": "Опівночі",
+  "prysznic i szedł spać.": "душ і йшов спати.",
+  "Rodzina Rossini": "Родина Россіні",
+  "(spędzić) wspaniały tydzień u babci i dziadka. Codziennie babcia": "(провести) чудовий тиждень у бабусі й дідуся. Щодня бабуся",
+  "(robić) im smaczne śniadania i": "(готувати) їм смачні сніданки і",
+  "(opowiadać) interesujące historie z życia ich mamy. Potem dziadek, Emilka, Julia i Antek": "(розповідати) цікаві історії з життя їхньої мами. Потім дідусь, Емілька, Юлія й Антек",
+  "(oni, chodzić) na spacery albo": "(вони [oni], ходити) на прогулянки або",
+  "(pływać) w jeziorze, a mama i babcia": "(плавати) в озері, а мама й бабуся",
+  "(one, gotować) obiad. Tata w tym czasie": "(вони [one], готувати) обід. Тато в цей час",
+  "(jeździć) na zakupy. Po południu wszyscy": "(їздити) по покупки. Пополудні всі",
+  "(oni, spotykać się) na obiedzie, a potem babcia i dziadek": "(вони [oni], зустрічатися) за обідом, а потім бабуся й дідусь",
+  "(oni, odpoczywać), a dzieci z rodzicami": "(вони [oni], відпочивати), а діти з батьками",
+  "(one, jechać) na wycieczkę.": "(вони [one], їхати) на екскурсію.",
+  "(oni,widzieć) wiele interesujących miejsc – Park Mużakowski, Opactwo Cystersów w Paradyżu, Figurę Chrystusa Króla w Świebodzinie.": "(вони [oni], бачити) багато цікавих місць — Мужаковський парк, абатство цистерціанців у Парадижі, статую Христа Царя у Свебодзіні.",
+  "(oni, zwiedzić) też lubuskie winnice. Wieczorem, po kolacji wszyscy dużo": "(вони [oni], оглянути) також любуські виноградники. Увечері, після вечері, всі багато",
+  "(oni, rozmawiać), babcia": "(вони [oni], розмовляти), бабуся",
+  "(pokazywać) stare zdjęcia, a dziadek": "(показувати) старі фотографії, а дідусь",
+  "(grać) na gitarze i": "(грати) на гітарі і",
+  "(śpiewać) ulubione piosenki Kate z dzieciństwa.": "(співати) улюблені пісні Кейт із дитинства.",
+  "Posłuchaj i sprawdź": "Послухай і перевір",
+  "Rodzina Rossini spędziła wspaniały tydzień u babci i dziadka. Codziennie babcia robiła im smaczne śniadania i opowiadała interesujące historie z życia ich mamy. Potem dziadek, Emilka, Julia i Antek chodzili na spacery albo pływali w jeziorze, a mama i babcia gotowały obiad. Tata w tym czasie jeździł na zakupy. Po południu wszyscy spotykali się na obiedzie, a potem babcia i dziadek odpoczywali, a dzieci z rodzicami jechały na wycieczkę. Widzieli wiele interesujących miejsc – Park Mużakowski, Opactwo Cystersów w Paradyżu, Figurę Chrystusa Króla w Świebodzinie. Zwiedzili też lubuskie winnice. Wieczorem, po kolacji wszyscy dużo rozmawiali , babcia pokazywała stare zdjęcia, a dziadek grał na gitarze i śpiewał ulubione piosenki Kate z dzieciństwa. 0. Rodzina Rossini była u dziadków przez tydzień.": "Родина Россіні провела чудовий тиждень у бабусі й дідуся. Щодня бабуся готувала їм смачні сніданки й розповідала цікаві історії з життя їхньої мами. Потім дідусь, Емілька, Юлія й Антек ходили на прогулянки або плавали в озері, а мама й бабуся готували обід. Тато в цей час їздив по покупки. Пополудні всі збиралися на обід, а потім бабуся й дідусь відпочивали, а діти з батьками їхали на екскурсію. Вони побачили багато цікавих місць — Мужаковський парк, абатство цистерціанців у Парадижі, статую Христа Царя у Свебодзіні. Оглянули також любуські виноградники. Увечері, після вечері, всі багато розмовляли, бабуся показувала старі фотографії, а дідусь грав на гітарі й співав улюблені пісні Кейт із дитинства. 0. Родина Россіні була в дідуся й бабусі тиждень.",
+  "1. Mama i babcia codziennie rano robiły śniadanie.": "1. Мама й бабуся щоранку готували сніданок.",
+  "2. Dzieci i dziadek spacerowali albo pływali w jeziorze.": "2. Діти й дідусь гуляли або плавали в озері.",
+  "3. Tata odpoczywał po śniadaniu.": "3. Тато відпочивав після сніданку.",
+  "4. W południe wszyscy jedli obiad.": "4. Опівдні всі обідали.",
+  "5. Po obiedzie Kate, Ludwik, Antek, Julia i Emilka jeździli na różne wycieczki.": "5. Після обіду Кейт, Людвік, Антек, Юлія й Емілька їздили на різні екскурсії.",
+  "6. Dzieci, tak jak kiedyś Kate, pracowały w winnicy.": "6. Діти, як колись Кейт, працювали на винограднику.",
+  "7. Wieczorem wszyscy oglądali stare zdjęcia.": "7. Увечері всі розглядали старі фотографії.",
+  "8. Kate grała na gitarze i śpiewała swoje ulubione piosenki.": "8. Кейт грала на гітарі й співала свої улюблені пісні.",
+  "umiem mówić o mojej rodzinie": "я вмію розповідати про свою сім’ю",
+  "znam nazwy członków rodziny": "я знаю назви членів сім’ї",
+  "znam różne narodowości": "я знаю різні національності",
+  "umiem powiedzieć ile mam lat i ile lat mają osoby z mojej rodziny": "я вмію сказати, скільки мені років і скільки років членам моєї сім’ї",
+  "umiem mówić o przeszłości": "я вмію говорити про минуле",
+  "rozumiem, kiedy ktoś opowiada o swojej rodzinie": "я розумію, коли хтось розповідає про свою сім’ю",
+  "rozumiem, kiedy ktoś mówi o przeszłości": "я розумію, коли хтось говорить про минуле",
+  "znam zasadę lat/lata": "я знаю правило «lat / lata»",
+  "wiem, jak mówić o narodowościach": "я знаю, як говорити про національності",
+  "znam zasady mówienia o rodzinie (wiem, że można w tym celu użyć Mianownika, Biernika lub Narzędnika)": "я знаю, як говорити про сім’ю (знаю, що для цього можна вжити називний, знахідний або орудний відмінок)",
+  "znam zasady tworzenia czasu przeszłego": "я знаю правила утворення минулого часу",
+  "umiem tworzyć czas przeszły od czasowników regularnych": "я вмію утворювати минулий час від правильних дієслів",
+  "znam odmianę w czasie przeszłym czasownika iść": "я знаю, як відмінюється в минулому часі дієслово «iść» (йти)",
+  "Kompetencja kulturowa:": "Культурна компетенція:",
+  "Wiem, co to jest:": "Я знаю, що це таке:",
+  "Park Mużakowski": "Мужаковський парк",
+  "Figura Chrystusa w Świebodzinie": "Статуя Христа у Свебодзіні",
+  "Lubuskie winnice": "Любуські виноградники",
+  "Spływy kajakowe": "Сплави на байдарках"
+ },
+ "vocab": [
+  {
+   "pl": "rodzina",
+   "uk": "сім’я, родина",
+   "note": "[роджі́на]"
+  },
+  {
+   "pl": "rodzice",
+   "uk": "батьки",
+   "note": "лише множина; [роджі́це]"
+  },
+  {
+   "pl": "matka",
+   "uk": "мати",
+   "note": "розмовне {{mama}}"
+  },
+  {
+   "pl": "ojciec",
+   "uk": "батько",
+   "note": "розмовне {{tata}}; род. {{ojca}}; [о́йчєц]"
+  },
+  {
+   "pl": "brat",
+   "uk": "брат",
+   "note": "мн. {{bracia}}"
+  },
+  {
+   "pl": "siostra",
+   "uk": "сестра",
+   "note": "[шьо́стра]"
+  },
+  {
+   "pl": "mąż",
+   "uk": "чоловік (у шлюбі)",
+   "note": "род. {{męża}}; [монш]"
+  },
+  {
+   "pl": "żona",
+   "uk": "дружина",
+   "note": "жінка взагалі — {{kobieta}}; [жо́на]"
+  },
+  {
+   "pl": "syn",
+   "uk": "син"
+  },
+  {
+   "pl": "córka",
+   "uk": "дочка",
+   "note": "[цу́рка]"
+  },
+  {
+   "pl": "dziecko",
+   "uk": "дитина",
+   "note": "с.р.; мн. {{dzieci}}; [джє́цко]"
+  },
+  {
+   "pl": "babcia",
+   "uk": "бабуся",
+   "note": "[ба́пчя]"
+  },
+  {
+   "pl": "dziadek",
+   "uk": "дідусь",
+   "note": "[джя́дек]"
+  },
+  {
+   "pl": "rodzeństwo",
+   "uk": "брати і сестри",
+   "note": "с.р., однина: {{mam rodzeństwo}}; [родзе́ньстфо]"
+  },
+  {
+   "pl": "mój",
+   "uk": "мій",
+   "note": "{{moja}}, {{moje}}; [муй]"
+  },
+  {
+   "pl": "twój",
+   "uk": "твій",
+   "note": "{{twoja}}, {{twoje}}; [тфуй]"
+  },
+  {
+   "pl": "jego",
+   "uk": "його",
+   "note": "не змінюється: {{jego żona}}; [є́ґо]"
+  },
+  {
+   "pl": "jej",
+   "uk": "її",
+   "note": "не змінюється: {{jej mąż}}"
+  },
+  {
+   "pl": "nasz",
+   "uk": "наш",
+   "note": "{{nasza}}, {{nasze}}; [наш]"
+  },
+  {
+   "pl": "wasz",
+   "uk": "ваш",
+   "note": "{{wasza}}, {{wasze}}; [ваш]"
+  },
+  {
+   "pl": "ich",
+   "uk": "їхній",
+   "note": "не змінюється: {{ich dom}}; [іх]"
+  },
+  {
+   "pl": "kobieta",
+   "uk": "жінка",
+   "note": "[кобє́та]"
+  },
+  {
+   "pl": "mężczyzna",
+   "uk": "чоловік (особа)",
+   "note": "ч.р. попри -a; [меншчи́зна]"
+  },
+  {
+   "pl": "młody",
+   "uk": "молодий",
+   "note": "вищ. ст. {{młodszy}}; [мўо́ди]"
+  },
+  {
+   "pl": "stary",
+   "uk": "старий",
+   "note": "вищ. ст. {{starszy}}; [ста́ри]"
+  },
+  {
+   "pl": "starszy",
+   "uk": "старший",
+   "note": "{{starszy brat}}; [ста́рши]"
+  },
+  {
+   "pl": "młodszy",
+   "uk": "молодший",
+   "note": "{{młodsza siostra}}; [мўо́тши]"
+  },
+  {
+   "pl": "Polak",
+   "uk": "поляк",
+   "note": "жінка — {{Polka}}; [по́лак]"
+  },
+  {
+   "pl": "Ukrainiec",
+   "uk": "українець",
+   "note": "жінка — {{Ukrainka}}; [украї́нєц]"
+  },
+  {
+   "pl": "kraj",
+   "uk": "країна",
+   "note": "ч.р.; {{w kraju}}"
+  },
+  {
+   "pl": "obywatelstwo",
+   "uk": "громадянство",
+   "note": "с.р.; [обивате́лстфо]"
+  },
+  {
+   "pl": "narodowość",
+   "uk": "національність",
+   "note": "[народо́вошьчь]"
+  },
+  {
+   "pl": "sąsiad",
+   "uk": "сусід",
+   "note": "жінка — {{sąsiadka}}; [со́ншят]"
+  },
+  {
+   "pl": "rok",
+   "uk": "рік",
+   "note": "{{2 lata}}, {{5 lat}}"
+  },
+  {
+   "pl": "urodzić się",
+   "uk": "народитися",
+   "note": "{{urodziłem się}} / {{urodziłam się}}; [уро́джічь шє]"
+  },
+  {
+   "pl": "sześćdziesiąt",
+   "uk": "шістдесят",
+   "note": "[шежьджє́шьонт]"
+  },
+  {
+   "pl": "siedemdziesiąt",
+   "uk": "сімдесят",
+   "note": "[шєдемджє́шьонт]"
+  },
+  {
+   "pl": "osiemdziesiąt",
+   "uk": "вісімдесят",
+   "note": "[ошємджє́шьонт]"
+  },
+  {
+   "pl": "dziewięćdziesiąt",
+   "uk": "дев’яносто",
+   "note": "[джєвєньджє́шьонт]"
+  },
+  {
+   "pl": "wczoraj",
+   "uk": "учора",
+   "note": "[фчо́рай]"
+  },
+  {
+   "pl": "kiedyś",
+   "uk": "колись",
+   "note": "[кє́дишь]"
+  },
+  {
+   "pl": "wtedy",
+   "uk": "тоді",
+   "note": "[фте́ди]"
+  },
+  {
+   "pl": "Ile masz lat?",
+   "uk": "Скільки тобі років?",
+   "note": "на «Ви»: {{Ile pan ma lat?}}; [і́ле маш лат]"
+  },
+  {
+   "pl": "Mam trzydzieści lat.",
+   "uk": "Мені тридцять років.",
+   "note": "дослівно «маю»; [мам тшиджє́шьчі лат]"
+  },
+  {
+   "pl": "Urodziłem się na Ukrainie.",
+   "uk": "Я народився в Україні.",
+   "note": "жінка: {{Urodziłam się…}}; [уроджі́ўем шє на украї́нє]"
+  },
+  {
+   "pl": "Jestem Ukraińcem.",
+   "uk": "Я українець.",
+   "note": "жінка: {{Jestem Ukrainką.}}; [є́стем украї́ньцем]"
+  },
+  {
+   "pl": "tydzień temu",
+   "uk": "тиждень тому",
+   "note": "[ти́джєнь те́му]"
+  },
+  {
+   "pl": "w zeszłym roku",
+   "uk": "торік, минулого року",
+   "note": "[в зе́шўим ро́ку]"
+  },
+  {
+   "pl": "To jest moja żona.",
+   "uk": "Це моя дружина.",
+   "note": "[то єст мо́я жо́на]"
+  },
+  {
+   "pl": "Kto to jest?",
+   "uk": "Хто це?"
+  }
+ ]
+}

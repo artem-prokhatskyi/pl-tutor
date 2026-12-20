@@ -1,0 +1,24 @@
+{
+  "name": "pl-tutor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Особистий українсько-польський застосунок для вивчення польської (A1, повсякденні ситуації)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build && node tools/make-sw.mjs",
+    "preview": "vite preview --host",
+    "content": "node tools/import-course.mjs --media && node tools/build-index.mjs && node tools/build-extras.mjs && node tools/build-morph.mjs"
+  },
+  "dependencies": {
+    "preact": "^10.26.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.0",
+    "cheerio": "^1.0.0",
+    "playwright-core": "^1.50.0",
+    "sharp": "^0.34.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

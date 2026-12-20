@@ -1,0 +1,734 @@
+{
+ "id": "apteka",
+ "title": "В аптеці",
+ "pl": "W aptece",
+ "emoji": "💊",
+ "intro": "Рецептурні ліки в аптеці ({{apteka}}) видають за електронним рецептом: назвіть 4-значний код і свій PESEL або покажіть рецепт у застосунку {{mojeIKP}}. Фармацевт може спитати, чи викуповуєте ви все, і запропонувати дешевший аналог — {{tańszy zamiennik}}; про нього можна й самому запитати. Ліки бувають {{na receptę}} і {{bez recepty}}; антибіотики продають лише за рецептом. Е-рецепт зазвичай дійсний 30 днів, а на антибіотик — лише 7 днів. Щоб купити щось без рецепта, просто назвіть проблему: {{Poproszę coś na…}} + знахідний відмінок ({{na kaszel}}, {{na ból głowy}}, {{na alergię}}). Уночі та у свята шукайте чергову аптеку — {{apteka całodobowa}} або {{apteka dyżurna}}.",
+ "sections": [
+  {
+   "title": "Викупити електронний рецепт",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, mam e-receptę.",
+     "uk": "Добрий день, у мене електронний рецепт.",
+     "note": "{{recepta}} — жіночий рід, тому {{mam receptę}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wykupić receptę.",
+     "uk": "Я хотів би отримати ліки за рецептом.",
+     "note": "{{wykupić receptę}} — дослівно «викупити рецепт»; жінка: {{chciałabym}}"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę kod recepty i PESEL.",
+     "uk": "Прошу код рецепта і PESEL."
+    },
+    {
+     "who": "me",
+     "pl": "Kod to cztery, siedem, dwa, dziewięć.",
+     "uk": "Код — чотири, сім, два, дев’ять.",
+     "note": "називайте по одній цифрі; PESEL можна показати на телефоні чи в документі"
+    },
+    {
+     "who": "me",
+     "pl": "To recepta dla żony. Mam jej kod i PESEL.",
+     "uk": "Це рецепт для дружини. У мене є її код і PESEL."
+    },
+    {
+     "who": "them",
+     "pl": "Wykupuje pan wszystko?",
+     "uk": "Ви берете все, що в рецепті?"
+    },
+    {
+     "who": "me",
+     "pl": "Tak, wszystko.",
+     "uk": "Так, усе."
+    },
+    {
+     "who": "me",
+     "pl": "Nie, tylko ten lek.",
+     "uk": "Ні, тільки ці ліки.",
+     "note": "{{lek}} — однина (один препарат)"
+    },
+    {
+     "who": "them",
+     "pl": "Tego leku nie mamy. Możemy zamówić na jutro.",
+     "uk": "Цих ліків у нас немає. Можемо замовити на завтра."
+    },
+    {
+     "who": "me",
+     "pl": "Dobrze, proszę zamówić.",
+     "uk": "Добре, замовте, будь ласка."
+    },
+    {
+     "who": "them",
+     "pl": "Ten lek jest tylko na receptę.",
+     "uk": "Ці ліки відпускають лише за рецептом."
+    }
+   ]
+  },
+  {
+   "title": "Без рецепта: застуда, біль, температура",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Poproszę coś na przeziębienie.",
+     "uk": "Дайте, будь ласка, щось від застуди.",
+     "note": "{{na}} + знахідний: по-польськи ліки «на» хворобу, а не «від»"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę coś na ból głowy.",
+     "uk": "Дайте, будь ласка, щось від головного болю."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę coś przeciwbólowego.",
+     "uk": "Дайте, будь ласка, щось знеболювальне."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę paracetamol.",
+     "uk": "Дайте, будь ласка, парацетамол.",
+     "note": "найпростіше: {{Poproszę}} + назва ліків"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę coś na kaszel.",
+     "uk": "Дайте, будь ласка, щось від кашлю."
+    },
+    {
+     "who": "them",
+     "pl": "Kaszel suchy czy mokry?",
+     "uk": "Кашель сухий чи вологий?",
+     "note": "{{mokry}} — дослівно «мокрий»"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie gardło.",
+     "uk": "У мене болить горло.",
+     "tatoeba": 10696224,
+     "audio": "t/1005716.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam gorączkę.",
+     "uk": "У мене температура.",
+     "tatoeba": 554248,
+     "audio": "t/963840.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Dla dorosłego czy dla dziecka?",
+     "uk": "Для дорослого чи для дитини?"
+    },
+    {
+     "who": "me",
+     "pl": "To dla dziecka. Ma pięć lat.",
+     "uk": "Це для дитини. Їй п’ять років.",
+     "note": "для себе: {{To dla mnie}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy to jest bez recepty?",
+     "uk": "Це без рецепта?"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę coś mocniejszego.",
+     "uk": "Дайте, будь ласка, щось сильніше.",
+     "note": "{{mocny}} — сильний, {{mocniejszy}} — сильніший; слабший — {{słabszy}}"
+    }
+   ]
+  },
+  {
+   "title": "Алергія, шлунок та інше",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Poproszę coś na alergię.",
+     "uk": "Дайте, будь ласка, щось від алергії."
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę coś na biegunkę.",
+     "uk": "Дайте, будь ласка, щось від проносу."
+    },
+    {
+     "who": "me",
+     "pl": "Mam zgagę.",
+     "uk": "У мене печія.",
+     "tatoeba": 8396846,
+     "audio": "t/1005523.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie brzuch.",
+     "uk": "У мене болить живіт.",
+     "tatoeba": 944252,
+     "audio": "t/963863.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę krople do nosa.",
+     "uk": "Дайте, будь ласка, краплі для носа.",
+     "note": "{{do}} + родовий: {{krople do oczu}} — для очей, {{do uszu}} — для вух"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę maść na ból pleców.",
+     "uk": "Дайте, будь ласка, мазь від болю в спині.",
+     "note": "{{maść}} — жіночий рід: {{ta maść}}"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę plastry i termometr.",
+     "uk": "Дайте, будь ласка, пластир і термометр."
+    },
+    {
+     "who": "them",
+     "pl": "Czy bierze pan inne leki?",
+     "uk": "Чи приймаєте ви інші ліки?"
+    },
+    {
+     "who": "them",
+     "pl": "Czy jest pan na coś uczulony?",
+     "uk": "Чи є у вас на щось алергія?",
+     "note": "відповідь: {{Nie mam alergii}} або {{Jestem uczulony na…}} (жінка: {{uczulona}})"
+    }
+   ]
+  },
+  {
+   "title": "Форма ліків і як приймати",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Woli pan tabletki czy syrop?",
+     "uk": "Вам краще таблетки чи сироп?",
+     "note": "{{woleć}} — воліти, надавати перевагу"
+    },
+    {
+     "who": "me",
+     "pl": "Jak mam to brać?",
+     "uk": "Як мені це приймати?"
+    },
+    {
+     "who": "them",
+     "pl": "Jedna tabletka trzy razy dziennie.",
+     "uk": "Одна таблетка тричі на день.",
+     "note": "{{raz dziennie}}, {{dwa razy dziennie}}, {{co osiem godzin}} — кожні вісім годин"
+    },
+    {
+     "who": "me",
+     "pl": "Przed jedzeniem czy po jedzeniu?",
+     "uk": "Перед їдою чи після їди?"
+    },
+    {
+     "who": "them",
+     "pl": "Po jedzeniu. Proszę popić wodą.",
+     "uk": "Після їди. Запийте водою."
+    },
+    {
+     "who": "them",
+     "pl": "Nie więcej niż cztery tabletki na dobę.",
+     "uk": "Не більше ніж чотири таблетки на добу.",
+     "note": "{{doba}} — доба, 24 години"
+    },
+    {
+     "who": "me",
+     "pl": "Ile dni mogę to brać?",
+     "uk": "Скільки днів можна це приймати?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę po tym prowadzić samochód?",
+     "uk": "Чи можна після цього кермувати?"
+    },
+    {
+     "who": "them",
+     "pl": "Maść proszę stosować dwa razy dziennie.",
+     "uk": "Мазь застосовуйте двічі на день."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przeczytać ulotkę.",
+     "uk": "Прочитайте інструкцію.",
+     "note": "{{ulotka}} — листок-вкладка в упаковці"
+    }
+   ]
+  },
+  {
+   "title": "Ціна, дешевший замінник, оплата",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Ile to kosztuje?",
+     "uk": "Скільки це коштує?",
+     "tatoeba": 350051,
+     "audio": "t/952885.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy ten lek jest refundowany?",
+     "uk": "Чи ці ліки частково оплачує NFZ?",
+     "note": "{{lek refundowany}} — пацієнт платить лише частину ціни"
+    },
+    {
+     "who": "me",
+     "pl": "To za drogo. Czy jest tańszy zamiennik?",
+     "uk": "Це задорого. Чи є дешевший замінник?",
+     "note": "{{zamiennik}} або {{odpowiednik}} — аналог із тією самою діючою речовиною"
+    },
+    {
+     "who": "them",
+     "pl": "Tak, jest tańszy odpowiednik. Działa tak samo.",
+     "uk": "Так, є дешевший аналог. Діє так само."
+    },
+    {
+     "who": "me",
+     "pl": "Może być.",
+     "uk": "Підійде.",
+     "tatoeba": 2680627,
+     "audio": "t/952936.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Małe czy duże opakowanie?",
+     "uk": "Малу чи велику упаковку?"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę małe opakowanie.",
+     "uk": "Малу упаковку, будь ласка."
+    },
+    {
+     "who": "them",
+     "pl": "Coś jeszcze?",
+     "uk": "Щось іще?"
+    },
+    {
+     "who": "me",
+     "pl": "To wszystko.",
+     "uk": "Це все.",
+     "tatoeba": 540622,
+     "audio": "t/945444.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Kartą czy gotówką?",
+     "uk": "Карткою чи готівкою?"
+    },
+    {
+     "who": "me",
+     "pl": "Mam gotówkę.",
+     "uk": "У мене готівка.",
+     "note": "коротко відповідають просто {{Gotówką}} або {{Kartą}}",
+     "tatoeba": 10556283,
+     "audio": "t/992040.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Якщо не розумієте",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Mógłby to Pan powtórzyć?",
+     "uk": "Чи не могли б ви це повторити?",
+     "note": "до жінки: {{Mogłaby to pani powtórzyć?}}",
+     "tatoeba": 3148186,
+     "audio": "t/946146.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie rozumiem.",
+     "uk": "Я не розумію.",
+     "tatoeba": 348672,
+     "audio": "t/959627.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mówić wolniej.",
+     "uk": "Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "me",
+     "pl": "Ile razy dziennie?",
+     "uk": "Скільки разів на день?"
+    },
+    {
+     "who": "me",
+     "pl": "Może mi pani napisać na pudełku, jak to brać?",
+     "uk": "Чи можете ви написати на коробці, як це приймати?",
+     "note": "до чоловіка: {{Może mi pan napisać…}}; фармацевти часто самі пишуть дозування на упаковці"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie znam nazwy leku. Mam zdjęcie.",
+     "uk": "Я не знаю назви ліків. У мене є фото.",
+     "note": "покажіть фото упаковки на телефоні"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest najbliższa apteka całodobowa?",
+     "uk": "Де найближча цілодобова аптека?"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Електронний рецепт",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, chciałbym wykupić receptę.",
+     "uk": "Добрий день, я хотів би отримати ліки за рецептом."
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Dzień dobry. Poproszę kod recepty i PESEL.",
+     "uk": "Добрий день. Прошу код рецепта і PESEL."
+    },
+    {
+     "who": "Klient",
+     "pl": "Kod to cztery, siedem, dwa, dziewięć. A to mój PESEL.",
+     "uk": "Код — чотири, сім, два, дев’ять. А це мій PESEL."
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Dziękuję. Na recepcie są dwa leki. Wykupuje pan wszystko?",
+     "uk": "Дякую. У рецепті два препарати. Ви берете все?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Tak, wszystko.",
+     "uk": "Так, усе."
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Antybiotyk mamy. Drugiego leku nie mamy, możemy zamówić na jutro.",
+     "uk": "Антибіотик у нас є. Другого препарату немає, можемо замовити на завтра."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dobrze, proszę zamówić. Jak mam brać antybiotyk?",
+     "uk": "Добре, замовте, будь ласка. Як мені приймати антибіотик?"
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Jedna tabletka dwa razy dziennie, po jedzeniu. Napiszę panu na pudełku.",
+     "uk": "Одна таблетка двічі на день, після їди. Я напишу вам на коробці."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję. Mogę zapłacić kartą?",
+     "uk": "Дякую. Можна заплатити карткою?"
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Oczywiście. Po drugi lek proszę przyjść jutro po południu.",
+     "uk": "Звичайно. По другий препарат приходьте завтра після обіду."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję, do widzenia.",
+     "uk": "Дякую, до побачення."
+    }
+   ]
+  },
+  {
+   "title": "Щось від застуди",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, poproszę coś na przeziębienie.",
+     "uk": "Добрий день, дайте, будь ласка, щось від застуди."
+    },
+    {
+     "who": "Farmaceuta",
+     "pl": "Jakie ma pan objawy?",
+     "uk": "Які у вас симптоми?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Boli mnie gardło i mam katar. Mam też gorączkę.",
+     "uk": "У мене болить горло і нежить. Ще є температура."
+    },
+    {
+     "who": "Farmaceuta",
+     "pl": "Czy bierze pan inne leki? Czy jest pan na coś uczulony?",
+     "uk": "Чи приймаєте ви інші ліки? Чи є у вас на щось алергія?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Nie biorę żadnych leków. Nie mam alergii.",
+     "uk": "Я не приймаю жодних ліків. Алергії в мене немає."
+    },
+    {
+     "who": "Farmaceuta",
+     "pl": "Proponuję tabletki na gardło i na gorączkę oraz krople do nosa.",
+     "uk": "Пропоную таблетки від горла і від температури та краплі для носа."
+    },
+    {
+     "who": "Klient",
+     "pl": "Jak mam to brać?",
+     "uk": "Як мені це приймати?"
+    },
+    {
+     "who": "Farmaceuta",
+     "pl": "Tabletki na gorączkę: jedna tabletka trzy razy dziennie, po jedzeniu. Krople dwa razy dziennie.",
+     "uk": "Таблетки від температури: одна таблетка тричі на день, після їди. Краплі — двічі на день."
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, proszę mówić wolniej. Ile razy dziennie?",
+     "uk": "Вибачте, говоріть, будь ласка, повільніше. Скільки разів на день?"
+    },
+    {
+     "who": "Farmaceuta",
+     "pl": "Tabletki – trzy razy dziennie. Krople – dwa razy dziennie.",
+     "uk": "Таблетки — тричі на день. Краплі — двічі на день."
+    },
+    {
+     "who": "Klient",
+     "pl": "Rozumiem, dziękuję. To wszystko.",
+     "uk": "Розумію, дякую. Це все."
+    }
+   ]
+  },
+  {
+   "title": "Дешевший замінник",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, poproszę coś na alergię.",
+     "uk": "Добрий день, дайте, будь ласка, щось від алергії."
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Proszę, te tabletki są bez recepty.",
+     "uk": "Прошу, ці таблетки без рецепта."
+    },
+    {
+     "who": "Klient",
+     "pl": "Ile to kosztuje?",
+     "uk": "Скільки це коштує?"
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Czterdzieści pięć złotych.",
+     "uk": "Сорок п’ять злотих."
+    },
+    {
+     "who": "Klient",
+     "pl": "To za drogo. Czy jest tańszy zamiennik?",
+     "uk": "Це задорого. Чи є дешевший замінник?"
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Tak, jest tańszy odpowiednik. Działa tak samo. Małe czy duże opakowanie?",
+     "uk": "Так, є дешевший аналог. Діє так само. Малу чи велику упаковку?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Może być. Poproszę małe opakowanie. Czy mogę po tym prowadzić samochód?",
+     "uk": "Підійде. Малу упаковку, будь ласка. Чи можна після цього кермувати?"
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Tak, ale proszę przeczytać ulotkę. Coś jeszcze?",
+     "uk": "Так, але прочитайте інструкцію. Щось іще?"
+    },
+    {
+     "who": "Klient",
+     "pl": "To wszystko, dziękuję.",
+     "uk": "Це все, дякую."
+    },
+    {
+     "who": "Farmaceutka",
+     "pl": "Kartą czy gotówką?",
+     "uk": "Карткою чи готівкою?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Kartą.",
+     "uk": "Карткою."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "apteka",
+   "uk": "аптека"
+  },
+  {
+   "pl": "farmaceuta",
+   "uk": "фармацевт",
+   "note": "ч.р., хоч і на -a; жінка — {{farmaceutka}}"
+  },
+  {
+   "pl": "recepta",
+   "uk": "рецепт",
+   "note": "ж.р.: {{ta recepta}}"
+  },
+  {
+   "pl": "na receptę",
+   "uk": "за рецептом"
+  },
+  {
+   "pl": "bez recepty",
+   "uk": "без рецепта"
+  },
+  {
+   "pl": "kod",
+   "uk": "код",
+   "note": "{{kod recepty}} — 4 цифри"
+  },
+  {
+   "pl": "lek",
+   "uk": "ліки (один препарат)",
+   "note": "однина; мн. {{leki}}; також {{lekarstwo}}"
+  },
+  {
+   "pl": "tabletka",
+   "uk": "таблетка",
+   "note": "мн. {{tabletki}}"
+  },
+  {
+   "pl": "kapsułka",
+   "uk": "капсула"
+  },
+  {
+   "pl": "syrop",
+   "uk": "сироп",
+   "note": "ч.р."
+  },
+  {
+   "pl": "maść",
+   "uk": "мазь",
+   "note": "ж.р."
+  },
+  {
+   "pl": "krople",
+   "uk": "краплі",
+   "note": "одн. {{kropla}}; {{krople do nosa}}, {{do oczu}}"
+  },
+  {
+   "pl": "plaster",
+   "uk": "пластир",
+   "note": "мн. {{plastry}}"
+  },
+  {
+   "pl": "termometr",
+   "uk": "термометр"
+  },
+  {
+   "pl": "środek przeciwbólowy",
+   "uk": "знеболювальне"
+  },
+  {
+   "pl": "opakowanie",
+   "uk": "упаковка",
+   "note": "с.р."
+  },
+  {
+   "pl": "pudełko",
+   "uk": "коробка"
+  },
+  {
+   "pl": "ulotka",
+   "uk": "інструкція до ліків, листок-вкладка"
+  },
+  {
+   "pl": "dawka",
+   "uk": "доза",
+   "note": "{{dawkowanie}} — дозування"
+  },
+  {
+   "pl": "zamiennik",
+   "uk": "замінник, аналог",
+   "note": "також {{odpowiednik}}"
+  },
+  {
+   "pl": "tani",
+   "uk": "дешевий",
+   "note": "{{tańszy}} — дешевший"
+  },
+  {
+   "pl": "drogi",
+   "uk": "дорогий",
+   "note": "{{droższy}} — дорожчий; {{za drogo}} — задорого"
+  },
+  {
+   "pl": "refundowany",
+   "uk": "частково або повністю оплачений NFZ",
+   "note": "за {{lek refundowany}} пацієнт платить лише частину ціни"
+  },
+  {
+   "pl": "objaw",
+   "uk": "симптом",
+   "note": "мн. {{objawy}}"
+  },
+  {
+   "pl": "przeziębienie",
+   "uk": "застуда",
+   "note": "с.р."
+  },
+  {
+   "pl": "kaszel",
+   "uk": "кашель"
+  },
+  {
+   "pl": "katar",
+   "uk": "нежить"
+  },
+  {
+   "pl": "gorączka",
+   "uk": "жар, підвищена температура"
+  },
+  {
+   "pl": "biegunka",
+   "uk": "пронос"
+  },
+  {
+   "pl": "zgaga",
+   "uk": "печія"
+  },
+  {
+   "pl": "dorosły",
+   "uk": "дорослий"
+  },
+  {
+   "pl": "doba",
+   "uk": "доба",
+   "note": "{{na dobę}} — на добу"
+  },
+  {
+   "pl": "apteka całodobowa",
+   "uk": "цілодобова аптека",
+   "note": "чергова — {{apteka dyżurna}}"
+  }
+ ]
+}

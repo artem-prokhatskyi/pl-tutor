@@ -1,0 +1,736 @@
+{
+ "id": "poczta",
+ "title": "Пошта і посилки",
+ "pl": "Poczta i paczki",
+ "emoji": "📦",
+ "intro": "На пошті ({{Poczta Polska}}) у більших відділеннях беруть {{numerek}}, у менших просто стають у чергу. Важливі листи надсилайте як {{list polecony}}: ви отримаєте {{potwierdzenie nadania}} з номером, за яким можна стежити за листом. Якщо листоноша не застав вас удома, він залишає {{awizo}} — з ним і з документом, що посвідчує особу, лист забирають у відділенні, вказаному на {{awizo}}; термін там теж написано (зазвичай 14 днів від першого {{awizo}}). Не ігноруйте {{awizo}}: так приходять листи з установ і судів, і незабраний лист можуть вважати врученим. Посилки з інтернет-магазинів найчастіше їдуть у {{paczkomat}}: у SMS або застосунку приходить {{kod odbioru}}, а час на отримання обмежений. Для посилки до України на пошті заповнюють {{deklaracja celna}}; на пошті також можна оплатити рахунки, але зазвичай за додаткову плату.",
+ "sections": [
+  {
+   "title": "Надіслати лист",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym wysłać list polecony.",
+     "uk": "Я хотів би надіслати рекомендований лист.",
+     "note": "жінка скаже {{chciałabym}}; {{list}} — лист (поштовий), ч.р."
+    },
+    {
+     "who": "them",
+     "pl": "Zwykły czy polecony?",
+     "uk": "Звичайний чи рекомендований?"
+    },
+    {
+     "who": "them",
+     "pl": "Ekonomiczny czy priorytet?",
+     "uk": "Економний чи пріоритетний?",
+     "note": "{{priorytet}} іде швидше й коштує дорожче"
+    },
+    {
+     "who": "me",
+     "pl": "Priorytet, proszę.",
+     "uk": "Пріоритетний, будь ласка."
+    },
+    {
+     "who": "me",
+     "pl": "Polecony za potwierdzeniem odbioru, proszę.",
+     "uk": "Рекомендований із повідомленням про вручення, будь ласка.",
+     "note": "{{potwierdzenie odbioru}} — картка з підписом адресата, яка повертається до вас"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wpisać adres odbiorcy i nadawcy.",
+     "uk": "Впишіть, будь ласка, адресу отримувача і відправника.",
+     "note": "{{odbiorca}} — отримувач, {{nadawca}} — відправник"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę kopertę i znaczek.",
+     "uk": "Прошу конверт і марку.",
+     "note": "хибний друг: {{znaczek}} — поштова марка"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę znaczek na list do Ukrainy.",
+     "uk": "Дайте, будь ласка, марку на лист до України."
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy list dojdzie?",
+     "uk": "Коли лист дійде?"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę, to jest potwierdzenie nadania.",
+     "uk": "Прошу, це квитанція про відправлення.",
+     "note": "зберігайте її: там номер листа"
+    },
+    {
+     "who": "them",
+     "pl": "Płaci pan kartą czy gotówką?",
+     "uk": "Ви платите карткою чи готівкою?"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie jest najbliższa poczta?",
+     "uk": "Де найближча пошта?"
+    }
+   ]
+  },
+  {
+   "title": "Надіслати посилку (також до України)",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym nadać paczkę.",
+     "uk": "Я хотів би відправити посилку.",
+     "note": "хибний друг: {{paczka}} — посилка; {{nadać}} — здати на відправлення"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wysłać paczkę do Ukrainy.",
+     "uk": "Я хотів би надіслати посилку до України.",
+     "note": "почуєте також {{na Ukrainę}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę położyć paczkę na wadze.",
+     "uk": "Покладіть, будь ласка, посилку на ваги.",
+     "note": "{{waga}} — ваги і вага"
+    },
+    {
+     "who": "them",
+     "pl": "Co jest w środku?",
+     "uk": "Що всередині?",
+     "tatoeba": 440613,
+     "audio": "t/945095.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "W środku są ubrania i książki.",
+     "uk": "Усередині одяг і книжки."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wypełnić deklarację celną.",
+     "uk": "Заповніть, будь ласка, митну декларацію.",
+     "note": "потрібна для посилок за межі ЄС"
+    },
+    {
+     "who": "them",
+     "pl": "Jaka jest wartość paczki?",
+     "uk": "Яка вартість посилки?"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje wysyłka?",
+     "uk": "Скільки коштує пересилання?"
+    },
+    {
+     "who": "me",
+     "pl": "Około dwustu złotych.",
+     "uk": "Близько двохсот злотих.",
+     "note": "після {{około}} — родовий відмінок"
+    },
+    {
+     "who": "me",
+     "pl": "Jak długo idzie paczka do Ukrainy?",
+     "uk": "Скільки йде посилка до України?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę śledzić przesyłkę?",
+     "uk": "Чи можу я відстежувати відправлення?",
+     "note": "{{przesyłka}} — будь-яке відправлення: лист чи посилка"
+    }
+   ]
+  },
+  {
+   "title": "Забрати лист чи посилку з awizo",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, mam awizo.",
+     "uk": "Добрий день, у мене повідомлення з пошти.",
+     "note": "{{awizo}} — с.р.; відмінюється: {{na awizie}}, {{dwa awiza}}; у розмові часто чути й невідмінюване {{na awizo}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mam awizo, ale mam numer przesyłki.",
+     "uk": "У мене немає повідомлення, але є номер відправлення.",
+     "note": "після {{nie mam}} правильно {{awiza}}, але в розмові здебільшого кажуть {{nie mam awizo}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym odebrać przesyłkę.",
+     "uk": "Я хотів би забрати відправлення."
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę awizo i dokument tożsamości.",
+     "uk": "Прошу повідомлення і документ, що посвідчує особу."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę tu podpisać.",
+     "uk": "Підпишіть, будь ласка, тут."
+    },
+    {
+     "who": "them",
+     "pl": "Tej przesyłki jeszcze nie ma. Proszę przyjść jutro.",
+     "uk": "Цього відправлення ще немає. Прийдіть, будь ласка, завтра."
+    },
+    {
+     "who": "me",
+     "pl": "Nie byłem w domu.",
+     "uk": "Мене не було вдома.",
+     "note": "жінка скаже {{nie byłam}}",
+     "tatoeba": 10574231,
+     "audio": "t/970411.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę odebrać przesyłkę za żonę?",
+     "uk": "Чи можу я забрати відправлення за дружину?"
+    },
+    {
+     "who": "them",
+     "pl": "Potrzebne jest upoważnienie.",
+     "uk": "Потрібна довіреність.",
+     "note": "{{upoważnienie}} — письмовий дозвіл забрати чужу пошту; на пошті це офіційно {{pełnomocnictwo pocztowe}} — оформлюється у відділенні, платне"
+    },
+    {
+     "who": "me",
+     "pl": "Do kiedy mogę odebrać przesyłkę?",
+     "uk": "До якого числа я можу забрати відправлення?"
+    },
+    {
+     "who": "them",
+     "pl": "Przesyłka wróciła do nadawcy.",
+     "uk": "Відправлення повернулося до відправника."
+    }
+   ]
+  },
+  {
+   "title": "Поштомат (paczkomat)",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Twoja paczka czeka w paczkomacie. Kod odbioru: 123456.",
+     "uk": "Твоя посилка чекає в поштоматі. Код отримання: 123456.",
+     "note": "типове SMS; сервіси звертаються на «ти»"
+    },
+    {
+     "who": "them",
+     "pl": "Wpisz numer telefonu i kod odbioru.",
+     "uk": "Введи номер телефону і код отримання.",
+     "note": "напис на екрані поштомата"
+    },
+    {
+     "who": "them",
+     "pl": "Odbierz paczkę i zamknij skrytkę.",
+     "uk": "Забери посилку і зачини комірку.",
+     "note": "{{skrytka}} — комірка поштомата"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, gdzie jest najbliższy paczkomat?",
+     "uk": "Перепрошую, де найближчий поштомат?"
+    },
+    {
+     "who": "me",
+     "pl": "Nie dostałem kodu odbioru.",
+     "uk": "Мені не прийшов код отримання.",
+     "note": "жінка скаже {{nie dostałam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Kod nie działa.",
+     "uk": "Код не працює."
+    },
+    {
+     "who": "me",
+     "pl": "Skrytka się nie otworzyła.",
+     "uk": "Комірка не відчинилася."
+    },
+    {
+     "who": "me",
+     "pl": "Nie zdążyłem odebrać paczki.",
+     "uk": "Я не встиг забрати посилку.",
+     "note": "жінка скаже {{nie zdążyłam}}"
+    },
+    {
+     "who": "them",
+     "pl": "Paczka czeka w punkcie odbioru.",
+     "uk": "Посилка чекає в пункті видачі."
+    },
+    {
+     "who": "me",
+     "pl": "Jak nadać paczkę w paczkomacie?",
+     "uk": "Як відправити посилку через поштомат?"
+    }
+   ]
+  },
+  {
+   "title": "Кур’єр: дзвінок і двері",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Dzień dobry, kurier. Mam dla pana paczkę.",
+     "uk": "Добрий день, кур’єр. У мене для вас посилка."
+    },
+    {
+     "who": "them",
+     "pl": "Jest pan w domu?",
+     "uk": "Ви вдома?"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem w domu.",
+     "uk": "Я вдома.",
+     "tatoeba": 351998,
+     "audio": "t/747789.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "me",
+     "pl": "Nie jestem w domu.",
+     "uk": "Мене немає вдома.",
+     "tatoeba": 8678061,
+     "audio": "t/975697.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Wrócę za godzinę.",
+     "uk": "Я повернуся за годину.",
+     "note": "або з годиною: {{Będę w domu po szesnastej}} — буду вдома після шістнадцятої",
+     "tatoeba": 1060703,
+     "audio": "t/945836.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę zostawić paczkę u sąsiada.",
+     "uk": "Залиште, будь ласка, посилку в сусіда.",
+     "note": "або: {{w paczkomacie}} — у поштоматі"
+    },
+    {
+     "who": "them",
+     "pl": "Jaki jest kod do domofonu?",
+     "uk": "Який код домофона?"
+    },
+    {
+     "who": "me",
+     "pl": "Trzecie piętro, mieszkanie numer dwanaście.",
+     "uk": "Третій поверх (за українським рахунком — четвертий), квартира номер дванадцять.",
+     "note": "пастка: польське {{pierwsze piętro}} — це український другий поверх; перший поверх — {{parter}}"
+    },
+    {
+     "who": "me",
+     "pl": "Kto tam?",
+     "uk": "Хто там?",
+     "tatoeba": 1896049,
+     "audio": "t/945961.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Paczka jest za pobraniem. Płaci pan kartą czy gotówką?",
+     "uk": "Посилка з післяплатою. Ви платите карткою чи готівкою?",
+     "note": "{{za pobraniem}} — оплата при отриманні"
+    }
+   ]
+  },
+  {
+   "title": "Рахунки, проблеми і «не розумію»",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Chciałbym zapłacić rachunek za prąd.",
+     "uk": "Я хотів би оплатити рахунок за електроенергію.",
+     "note": "{{prąd}} — електрика; так само {{za gaz}}, {{za internet}}"
+    },
+    {
+     "who": "them",
+     "pl": "Ma pan fakturę albo numer konta odbiorcy?",
+     "uk": "Ви маєте рахунок-фактуру або номер рахунку отримувача?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy jest opłata?",
+     "uk": "Чи є плата?",
+     "note": "природніше: {{Czy to jest płatne?}} або {{Ile wynosi opłata?}}",
+     "tatoeba": 8117524,
+     "audio": "t/1005492.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę potwierdzenie wpłaty.",
+     "uk": "Прошу підтвердження оплати."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę zapłacić kartą?",
+     "uk": "Чи можу я заплатити карткою?"
+    },
+    {
+     "who": "me",
+     "pl": "Paczka jest uszkodzona.",
+     "uk": "Посилка пошкоджена.",
+     "note": "кажіть це кур’єрові чи на пошті одразу, поки не забрали посилку"
+    },
+    {
+     "who": "me",
+     "pl": "Paczka nie doszła.",
+     "uk": "Посилка не дійшла."
+    },
+    {
+     "who": "me",
+     "pl": "Nie rozumiem.",
+     "uk": "Я не розумію.",
+     "tatoeba": 348672,
+     "audio": "t/959627.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mówić wolniej.",
+     "uk": "Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mi pokazać, gdzie wpisać adres.",
+     "uk": "Покажіть мені, будь ласка, де вписати адресу."
+    },
+    {
+     "who": "me",
+     "pl": "Może pan pomóc?",
+     "uk": "Ви можете допомогти?",
+     "note": "до жінки: {{Może pani pomóc?}}",
+     "tatoeba": 10614890,
+     "audio": "t/986910.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Посилка до України",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Chciałbym wysłać paczkę do Ukrainy.",
+     "uk": "Добрий день. Я хотів би надіслати посилку до України."
+    },
+    {
+     "who": "Pracownica poczty",
+     "pl": "Dzień dobry. Proszę położyć paczkę na wadze. Co jest w środku?",
+     "uk": "Добрий день. Покладіть, будь ласка, посилку на ваги. Що всередині?"
+    },
+    {
+     "who": "Klient",
+     "pl": "W środku są ubrania i książki.",
+     "uk": "Усередині одяг і книжки."
+    },
+    {
+     "who": "Pracownica poczty",
+     "pl": "Proszę wypełnić deklarację celną. Jaka jest wartość paczki?",
+     "uk": "Заповніть, будь ласка, митну декларацію. Яка вартість посилки?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Około dwustu złotych. Proszę mi pokazać, gdzie wpisać adres.",
+     "uk": "Близько двохсот злотих. Покажіть мені, будь ласка, де вписати адресу."
+    },
+    {
+     "who": "Pracownica poczty",
+     "pl": "Tutaj adres odbiorcy, a tutaj nadawcy.",
+     "uk": "Тут адресу отримувача, а тут — відправника."
+    },
+    {
+     "who": "Klient",
+     "pl": "Jak długo idzie paczka do Ukrainy?",
+     "uk": "Скільки йде посилка до України?"
+    },
+    {
+     "who": "Pracownica poczty",
+     "pl": "Trudno powiedzieć. Może pan śledzić przesyłkę w internecie.",
+     "uk": "Важко сказати. Ви можете відстежувати відправлення в інтернеті."
+    },
+    {
+     "who": "Klient",
+     "pl": "Czy mogę zapłacić kartą?",
+     "uk": "Чи можу я заплатити карткою?"
+    },
+    {
+     "who": "Pracownica poczty",
+     "pl": "Tak. Proszę, to jest potwierdzenie nadania. Numer przesyłki jest na potwierdzeniu.",
+     "uk": "Так. Прошу, це квитанція про відправлення. Номер відправлення є на квитанції."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję. Do widzenia.",
+     "uk": "Дякую. До побачення."
+    }
+   ]
+  },
+  {
+   "title": "Забрати лист з awizo",
+   "lines": [
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry, mam awizo. Chciałbym odebrać przesyłkę.",
+     "uk": "Добрий день, у мене повідомлення з пошти. Я хотів би забрати відправлення."
+    },
+    {
+     "who": "Pracownik poczty",
+     "pl": "Poproszę awizo i dokument tożsamości.",
+     "uk": "Прошу повідомлення і документ, що посвідчує особу."
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę, to mój paszport.",
+     "uk": "Прошу, це мій паспорт."
+    },
+    {
+     "who": "Pracownik poczty",
+     "pl": "To jest list polecony z urzędu. Proszę tu podpisać.",
+     "uk": "Це рекомендований лист з установи. Підпишіть, будь ласка, тут."
+    },
+    {
+     "who": "Klient",
+     "pl": "Mam jeszcze jedno awizo, dla żony. Czy mogę odebrać przesyłkę za żonę?",
+     "uk": "У мене ще одне повідомлення, для дружини. Чи можу я забрати відправлення за дружину?"
+    },
+    {
+     "who": "Pracownik poczty",
+     "pl": "Niestety nie. Potrzebne jest upoważnienie.",
+     "uk": "На жаль, ні. Потрібна довіреність."
+    },
+    {
+     "who": "Klient",
+     "pl": "Do kiedy żona może odebrać przesyłkę?",
+     "uk": "До якого числа дружина може забрати відправлення?"
+    },
+    {
+     "who": "Pracownik poczty",
+     "pl": "Termin jest na awizie. Potem przesyłka wraca do nadawcy.",
+     "uk": "Строк указано на повідомленні. Потім відправлення повертається до відправника."
+    },
+    {
+     "who": "Klient",
+     "pl": "Rozumiem. Dziękuję bardzo.",
+     "uk": "Розумію. Дуже дякую."
+    }
+   ]
+  },
+  {
+   "title": "Дзвінок від кур’єра",
+   "lines": [
+    {
+     "who": "Kurier",
+     "pl": "Dzień dobry, kurier. Mam dla pana paczkę. Jest pan w domu?",
+     "uk": "Добрий день, кур’єр. У мене для вас посилка. Ви вдома?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Nie jestem w domu. Wrócę za godzinę.",
+     "uk": "Добрий день. Мене немає вдома. Я повернуся за годину."
+    },
+    {
+     "who": "Kurier",
+     "pl": "Za godzinę już mnie tu nie będzie. Mogę zostawić paczkę w paczkomacie albo u sąsiada.",
+     "uk": "За годину мене тут уже не буде. Можу залишити посилку в поштоматі або в сусіда."
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, nie rozumiem. Proszę mówić wolniej.",
+     "uk": "Перепрошую, я не розумію. Говоріть, будь ласка, повільніше."
+    },
+    {
+     "who": "Kurier",
+     "pl": "Paczkomat albo sąsiad. Gdzie zostawić paczkę?",
+     "uk": "Поштомат або сусід. Де залишити посилку?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Proszę zostawić paczkę u sąsiada. Mieszkanie numer trzynaście.",
+     "uk": "Залиште, будь ласка, посилку в сусіда. Квартира номер тринадцять."
+    },
+    {
+     "who": "Kurier",
+     "pl": "Jaki jest kod do domofonu?",
+     "uk": "Який код домофона?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Kod to: jeden, dwa, trzy, cztery.",
+     "uk": "Код: один, два, три, чотири."
+    },
+    {
+     "who": "Kurier",
+     "pl": "Dobrze. Paczka będzie u sąsiada pod numerem trzynaście.",
+     "uk": "Добре. Посилка буде в сусіда в тринадцятій квартирі."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dziękuję bardzo. Miłego dnia!",
+     "uk": "Дуже дякую. Гарного дня!"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "poczta",
+   "uk": "пошта",
+   "note": "на пошті — {{na poczcie}}"
+  },
+  {
+   "pl": "list",
+   "uk": "лист (поштовий)",
+   "note": "ч.р.; листок паперу — {{kartka}}"
+  },
+  {
+   "pl": "list polecony",
+   "uk": "рекомендований лист"
+  },
+  {
+   "pl": "priorytet",
+   "uk": "пріоритетне (швидше) відправлення"
+  },
+  {
+   "pl": "znaczek",
+   "uk": "поштова марка",
+   "note": "хибний друг: не «значок»"
+  },
+  {
+   "pl": "koperta",
+   "uk": "конверт",
+   "note": "ж.р."
+  },
+  {
+   "pl": "paczka",
+   "uk": "посилка",
+   "note": "хибний друг: не лише «пачка»"
+  },
+  {
+   "pl": "przesyłka",
+   "uk": "відправлення (лист або посилка)"
+  },
+  {
+   "pl": "nadawca",
+   "uk": "відправник",
+   "note": "ч.р., хоч і на -a"
+  },
+  {
+   "pl": "odbiorca",
+   "uk": "отримувач",
+   "note": "ч.р., хоч і на -a"
+  },
+  {
+   "pl": "adres",
+   "uk": "адреса",
+   "note": "ч.р.: {{mój adres}}"
+  },
+  {
+   "pl": "kod pocztowy",
+   "uk": "поштовий індекс"
+  },
+  {
+   "pl": "nadać",
+   "uk": "відправити (здати на пошту)"
+  },
+  {
+   "pl": "odebrać",
+   "uk": "забрати, отримати",
+   "note": "{{odbiór}} — отримання"
+  },
+  {
+   "pl": "awizo",
+   "uk": "повідомлення про лист чи посилку",
+   "note": "с.р.; відмінюється: {{na awizie}}, {{dwa awiza}}; у розмові часто чути й невідмінюване {{na awizo}}"
+  },
+  {
+   "pl": "potwierdzenie nadania",
+   "uk": "квитанція про відправлення"
+  },
+  {
+   "pl": "potwierdzenie odbioru",
+   "uk": "повідомлення про вручення"
+  },
+  {
+   "pl": "listonosz",
+   "uk": "листоноша",
+   "note": "ч.р."
+  },
+  {
+   "pl": "kurier",
+   "uk": "кур’єр"
+  },
+  {
+   "pl": "paczkomat",
+   "uk": "поштомат"
+  },
+  {
+   "pl": "skrytka",
+   "uk": "комірка (поштомата)"
+  },
+  {
+   "pl": "kod odbioru",
+   "uk": "код отримання"
+  },
+  {
+   "pl": "punkt odbioru",
+   "uk": "пункт видачі"
+  },
+  {
+   "pl": "za pobraniem",
+   "uk": "з післяплатою"
+  },
+  {
+   "pl": "waga",
+   "uk": "ваги; вага"
+  },
+  {
+   "pl": "deklaracja celna",
+   "uk": "митна декларація"
+  },
+  {
+   "pl": "wartość",
+   "uk": "вартість",
+   "note": "ж.р."
+  },
+  {
+   "pl": "upoważnienie",
+   "uk": "довіреність, уповноваження",
+   "note": "с.р."
+  },
+  {
+   "pl": "domofon",
+   "uk": "домофон"
+  },
+  {
+   "pl": "piętro",
+   "uk": "поверх",
+   "note": "рахунок від {{parter}}: {{pierwsze piętro}} — другий поверх"
+  },
+  {
+   "pl": "sąsiad",
+   "uk": "сусід",
+   "note": "жінка — {{sąsiadka}}"
+  },
+  {
+   "pl": "rachunek",
+   "uk": "рахунок (до оплати)"
+  },
+  {
+   "pl": "uszkodzony",
+   "uk": "пошкоджений"
+  }
+ ]
+}

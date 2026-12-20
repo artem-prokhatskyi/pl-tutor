@@ -1,0 +1,861 @@
+{
+ "id": "praca",
+ "title": "На роботі",
+ "pl": "W pracy",
+ "emoji": "💼",
+ "intro": "Перед початком роботи ви підписуєте {{umowa}}: {{umowa o pracę}} дає найбільше прав (оплачувана відпустка, лікарняний), а {{umowa zlecenie}} — це цивільний договір, і прав у ньому менше. Не підписуйте того, чого не розумієте: попросіть час прочитати і свій примірник. У відділі кадрів ({{kadry}}) зазвичай просять паспорт, номер {{PESEL}}, номер банківського рахунку та документи, що підтверджують право на перебування й роботу. До початку роботи проходять {{badania wstępne}} (медогляд за направленням від роботодавця), а на початку — {{szkolenie BHP}} (інструктаж з охорони праці). Якщо захворіли чи запізнюєтеся, одразу повідомте керівника телефоном або SMS; лікар оформлює {{zwolnienie lekarskie}} (розмовно {{L4}}) електронно. Увага на хибних друзів: {{pensja}} — це зарплата, а не пенсія; {{zwolnienie}} — і лікарняний, і звільнення з роботи; {{urlop}} — відпустка.",
+ "sections": [
+  {
+   "title": "Співбесіда",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, jestem umówiony na rozmowę o pracę.",
+     "uk": "Добрий день, у мене призначена співбесіда.",
+     "note": "жінка скаже {{umówiona}}; {{rozmowa o pracę}} — співбесіда"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę opowiedzieć coś o sobie.",
+     "uk": "Розкажіть, будь ласка, щось про себе."
+    },
+    {
+     "who": "them",
+     "pl": "Jakie ma pan doświadczenie?",
+     "uk": "Який у вас досвід?",
+     "note": "{{doświadczenie}} — досвід, с.р."
+    },
+    {
+     "who": "me",
+     "pl": "Pracowałem pięć lat jako kierowca.",
+     "uk": "Я п’ять років працював водієм.",
+     "note": "жінка скаже {{pracowałam}}; {{jako}} + називний відмінок"
+    },
+    {
+     "who": "them",
+     "pl": "Czy ma pan pozwolenie na pracę?",
+     "uk": "Чи маєте ви дозвіл на роботу?",
+     "note": "офіційна назва документа — {{zezwolenie na pracę}}; у розмові кажуть {{pozwolenie}}"
+    },
+    {
+     "who": "me",
+     "pl": "Tak, mogę legalnie pracować w Polsce.",
+     "uk": "Так, я можу легально працювати в Польщі."
+    },
+    {
+     "who": "them",
+     "pl": "Kiedy może pan zacząć?",
+     "uk": "Коли ви можете почати?"
+    },
+    {
+     "who": "me",
+     "pl": "Mogę zacząć od poniedziałku.",
+     "uk": "Я можу почати з понеділка."
+    },
+    {
+     "who": "me",
+     "pl": "Jaka to umowa: o pracę czy zlecenie?",
+     "uk": "Який це договір: трудовий чи договір доручення?",
+     "note": "{{umowa o pracę}} — трудовий договір, {{umowa zlecenie}} — цивільний договір доручення"
+    },
+    {
+     "who": "me",
+     "pl": "Ile godzin dziennie?",
+     "uk": "Скільки годин на день?"
+    },
+    {
+     "who": "them",
+     "pl": "Odezwiemy się do pana.",
+     "uk": "Ми з вами зв’яжемося.",
+     "note": "так закінчують співбесіду; це ще не відповідь"
+    },
+    {
+     "who": "me",
+     "pl": "Szukam pracy.",
+     "uk": "Я шукаю роботу.",
+     "note": "після {{szukam}} — родовий відмінок",
+     "tatoeba": 6097959,
+     "audio": "t/960491.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Перший день: кадри, договір, BHP",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, dzisiaj zaczynam pracę. Gdzie są kadry?",
+     "uk": "Добрий день, я сьогодні починаю роботу. Де відділ кадрів?",
+     "note": "{{kadry}} — відділ кадрів, лише множина"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę paszport, PESEL i numer konta.",
+     "uk": "Прошу паспорт, PESEL і номер рахунку."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przeczytać i podpisać umowę.",
+     "uk": "Прочитайте, будь ласка, і підпишіть договір."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę to spokojnie przeczytać?",
+     "uk": "Чи можу я спокійно це прочитати?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę dostać kopię umowy?",
+     "uk": "Чи можу я отримати копію договору?",
+     "note": "ваш примірник договору — {{egzemplarz}}"
+    },
+    {
+     "who": "them",
+     "pl": "Tu jest skierowanie na badania wstępne.",
+     "uk": "Ось направлення на попередній медогляд.",
+     "note": "{{skierowanie}} — направлення; {{badania}} — обстеження, множина"
+    },
+    {
+     "who": "them",
+     "pl": "O dziewiątej ma pan szkolenie BHP.",
+     "uk": "О дев’ятій у вас інструктаж з охорони праці.",
+     "note": "{{BHP}} читається «бе-ха-пе»"
+    },
+    {
+     "who": "them",
+     "pl": "To jest pan Marek, pana kierownik.",
+     "uk": "Це пан Марек, ваш керівник.",
+     "note": "керівника називають також {{przełożony}}"
+    },
+    {
+     "who": "me",
+     "pl": "Gdzie mogę się przebrać?",
+     "uk": "Де я можу переодягнутися?",
+     "note": "роздягальня — {{szatnia}}"
+    },
+    {
+     "who": "me",
+     "pl": "Dopiero zaczynam.",
+     "uk": "Я тільки починаю.",
+     "tatoeba": 3714658,
+     "audio": "t/946317.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Вказівки: що робити і «не розумію»",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Co mam zrobić?",
+     "uk": "Що мені зробити?",
+     "tatoeba": 1290580,
+     "audio": "t/945878.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może mi pan pokazać, jak to się robi?",
+     "uk": "Можете показати мені, як це робиться?",
+     "note": "до жінки: {{może mi pani pokazać}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę to zanieść do magazynu.",
+     "uk": "Занесіть це, будь ласка, на склад.",
+     "note": "хибний друг: {{magazyn}} — склад, а магазин — {{sklep}}"
+    },
+    {
+     "who": "them",
+     "pl": "Potrzebuję tego dzisiaj.",
+     "uk": "Мені це потрібно сьогодні.",
+     "note": "почуєте також {{To jest pilne}} — це терміново; хибний друг: {{pilne}} не «пильне»",
+     "tatoeba": 10572292,
+     "audio": "t/970385.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie rozumiem. Proszę powtórzyć wolniej.",
+     "uk": "Я не розумію. Повторіть, будь ласка, повільніше."
+    },
+    {
+     "who": "me",
+     "pl": "Jak to się nazywa po polsku?",
+     "uk": "Як це називається польською?"
+    },
+    {
+     "who": "me",
+     "pl": "Nie wiem, jak to działa.",
+     "uk": "Я не знаю, як це працює."
+    },
+    {
+     "who": "me",
+     "pl": "Czy dobrze to robię?",
+     "uk": "Чи правильно я це роблю?"
+    },
+    {
+     "who": "me",
+     "pl": "Skończyłem. Co dalej?",
+     "uk": "Я закінчив. Що далі?",
+     "note": "жінка скаже {{skończyłam}}"
+    },
+    {
+     "who": "them",
+     "pl": "Uwaga! Proszę tego nie dotykać.",
+     "uk": "Увага! Не торкайтеся цього, будь ласка.",
+     "note": "хибний друг: {{uwaga}} — «обережно!», а ще «зауваження»"
+    }
+   ]
+  },
+  {
+   "title": "З колегами: на «ти»",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Mówmy sobie po imieniu.",
+     "uk": "Перейдімо на «ти».",
+     "note": "так пропонують перейти на «ти»; до керівника лишайтеся на {{pan}} чи {{pani}}, доки він сам не запропонує"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję pomocy.",
+     "uk": "Мені потрібна допомога.",
+     "note": "після {{potrzebować}} — родовий відмінок",
+     "tatoeba": 1591778,
+     "audio": "t/952926.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Możesz mi to zapisać?",
+     "uk": "Можеш мені це записати?",
+     "note": "на «ти»; до керівника: {{Czy może mi pan to zapisać?}}",
+     "tatoeba": 10695779,
+     "audio": "t/1005632.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Pokaż mi to.",
+     "uk": "Покажи мені це.",
+     "tatoeba": 7677769,
+     "audio": "t/969989.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Już rozumiem.",
+     "uk": "Тепер розумію.",
+     "tatoeba": 8101868,
+     "audio": "t/970012.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Kiedy pracujesz?",
+     "uk": "Коли ти працюєш?",
+     "tatoeba": 8696085,
+     "audio": "t/975704.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Jutro pracujemy.",
+     "uk": "Завтра ми працюємо.",
+     "tatoeba": 8762876,
+     "audio": "t/970234.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam przerwę.",
+     "uk": "У мене перерва.",
+     "note": "{{przerwa}} — перерва",
+     "tatoeba": 8636718,
+     "audio": "t/974110.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Dzisiaj mam wolny dzień.",
+     "uk": "Сьогодні в мене вихідний.",
+     "tatoeba": 5188487,
+     "audio": "t/959921.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem na urlopie.",
+     "uk": "Я у відпустці.",
+     "note": "{{urlop}} — відпустка",
+     "tatoeba": 361241,
+     "audio": "t/944881.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Графік, зміни, понаднормові, відпустка",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Kiedy będzie grafik na przyszły tydzień?",
+     "uk": "Коли буде графік на наступний тиждень?",
+     "note": "{{grafik}} — розклад змін"
+    },
+    {
+     "who": "me",
+     "pl": "Na którą zmianę mam jutro przyjść?",
+     "uk": "На яку зміну мені завтра прийти?"
+    },
+    {
+     "who": "me",
+     "pl": "Do której dziś pracujemy?",
+     "uk": "До котрої ми сьогодні працюємо?"
+    },
+    {
+     "who": "them",
+     "pl": "Jutro ma pan pierwszą zmianę, od szóstej do czternastej.",
+     "uk": "Завтра у вас перша зміна, із шостої до чотирнадцятої."
+    },
+    {
+     "who": "them",
+     "pl": "Czy może pan zostać dziś dłużej?",
+     "uk": "Чи можете ви сьогодні залишитися довше?"
+    },
+    {
+     "who": "me",
+     "pl": "Tak, mogę. Czy nadgodziny są płatne?",
+     "uk": "Так, можу. Чи оплачуються понаднормові?",
+     "note": "{{nadgodziny}} — понаднормові години, лише множина"
+    },
+    {
+     "who": "me",
+     "pl": "Niestety, dzisiaj nie mogę zostać dłużej.",
+     "uk": "На жаль, сьогодні я не можу залишитися довше."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę dziś wyjść wcześniej? Mam wizytę w urzędzie.",
+     "uk": "Чи можу я сьогодні піти раніше? У мене візит до установи."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym wziąć urlop w przyszłym tygodniu.",
+     "uk": "Я хотів би взяти відпустку наступного тижня.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę złożyć wniosek o urlop.",
+     "uk": "Подайте, будь ласка, заяву на відпустку."
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę jutro wziąć wolne?",
+     "uk": "Чи можу я завтра взяти вихідний?",
+     "note": "{{wolne}} — вільний день"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym złożyć wypowiedzenie.",
+     "uk": "Я хотів би подати заяву про звільнення.",
+     "note": "жінка скаже {{chciałabym}}; {{wypowiedzenie}} — письмова заява про розірвання договору"
+    }
+   ]
+  },
+  {
+   "title": "Хвороба, запізнення, проблема: телефон і SMS",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Dzień dobry, mówi Andrij Melnyk z magazynu.",
+     "uk": "Добрий день, це Андрій Мельник зі складу.",
+     "note": "телефоном називають себе через {{mówi}} + ім’я"
+    },
+    {
+     "who": "me",
+     "pl": "Spóźnię się około dwudziestu minut. Autobus nie przyjechał.",
+     "uk": "Я запізнюся хвилин на двадцять. Автобус не приїхав.",
+     "note": "після {{około}} — родовий відмінок"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam za spóźnienie.",
+     "uk": "Перепрошую за запізнення.",
+     "tatoeba": 361638,
+     "audio": "t/944897.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Źle się czuję.",
+     "uk": "Я погано почуваюся.",
+     "tatoeba": 6326424,
+     "audio": "t/960546.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Nie przyjdę dziś do pracy.",
+     "uk": "Сьогодні я не прийду на роботу."
+    },
+    {
+     "who": "me",
+     "pl": "Dzień dobry, jestem chory i nie przyjdę dziś do pracy. Idę do lekarza. Andrij Melnyk",
+     "uk": "Добрий день, я хворий і сьогодні не прийду на роботу. Іду до лікаря. Андрій Мельник",
+     "note": "зразок SMS керівникові; жінка напише {{chora}}"
+    },
+    {
+     "who": "me",
+     "pl": "Mam zwolnienie lekarskie do piątku.",
+     "uk": "У мене лікарняний до п’ятниці.",
+     "note": "розмовно: {{Mam L4}}, читається «ель-чтери»"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę dać znać, do kiedy ma pan zwolnienie.",
+     "uk": "Дайте, будь ласка, знати, до якого числа у вас лікарняний.",
+     "note": "{{dać znać}} — повідомити"
+    },
+    {
+     "who": "me",
+     "pl": "Miałem wypadek w pracy.",
+     "uk": "Зі мною стався нещасний випадок на роботі.",
+     "note": "жінка скаже {{miałam}}; {{wypadek}} — нещасний випадок",
+     "tatoeba": 600398,
+     "audio": "t/945554.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Skaleczyłem się. Gdzie jest apteczka?",
+     "uk": "Я поранився. Де аптечка?",
+     "note": "жінка скаже {{skaleczyłam się}}"
+    },
+    {
+     "who": "me",
+     "pl": "To nie działa.",
+     "uk": "Це не працює.",
+     "note": "або назвіть річ: {{Maszyna nie działa}}; {{maszyna}} — верстат, апарат, а автомобіль — {{samochód}}",
+     "tatoeba": 6467253,
+     "audio": "t/960570.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Зарплата",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Jaka jest stawka za godzinę? Brutto czy netto?",
+     "uk": "Яка ставка за годину? Брутто чи нетто?",
+     "note": "{{brutto}} — до податків і внесків, {{netto}} — на руки, розмовно {{na rękę}}"
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy jest wypłata?",
+     "uk": "Коли зарплата?",
+     "note": "{{wypłata}} — день зарплати і сама виплата"
+    },
+    {
+     "who": "them",
+     "pl": "Wypłata jest do dziesiątego każdego miesiąca.",
+     "uk": "Зарплата до десятого числа кожного місяця.",
+     "note": "приклад відповіді; ваш день виплати записаний у договорі чи правилах фірми"
+    },
+    {
+     "who": "me",
+     "pl": "Nie dostałem jeszcze wypłaty.",
+     "uk": "Я ще не отримав зарплати.",
+     "note": "жінка скаже {{nie dostałam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę dostać pasek wypłaty?",
+     "uk": "Чи можу я отримати розрахунковий листок?",
+     "note": "{{pasek}} — листок, де розписано зарплату; також {{pasek z wypłaty}}, {{pasek wynagrodzeń}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chyba jest błąd w wypłacie. Brakuje nadgodzin.",
+     "uk": "Здається, у зарплаті помилка. Бракує понаднормових."
+    },
+    {
+     "who": "me",
+     "pl": "Mam nowy numer konta.",
+     "uk": "У мене новий номер рахунку.",
+     "note": "зарплату переказують на {{konto}}"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję zaświadczenia o zatrudnieniu.",
+     "uk": "Мені потрібна довідка про працевлаштування.",
+     "note": "її часто просять банк або установа; банк зазвичай просить {{zaświadczenie o zatrudnieniu i zarobkach}}"
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy dostanę PIT-11?",
+     "uk": "Коли я отримаю PIT-11?",
+     "note": "{{PIT-11}} — довідка від роботодавця про доходи за рік, потрібна для податкової декларації"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym więcej zarabiać.",
+     "uk": "Я хотів би більше заробляти.",
+     "note": "жінка скаже {{chciałabym}}",
+     "tatoeba": 8901626,
+     "audio": "t/742695.mp3",
+     "by": "farmersa"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Співбесіда",
+   "lines": [
+    {
+     "who": "Rekruterka",
+     "pl": "Dzień dobry. Proszę usiąść. Proszę opowiedzieć coś o sobie.",
+     "uk": "Добрий день. Сідайте, будь ласка. Розкажіть щось про себе."
+    },
+    {
+     "who": "Kandydat",
+     "pl": "Dzień dobry. Nazywam się Andrij Melnyk. Jestem z Ukrainy. Mieszkam w Polsce od roku.",
+     "uk": "Добрий день. Мене звати Андрій Мельник. Я з України. Живу в Польщі рік."
+    },
+    {
+     "who": "Rekruterka",
+     "pl": "Jakie ma pan doświadczenie?",
+     "uk": "Який у вас досвід?"
+    },
+    {
+     "who": "Kandydat",
+     "pl": "Pracowałem pięć lat jako kierowca.",
+     "uk": "Я п’ять років працював водієм."
+    },
+    {
+     "who": "Rekruterka",
+     "pl": "Czy ma pan pozwolenie na pracę?",
+     "uk": "Чи маєте ви дозвіл на роботу?"
+    },
+    {
+     "who": "Kandydat",
+     "pl": "Tak, mogę legalnie pracować w Polsce.",
+     "uk": "Так, я можу легально працювати в Польщі."
+    },
+    {
+     "who": "Rekruterka",
+     "pl": "Kiedy może pan zacząć?",
+     "uk": "Коли ви можете почати?"
+    },
+    {
+     "who": "Kandydat",
+     "pl": "Mogę zacząć od poniedziałku. Jaka to umowa: o pracę czy zlecenie?",
+     "uk": "Я можу почати з понеділка. Який це договір: трудовий чи договір доручення?"
+    },
+    {
+     "who": "Rekruterka",
+     "pl": "Umowa o pracę na okres próbny.",
+     "uk": "Трудовий договір на випробувальний термін."
+    },
+    {
+     "who": "Kandydat",
+     "pl": "Jaka jest stawka za godzinę? Brutto czy netto?",
+     "uk": "Яка ставка за годину? Брутто чи нетто?"
+    },
+    {
+     "who": "Rekruterka",
+     "pl": "Stawka jest w ofercie. To jest kwota brutto.",
+     "uk": "Ставка вказана в оголошенні. Це сума брутто."
+    },
+    {
+     "who": "Rekruterka",
+     "pl": "Dziękuję za rozmowę. Odezwiemy się do pana.",
+     "uk": "Дякую за розмову. Ми з вами зв’яжемося."
+    }
+   ]
+  },
+  {
+   "title": "Перший день у відділі кадрів",
+   "lines": [
+    {
+     "who": "Pracownik",
+     "pl": "Dzień dobry, dzisiaj zaczynam pracę. Gdzie są kadry?",
+     "uk": "Добрий день, я сьогодні починаю роботу. Де відділ кадрів?"
+    },
+    {
+     "who": "Kadrowa",
+     "pl": "To tutaj. Dzień dobry. Poproszę paszport, PESEL i numer konta.",
+     "uk": "Це тут. Добрий день. Прошу паспорт, PESEL і номер рахунку."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Proszę.",
+     "uk": "Прошу."
+    },
+    {
+     "who": "Kadrowa",
+     "pl": "Proszę przeczytać i podpisać umowę.",
+     "uk": "Прочитайте, будь ласка, і підпишіть договір."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Nie wszystko rozumiem. Czy mogę to spokojnie przeczytać?",
+     "uk": "Я не все розумію. Чи можу я спокійно це прочитати?"
+    },
+    {
+     "who": "Kadrowa",
+     "pl": "Oczywiście. Jeden egzemplarz jest dla pana.",
+     "uk": "Звичайно. Один примірник — для вас."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Dziękuję. Już podpisałem.",
+     "uk": "Дякую. Я вже підписав."
+    },
+    {
+     "who": "Kadrowa",
+     "pl": "O dziewiątej ma pan szkolenie BHP.",
+     "uk": "О дев’ятій у вас інструктаж з охорони праці."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Gdzie jest szkolenie?",
+     "uk": "Де інструктаж?"
+    },
+    {
+     "who": "Kadrowa",
+     "pl": "W sali numer dwa. Potem pan Marek, pana kierownik, pokaże panu szatnię.",
+     "uk": "У залі номер два. Потім пан Марек, ваш керівник, покаже вам роздягальню."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Dziękuję bardzo.",
+     "uk": "Дуже дякую."
+    }
+   ]
+  },
+  {
+   "title": "Дзвінок керівникові: я захворів",
+   "lines": [
+    {
+     "who": "Kierownik",
+     "pl": "Halo, słucham.",
+     "uk": "Алло, слухаю."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Dzień dobry, mówi Andrij Melnyk z magazynu.",
+     "uk": "Добрий день, це Андрій Мельник зі складу."
+    },
+    {
+     "who": "Kierownik",
+     "pl": "Dzień dobry. Co się stało?",
+     "uk": "Добрий день. Що сталося?"
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Źle się czuję. Nie przyjdę dziś do pracy. Idę do lekarza.",
+     "uk": "Я погано почуваюся. Сьогодні не прийду на роботу. Іду до лікаря."
+    },
+    {
+     "who": "Kierownik",
+     "pl": "Rozumiem. Będzie pan miał zwolnienie lekarskie?",
+     "uk": "Розумію. У вас буде лікарняний?"
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Jeszcze nie wiem. Zadzwonię po wizycie.",
+     "uk": "Ще не знаю. Я зателефоную після візиту."
+    },
+    {
+     "who": "Kierownik",
+     "pl": "Dobrze. Proszę dać znać, do kiedy ma pan zwolnienie.",
+     "uk": "Добре. Дайте, будь ласка, знати, до якого числа у вас лікарняний."
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Dzień dobry, to znowu Melnyk. Mam zwolnienie lekarskie do piątku.",
+     "uk": "Добрий день, це знову Мельник. У мене лікарняний до п’ятниці."
+    },
+    {
+     "who": "Kierownik",
+     "pl": "Dziękuję za informację. Zdrowia!",
+     "uk": "Дякую за інформацію. Одужуйте!"
+    },
+    {
+     "who": "Pracownik",
+     "pl": "Dziękuję. Do widzenia.",
+     "uk": "Дякую. До побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "praca",
+   "uk": "робота",
+   "note": "на роботі — {{w pracy}}"
+  },
+  {
+   "pl": "pracownik",
+   "uk": "працівник"
+  },
+  {
+   "pl": "pracodawca",
+   "uk": "роботодавець",
+   "note": "ч.р., хоч і на -a"
+  },
+  {
+   "pl": "kierownik",
+   "uk": "керівник",
+   "note": "також {{przełożony}}; жінка — {{kierowniczka}}"
+  },
+  {
+   "pl": "kadry",
+   "uk": "відділ кадрів",
+   "note": "лише множина"
+  },
+  {
+   "pl": "rozmowa o pracę",
+   "uk": "співбесіда"
+  },
+  {
+   "pl": "doświadczenie",
+   "uk": "досвід",
+   "note": "с.р."
+  },
+  {
+   "pl": "umowa o pracę",
+   "uk": "трудовий договір"
+  },
+  {
+   "pl": "umowa zlecenie",
+   "uk": "договір доручення (цивільний)"
+  },
+  {
+   "pl": "okres próbny",
+   "uk": "випробувальний термін"
+  },
+  {
+   "pl": "BHP",
+   "uk": "охорона праці",
+   "note": "читається «бе-ха-пе»"
+  },
+  {
+   "pl": "szkolenie",
+   "uk": "інструктаж, навчання",
+   "note": "с.р."
+  },
+  {
+   "pl": "badania wstępne",
+   "uk": "попередній медогляд",
+   "note": "множина"
+  },
+  {
+   "pl": "skierowanie",
+   "uk": "направлення",
+   "note": "с.р."
+  },
+  {
+   "pl": "grafik",
+   "uk": "графік змін"
+  },
+  {
+   "pl": "zmiana",
+   "uk": "зміна"
+  },
+  {
+   "pl": "nadgodziny",
+   "uk": "понаднормові години",
+   "note": "лише множина"
+  },
+  {
+   "pl": "przerwa",
+   "uk": "перерва"
+  },
+  {
+   "pl": "urlop",
+   "uk": "відпустка",
+   "note": "ч.р."
+  },
+  {
+   "pl": "wolne",
+   "uk": "вихідний, вільний день",
+   "note": "{{wziąć wolne}} — взяти вихідний"
+  },
+  {
+   "pl": "zwolnienie lekarskie",
+   "uk": "лікарняний",
+   "note": "розмовно {{L4}}; саме {{zwolnienie}} — також звільнення з роботи"
+  },
+  {
+   "pl": "spóźnienie",
+   "uk": "запізнення",
+   "note": "запізнитися — {{spóźnić się}}"
+  },
+  {
+   "pl": "wypadek",
+   "uk": "нещасний випадок",
+   "note": "хибний друг: не просто «випадок»"
+  },
+  {
+   "pl": "wypłata",
+   "uk": "зарплата (виплата)"
+  },
+  {
+   "pl": "pensja",
+   "uk": "зарплата",
+   "note": "хибний друг: пенсія — {{emerytura}}"
+  },
+  {
+   "pl": "wynagrodzenie",
+   "uk": "оплата праці",
+   "note": "офіційне слово в договорі"
+  },
+  {
+   "pl": "stawka",
+   "uk": "ставка (за годину)"
+  },
+  {
+   "pl": "brutto",
+   "uk": "до відрахувань",
+   "note": "{{netto}} — на руки"
+  },
+  {
+   "pl": "pasek",
+   "uk": "розрахунковий листок",
+   "note": "повністю {{pasek wypłaty}}"
+  },
+  {
+   "pl": "zaświadczenie",
+   "uk": "довідка",
+   "note": "с.р."
+  },
+  {
+   "pl": "wypowiedzenie",
+   "uk": "повідомлення про розірвання договору",
+   "note": "с.р."
+  },
+  {
+   "pl": "magazyn",
+   "uk": "склад",
+   "note": "хибний друг: магазин — {{sklep}}"
+  },
+  {
+   "pl": "szatnia",
+   "uk": "роздягальня"
+  },
+  {
+   "pl": "pilny",
+   "uk": "терміновий",
+   "note": "хибний друг: не «пильний»"
+  }
+ ]
+}

@@ -1,0 +1,887 @@
+{
+ "id": "lekarz",
+ "title": "У кабінеті лікаря",
+ "pl": "U lekarza",
+ "emoji": "🩺",
+ "intro": "Лікар спершу питає, що турбує ({{Co panu dolega?}}), відколи, чи є хронічні хвороби й алергії та які ліки ви приймаєте — запишіть заздалегідь у телефоні назви своїх ліків. Рецепт зазвичай електронний ({{e-recepta}}): ви отримуєте SMS із 4-значним кодом або роздруківку, а в аптеці називаєте код і PESEL; рецепт видно також у застосунку {{mojeIKP}}. Якщо працюєте й не можете вийти на роботу, попросіть лікарняний — {{zwolnienie lekarskie}}, у розмові {{L4}} («ель чтери»); він електронний і сам надходить роботодавцю. На аналізи ({{badania}}) і до спеціаліста лікар дає {{skierowanie}}; кров зазвичай здають натще — {{na czczo}}. У стоматолога за NFZ доступна лише частина послуг, тому багато хто лікує зуби приватно.",
+ "sections": [
+  {
+   "title": "Що вас турбує?",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Proszę siadać.",
+     "uk": "Сідайте, будь ласка.",
+     "tatoeba": 362528,
+     "audio": "t/944934.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Co panu dolega?",
+     "uk": "Що вас турбує?",
+     "note": "до жінки: {{Co pani dolega?}}; ще можуть спитати {{Co się dzieje?}}"
+    },
+    {
+     "who": "them",
+     "pl": "Jak się pan dziś czuje?",
+     "uk": "Як ви сьогодні почуваєтеся?",
+     "tatoeba": 365164,
+     "audio": "t/945016.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Źle się czuję.",
+     "uk": "Я погано почуваюся.",
+     "tatoeba": 6326424,
+     "audio": "t/960546.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam gorączkę.",
+     "uk": "У мене температура.",
+     "note": "{{gorączka}} — жар, підвищена температура; 38,5 — {{trzydzieści osiem i pięć}}",
+     "tatoeba": 554248,
+     "audio": "t/963840.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam kaszel i katar.",
+     "uk": "У мене кашель і нежить.",
+     "note": "{{katar}} — нежить"
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę przestać kaszleć.",
+     "uk": "Я не можу перестати кашляти.",
+     "tatoeba": 959136,
+     "audio": "t/991850.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Jest mi niedobrze.",
+     "uk": "Мене нудить.",
+     "note": "пастка: {{jest mi niedobrze}} — саме «нудить»; блювання — {{wymioty}}, пронос — {{biegunka}}"
+    },
+    {
+     "who": "me",
+     "pl": "Mam biegunkę i wymiotuję.",
+     "uk": "У мене пронос і блювання."
+    },
+    {
+     "who": "them",
+     "pl": "Od kiedy?",
+     "uk": "Відколи?",
+     "tatoeba": 6729600,
+     "audio": "t/969962.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Od trzech dni.",
+     "uk": "Уже три дні.",
+     "note": "після {{od}} — родовий: {{od wczoraj}}, {{od tygodnia}}, {{od dwóch dni}}"
+    }
+   ]
+  },
+  {
+   "title": "Де і як болить",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Proszę pokazać, gdzie boli.",
+     "uk": "Покажіть, де болить."
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie głowa.",
+     "uk": "У мене болить голова.",
+     "note": "{{boli mnie}} + називний: {{boli mnie noga}}, {{ręka}}, {{ucho}}",
+     "tatoeba": 349454,
+     "audio": "t/963799.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie gardło.",
+     "uk": "У мене болить горло.",
+     "tatoeba": 10696224,
+     "audio": "t/1005716.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie brzuch.",
+     "uk": "У мене болить живіт.",
+     "note": "{{brzuch}} — звичайне нейтральне слово «живіт»",
+     "tatoeba": 944252,
+     "audio": "t/963863.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Bolą mnie uszy.",
+     "uk": "У мене болять вуха.",
+     "note": "множина — {{bolą}}: {{bolą mnie oczy}}, {{nogi}}, {{zęby}}",
+     "tatoeba": 10598450,
+     "audio": "t/1005599.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Plecy mnie bolą.",
+     "uk": "У мене болить спина.",
+     "note": "{{plecy}} — «спина», у польській лише множина, тому {{bolą}}",
+     "tatoeba": 365697,
+     "audio": "t/945035.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie klatka piersiowa.",
+     "uk": "У мене болить у грудях.",
+     "note": "{{klatka piersiowa}} — грудна клітка",
+     "tatoeba": 8735303,
+     "audio": "t/1005595.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli mnie tutaj.",
+     "uk": "У мене болить ось тут.",
+     "tatoeba": 10695753,
+     "audio": "t/1005619.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Boli, kiedy dotykam.",
+     "uk": "Болить, коли торкаюся.",
+     "tatoeba": 10695754,
+     "audio": "t/1005620.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Ból przychodzi i odchodzi.",
+     "uk": "Біль то з’являється, то минає.",
+     "note": "{{ból}} — чоловічий рід: {{silny ból}} — сильний біль",
+     "tatoeba": 10696215,
+     "audio": "t/1005709.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Kręci mi się w głowie.",
+     "uk": "У мене паморочиться в голові.",
+     "tatoeba": 822164,
+     "audio": "t/945743.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Хвороби, алергії, ліки",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Czy choruje pan na coś przewlekle?",
+     "uk": "Чи маєте ви хронічні хвороби?",
+     "note": "{{choroba przewlekła}} — хронічна хвороба; {{chorować na}} + знахідний"
+    },
+    {
+     "who": "me",
+     "pl": "Mam cukrzycę.",
+     "uk": "У мене діабет.",
+     "tatoeba": 968929,
+     "audio": "t/1005579.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam astmę.",
+     "uk": "У мене астма.",
+     "tatoeba": 10695746,
+     "audio": "t/1005613.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Mam wysokie ciśnienie krwi.",
+     "uk": "У мене високий кров’яний тиск.",
+     "note": "коротше: {{Mam nadciśnienie}} — у мене гіпертонія",
+     "tatoeba": 8446310,
+     "audio": "t/970100.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy jest pan na coś uczulony?",
+     "uk": "Чи є у вас на щось алергія?",
+     "note": "до жінки: {{Czy jest pani na coś uczulona?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Jestem uczulony na orzechy.",
+     "uk": "У мене алергія на горіхи.",
+     "note": "підставте своє: {{na penicylinę}}, {{na pyłki}} (пилок); жінка: {{uczulona}}; якщо алергії немає — {{Nie mam alergii}}",
+     "tatoeba": 10695785,
+     "audio": "t/1005635.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Czy bierze pan jakieś leki?",
+     "uk": "Чи приймаєте ви якісь ліки?",
+     "note": "{{brać leki}} — приймати ліки (дослівно «брати»)"
+    },
+    {
+     "who": "me",
+     "pl": "To są leki, które biorę.",
+     "uk": "Ось ліки, які я приймаю.",
+     "note": "зручно сказати, показуючи список або упаковки"
+    },
+    {
+     "who": "me",
+     "pl": "Nie biorę żadnych leków.",
+     "uk": "Я не приймаю жодних ліків."
+    },
+    {
+     "who": "me",
+     "pl": "Biorę leki na nadciśnienie.",
+     "uk": "Я приймаю ліки від тиску.",
+     "note": "{{nadciśnienie}} — гіпертонія, високий тиск"
+    },
+    {
+     "who": "them",
+     "pl": "Pali pan?",
+     "uk": "Ви курите?",
+     "note": "{{palić}} — курити; відповідь: {{Nie palę}} або {{Palę}}",
+     "tatoeba": 367325,
+     "audio": "t/945067.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Огляд",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Proszę się rozebrać do pasa.",
+     "uk": "Роздягніться, будь ласка, до пояса."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę się położyć.",
+     "uk": "Ляжте, будь ласка.",
+     "note": "{{na plecach}} — на спину, {{na brzuchu}} — на живіт"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę oddychać głęboko.",
+     "uk": "Дихайте глибоко."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę nie oddychać.",
+     "uk": "Не дихайте.",
+     "note": "так кажуть і на рентгені"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę otworzyć usta.",
+     "uk": "Відкрийте рот.",
+     "note": "{{usta}} — рот, у польській лише множина"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę zakaszleć.",
+     "uk": "Покашляйте."
+    },
+    {
+     "who": "them",
+     "pl": "Zmierzę panu ciśnienie.",
+     "uk": "Я поміряю вам тиск.",
+     "note": "так само: {{Zmierzę panu temperaturę}}"
+    },
+    {
+     "who": "them",
+     "pl": "Czy to boli?",
+     "uk": "Так болить?",
+     "tatoeba": 3418779,
+     "audio": "t/946194.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "To boli.",
+     "uk": "Болить.",
+     "tatoeba": 6160732,
+     "audio": "t/960512.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę się ubrać.",
+     "uk": "Одягайтеся.",
+     "note": "{{ubrać się}} — одягнутися; {{rozebrać się}} — роздягнутися"
+    }
+   ]
+  },
+  {
+   "title": "Діагноз і як приймати ліки",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "To zwykłe przeziębienie.",
+     "uk": "Це звичайна застуда."
+    },
+    {
+     "who": "them",
+     "pl": "Ma pan zapalenie gardła.",
+     "uk": "У вас запалення горла.",
+     "note": "{{zapalenie}} + родовий: {{zapalenie płuc}} — пневмонія, {{zapalenie oskrzeli}} — бронхіт"
+    },
+    {
+     "who": "them",
+     "pl": "Przepiszę panu antybiotyk.",
+     "uk": "Я випишу вам антибіотик."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę brać jedną tabletkę dwa razy dziennie.",
+     "uk": "Приймайте по одній таблетці двічі на день.",
+     "note": "{{raz dziennie}} — раз на день, {{trzy razy dziennie}} — тричі на день"
+    },
+    {
+     "who": "them",
+     "pl": "Rano i wieczorem, po jedzeniu.",
+     "uk": "Уранці і ввечері, після їди.",
+     "note": "{{przed jedzeniem}} — перед їдою, {{na czczo}} — натще"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę dużo pić i leżeć w łóżku.",
+     "uk": "Багато пийте і лежіть у ліжку."
+    },
+    {
+     "who": "me",
+     "pl": "Jak długo mam brać ten lek?",
+     "uk": "Як довго мені приймати ці ліки?",
+     "note": "{{lek}} — однина (один препарат), а українське «ліки» — множина"
+    },
+    {
+     "who": "me",
+     "pl": "Czy muszę brać to lekarstwo?",
+     "uk": "Чи мушу я приймати ці ліки?",
+     "tatoeba": 359788,
+     "audio": "t/944829.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Może mi pan to zapisać?",
+     "uk": "Чи можете ви мені це записати?",
+     "note": "до жінки: {{Może mi pani to zapisać?}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy mogę iść do pracy?",
+     "uk": "Чи можна мені йти на роботу?"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przyjść na kontrolę za tydzień.",
+     "uk": "Прийдіть на контрольний огляд через тиждень.",
+     "note": "{{za tydzień}} — через тиждень"
+    }
+   ]
+  },
+  {
+   "title": "Рецепт, лікарняний, аналізи",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Wystawię panu e-receptę.",
+     "uk": "Я випишу вам електронний рецепт.",
+     "note": "{{recepta}} — жіночий рід"
+    },
+    {
+     "who": "them",
+     "pl": "Kod recepty dostanie pan SMS-em.",
+     "uk": "Код рецепта ви отримаєте в SMS.",
+     "note": "код має 4 цифри; в аптеці потрібен ще PESEL"
+    },
+    {
+     "who": "me",
+     "pl": "Nie dostałem SMS-a. Czy może mi pan podać kod?",
+     "uk": "Я не отримав SMS. Чи можете ви назвати мені код?",
+     "note": "жінка скаже {{nie dostałam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Potrzebuję zwolnienia lekarskiego.",
+     "uk": "Мені потрібен лікарняний.",
+     "note": "розмовно: {{Potrzebuję L4}} («ель чтери»); хибний друг: {{zwolnienie}} — ще й «звільнення з роботи»"
+    },
+    {
+     "who": "them",
+     "pl": "Wystawię panu zwolnienie na pięć dni.",
+     "uk": "Я випишу вам лікарняний на п’ять днів."
+    },
+    {
+     "who": "them",
+     "pl": "Dam panu skierowanie na badanie krwi.",
+     "uk": "Я дам вам направлення на аналіз крові.",
+     "note": "{{krew}} — кров, родовий {{krwi}}"
+    },
+    {
+     "who": "them",
+     "pl": "Na badanie proszę przyjść na czczo.",
+     "uk": "На аналіз прийдіть натще.",
+     "note": "{{na czczo}} — на голодний шлунок, зранку нічого не їсти"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę zrobić też badanie moczu.",
+     "uk": "Зробіть також аналіз сечі."
+    },
+    {
+     "who": "them",
+     "pl": "Trzeba zrobić RTG klatki piersiowej.",
+     "uk": "Треба зробити рентген грудної клітки.",
+     "note": "RTG читається «ер-те-ґє»; розмовно — {{prześwietlenie}}"
+    },
+    {
+     "who": "me",
+     "pl": "Kiedy będą wyniki?",
+     "uk": "Коли будуть результати?"
+    }
+   ]
+  },
+  {
+   "title": "У стоматолога",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Bardzo boli mnie ząb.",
+     "uk": "У мене дуже болить зуб.",
+     "tatoeba": 351540,
+     "audio": "t/963803.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Który ząb pana boli?",
+     "uk": "Який зуб у вас болить?"
+    },
+    {
+     "who": "me",
+     "pl": "Ten, na górze po lewej.",
+     "uk": "Оцей, угорі зліва.",
+     "note": "{{na dole}} — внизу, {{po prawej}} — справа"
+    },
+    {
+     "who": "me",
+     "pl": "Wypadła mi plomba.",
+     "uk": "У мене випала пломба."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę szeroko otworzyć usta.",
+     "uk": "Відкрийте широко рот."
+    },
+    {
+     "who": "them",
+     "pl": "Ma pan ubytek, trzeba założyć plombę.",
+     "uk": "У вас дірка в зубі, треба поставити пломбу.",
+     "note": "{{ubytek}} — дірка в зубі; {{próchnica}} — карієс"
+    },
+    {
+     "who": "me",
+     "pl": "Ile to będzie kosztować?",
+     "uk": "Скільки це коштуватиме?"
+    },
+    {
+     "who": "me",
+     "pl": "Poproszę znieczulenie.",
+     "uk": "Прошу знеболити.",
+     "note": "{{znieczulenie}} — знеболення, анестезія"
+    },
+    {
+     "who": "me",
+     "pl": "Nic nie czuję.",
+     "uk": "Я нічого не відчуваю.",
+     "tatoeba": 3853653,
+     "audio": "t/946348.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wypłukać usta.",
+     "uk": "Прополощіть рот."
+    },
+    {
+     "who": "them",
+     "pl": "Przez dwie godziny proszę nie jeść.",
+     "uk": "Дві години нічого не їжте.",
+     "note": "{{przez}} + знахідний — «протягом»"
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Застуда",
+   "lines": [
+    {
+     "who": "Lekarz",
+     "pl": "Dzień dobry, proszę siadać. Co panu dolega?",
+     "uk": "Добрий день, сідайте, будь ласка. Що вас турбує?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry. Źle się czuję. Mam gorączkę, kaszel i katar.",
+     "uk": "Добрий день. Я погано почуваюся. У мене температура, кашель і нежить."
+    },
+    {
+     "who": "Lekarz",
+     "pl": "Od kiedy?",
+     "uk": "Відколи?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Od trzech dni. Boli mnie też gardło.",
+     "uk": "Уже три дні. Ще болить горло."
+    },
+    {
+     "who": "Lekarz",
+     "pl": "Proszę otworzyć usta. Teraz proszę się rozebrać do pasa i oddychać głęboko.",
+     "uk": "Відкрийте рот. Тепер роздягніться до пояса і дихайте глибоко."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Czy to coś poważnego?",
+     "uk": "Це щось серйозне?"
+    },
+    {
+     "who": "Lekarz",
+     "pl": "Nie, to zwykłe przeziębienie. Proszę dużo pić i leżeć w łóżku. Czy jest pan na coś uczulony?",
+     "uk": "Ні, це звичайна застуда. Багато пийте і лежіть у ліжку. Чи є у вас на щось алергія?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Nie, nie mam alergii.",
+     "uk": "Ні, алергії в мене немає."
+    },
+    {
+     "who": "Lekarz",
+     "pl": "Przepiszę panu lek na gardło. Proszę brać jedną tabletkę dwa razy dziennie, po jedzeniu.",
+     "uk": "Я випишу вам ліки від горла. Приймайте по одній таблетці двічі на день, після їди."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dziękuję. Potrzebuję też zwolnienia lekarskiego.",
+     "uk": "Дякую. Мені ще потрібен лікарняний."
+    },
+    {
+     "who": "Lekarz",
+     "pl": "Dobrze, wystawię panu zwolnienie na pięć dni. Kod recepty dostanie pan SMS-em.",
+     "uk": "Добре, я випишу вам лікарняний на п’ять днів. Код рецепта ви отримаєте в SMS."
+    }
+   ]
+  },
+  {
+   "title": "Болить живіт: огляд і аналізи",
+   "lines": [
+    {
+     "who": "Lekarka",
+     "pl": "Dzień dobry. Jak się pan dziś czuje?",
+     "uk": "Добрий день. Як ви сьогодні почуваєтеся?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Źle. Boli mnie brzuch i jest mi niedobrze.",
+     "uk": "Погано. У мене болить живіт і нудить."
+    },
+    {
+     "who": "Lekarka",
+     "pl": "Proszę się położyć. Czy to boli?",
+     "uk": "Ляжте, будь ласка. Так болить?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Tak, boli mnie tutaj. Boli, kiedy dotykam.",
+     "uk": "Так, болить ось тут. Болить, коли торкаюся."
+    },
+    {
+     "who": "Lekarka",
+     "pl": "Czy choruje pan na coś przewlekle? Czy bierze pan jakieś leki?",
+     "uk": "Чи маєте ви хронічні хвороби? Чи приймаєте якісь ліки?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Mam wysokie ciśnienie krwi. To są leki, które biorę.",
+     "uk": "У мене високий кров’яний тиск. Ось ліки, які я приймаю."
+    },
+    {
+     "who": "Lekarka",
+     "pl": "Dobrze. Dam panu skierowanie na badanie krwi. Na badanie proszę przyjść na czczo.",
+     "uk": "Добре. Я дам вам направлення на аналіз крові. На аналіз прийдіть натще."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Przepraszam, nie rozumiem. Co to znaczy „na czczo”?",
+     "uk": "Вибачте, я не розумію. Що означає «na czczo»?"
+    },
+    {
+     "who": "Lekarka",
+     "pl": "Rano, przed badaniem, proszę nic nie jeść.",
+     "uk": "Уранці перед аналізом нічого не їжте."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Rozumiem. Kiedy będą wyniki?",
+     "uk": "Розумію. Коли будуть результати?"
+    },
+    {
+     "who": "Lekarka",
+     "pl": "Jutro. Proszę przyjść na kontrolę za tydzień.",
+     "uk": "Завтра. Прийдіть на контрольний огляд через тиждень."
+    }
+   ]
+  },
+  {
+   "title": "У стоматолога",
+   "lines": [
+    {
+     "who": "Dentysta",
+     "pl": "Dzień dobry. Co się dzieje?",
+     "uk": "Добрий день. Що сталося?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry. Bardzo boli mnie ząb.",
+     "uk": "Добрий день. У мене дуже болить зуб."
+    },
+    {
+     "who": "Dentysta",
+     "pl": "Który ząb pana boli?",
+     "uk": "Який зуб у вас болить?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Ten, na górze po lewej. Wypadła mi plomba.",
+     "uk": "Оцей, угорі зліва. У мене випала пломба."
+    },
+    {
+     "who": "Dentysta",
+     "pl": "Proszę siadać i szeroko otworzyć usta.",
+     "uk": "Сідайте і відкрийте широко рот."
+    },
+    {
+     "who": "Dentysta",
+     "pl": "Ma pan ubytek, trzeba założyć plombę.",
+     "uk": "У вас дірка в зубі, треба поставити пломбу."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Poproszę znieczulenie.",
+     "uk": "Прошу знеболити."
+    },
+    {
+     "who": "Dentysta",
+     "pl": "Oczywiście. Czy to boli?",
+     "uk": "Звичайно. Так болить?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Nie, nic nie czuję.",
+     "uk": "Ні, я нічого не відчуваю."
+    },
+    {
+     "who": "Dentysta",
+     "pl": "Gotowe. Proszę wypłukać usta. Przez dwie godziny proszę nie jeść.",
+     "uk": "Готово. Прополощіть рот. Дві години нічого не їжте."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dziękuję bardzo. Do widzenia.",
+     "uk": "Дуже дякую. До побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "objaw",
+   "uk": "симптом",
+   "note": "ч.р.; мн. {{objawy}}"
+  },
+  {
+   "pl": "ból",
+   "uk": "біль",
+   "note": "ч.р.; {{ból głowy}}, {{ból brzucha}}"
+  },
+  {
+   "pl": "boleć",
+   "uk": "боліти",
+   "note": "{{boli}} — однина, {{bolą}} — множина"
+  },
+  {
+   "pl": "gorączka",
+   "uk": "жар, підвищена температура"
+  },
+  {
+   "pl": "kaszel",
+   "uk": "кашель",
+   "note": "ч.р."
+  },
+  {
+   "pl": "katar",
+   "uk": "нежить",
+   "note": "ч.р."
+  },
+  {
+   "pl": "przeziębienie",
+   "uk": "застуда",
+   "note": "с.р.; {{jestem przeziębiony}} — я застуджений"
+  },
+  {
+   "pl": "grypa",
+   "uk": "грип",
+   "note": "ж.р."
+  },
+  {
+   "pl": "zapalenie",
+   "uk": "запалення"
+  },
+  {
+   "pl": "biegunka",
+   "uk": "пронос"
+  },
+  {
+   "pl": "wymioty",
+   "uk": "блювання",
+   "note": "лише множина"
+  },
+  {
+   "pl": "głowa",
+   "uk": "голова"
+  },
+  {
+   "pl": "gardło",
+   "uk": "горло"
+  },
+  {
+   "pl": "brzuch",
+   "uk": "живіт",
+   "note": "ч.р."
+  },
+  {
+   "pl": "plecy",
+   "uk": "спина",
+   "note": "лише множина"
+  },
+  {
+   "pl": "klatka piersiowa",
+   "uk": "грудна клітка"
+  },
+  {
+   "pl": "ucho",
+   "uk": "вухо",
+   "note": "мн. {{uszy}}"
+  },
+  {
+   "pl": "oko",
+   "uk": "око",
+   "note": "мн. {{oczy}}"
+  },
+  {
+   "pl": "ręka",
+   "uk": "рука",
+   "note": "мн. {{ręce}}"
+  },
+  {
+   "pl": "noga",
+   "uk": "нога"
+  },
+  {
+   "pl": "ząb",
+   "uk": "зуб",
+   "note": "мн. {{zęby}}"
+  },
+  {
+   "pl": "ciśnienie",
+   "uk": "тиск",
+   "note": "с.р."
+  },
+  {
+   "pl": "cukrzyca",
+   "uk": "діабет",
+   "note": "ж.р."
+  },
+  {
+   "pl": "uczulenie",
+   "uk": "алергія",
+   "note": "також {{alergia}}; {{uczulony na}} + знахідний"
+  },
+  {
+   "pl": "lek",
+   "uk": "ліки (один препарат)",
+   "note": "однина; мн. {{leki}}; також {{lekarstwo}}"
+  },
+  {
+   "pl": "recepta",
+   "uk": "рецепт",
+   "note": "ж.р.: {{ta recepta}}"
+  },
+  {
+   "pl": "zwolnienie lekarskie",
+   "uk": "лікарняний",
+   "note": "розмовно {{L4}}"
+  },
+  {
+   "pl": "badanie",
+   "uk": "обстеження, аналіз",
+   "note": "мн. {{badania}}; {{badanie krwi}}, {{badanie moczu}}"
+  },
+  {
+   "pl": "krew",
+   "uk": "кров",
+   "note": "ж.р.; родовий {{krwi}}"
+  },
+  {
+   "pl": "mocz",
+   "uk": "сеча",
+   "note": "ч.р."
+  },
+  {
+   "pl": "prześwietlenie",
+   "uk": "рентген",
+   "note": "офіційно {{RTG}}"
+  },
+  {
+   "pl": "wynik",
+   "uk": "результат",
+   "note": "мн. {{wyniki}}"
+  },
+  {
+   "pl": "na czczo",
+   "uk": "натще"
+  },
+  {
+   "pl": "plomba",
+   "uk": "пломба"
+  },
+  {
+   "pl": "znieczulenie",
+   "uk": "знеболення, анестезія"
+  }
+ ]
+}

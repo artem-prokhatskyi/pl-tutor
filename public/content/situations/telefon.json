@@ -1,0 +1,798 @@
+{
+ "id": "telefon",
+ "title": "Телефонні розмови",
+ "pl": "Rozmowy telefoniczne",
+ "emoji": "📞",
+ "intro": "У Польщі на дзвінок відповідають {{Halo?}} або {{Słucham}}, а фірми й установи називають себе. Офіційну розмову починають так: привітатися ({{Dzień dobry}}), назватися ({{Nazywam się…}}) і сказати, у якій справі телефонуєте ({{Dzwonię w sprawie…}}). На гарячій лінії ({{infolinia}}) спершу звучить запис: повідомлення, що розмову записують, потім меню з цифрами ({{proszę wybrać jeden…}}) і очікування консультанта. Для перевірки особи питають ім’я та прізвище, {{PESEL}} або дату народження; прізвище диктують по літерах через імена ({{K jak Karol}}), а номери — по одній цифрі або групами. Справжній банк, поліція чи установа ніколи не просять телефоном пароль, PIN, код {{BLIK}} або встановити програму — у такому разі покладіть слухавку й самі зателефонуйте на офіційний номер. Не соромтеся казати, що погано розумієте, просити повторити й надіслати інформацію в SMS чи електронною поштою.",
+ "sections": [
+  {
+   "title": "Початок розмови",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Słucham?",
+     "uk": "Слухаю?",
+     "tatoeba": 5627179,
+     "audio": "t/1005383.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Dzień dobry, w czym mogę pomóc?",
+     "uk": "Добрий день, чим можу допомогти?"
+    },
+    {
+     "who": "me",
+     "pl": "Dzień dobry, nazywam się Andrij Kowalenko.",
+     "uk": "Добрий день, мене звати Андрій Коваленко.",
+     "note": "підставте своє ім’я та прізвище; коротше: {{Mówi Andrij Kowalenko}}"
+    },
+    {
+     "who": "me",
+     "pl": "Dzwonię w sprawie wizyty.",
+     "uk": "Я телефоную щодо візиту.",
+     "note": "{{w sprawie}} + родовий: {{umowy}}, {{rachunku}}, {{paczki}}, {{mieszkania}}"
+    },
+    {
+     "who": "them",
+     "pl": "W jakiej sprawie pan dzwoni?",
+     "uk": "У якій справі ви телефонуєте?"
+    },
+    {
+     "who": "them",
+     "pl": "Z kim rozmawiam?",
+     "uk": "З ким я розмовляю?"
+    },
+    {
+     "who": "me",
+     "pl": "Czy dodzwoniłem się do przychodni?",
+     "uk": "Я додзвонився до поліклініки?",
+     "note": "жінка скаже {{dodzwoniłam się}}"
+    },
+    {
+     "who": "them",
+     "pl": "To pomyłka.",
+     "uk": "Ви помилилися номером.",
+     "note": "{{pomyłka}} — помилка"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, wybrałem zły numer.",
+     "uk": "Вибачте, я набрав не той номер.",
+     "note": "жінка скаже {{wybrałam}}",
+     "tatoeba": 983325,
+     "audio": "t/945819.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Попросити когось, залишити повідомлення",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Czy mogę rozmawiać z panią Nowak?",
+     "uk": "Чи можу я поговорити з пані Новак?",
+     "note": "про чоловіка: {{z panem Nowakiem}}; жіноче прізвище на приголосну не відмінюється"
+    },
+    {
+     "who": "them",
+     "pl": "Chwileczkę.",
+     "uk": "Хвилиночку.",
+     "tatoeba": 8617200,
+     "audio": "t/747976.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę poczekać.",
+     "uk": "Зачекайте, будь ласка.",
+     "tatoeba": 8617199,
+     "audio": "t/747975.mp3",
+     "by": "farmersa"
+    },
+    {
+     "who": "them",
+     "pl": "Już łączę.",
+     "uk": "Уже з’єдную."
+    },
+    {
+     "who": "them",
+     "pl": "Pani Nowak nie ma w tej chwili.",
+     "uk": "Пані Новак зараз немає."
+    },
+    {
+     "who": "them",
+     "pl": "Czy chce pan zostawić wiadomość?",
+     "uk": "Хочете залишити повідомлення?",
+     "note": "{{wiadomość}} — повідомлення; хибний друг: не «відомість»"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę przekazać, że dzwoniłem.",
+     "uk": "Прошу передати, що я телефонував.",
+     "note": "жінка скаже {{dzwoniłam}}"
+    },
+    {
+     "who": "me",
+     "pl": "Czy może pani do mnie oddzwonić?",
+     "uk": "Чи можете ви мені передзвонити?",
+     "note": "до чоловіка: {{czy może pan}}"
+    },
+    {
+     "who": "me",
+     "pl": "Zadzwonię później.",
+     "uk": "Я зателефоную пізніше."
+    },
+    {
+     "who": "me",
+     "pl": "Nie mogę teraz rozmawiać. Oddzwonię później.",
+     "uk": "Я зараз не можу говорити. Передзвоню пізніше."
+    }
+   ]
+  },
+  {
+   "title": "Погано чути, не розумію",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Słabo pana słyszę.",
+     "uk": "Я вас погано чую.",
+     "note": "до жінки: {{słabo panią słyszę}}"
+    },
+    {
+     "who": "me",
+     "pl": "Halo, czy pan mnie słyszy?",
+     "uk": "Алло, ви мене чуєте?",
+     "note": "до жінки: {{czy pani mnie słyszy}}"
+    },
+    {
+     "who": "me",
+     "pl": "Coś przerywa.",
+     "uk": "Зв’язок переривається."
+    },
+    {
+     "who": "me",
+     "pl": "Rozłączyło nas.",
+     "uk": "Нас роз’єднало.",
+     "note": "так кажуть, коли телефонують удруге"
+    },
+    {
+     "who": "me",
+     "pl": "Mógłby to Pan powtórzyć?",
+     "uk": "Чи могли б ви це повторити?",
+     "note": "до жінки: {{Mogłaby to pani powtórzyć?}}",
+     "tatoeba": 3148186,
+     "audio": "t/946146.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę mówić wolniej.",
+     "uk": "Говоріть, будь ласка, повільніше.",
+     "note": "{{wolniej}} — повільніше; голосніше — {{głośniej}}"
+    },
+    {
+     "who": "me",
+     "pl": "Nie rozumiem.",
+     "uk": "Я не розумію.",
+     "note": "можна додати: {{Słabo mówię po polsku}} — я слабко розмовляю польською",
+     "tatoeba": 348672,
+     "audio": "t/959627.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Co to znaczy?",
+     "uk": "Що це означає?",
+     "tatoeba": 629885,
+     "audio": "t/945684.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę chwilę poczekać, zapiszę.",
+     "uk": "Зачекайте хвилинку, я запишу."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę dyktować, zapisuję.",
+     "uk": "Диктуйте, я записую."
+    },
+    {
+     "who": "me",
+     "pl": "Czy może mi pani wysłać to SMS-em?",
+     "uk": "Чи можете надіслати мені це в SMS?",
+     "note": "до чоловіка: {{czy może mi pan}}; електронною поштою — {{mailem}}"
+    }
+   ]
+  },
+  {
+   "title": "Автомат і очікування",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Informujemy, że rozmowy są nagrywane.",
+     "uk": "Повідомляємо, що розмови записуються."
+    },
+    {
+     "who": "them",
+     "pl": "W sprawie faktur i płatności proszę wybrać jeden.",
+     "uk": "Щодо рахунків і платежів натисніть один.",
+     "note": "{{wybrać}} тут — натиснути цифру на клавіатурі телефона"
+    },
+    {
+     "who": "them",
+     "pl": "Aby połączyć się z konsultantem, wybierz zero.",
+     "uk": "Щоб з’єднатися з консультантом, натисніть нуль.",
+     "note": "автомати кажуть і {{proszę wybrać}}, і на «ти» — {{wybierz}}"
+    },
+    {
+     "who": "them",
+     "pl": "Wprowadź numer telefonu i naciśnij krzyżyk.",
+     "uk": "Введіть номер телефону й натисніть решітку.",
+     "note": "{{krzyżyk}} — клавіша #, {{gwiazdka}} — клавіша *"
+    },
+    {
+     "who": "them",
+     "pl": "Powiedz, w jakiej sprawie dzwonisz.",
+     "uk": "Скажіть, у якій справі ви телефонуєте.",
+     "note": "так питає голосовий бот; відповідайте коротко: {{internet}}, {{faktura}}, {{konsultant}}"
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym porozmawiać z konsultantem.",
+     "uk": "Я хотів би поговорити з консультантом.",
+     "note": "жінка скаже {{chciałabym}}"
+    },
+    {
+     "who": "them",
+     "pl": "Wszyscy konsultanci są zajęci.",
+     "uk": "Усі консультанти зайняті."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę czekać.",
+     "uk": "Чекайте, будь ласка.",
+     "tatoeba": 5659932,
+     "audio": "t/960411.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę się nie rozłączać.",
+     "uk": "Не кладіть слухавку, будь ласка."
+    }
+   ]
+  },
+  {
+   "title": "Дані по літерах і завершення розмови",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Poproszę imię i nazwisko.",
+     "uk": "Назвіть, будь ласка, ім’я та прізвище.",
+     "note": "{{nazwisko}} — прізвище, {{imię}} — ім’я; хибний друг"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę przeliterować nazwisko.",
+     "uk": "Назвіть прізвище по літерах."
+    },
+    {
+     "who": "me",
+     "pl": "K jak Karol, O jak Olga, W jak Wanda.",
+     "uk": "K — як Кароль, O — як Ольга, W — як Ванда.",
+     "note": "далі: {{A jak Anna}}, {{L jak Leon}}, {{E jak Ewa}}, {{N jak Natalia}}; підготуйте своє прізвище заздалегідь"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę podać datę urodzenia.",
+     "uk": "Назвіть дату народження.",
+     "note": "так само питають {{numer PESEL}}"
+    },
+    {
+     "who": "them",
+     "pl": "Jaki jest pana numer telefonu?",
+     "uk": "Який у вас номер телефону?",
+     "note": "до жінки: {{pani numer telefonu}}"
+    },
+    {
+     "who": "me",
+     "pl": "Mój numer telefonu to pięćset jeden, dwieście trzydzieści cztery, pięćset sześćdziesiąt siedem.",
+     "uk": "Мій номер телефону — 501 234 567.",
+     "note": "номери диктують трійками або по одній цифрі"
+    },
+    {
+     "who": "them",
+     "pl": "Czy mogę jeszcze w czymś pomóc?",
+     "uk": "Чи можу ще чимось допомогти?"
+    },
+    {
+     "who": "me",
+     "pl": "To wszystko, dziękuję.",
+     "uk": "Це все, дякую."
+    },
+    {
+     "who": "them",
+     "pl": "Dziękuję, że Pan zadzwonił.",
+     "uk": "Дякую, що ви зателефонували.",
+     "tatoeba": 8677034,
+     "audio": "t/970203.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "them",
+     "pl": "Do usłyszenia.",
+     "uk": "До зв’язку.",
+     "note": "прощання саме для телефону; звичайне {{do widzenia}} теж доречне"
+    },
+    {
+     "who": "them",
+     "pl": "Miłego dnia!",
+     "uk": "Гарного дня!",
+     "note": "відповідь: {{Nawzajem}} — навзаєм",
+     "tatoeba": 564055,
+     "audio": "t/959651.mp3",
+     "by": "tokzyk"
+    }
+   ]
+  },
+  {
+   "title": "Оператор та інтернет",
+   "phrases": [
+    {
+     "who": "me",
+     "pl": "Poproszę starter na kartę.",
+     "uk": "Мені стартовий пакет передплати, будь ласка.",
+     "note": "{{na kartę}} — передплата без договору; SIM-картку реєструють за документом"
+    },
+    {
+     "who": "them",
+     "pl": "Abonament czy na kartę?",
+     "uk": "Контракт чи передплата?",
+     "note": "{{abonament}} — договір зі щомісячною платою; хибний друг: не «абонемент»"
+    },
+    {
+     "who": "them",
+     "pl": "Poproszę dokument tożsamości.",
+     "uk": "Прошу документ, що посвідчує особу."
+    },
+    {
+     "who": "me",
+     "pl": "Chciałbym doładować telefon za trzydzieści złotych.",
+     "uk": "Я хотів би поповнити телефон на тридцять злотих.",
+     "note": "жінка скаже {{chciałabym}}; {{doładowanie}} — поповнення"
+    },
+    {
+     "who": "me",
+     "pl": "Ile kosztuje abonament miesięcznie?",
+     "uk": "Скільки коштує тариф на місяць?"
+    },
+    {
+     "who": "them",
+     "pl": "Umowa jest na dwadzieścia cztery miesiące.",
+     "uk": "Договір на двадцять чотири місяці.",
+     "note": "достроково розірвати такий договір зазвичай коштує грошей"
+    },
+    {
+     "who": "me",
+     "pl": "Nie chcę długiej umowy.",
+     "uk": "Я не хочу довгого договору."
+    },
+    {
+     "who": "me",
+     "pl": "Nie działa mi internet.",
+     "uk": "У мене не працює інтернет."
+    },
+    {
+     "who": "them",
+     "pl": "Proszę wyłączyć i włączyć router.",
+     "uk": "Вимкніть і ввімкніть роутер.",
+     "note": "{{wyłączyć}} — вимкнути, {{włączyć}} — увімкнути"
+    },
+    {
+     "who": "me",
+     "pl": "Dlaczego rachunek jest wyższy niż zwykle?",
+     "uk": "Чому рахунок більший, ніж зазвичай?"
+    }
+   ]
+  },
+  {
+   "title": "Невідомий номер: кур’єр, поліклініка, шахраї",
+   "phrases": [
+    {
+     "who": "them",
+     "pl": "Dzień dobry, kurier. Mam dla pana paczkę.",
+     "uk": "Добрий день, кур’єр. У мене для вас посилка.",
+     "note": "{{paczka}} — посилка; хибний друг: не «пачка»"
+    },
+    {
+     "who": "me",
+     "pl": "Będę w domu po siedemnastej.",
+     "uk": "Я буду вдома після сімнадцятої."
+    },
+    {
+     "who": "me",
+     "pl": "Proszę zostawić paczkę w paczkomacie.",
+     "uk": "Залиште, будь ласка, посилку в поштоматі.",
+     "note": "{{paczkomat}} — поштомат"
+    },
+    {
+     "who": "them",
+     "pl": "Dzwonię z przychodni, żeby potwierdzić wizytę.",
+     "uk": "Я телефоную з поліклініки, щоб підтвердити візит.",
+     "note": "відповідь: {{Tak, potwierdzam}} — так, підтверджую"
+    },
+    {
+     "who": "me",
+     "pl": "Przepraszam, z kim rozmawiam?",
+     "uk": "Перепрошую, з ким я розмовляю?"
+    },
+    {
+     "who": "them",
+     "pl": "Dzwonię z banku. Na pana koncie jest podejrzana transakcja.",
+     "uk": "Я телефоную з банку. На вашому рахунку підозріла операція.",
+     "note": "типовий початок шахрайського дзвінка"
+    },
+    {
+     "who": "them",
+     "pl": "Proszę podać kod BLIK.",
+     "uk": "Назвіть код BLIK.",
+     "note": "ніколи не називайте коди, паролі й PIN телефоном"
+    },
+    {
+     "who": "me",
+     "pl": "Nie podaję danych przez telefon.",
+     "uk": "Я не повідомляю даних телефоном."
+    },
+    {
+     "who": "me",
+     "pl": "Sam zadzwonię do banku.",
+     "uk": "Я сам зателефоную в банк.",
+     "note": "жінка скаже {{sama}}; телефонуйте на номер із картки чи сайту банку"
+    },
+    {
+     "who": "me",
+     "pl": "Niczego nie potrzebuję.",
+     "uk": "Мені нічого не потрібно.",
+     "note": "на рекламний дзвінок; або: {{Nie jestem zainteresowany}} (жінка: {{zainteresowana}})",
+     "tatoeba": 765862,
+     "audio": "t/945733.mp3",
+     "by": "tokzyk"
+    },
+    {
+     "who": "me",
+     "pl": "Proszę więcej nie dzwonić.",
+     "uk": "Прошу більше не телефонувати."
+    }
+   ]
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "Перенести візит у поліклініці",
+   "lines": [
+    {
+     "who": "Rejestratorka",
+     "pl": "Przychodnia, słucham?",
+     "uk": "Поліклініка, слухаю?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dzień dobry, nazywam się Andrij Kowalenko. Dzwonię w sprawie wizyty.",
+     "uk": "Добрий день, мене звати Андрій Коваленко. Я телефоную щодо візиту."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Dzień dobry. Proszę przeliterować nazwisko.",
+     "uk": "Добрий день. Назвіть прізвище по літерах."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "K jak Karol, O jak Olga, W jak Wanda, A jak Anna, L jak Leon, E jak Ewa, N jak Natalia, K jak Karol, O jak Olga.",
+     "uk": "K — Кароль, O — Ольга, W — Ванда, A — Анна, L — Леон, E — Ева, N — Наталія, K — Кароль, O — Ольга."
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Dziękuję. Ma pan wizytę w środę o dziesiątej.",
+     "uk": "Дякую. У вас візит у середу о десятій."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Niestety, w środę nie mogę. Czy mogę przełożyć wizytę na piątek?",
+     "uk": "На жаль, у середу я не можу. Чи можна перенести візит на п’ятницю?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "W piątek jest wolny termin o dwunastej trzydzieści.",
+     "uk": "У п’ятницю є вільний час о дванадцятій тридцять."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Przepraszam, proszę mówić wolniej. O której godzinie?",
+     "uk": "Вибачте, говоріть, будь ласка, повільніше. О котрій годині?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "O dwunastej trzydzieści, w piątek.",
+     "uk": "О дванадцятій тридцять, у п’ятницю."
+    },
+    {
+     "who": "Pacjent",
+     "pl": "Dobrze, pasuje. Czy może mi pani wysłać to SMS-em?",
+     "uk": "Добре, підходить. Чи можете надіслати мені це в SMS?"
+    },
+    {
+     "who": "Rejestratorka",
+     "pl": "Tak, dostanie pan SMS z potwierdzeniem. Czy mogę jeszcze w czymś pomóc?",
+     "uk": "Так, ви отримаєте SMS із підтвердженням. Чи можу ще чимось допомогти?"
+    },
+    {
+     "who": "Pacjent",
+     "pl": "To wszystko, dziękuję. Do widzenia.",
+     "uk": "Це все, дякую. До побачення."
+    }
+   ]
+  },
+  {
+   "title": "Гаряча лінія інтернет-провайдера",
+   "lines": [
+    {
+     "who": "Automat",
+     "pl": "Informujemy, że rozmowy są nagrywane. W sprawie faktur i płatności proszę wybrać jeden. Aby połączyć się z konsultantem, wybierz zero.",
+     "uk": "Повідомляємо, що розмови записуються. Щодо рахунків і платежів натисніть один. Щоб з’єднатися з консультантом, натисніть нуль."
+    },
+    {
+     "who": "Automat",
+     "pl": "Wszyscy konsultanci są zajęci. Proszę czekać.",
+     "uk": "Усі консультанти зайняті. Чекайте, будь ласка."
+    },
+    {
+     "who": "Konsultant",
+     "pl": "Dzień dobry, w czym mogę pomóc?",
+     "uk": "Добрий день, чим можу допомогти?"
+    },
+    {
+     "who": "Klient",
+     "pl": "Dzień dobry. Nie działa mi internet.",
+     "uk": "Добрий день. У мене не працює інтернет."
+    },
+    {
+     "who": "Konsultant",
+     "pl": "Poproszę imię i nazwisko oraz numer telefonu.",
+     "uk": "Назвіть, будь ласка, ім’я, прізвище та номер телефону."
+    },
+    {
+     "who": "Klient",
+     "pl": "Andrij Kowalenko, pięćset jeden, dwieście trzydzieści cztery, pięćset sześćdziesiąt siedem.",
+     "uk": "Андрій Коваленко, 501 234 567."
+    },
+    {
+     "who": "Konsultant",
+     "pl": "Dziękuję. Proszę wyłączyć i włączyć router.",
+     "uk": "Дякую. Вимкніть і ввімкніть роутер."
+    },
+    {
+     "who": "Klient",
+     "pl": "Słabo pana słyszę. Mógłby to pan powtórzyć?",
+     "uk": "Я вас погано чую. Чи могли б ви це повторити?"
+    },
+    {
+     "who": "Konsultant",
+     "pl": "Proszę wyłączyć router, poczekać minutę i włączyć go ponownie.",
+     "uk": "Вимкніть роутер, зачекайте хвилину й увімкніть його знову."
+    },
+    {
+     "who": "Klient",
+     "pl": "Dobrze… Teraz działa. Dziękuję za pomoc.",
+     "uk": "Добре… Тепер працює. Дякую за допомогу."
+    },
+    {
+     "who": "Konsultant",
+     "pl": "Dziękuję, że pan zadzwonił. Miłego dnia!",
+     "uk": "Дякую, що ви зателефонували. Гарного дня!"
+    }
+   ]
+  },
+  {
+   "title": "Підозрілий дзвінок «із банку»",
+   "lines": [
+    {
+     "who": "Nieznajomy",
+     "pl": "Dzień dobry, dzwonię z banku. Na pana koncie jest podejrzana transakcja.",
+     "uk": "Добрий день, я телефоную з банку. На вашому рахунку підозріла операція."
+    },
+    {
+     "who": "Klient",
+     "pl": "Przepraszam, z kim rozmawiam? Z jakiego banku?",
+     "uk": "Перепрошую, з ким я розмовляю? З якого банку?"
+    },
+    {
+     "who": "Nieznajomy",
+     "pl": "Z działu bezpieczeństwa. Musimy zablokować przelew. Proszę podać kod BLIK.",
+     "uk": "З відділу безпеки. Ми мусимо заблокувати переказ. Назвіть код BLIK."
+    },
+    {
+     "who": "Klient",
+     "pl": "Nie podaję danych przez telefon.",
+     "uk": "Я не повідомляю даних телефоном."
+    },
+    {
+     "who": "Nieznajomy",
+     "pl": "To bardzo pilne! Może pan stracić pieniądze. Proszę się nie rozłączać.",
+     "uk": "Це дуже терміново! Ви можете втратити гроші. Не кладіть слухавку."
+    },
+    {
+     "who": "Klient",
+     "pl": "Sam zadzwonię do banku. Proszę więcej nie dzwonić. Do widzenia.",
+     "uk": "Я сам зателефоную в банк. Прошу більше не телефонувати. До побачення."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "pl": "telefon komórkowy",
+   "uk": "мобільний телефон",
+   "note": "розмовно {{komórka}}"
+  },
+  {
+   "pl": "numer",
+   "uk": "номер",
+   "note": "ч.р.; {{numer telefonu}}"
+  },
+  {
+   "pl": "dzwonić",
+   "uk": "телефонувати",
+   "note": "док. {{zadzwonić}}; {{dzwonię do banku}}"
+  },
+  {
+   "pl": "oddzwonić",
+   "uk": "передзвонити",
+   "note": "док.; {{oddzwonię później}}"
+  },
+  {
+   "pl": "odebrać",
+   "uk": "взяти слухавку; забрати",
+   "note": "док.; {{odebrać telefon}}, {{odebrać paczkę}}"
+  },
+  {
+   "pl": "rozłączyć się",
+   "uk": "покласти слухавку",
+   "note": "док."
+  },
+  {
+   "pl": "połączenie",
+   "uk": "з’єднання, дзвінок",
+   "note": "с.р.; {{nieodebrane połączenie}} — пропущений дзвінок"
+  },
+  {
+   "pl": "wiadomość",
+   "uk": "повідомлення",
+   "note": "ж.р.; хибний друг: не «відомість»"
+  },
+  {
+   "pl": "poczta głosowa",
+   "uk": "голосова пошта"
+  },
+  {
+   "pl": "infolinia",
+   "uk": "гаряча лінія",
+   "note": "ж.р."
+  },
+  {
+   "pl": "konsultant",
+   "uk": "консультант, оператор лінії",
+   "note": "жінка — {{konsultantka}}"
+  },
+  {
+   "pl": "zajęty",
+   "uk": "зайнятий",
+   "note": "{{linia jest zajęta}} — лінія зайнята"
+  },
+  {
+   "pl": "nagrywać",
+   "uk": "записувати (звук)",
+   "note": "{{rozmowa jest nagrywana}}"
+  },
+  {
+   "pl": "zasięg",
+   "uk": "покриття, зв’язок",
+   "note": "ч.р.; {{nie mam zasięgu}} — у мене немає зв’язку"
+  },
+  {
+   "pl": "ładowarka",
+   "uk": "зарядний пристрій",
+   "note": "ж.р."
+  },
+  {
+   "pl": "abonament",
+   "uk": "договір зі щомісячною платою",
+   "note": "ч.р.; хибний друг: не «абонемент»"
+  },
+  {
+   "pl": "karta SIM",
+   "uk": "SIM-картка"
+  },
+  {
+   "pl": "starter",
+   "uk": "стартовий пакет",
+   "note": "ч.р.; нова SIM-картка передплати"
+  },
+  {
+   "pl": "doładowanie",
+   "uk": "поповнення рахунку",
+   "note": "с.р.; {{doładować telefon}}"
+  },
+  {
+   "pl": "umowa",
+   "uk": "договір",
+   "note": "ж.р.; {{rozwiązać umowę}} — розірвати договір"
+  },
+  {
+   "pl": "faktura",
+   "uk": "рахунок-фактура",
+   "note": "щомісячний рахунок від оператора"
+  },
+  {
+   "pl": "kurier",
+   "uk": "кур’єр"
+  },
+  {
+   "pl": "paczka",
+   "uk": "посилка",
+   "note": "хибний друг: не «пачка»; поштомат — {{paczkomat}}"
+  },
+  {
+   "pl": "pomyłka",
+   "uk": "помилка",
+   "note": "ж.р.; {{to pomyłka}} — ви не туди потрапили"
+  },
+  {
+   "pl": "nazwisko",
+   "uk": "прізвище",
+   "note": "с.р.; хибний друг: ім’я — це {{imię}}"
+  },
+  {
+   "pl": "przeliterować",
+   "uk": "назвати по літерах",
+   "note": "док."
+  },
+  {
+   "pl": "krzyżyk",
+   "uk": "решітка (#)",
+   "note": "зірочка (*) — {{gwiazdka}}"
+  },
+  {
+   "pl": "hasło",
+   "uk": "пароль",
+   "note": "с.р.; хибний друг: не лише «гасло»"
+  },
+  {
+   "pl": "dane osobowe",
+   "uk": "персональні дані",
+   "note": "мн."
+  },
+  {
+   "pl": "oszust",
+   "uk": "шахрай",
+   "note": "шахрайство — {{oszustwo}}"
+  },
+  {
+   "pl": "potwierdzić",
+   "uk": "підтвердити",
+   "note": "док.; {{potwierdzam wizytę}}"
+  },
+  {
+   "pl": "przełożyć",
+   "uk": "перенести (візит, зустріч)",
+   "note": "док.; скасувати — {{odwołać}}"
+  },
+  {
+   "pl": "sprawa",
+   "uk": "справа, питання",
+   "note": "{{w sprawie}} + родовий"
+  }
+ ]
+}
